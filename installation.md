@@ -12,13 +12,15 @@
 - Linux/Unix
     - [Manual Installation](manual)
     - Package Installation
-        - [Debian](debian)
-        - [Ubuntu](ubuntu)
-        - [Raspbian / Raspberry Pi](raspbian)
-        - [openSUSE](opensuse)
         - [Arch Linux](arch)
-        - [OpenBSD](openbsd)
+        - [Debian](debian)
+        - [Fedora](fedora)
         - [FreeBSD / PC-BSD](freebsd)
+        - [Mageia](mageia)
+        - [OpenBSD](openbsd)
+        - [openSUSE](opensuse)
+        - [Raspbian / Raspberry Pi](raspbian)
+        - [Ubuntu](ubuntu)
 - OS X
     * [Homebrew](osxhomebrew)
     * [MacPorts](osxmacports)

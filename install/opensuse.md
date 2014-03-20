@@ -28,9 +28,10 @@ These instructions are for openSUSE 13.1.
 
     	sudo zypper install perl-MP3-Tag perl-Net-SMTP-SSL perl-Authen-SASL id3v2
 
-5. The official openSUSE repositories do not provide packages for AtomicParsley and MP3::Info, nor do they provide packaged Perl modules to support TLS secure email.  You can find third-party packages supplied through the openSUSE Build Service: 
 
-    <http://software.opensuse.org/package/AtomicParsley>
+5. Install additional Perl modules
+
+    The official openSUSE repositories do not provide packages for MP3::Info or Perl support for TLS secure email.  You can find third-party packages supplied through the openSUSE Build Service: 
 
     <http://software.opensuse.org/package/perl-MP3-Info>
     
@@ -38,17 +39,36 @@ These instructions are for openSUSE 13.1.
 
     Although labelled as unstable, these packages should be safe to install. You may opt for one-click installation, or you may download the RPM files and install them manually (amend file names as needed):
 
-    	sudo zypper install AtomicParsley-0.9.2+svn110-3.1.i586.rpm
-
-    NOTE: Download the correct AtomicParsley RPM for your system architecture.
-
         sudo zypper install perl-MP3-Info-1.23-7.1.i586.rpm
 
     NOTE: Download the correct MP3::Info RPM for your system architecture.
 
     	sudo zypper install perl-Net-SMTP-TLS-0.12-6.1.noarch.rpm
 
-6. Run CLI with:
+6. Install AtomicParsley
+
+    a. You would be well-advised to install a modern version of AtomicParsley from source.  Use the following procedure to build the latest version:
+
+        sudo zypper install automake autoconf make gcc gcc-c++ zlib-devel
+        curl -kLO https://bitbucket.org/wez/atomicparsley/get/tip.zip
+        unzip tip.zip
+        cd wez*
+        ./autogen.sh
+        ./configure
+        make
+        sudo make install
+
+    b. If you can't install from source, you can find an old version in third-party packages supplied through the openSUSE Build Service:
+
+    <http://software.opensuse.org/package/AtomicParsley>
+
+    Although labelled as unstable, these packages should be safe to install. You may opt for one-click installation, or you may download the RPM files and install them manually (amend file names as needed):
+
+    	sudo zypper install AtomicParsley-0.9.2+svn110-3.1.i586.rpm
+
+    NOTE: Download the correct AtomicParsley RPM for your system architecture.
+
+7. Run CLI with:
 
     	get_iplayer [...]
 
