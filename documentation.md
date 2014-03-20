@@ -28,7 +28,7 @@
 
 ## Command Usage
 
-The full get_iplayer manual page listing all available options can be viewed **[[here|manpage]]**. 
+The full get_iplayer manual page listing all available options can be viewed **[here](manpage)**. 
 
 For basic help run:
 
@@ -43,7 +43,7 @@ For advanced and extended options run:
 <a name="searching"></a>
 ### Searching
 
-**[[Click Here for All Search Options|manpage#search-options]]**
+**[Click Here for All Search Options](manpage#search-options)**
 
 List all tv programmes (either from BBC site or cached):
 
@@ -104,7 +104,7 @@ List all programme metadata and available streaming modes for programme with ind
 <a name="recording"></a>
 ### Recording
 
-**[[Click Here for All Recording Options|manpage#recording-options]]**
+**[Click Here for All Recording Options](manpage#recording-options)**
 
 Essentially, you can just add `--get` to any of the above searches to record the matching programmes.
 
@@ -174,7 +174,7 @@ Record a TV programme trying flashhigh, flashstd and flashlow modes in order unt
 
     get_iplayer --type=tv --get 123 --modes=flashhigh,flashstd,flashlow --flvstreamer="/path/to/rtmpdump"
 
-**Note:** Possible modes are (in increasing order of quality): flashlow, flashnormal, flashstd, flashhigh, flashvhigh, flashhd. See [[this page|modes]] for more details. Use the `--info` option to see what modes are available for a programme.
+**Note:** Possible modes are (in increasing order of quality): flashlow, flashnormal, flashstd, flashhigh, flashvhigh, flashhd. See [this page](modes) for more details. Use the `--info` option to see what modes are available for a programme.
 
 Record a radio programme trying flashaudio then flashaac modes in order until one succeeds (`--flvstreamer` is not required if your options tell get_iplayer where rtmpdump is located). 
 
@@ -186,7 +186,7 @@ Record a radio programme trying flashaudio then flashaac modes in order until on
 <a name="live-recording"></a>
 ### Live Recording
 
-**[[Click Here for All Recording Options|manpage#recording-options]]**
+**[Click Here for All Recording Options](manpage#recording-options)**
 
 *Note: Please upgrade to rtmpdump 2.3 or later for reliable live streaming.*
 
@@ -209,7 +209,7 @@ Record a High Quality Live BBC iPlayer Radio programme (e.g. BBC Radio 1):
 <a name="searching-the-future-programme-schedule"></a>
 ### Searching the Future Programme Schedule
 
-**[[Click Here for All Search Options|manpage#search-options]]**
+**[Click Here for All Search Options](manpage#search-options)**
 
 It is possible to index, search and queue recordings for specific programmes that have not yet been made available. This is currently only available on BBC TV and Radio modes and only searches for up to 13 days in advance. Note that some of the programmes in the BBC schedules are never released on iPlayer and therefore will never get recorded even if you can find them in the search results. Note that the refreshing can take quite a bit longer with `--refresh-future` specified.
 
@@ -232,7 +232,7 @@ You cannot record a programme in the future but you can queue it in the PVR for 
 <a name="searching-the-recording-history"></a>
 ### Searching the Recording History
 
-**[[Click Here for All Search Options|manpage#search-options]]**
+**[Click Here for All Search Options](manpage#search-options)**
 
 The recording history is a text database of the programmes you have recording since you started using get_iplayer. It's primary purpose is to prevent get_iplayer from downloading the same programme more than once. You can search the recordings history much like the normal programme types.
 
@@ -255,7 +255,7 @@ Download thumbnails for all recorded programmes matching “Doctor Who” in the
 <a name="indexing-and-caching-features"></a>
 ### Indexing and Caching Features
 
-**[[Click Here for All Config Options|manpage#config-options]]**
+**[Click Here for All Config Options](manpage#config-options)**
 
 Refresh the tv programme cache (this happens after 4hrs automatically - see --expiry option):
 
@@ -284,7 +284,7 @@ Include  ONLY these channels in the programme cache (i.e. only these channels wi
 <a name="updating-get_iplayer"></a>
 ### Updating get_iplayer
 
-**[[Click Here for All Config Options|manpage#config-options]]**
+**[Click Here for All Config Options](manpage#config-options)**
 
 #### Updating on Linux, OS X, Unix, cygwin, etc
 
@@ -305,7 +305,7 @@ Download the latest Installer and re-run it. You can then uninstall the get_ipla
 <a name="streaming"></a>
 ### Streaming
 
-**[[Click Here for All Output Options|manpage#output-options]]**
+**[Click Here for All Output Options](manpage#output-options)**
 
 Stream a programme in mplayer or xine while recording it to disk (does not yet work in win32). Works for flash modes and podcasts):
 
@@ -322,7 +322,7 @@ Stream a programme in mplayer/vlc/ffplay while not recording it to disk:
 <a name="live-streaming"></a>
 ### Live Streaming
 
-**[[Click Here for All Output Options|manpage#output-options]]**
+**[Click Here for All Output Options](manpage#output-options)**
 
 *Note: Please upgrade to rtmpdump 2.3 or later for reliable live streaming.*
 
@@ -342,7 +342,7 @@ Stream a live BBC iPlayer radio programme to mplayer while not recording it to d
 <a name="using-a-web-proxy"></a>
 ### Using a Web Proxy
 
-**[[Click Here for All Recording Options|manpage#recording-options]]**
+**[Click Here for All Recording Options](manpage#recording-options)**
 
 If you are behind a web proxy you can use the following to specify it:
 
@@ -353,7 +353,7 @@ All modes other than http will not work through a web proxy. To make only the me
 <a name="saving-settings"></a>
 ### Saving Settings
 
-**[[Click Here for All Config Options|manpage#config-options]]**
+**[Click Here for All Config Options](manpage#config-options)**
 
 Default user settings can be added, removed or changed as follows:
 
@@ -392,7 +392,7 @@ The option key is the option name with hyphens removed.  For example, `--file-pr
 <a name="option-presets-and-shortcuts"></a>
 ### Option Presets and Shortcuts
 
-**[[Click Here for All Config Options|manpage#config-options]]**
+**[Click Here for All Config Options](manpage#config-options)**
 
 User defined groups of options can be added, removed or changed. They are referred to by the 'preset name' as follows:
 
@@ -431,7 +431,7 @@ Now, to run the preset at any time I simply type:
 <a name="subtitles"></a>
 ### Subtitles
 
-**[[Click Here for All Recording Options||manpage#recording-options]]**
+**[Click Here for All Recording Options](|manpage#recording-options)**
 
 Record programme number 123 with subtitles (if available) and optionally insert a subtitle delay of 5 seconds:
 
@@ -444,7 +444,7 @@ Record programme number 123 with subtitles (if available) and optionally insert 
 <a name="more-programme-information"></a>
 ### More Programme Information
 
-**[[Click Here for All Display Options|manpage#display-options]]**
+**[Click Here for All Display Options](manpage#display-options)**
 
 #### Programme Detailed Stream Information
 
@@ -499,7 +499,7 @@ Get all subtitles for files that still exist (Note that you can only get subs if
 <a name="filenames-and-directories"></a>
 ### Filenames and Directories
 
-**[[Click Here for All Output Options|manpage#output-options]]**
+**[Click Here for All Output Options](manpage#output-options)**
 
 #### Filenames
 
@@ -543,7 +543,7 @@ Use a subdirectory format with [substitution parameters](#substitution-parameter
 <a name="custom-commands"></a>
 ### Custom Commands
 
-**[[Click Here for All Output Options|manpage#output-options]]**
+**[Click Here for All Output Options](manpage#output-options)**
 
 Run a custom user command after a successful recording using [substitution parameters](#substitution-parameters):
 
@@ -560,11 +560,11 @@ Using the --command option to background transcode your recorded video to MPEG-T
 <a name="pvr-usage"></a>
 ### PVR Usage
 
-**[[Click Here for All PVR Options|manpage#pvr-options]]**
+**[Click Here for All PVR Options](manpage#pvr-options)**
 
 The PVR functionality allows you to record any number of iPlayer programmes using any combination of search terms that you would normally run on the command line. The PVR searches are saved in `~/.get_iplayer/pvr/` or `%USERPROFILE%\.get_iplayer\pvr\` in Windows.
 
-You can add, delete and list the PVR searches. This feature allows you to run multiple batch recordings from a scheduler such as Unix cron (and possibly the Windows scheduler). A tutorial is on how to set up and use the PVR with cron is **[[here|pvrcron]]**.
+You can add, delete and list the PVR searches. This feature allows you to run multiple batch recordings from a scheduler such as Unix cron (and possibly the Windows scheduler). A tutorial is on how to set up and use the PVR with cron is **[here](pvrcron)**.
 
 Add a new PVR search for a specific programme (i.e. 'series link'):
 
@@ -605,7 +605,7 @@ Run the PVR (this really should be added to your scheduler such as cron):
 <a name="scheduling-the-pvr"></a>
 ### Scheduling the PVR
 
-**[[Click Here for All PVR Options|manpage#pvr-options]]**
+**[Click Here for All PVR Options](manpage#pvr-options)**
 
 #### Linux / Unix / MacOSX
 
@@ -673,9 +673,9 @@ The following substitutions may be available to certain options such as --comman
 <a name="external-programs"></a>
 ### External Programs
 
-**[[Click Here for All External Program Options|manpage#external-program-options]]**
+**[Click Here for All External Program Options](manpage#external-program-options)**
 
-Several external programs can be used by get_iplayer. The required programs for each mode and type are listed **[[here|modes#external-programs]]**. The following options are used to specify the exact path so that get_iplayer knows where they are. If they are already in $PATH then there is no need to specify them:
+Several external programs can be used by get_iplayer. The required programs for each mode and type are listed **[here](modes#external-programs)**. The following options are used to specify the exact path so that get_iplayer knows where they are. If they are already in $PATH then there is no need to specify them:
 
     --flvstreamer
     --ffmpeg
@@ -694,9 +694,9 @@ e.g. to save the ffmpeg location to your default settings in Linux/OS X (you don
 <a name="metadata-tagging"></a>
 ### Metadata Tagging
 
-**[[Click Here for All Metadata Tagging Options|manpage#tagging-options]]**
+**[Click Here for All Metadata Tagging Options](manpage#tagging-options)**
 
-get_iplayer optionally adds metadata tags to output files in MP4, M4A and MP3 format.  Details on metadata tagging can be found **[[here|tagging]]**.
+get_iplayer optionally adds metadata tags to output files in MP4, M4A and MP3 format.  Details on metadata tagging can be found **[here](tagging)**.
 
 <a name="notes"></a>
 ### Notes

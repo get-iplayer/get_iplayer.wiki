@@ -3,7 +3,7 @@
 ### Perl Support
 Perl is part of the OS X base system, so no installation is necessary.
 
-Additional Perl modules may be installed using the [[local::lib method|manual#manual-perl-locallib]] described for Linux/Unix.  Note that the LWP and XML::Simple modules are already installed with the system Perl on OS X.
+Additional Perl modules may be installed using the [local::lib method](manual#manual-perl-locallib) described for Linux/Unix.  Note that the LWP and XML::Simple modules are already installed with the system Perl on OS X.
 
 ### External Programs
 
@@ -37,7 +37,7 @@ Create the installation directory if it does not exist:
 
     sudo mkdir -p /usr/local/bin
 
-then use the CLI [[manual installation procedure|manual]] described for Linux/Unix.
+then use the CLI [manual installation procedure](manual) described for Linux/Unix.
 
 ### Web PVR Manager (WPM)
 
@@ -45,4 +45,4 @@ Create the installation directory if it does not exist:
 
     sudo mkdir -p /usr/local/bin
 
-then use the WPM [[manual installation procedure|manual]] described for Linux/Unix.
+then use the WPM [manual installation procedure](manual) described for Linux/Unix.
