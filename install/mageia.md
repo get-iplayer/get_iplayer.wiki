@@ -1,0 +1,62 @@
+## Mageia
+
+These instructions are for Mageia 4.
+
+### Command-line Interface (CLI)
+
+1. (Re-)Install programs from tainted media set
+
+    32-bit:
+
+        sudo urpmi --media tainted ffmpeg mplayer rtmpdump librtmp0
+
+    64-bit:
+
+        sudo urpmi --media tainted ffmpeg mplayer rtmpdump lib64rtmp0
+
+    This step is necessary because the restricted versions of these programs in the core and non-free media sets do not fully support all get_iplayer functionality.
+
+2. Install get_iplayer and related applications
+
+        sudo urpmi get_iplayer id3v2
+
+3. Install Perl modules
+
+        sudo urpmi perl-MP3-Tag perl-MP3-Info perl-XML-Simple perl-Net-SMTP-SSL perl-Authen-SASL perl-Net-SMTP-TLS-ButMaintained
+    
+4. Install AtomicParsley
+
+    a. You would be well-advised to install a modern version of AtomicParsley from source.  Use the following procedure to build the latest version:
+
+        sudo urpmi automake autoconf make gcc gcc-c++ zlib-devel
+        curl -kLO https://bitbucket.org/wez/atomicparsley/get/tip.zip
+        unzip tip.zip
+        cd wez*
+        ./autogen.sh
+        ./configure
+        make
+        sudo make install
+
+    b. If you can't install from source, an old version of AtomicParsley may be installed from existing Mandriva RPMs.
+
+    32-bit:
+
+        sudo urpmi ftp://rpmfind.net/linux/Mandriva/official/2011/i586/media/contrib/backports/atomicparsley-0.9.0-1-mdv2011.0.i586.rpm
+
+    64-bit:
+
+        sudo urpmi ftp://rpmfind.net/linux/Mandriva/official/2011/x86_64/media/contrib/backports/atomicparsley-0.9.0-1-mdv2011.0.x86_64.rpm
+
+    Enter 'y' for no key/bad signature prompt.
+
+    After installation, you must link the installed binary so that get_iplayer can find it using the properly-cased name:
+
+        sudo ln -sf /usr/bin/atomicparsley /usr/bin/AtomicParsley
+
+5. Run CLI with:
+
+    	get_iplayer [...]
+
+### Web PVR Manager (WPM)
+
+The WPM is not installed with the get_iplayer package.  Use the [manual installation procedure](manual).
