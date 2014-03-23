@@ -70,18 +70,6 @@ These instructions are for Arch Linux 3.9
 		makepkg -s
 		sudo pacman -U perl-net-smtp-tls-butmaintained*.tar.xz
 
-	With `perl-net-smtp-tls-butmaintained` version 0.21, makepkg fails with the message "ERROR: Failure while downloading Net-SMTP-TLS-ButMaintained-0.21.tar.gz".  That error indicates the upstream source code was removed.  If that happens you can try this procedure:
-	
-		# Hack PKGBUILD to download source from a different location
-		cp PKGBUILD PKGBUILD.orig
-		sed -e "s|search.cpan.org/CPAN|cpan.metacpan.org|g" PKGBUILD.orig > PKGBUILD
-		
-		# Skip checksum integrity check during package build
-		makepkg -s --skipinteg
-		
-		# Install the package
-		sudo pacman -U perl-net-smtp-tls-butmaintained*.tar.xz
-
 NOTE: If you use SSL email, you may see a deprecation warning about the use of SSL_verify_mode, a parameter used by the IO::Socket::SSL module.  However, your emails should still be transmitted successfully.
 
 ### Web PVR Manager (WPM)
