@@ -26,7 +26,7 @@ These instructions are for Mageia 4.
     
 4. Install AtomicParsley
 
-    a. You would be well-advised to install a modern version of AtomicParsley from source.  Use the following procedure to build the latest version:
+    You are encouraged to install a modern version of AtomicParsley from source.  Use the following procedure to build the latest version:
 
         sudo urpmi automake autoconf make gcc gcc-c++ zlib-devel
         curl -kLO https://bitbucket.org/wez/atomicparsley/get/tip.zip
@@ -37,7 +37,7 @@ These instructions are for Mageia 4.
         make
         sudo make install
 
-    b. If you can't install from source, an old version of AtomicParsley may be installed from existing Mandriva RPMs.
+    If you can't install from source, an old version of AtomicParsley may be installed from existing Mandriva RPMs.
 
     32-bit:
 
