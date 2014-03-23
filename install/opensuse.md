@@ -47,7 +47,7 @@ These instructions are for openSUSE 13.1.
 
 6. Install AtomicParsley
 
-    a. You would be well-advised to install a modern version of AtomicParsley from source.  Use the following procedure to build the latest version:
+    You are encouraged to install a modern version of AtomicParsley from source.  Use the following procedure to build the latest version:
 
         sudo zypper install automake autoconf make gcc gcc-c++ zlib-devel
         curl -kLO https://bitbucket.org/wez/atomicparsley/get/tip.zip
@@ -58,7 +58,7 @@ These instructions are for openSUSE 13.1.
         make
         sudo make install
 
-    b. If you can't install from source, you can find an old version in third-party packages supplied through the openSUSE Build Service:
+    If you can't install from source, you can find an old version in third-party packages supplied through the openSUSE Build Service:
 
     <http://software.opensuse.org/package/AtomicParsley>
 
