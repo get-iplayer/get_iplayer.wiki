@@ -36,7 +36,18 @@ These instructions are for Arch Linux 3.9
 		makepkg -s
 		sudo pacman -U get_iplayer-git*.tar.xz
 
-	AtomicParsley: There are 2 AUR packages for AtomicParsley.  The *atomicparsley* package is quite old but will still work with get_iplayer.  The *atomicparsley-largefiles* package installs the latest development version of AtomicParsley, so it will contain new features or changes not incorporated in the current release version.
+    AtomicParsley: You are encouraged to install a modern version of AtomicParsley from source.  Use the following procedure to build the latest version:
+
+        sudo pacman -S --needed base-devel
+        curl -kLO https://bitbucket.org/wez/atomicparsley/get/tip.zip
+        unzip tip.zip
+        cd wez*
+        ./autogen.sh
+        ./configure
+        make
+        sudo make install
+
+    If you can't install from source, there are 2 AUR packages for AtomicParsley.  The *atomicparsley* package is quite old but will still work with get_iplayer.  The *atomicparsley-largefiles* package installs the latest development version of AtomicParsley, so it will contain new features or changes not incorporated in the current release version.
 
 		cd ~/packages
 		curl -kLO https://aur.archlinux.org/packages/at/atomicparsley/atomicparsley.tar.gz
@@ -75,4 +86,3 @@ NOTE: If you use SSL email, you may see a deprecation warning about the use of S
 ### Web PVR Manager (WPM)
 
 The WPM is not installed with the get_iplayer package.  Use the [manual installation procedure](manual).
-
