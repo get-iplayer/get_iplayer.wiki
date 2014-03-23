@@ -1,6 +1,6 @@
 ## Arch Linux
 
-These instructions are for Arch Linux 3.9
+These instructions are for Arch Linux 3.13
 
 ### Command-line Interface (CLI)
 
