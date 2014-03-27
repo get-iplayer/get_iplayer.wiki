@@ -20,7 +20,7 @@
         - [OpenBSD](openbsd)
         - [openSUSE](opensuse)
         - [Raspbian / Raspberry Pi](raspbian)
-        - [Ubuntu](ubuntu)
+        - [Ubuntu / Mint](ubuntu)
 - OS X
     * [Homebrew](osxhomebrew)
     * [MacPorts](osxmacports)
