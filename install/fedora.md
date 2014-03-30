@@ -12,11 +12,11 @@ These instructions are for Fedora 20.
 
         sudo yum install get_iplayer
 
-3. Install components not installed with get_iplayer package
+3. Install additional Perl modules
 
-        sudo yum install perl-MP3-Info perl-Net-SMTP-SSL perl-Authen-SASL
+        sudo yum install perl-MP3-Info perl-Authen-SASL perl-Net-SMTP-SSL
 
-    If you wish to use the MP3::Tag module for better MP3 tagging, or you require support for TLS email, additional Perl modules may be installed using the [local::lib method](manual#manual-perl-locallib) described for Linux/Unix.	
+    If you wish to use the MP3::Tag module for better MP3 tagging, or you require support for TLS email, additional Perl modules may be installed using the [local::lib method](manual#manual-perl-locallib).	
 4. Post-install
 
     You may notice that the get_iplayer package pulls in the vlc-core package.  If you wish to use the full VLC media player, you must install it separately:

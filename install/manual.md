@@ -58,7 +58,7 @@ The external programs used by get_iplayer should be available in the package rep
 
 	sudo apt-get install rtmpdump ffmpeg mplayer atomicparsley id3v2
 
-Replace `sudo apt-get install` with `sudo zypper install` (openSUSE), `sudo pacman -S` (Arch Linux), `sudo pkg_add` (OpenBSD) or `sudo pkg_add -r` (FreeBSD).
+Replace `sudo apt-get install` with `sudo yum install` (Fedora), `sudo zypper install` (openSUSE), `sudo pacman -S` (Arch Linux), `sudo pkg_add` (OpenBSD) or `sudo pkg install` (FreeBSD).
 
 A few distros do not provide all the necessary external programs in their official repositories.  You may need to acquire external programs from other repositories or - in rare instances - be required to build your own.  Please check your distribution's repositories before installing.
 
@@ -68,10 +68,6 @@ A few distros do not provide all the necessary external programs in their offici
 1. Download the latest release to working directory
 
 	    curl -kLO https://raw.github.com/dinkypumpkin/get_iplayer/latest/get_iplayer
-
-	Alternate location:
-
-	    curl -kLO http://git.infradead.org/get_iplayer.git/blob_plain/latest:/get_iplayer
 
 	NOTE: If your system does not have `curl` try `wget`.  Replace `curl -kLO` with `wget --no-check-certificate`.
 
@@ -97,10 +93,6 @@ A few distros do not provide all the necessary external programs in their offici
 1. Download the latest release to working directory
 
 		curl -kLO https://raw.github.com/dinkypumpkin/get_iplayer/latest/get_iplayer.cgi
-
-	Alternate location:
-
-		curl -kLO http://git.infradead.org/get_iplayer.git/blob_plain/latest:/get_iplayer.cgi
 
 	NOTE: If your system does not have `curl` try `wget`.  Replace `curl -kLO` with `wget --no-check-certificate`.
 
@@ -134,7 +126,3 @@ A few distros do not provide all the necessary external programs in their offici
 If you would prefer to download an archive of any get_iplayer release, you can find it here:
 
 <https://github.com/dinkypumpkin/get_iplayer/tags>
-
-Alternate location (tarballs only):
-
-<ftp://ftp.infradead.org/pub/get_iplayer/>

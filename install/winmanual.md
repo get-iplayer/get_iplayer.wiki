@@ -26,17 +26,13 @@ The file is in INI format.  The "url" value in each section contains the  downlo
 
 	<https://github.com/dinkypumpkin/get_iplayer/tags>
 
-	Alternate location (tarballs only):
-
-	<ftp://ftp.infradead.org/pub/get_iplayer/>
-
-2. After downloading, extract the archive.  These instructions assume the archive has been extracted to `C:\tmp\get_iplayer-2.83`.
+2. After downloading, extract the archive.  These instructions assume the archive has been extracted to `C:\tmp\get_iplayer`.
 
 3. Create an installation directory for the get_iplayer scripts.  These instructions assume you are using `C:\bin\get_iplayer`.
 
 4. Copy the scripts to the installation directory.  You need both the get_iplayer script and its batch file wrapper:
 
-		cd C:\tmp\get_iplayer-2.83
+		cd C:\tmp\get_iplayer
 		rem main script must have .pl extension added
 		copy get_iplayer C:\bin\get_iplayer\get_iplayer.pl
 		copy windows\get_iplayer\get_iplayer.cmd C:\bin\get_iplayer
@@ -89,7 +85,7 @@ Ensure the CLI has been installed as described above.
 
 1. Copy the scripts to installation directory.   You need both the get_iplayer.cgi script and its batch file wrapper:
 
-		cd C:\tmp\get_iplayer-2.83
+		cd C:\tmp\get_iplayer
 		copy get_iplayer.cgi C:\bin\get_iplayer
 		copy windows\get_iplayer\get_iplayer.cgi.cmd C:\bin\get_iplayer
 	

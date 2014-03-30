@@ -14,10 +14,6 @@ Updating an existing Windows installation is different from updating a Linux/Uni
 
 	<https://raw.github.com/dinkypumpkin/get_iplayer/master/get_iplayer>
 
-	Alternate location:
-
-	<http://git.infradead.org/get_iplayer.git/blob_plain/master:/get_iplayer>
-	
 	**NOTE:** Make sure the file is saved as a plain text file (Text Document). Your web browser may prompt you to save the file as "get_iplayer.txt".  If so, change the file name to "get_iplayer.pl" after downloading.
 
 2. Back up and replace existing CLI (requires admin privileges)
@@ -34,10 +30,6 @@ Updating an existing Windows installation is different from updating a Linux/Uni
 	Click link below to open file in your browser, then type Ctrl-S to save after file loads:
 
 	<https://raw.github.com/dinkypumpkin/get_iplayer/master/get_iplayer.cgi>
-
-	Alternate location:
-
-	<http://git.infradead.org/get_iplayer.git/blob_plain/master:/get_iplayer.cgi>
 
 	**NOTE:** Make sure the file is saved as a plain text file (Text Document).  Your web browser may prompt you to save the file as "get_iplayer.txt" or "get_iplayer.cgi.txt".  If so, change the file name to "get_iplayer.cgi" after downloading.
 

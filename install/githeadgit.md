@@ -6,10 +6,6 @@
 
 		git clone git://github.com/dinkypumpkin/get_iplayer
 
-	Alternate repository:
-
-		git clone git://git.infradead.org/get_iplayer.git
-
 2. The get_iplayer code will now be in a sub directory named `get_iplayer`:
 
         cd get_iplayer

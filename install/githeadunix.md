@@ -8,10 +8,6 @@
 
 	    curl -kLO https://raw.github.com/dinkypumpkin/get_iplayer/master/get_iplayer
 
-	Alternate location:
-
-		curl -kLO http://git.infradead.org/get_iplayer.git/blob_plain/master:/get_iplayer
-
 	NOTE: If your system does not have `curl` try `wget`.  Replace `curl -kLO` with `wget --no-check-certificate`.
 
 2. Back up and replace existing CLI
@@ -26,10 +22,6 @@
 
 		curl -kLO https://raw.github.com/dinkypumpkin/get_iplayer/master/get_iplayer.cgi
 
-	Alternate location:
-
-		curl -kLO http://git.infradead.org/get_iplayer.git/blob_plain/master:/get_iplayer.cgi
-		
 	NOTE: If your system does not have `curl` try `wget`.  Replace `curl -kLO` with `wget --no-check-certificate`.
 
 2. Back up and replace existing WPM

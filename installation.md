@@ -13,6 +13,7 @@
     - [Manual Installation](manual)
     - Package Installation
         - [Arch Linux](arch)
+        - [CentOS / RHEL](centos)
         - [Debian](debian)
         - [Fedora](fedora)
         - [FreeBSD / PC-BSD](freebsd)
@@ -20,6 +21,7 @@
         - [OpenBSD](openbsd)
         - [openSUSE](opensuse)
         - [Raspbian / Raspberry Pi](raspbian)
+        - [Slackware](slackware)
         - [Ubuntu / Mint](ubuntu)
 - OS X
     * [Homebrew](osxhomebrew)
