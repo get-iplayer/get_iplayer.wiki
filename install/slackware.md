@@ -1,6 +1,6 @@
 ## Slackware
 
-These instructions are for Slackware 14.1.  The instructions assume you have a done a full install of Slackware.  If not, you may need to install additional packages.
+These instructions are for Slackware / Salix 14.1. Differences between the two are noted where appropriate. The instructions assume you have a done a full install of Slackware / Salix.  If not, you may need to install additional packages. The instructions below assume you are logged in as root on Slackware and you are using sudo on Salix.
 
 ### Command-line Interface (CLI)
 
@@ -18,15 +18,35 @@ These instructions are for Slackware 14.1.  The instructions assume you have a d
 
 	Some of the required queuefiles are broken and will cause the installation to fail.  Also, there are a few additional components not included in those queuefiles that are useful for full support of get_iplayer functionality.
 
-	NOTE: MPlayer is available as part of the XAP package set.  Install it from your Slackware distribution if necessary.
+2. Install Packaged Dependencies
 
-	The instructions below assume you are logged in as root.
+	#### Slackware
+	MPlayer is part of the XAP package set and should be part of a full install.  Install it from your Slackware distribution or a Slackware repository if necessary.
+
+	#### Salix
+
+	If you have performed a Salix basic installation, download the multimedia codecs installer (already available in a full install):
+
+		sudo slapt-get -i salix-codecs-installer
+
+	Run the multimedia codecs installer:
+	
+		sudo salix-codecs-installer
+
+	Select all items for installation.  When the installation is complete, ffmpeg and rtmpdump will have been installed.
+
+	Install mplayer:
+
+		sudo slapt-get -i MPlayer
+
 	
 2. Create sbopkg queuefile
 
     These instructions assume you have configured sbopkg to read queuefiles from the default location `/var/lib/sbopkg/queues`.
 
-	Create a sbopkg queuefile at this location:
+	#### Slackware
+	
+	As root, create a sbopkg queuefile at this location:
 
 	`/var/lib/sbopkg/queues/get_iplayer-full.sqf`
 
@@ -65,17 +85,61 @@ These instructions are for Slackware 14.1.  The instructions assume you have a d
 		perl-MP3-Info
 		get_iplayer
 
-	If you require additional options for ffmpeg, adjust the queuefile accordingly.  See:
+	If you require additional options for ffmpeg, adjust the queuefile options accordingly.  See:
 
 	<http://slackbuilds.org/repository/14.1/multimedia/ffmpeg/>
 
+	#### Salix
+	
+	As root, create a sbopkg queuefile at this location:
+
+	`/var/lib/sbopkg/queues/get_iplayer-salix.sqf`
+
+	The file contents should be **exactly** as shown below (the order is important):
+
+		id3lib
+		id3v2
+		perl-http-date
+		perl-file-listing
+		perl-IO-HTML
+		perl-encode-locale
+		perl-html-tagset
+		perl-html-parser
+		perl-lwp-mediatypes
+		perl-http-message
+		perl-http-cookies
+		perl-http-daemon
+		perl-http-negotiate
+		perl-net-http
+		perl-www-robotrules
+		libwww-perl
+		perl-digest-sha1
+		perl-digest-hmac
+		perl-Authen-SASL
+		Net-SSLeay
+		perl-Net-LibIDN
+		perl-IO-Socket-SSL
+		perl-Net-SMTP-SSL
+		perl-MP3-Info
+		get_iplayer
+
 3. Install get_iplayer and dependencies with queuefile
+
+	#### Slackware
 
 	Run this command:
 
         sbopkg -i get_iplayer-full
 
 	When prompted to confirm the queuefile options for ffmpeg (RTMP=yes FAAC=yes XVID=yes), enter **q** to accept.  All packages will then be downloaded, built and installed.
+
+	#### Salix
+
+	Run this command:
+
+        sudo sbopkg -i get_iplayer-salix
+
+	The principal difference between the Slackware and Salix installations is that the Salix build of ffmpeg will be linked with  more external libraries but will not be linked with the FAAC codec library.  As mentioned above, you can change the options for building ffmpeg in Slackware  Either build will support all the formats necessary for get_iplayer.
 
 4. Install AtomicParsley
 
@@ -91,7 +155,7 @@ These instructions are for Slackware 14.1.  The instructions assume you have a d
       
 5. Install additional Perl modules
 
-    If you wish to use the MP3::Tag module for better MP3 tagging, or you require support for TLS email, additional Perl modules may be installed using the [local::lib method](manual#manual-perl-locallib).	
+    If you wish to use the MP3::Tag module for better MP3 tagging, or you require the Net::SMTP::TLS::ButMaintained module for TLS email, additional Perl modules may be installed using the [local::lib method](manual#manual-perl-locallib).	
 6. Run CLI with:
 
     	get_iplayer [...]
