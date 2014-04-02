@@ -1,6 +1,6 @@
 ## get_iplayer Documentation
 
-**[2013-11-05: Web PVR Manager and Internet Explorer 11](ie11) (Windows 8.1 users - read this)**
+**[Known Issues](issues)**
 
 [Release Notes](releasenotes)
 
