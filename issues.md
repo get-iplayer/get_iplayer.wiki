@@ -1,4 +1,4 @@
-**[2014-04-02: Google Chrome Not Working Web PVR Manager](chrome)**
+**[2014-04-02: Google Chrome Not Working With Web PVR Manager](chrome)**
 
 **[2013-11-05: Web PVR Manager Incompability With Internet Explorer 11](ie11) [FIXED in v2.85]**
 
