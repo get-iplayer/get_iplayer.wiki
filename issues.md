@@ -1,5 +1,7 @@
-**[2014-04-02: Google Chrome Not Working With Web PVR Manager](chrome)**
+**[2014-04-02: Thumbnails appear as grey rectangles](thumbnails) [FIXED in HEAD]**
 
-**[2013-11-05: Web PVR Manager Incompability With Internet Explorer 11](ie11) [FIXED in v2.85]**
+**[2014-04-02: Google Chrome shows no download progress in Web PVR Manager](chrome)**
 
-**[2013-06-23: TV Downloading Broken By BBC Changes](swfurl) [FIXED in v2.83]** 
+**[2013-11-05: Web PVR Manager incompability with Internet Explorer 11](ie11) [FIXED in v2.85]**
+
+**[2013-06-23: TV downloading broken by BBC changes](swfurl) [FIXED in v2.83]** 
