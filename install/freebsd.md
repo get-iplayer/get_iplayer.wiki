@@ -1,6 +1,6 @@
 ## FreeBSD / PC-BSD
 
-These instructions are for FreeBSD / PC-BSD 10.0-RELEASE.
+These instructions are for FreeBSD / PC-BSD 10.0-RELEASE.  The instructions assume that you are logged in as root, but the installation commands may also be performed with sudo.
 
 ### Command-line Interface (CLI)
 
@@ -8,7 +8,7 @@ These instructions are for FreeBSD / PC-BSD 10.0-RELEASE.
 
 PC-BSD offers get_iplayer packaged in PBI format, which you can install with AppCafe or with:
 
-	sudo pbi_add -r get_iplayer
+	pbi_add -r get_iplayer
 
 If you install the PBI package, you must skip steps #1 and #2 below.
 
@@ -16,23 +16,23 @@ If you install the PBI package, you must skip steps #1 and #2 below.
 
 1. Install Perl
 
-		sudo pkg install perl
+        pkg install perl
 
     NOTE: Perl will likely already be installed if you installed a desktop environment.
 
 2. Install get_iplayer
 
-                pkg install get_iplayer
+        pkg install get_iplayer
 
 3. Install external programs
 
-		pkg install AtomicParsley id3v2 mplayer ffmpeg
+        pkg install AtomicParsley id3v2 mplayer ffmpeg
 
-	**FreeBSD Only:** The `--aactomp3` option for get_iplayer will not work with the packaged version of ffmpeg because it is not built with support for the LAME MP3 encoder.
+    **FreeBSD Only:** The `--aactomp3` option for get_iplayer will not work with the packaged version of ffmpeg because it is not built with support for the LAME MP3 encoder.
 
 4. Install Perl modules
 
-		pkg install p5-MP3-Tag p5-MP3-Info p5-XML-Simple p5-Net-SMTP-SSL p5-Net-SMTP-TLS
+	pkg install p5-MP3-Tag p5-MP3-Info p5-XML-Simple p5-Net-SMTP-SSL p5-Net-SMTP-TLS
 
 6. Run CLI:
 
