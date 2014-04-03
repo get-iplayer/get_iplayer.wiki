@@ -32,7 +32,7 @@ If you install the PBI version, skip steps 1-4 below.
 
 4. Install Perl modules
 
-	pkg install p5-MP3-Tag p5-MP3-Info p5-XML-Simple p5-Net-SMTP-SSL p5-Net-SMTP-TLS-ButMaintained
+        pkg install p5-MP3-Tag p5-MP3-Info p5-XML-Simple p5-Net-SMTP-SSL p5-Net-SMTP-TLS-ButMaintained
 
 5. Run CLI:
 
