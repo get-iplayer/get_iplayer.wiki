@@ -1,6 +1,6 @@
 ## FreeBSD / PC-BSD
 
-These instructions are for FreeBSD / PC-BSD 10.0-RELEASE.  The instructions assume that you are logged in as root, but the installation commands may also be performed with sudo.
+These instructions are for FreeBSD / PC-BSD 10.0-RELEASE.  The instructions assume that you are logged in as root, but the installation commands may also be performed with **sudo**.
 
 ### Command-line Interface (CLI)
 
