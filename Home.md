@@ -1,6 +1,6 @@
 ## get_iplayer Documentation
 
-**[Known Issues](issues)**
+### [Known Issues](issues)
 
 [Release Notes](releasenotes)
 
