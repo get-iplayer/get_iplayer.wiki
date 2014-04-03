@@ -151,7 +151,7 @@ These instructions are for Slackware / Salix 14.1. Differences between the two a
         ./autogen.sh
         ./configure
         make
-        su -c 'make install'
+        make install (sudo make install on Salix)
       
 5. Install additional Perl modules
 
