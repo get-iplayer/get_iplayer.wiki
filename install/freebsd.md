@@ -1,6 +1,6 @@
 ## FreeBSD / PC-BSD
 
-These instructions are for FreeBSD / PC-BSD 9.1-RELEASE using `pkgng`.
+These instructions are for FreeBSD / PC-BSD 10.0-RELEASE.
 
 ### Command-line Interface (CLI)
 
@@ -12,7 +12,7 @@ PC-BSD offers get_iplayer packaged in PBI format, which you can install with App
 
 If you install the PBI package, you must skip steps #1 and #2 below.
 
-**NOTE:** The PBI version of get_iplayer is only available for 64-bit PC-BSD.  If you have a 32-bit version of PC-BSD 9.1 (released before 32-bit builds were discontinued in June 2013), **do not** install the get_iplayer 2.82 PBI - it is broken.
+**NOTE:** The PBI version of get_iplayer is only available for 64-bit PC-BSD.  If you have a 32-bit version of PC-BSD (released before 32-bit builds were discontinued in June 2013), **do not** install the get_iplayer 2.82 PBI - it is broken.
 
 1. Install Perl
 
@@ -20,47 +20,19 @@ If you install the PBI package, you must skip steps #1 and #2 below.
 
     NOTE: Perl will likely already be installed if you installed a desktop environment.
 
-2. Install get_iplayer port
+2. Install get_iplayer
 
-	Before building the get_iplayer port you must retrieve the ports tree:
+                pkg install get_iplayer
 
-		sudo portsnap fetch
-		sudo portsnap extract
-	
-	Install dependencies to avoid unnecessary builds:
+3. Install external programs
 
-		sudo pkg install p5-libwww rtmpdump
+		pkg install AtomicParsley id3v2 mplayer ffmpeg
 
-	Install get_iplayer port:
+	**FreeBSD Only:** The `--aactomp3` option for get_iplayer will not work with the packaged version of ffmpeg because it is not built with support for the LAME MP3 encoder.
 
-		cd /usr/ports/net/get_iplayer
-		sudo make install clean
+4. Install Perl modules
 
-3. Install Perl modules
-
-		sudo pkg install p5-MP3-Tag p5-MP3-Info p5-XML-Simple p5-Net-SMTP-SSL p5-Net-SMTP-TLS
-
-4. Install external programs (except ffmpeg)
-
-		sudo pkg install AtomicParsley id3v2 mplayer
-
-5. Install ffmpeg
-
-	FreeBSD/PC-BSD offers two packaged versions of ffmpeg.  Version 0.7.x is packaged as *ffmpeg*, while version 1.x is packaged as *ffmpeg1*.  Install with:
-
-		sudo pkg install ffmpeg
-
-	OR
-
-		sudo pkg install ffmpeg1
-
-	NOTE: The *ffmpeg* package may already be installed if you installed a desktop environment.  Don't remove it - other packages depend on it.
-
-	Although newer versions of ffmpeg are preferred, the 0.7.x build should still work with get_iplayer.    If you install the *ffmpeg1* package, you will need to configure get_iplayer to look for the `ffmpeg1` program:
-
-		get_iplayer --prefs-add --ffmpeg=ffmpeg1
-
-	**FreeBSD Only:** The `--aactomp3` option for get_iplayer will not work with either of the ffmpeg packages since they are not built with the LAME MP3 encoder.
+		pkg install p5-MP3-Tag p5-MP3-Info p5-XML-Simple p5-Net-SMTP-SSL p5-Net-SMTP-TLS
 
 6. Run CLI:
 
