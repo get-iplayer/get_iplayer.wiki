@@ -1,4 +1,4 @@
-## Slackware
+## Slackware / Salix
 
 These instructions are for Slackware / Salix 14.1. Differences between the two are noted where appropriate. The instructions assume you have a done a full install of Slackware / Salix.  If not, you may need to install additional packages. The instructions below assume you are logged in as root on Slackware and you are using sudo on Salix.
 
