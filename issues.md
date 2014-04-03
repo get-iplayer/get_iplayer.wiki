@@ -1,6 +1,6 @@
-**[2014-04-02: Thumbnails appear as grey rectangles](thumbnails) [FIXED in HEAD]**
+**[2014-04-02: Thumbnails appear as grey rectangles](grey thumb) [FIXED in HEAD]**
 
-**[2014-04-02: Google Chrome shows no download progress in Web PVR Manager](chrome)**
+**[2014-04-02: Google Chrome shows no download progress in Web PVR Manager](wpmchrome)**
 
 **[2013-11-05: Web PVR Manager incompability with Internet Explorer 11](ie11) [FIXED in v2.85]**
 
