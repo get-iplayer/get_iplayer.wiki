@@ -48,8 +48,8 @@ The WPM is installed as a system service, but it requires additional configurati
 
 	Create a working directory for the WPM service with the commands below.  The WPM service runs as the *get_iplayer* user, so the directory must be writable by that user.
 	 	
-		sudo mkdir /usr/home/get_iplayer
-		sudo chown get_iplayer:get_iplayer /usr/home/get_iplayer
+		mkdir /usr/home/get_iplayer
+		chown get_iplayer:get_iplayer /usr/home/get_iplayer
 
 2. Patch the WPM service script
 
@@ -87,7 +87,7 @@ The WPM is installed as a system service, but it requires additional configurati
 	
 4. Start the WPM service in a terminal window with this command
 
-		sudo service get_iplayer start
+		service get_iplayer start
 
 5. Once the WPM is running, connect to it by opening this URL in your browser:
 
