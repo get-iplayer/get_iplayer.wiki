@@ -1,22 +1,22 @@
 ## Debian
 
-These instructions are for Debian 7 (stable, wheezy).  Information for Debian 6 (squeeze) can be found [here](debian6).
+These instructions are for Debian 7 (stable, wheezy).  Information for Debian 6 (squeeze) can be found [here](debian6).  The instructions assume that you are logged in as root, but the installation commands may also be performed with `sudo`.
 
 ### Command-line Interface (CLI)
 
 1. Install get-iplayer package (note that package name contains hyphen, not underscore)
 
-	    sudo apt-get install get-iplayer
+	    apt-get install get-iplayer
 
-    **NOTE:** The get-iplayer package (2.82-2+deb7u1) in Debian 7 has been patched to restore TV downloading functions broken in version 2.82-2 by BBC changes.  However, you are encouraged to upgrade to the testing or unstable package (see below) in order to get the most recent release of get_iplayer.
+    **NOTE:** The get-iplayer package (2.82-2+deb7u1) in Debian 7 has been patched to restore TV downloading functions broken in version 2.82-2 by BBC changes.  However, you are encouraged to upgrade to the testing or unstable package ([see below](#linux-package-debian-testing)) in order to get a more recent release of get_iplayer.
 
 2. Install components not installed with get-iplayer package
 
-    	sudo apt-get install ffmpeg mplayer libmp3-tag-perl libnet-smtp-ssl-perl libauthen-sasl-perl
+    	apt-get install ffmpeg mplayer libmp3-tag-perl libnet-smtp-ssl-perl libauthen-sasl-perl libnet-smtp-tls-butmaintained-perl
 
-3. The packaged Perl modules for secure email with TLS in Debian 7 are currently incompatible with the packaged version of IO::Socket::SSL.  If TLS is your only secure email option, you can use the [local::lib method](manual) to create a local Perl module library and install the necessary module.
+    **NOTE:** The get-iplayer package (2.82-2+deb7u1) in Debian 7 is too old to support secure email.  If you need that functionality, upgrade to the testing or unstable package ([see below](#linux-package-debian-testing)).
 
-4. Run CLI with:
+3. Run CLI with:
 
 		get_iplayer [...]
 
@@ -56,10 +56,10 @@ If you should ever need to update to a get-iplayer package that is newer than th
 
 3. Remove just the old get-iplayer package
 
-		sudo dpkg -r get-iplayer
+        dpkg -r get-iplayer
 
 4. Install the downloaded DEB file (version 2.83-1 in this example)
 
-    	sudo dpkg -i get-iplayer_2.83-1_all.deb
+    	dpkg -i get-iplayer_2.83-1_all.deb
 
 	Only the get-iplayer package will be updated, so this method assumes that dependencies have not changed in the newer package.
