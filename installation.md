@@ -21,7 +21,7 @@
         - [OpenBSD](openbsd)
         - [openSUSE](opensuse)
         - [Raspbian / Raspberry Pi](raspbian)
-        - [Slackware](slackware)
+        - [Slackware / Salix](slackware)
         - [Ubuntu / Mint](ubuntu)
 - OS X
     * [Homebrew](osxhomebrew)
