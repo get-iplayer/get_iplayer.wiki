@@ -23,7 +23,7 @@ The installer will update the following components to the indicated versions:
 
 ### Fix for missing thumbnails
 
-The BBC recently changed the way that programme thumbnail images are generated. For some programmes, this change meant that get_iplayer produced a thumbnail that was a grey rectangle rather than the appropriate image.  get_iplayer has been patched to work around this problem.
+The BBC recently changed the way that programme thumbnail images are generated. For some programmes, this change meant that get_iplayer produced a thumbnail that was a grey rectangle rather than the appropriate image.  get_iplayer has been patched to work around this problem.  NOTE: Thumbnails may still appear as grey rectangles in the Web PVR Manager search results until the old thumbnail URLs are flushed out of your caches over time. However, the downloaded files should have the correct thumbnail embedded.
 
 ### Support for iPlayer Radio Site URLs
 
