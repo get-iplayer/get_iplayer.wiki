@@ -11,4 +11,4 @@
 	5 => 528x297
 	6 => 640x360
 
-get_iplayer has been amended to deal with this problem, so you may also manually update to the latest version rather than setting a preference as explained above.  See the "Git HEAD" section of the [installation page](installation).
+get_iplayer has been patched to deal with this problem, so you may also manually update to the latest version rather than setting a preference as explained above.  See the "Git HEAD" section of the [installation page](installation).

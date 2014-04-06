@@ -26,6 +26,8 @@
 
     * [Tagging Options](#tagging-options)
 
+    * [Misc Options](#misc-options)
+
 * [AUTHOR](#author)
 
 * [COPYRIGHT NOTICE](#copyright-notice)
@@ -218,9 +220,6 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 ## Recording Options
 
 
-**--aactomp3**
-: Transcode AAC audio to MP3 with ffmpeg/avconv (CBR 128k unless --mp3vbr is specified)
-
 **--attempts &lt;number&gt;**
 : Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  TV modes typically have two streams available.
 
@@ -262,9 +261,6 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 
 **--modes &lt;mode&gt;,&lt;mode&gt;,...**
 : Recording modes.  See --tvmode and --radiomode for available modes and defaults. Shortcuts: default,good,better(=default),best. Use --modes=best to select highest quality available (incl. HD TV).
-
-**--mp3vbr**
-: Set LAME VBR mode to N (0 to 9) for AAC transcoding. 0 = target bitrate 245 Kbit/s, 9 = target bitrate 65 Kbit/s (requires --aactomp3)
 
 **--multimode**
 : Allow the recording of more than one mode for the same programme - WARNING: will record all specified/default modes!!
@@ -355,6 +351,12 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 ## Output Options
 
 
+**--aactomp3**
+: Transcode AAC audio to MP3 with ffmpeg/avconv (CBR 128k unless --mp3vbr is specified).  Applied only to radio programmes. (Synonyms: --mp3)
+
+**--avi**
+: Output video in AVI container instead of MP4. There is no metadata tagging support for AVI output.
+
 **--command, -c &lt;command&gt;**
 : Run user command after successful recording using args such as &lt;pid&gt;, &lt;name&gt; etc
 
@@ -380,7 +382,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Email username
 
 **--fatfilename**
-: Omit characters forbidden by FAT filesystems from filenames but keep whitespace
+: Omit characters forbidden by FAT filesystems from file and directory names.  Removes non-ASCII (accented) characters. Ignored unless --whitespace also specified. Set by default on Windows.
 
 **--file-prefix &lt;format&gt;**
 : The filename prefix (excluding dir and extension) using formatting fields. e.g. &#39;&lt;name&gt;-&lt;episode&gt;-&lt;pid&gt;&#39;
@@ -388,17 +390,23 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--fxd &lt;file&gt;**
 : Create Freevo FXD XML of matching programmes in specified file
 
+**--hfsfilename**
+: Remove colons in file and directory names. Useful ONLY to prevent OS X Finder displaying colon as forward slash. Ignored unless --whitespace also specified.
+
 **--html &lt;file&gt;**
 : Create basic HTML index of matching programmes in specified file
 
 **--isodate**
-: Use ISO8601 dates (YYYY-MM-DD) in filenames
+: Use ISO8601 dates (YYYY-MM-DD) in filenames and subdirectory paths
 
 **--metadata &lt;type&gt;**
 : Create metadata info file after recording. Valid types are: xbmc, xbmc_movie, freevo, generic
 
 **--mkv**
-: Output video in MKV container instead of MP4. Currently no tagging supported from get_iplayer for MKV output
+: Output video in MKV container instead of MP4. There is no metadata tagging support for MKV output.
+
+**--mp3vbr**
+: Set LAME VBR mode to N (0 to 9) for AAC transcoding. 0 = target bitrate 245 Kbit/s, 9 = target bitrate 65 Kbit/s (requires --aactomp3). Applied only to radio programmes.
 
 **--mythtv &lt;file&gt;**
 : Create Mythtv streams XML of matching programmes in specified file
@@ -455,7 +463,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Default thumbnail size/index to use when building cache and index (see --info for thumbnailN: to get size/index)
 
 **--whitespace, -w**
-: Keep whitespace (and escape chars) in filenames
+: Keep whitespace, punctuation chars and non-ASCII chars in filenames. Without --whitespace most punctuation chars and all non-ASCII chars are removed and all whitespace is converted to underscores.
 
 **--xml-alpha**
 : Create freevo/Mythtv menu sorted alphabetically by programme name
@@ -615,6 +623,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--tag-hdvideo**
 : AtomicParsley supports --hdvideo argument for HD video flag
 
+**--tag-id3sync**
+: Save ID3 tags for MP3 files in synchronised form. Provides workaround for corruption of thumbnail images in Windows. Has no effect unless using MP3::Tag Perl module.
+
 **--tag-longdesc**
 : AtomicParsley supports --longdesc argument for long description text
 
@@ -633,6 +644,14 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--tag-utf8**
 : AtomicParsley accepts UTF-8 input
 
+<a id="misc-options"></a>
+
+## Misc Options
+
+
+**--trim-history &lt;# days to retain&gt;**
+: Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history
+
 <a id="author"></a>
 
 # AUTHOR
@@ -645,7 +664,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 # COPYRIGHT NOTICE
 
-get_iplayer v2.85, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v2.86, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

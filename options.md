@@ -18,6 +18,8 @@
 
 * [Tagging Options](#tagging-options)
 
+* [Misc Options](#misc-options)
+
 <a id="search-options"></a>
 
 ## Search Options
@@ -80,7 +82,6 @@
 
 |Options file|Command line|Description|
 |------------|------------|-----------|
-|aactomp3|--aactomp3|Transcode AAC audio to MP3 with ffmpeg/avconv (CBR 128k unless --mp3vbr is specified)|
 |attempts|--attempts &lt;number&gt;|Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  TV modes typically have two streams available.|
 |bandwidth|--bandwidth|In radio realaudio mode specify the link bandwidth in bps for rtsp streaming (default 512000)|
 |ffmpegliveradioopts|--ffmpeg-liveradio-opts &lt;options| Add custom options to ffmpeg re-muxing for liveradio|
@@ -95,7 +96,6 @@
 |metadataonly|--metadata-only|Create specified metadata info file without any recording or streaming (can also be used with thumbnail option).|
 |mmsnothread|--mmsnothread|Disable parallel threaded recording for mms|
 |modes|--modes &lt;mode&gt;,&lt;mode&gt;,...|Recording modes.  See --tvmode and --radiomode for available modes and defaults. Shortcuts: default,good,better(=default),best. Use --modes=best to select highest quality available (incl. HD TV).|
-|mp3vbr|--mp3vbr|Set LAME VBR mode to N (0 to 9) for AAC transcoding. 0 = target bitrate 245 Kbit/s, 9 = target bitrate 65 Kbit/s (requires --aactomp3)|
 |multimode|--multimode|Allow the recording of more than one mode for the same programme - WARNING: will record all specified/default modes!!|
 |overwrite|--overwrite|Overwrite recordings if they already exist|
 |partialproxy|--partial-proxy|Only uses web proxy where absolutely required (try this extra option if your proxy fails)|
@@ -131,6 +131,8 @@
 
 |Options file|Command line|Description|
 |------------|------------|-----------|
+|aactomp3|--aactomp3|Transcode AAC audio to MP3 with ffmpeg/avconv (CBR 128k unless --mp3vbr is specified).  Applied only to radio programmes. (Synonyms: --mp3)|
+|avi|--avi|Output video in AVI container instead of MP4. There is no metadata tagging support for AVI output.|
 |command|--command, -c &lt;command&gt;|Run user command after successful recording using args such as &lt;pid&gt;, &lt;name&gt; etc|
 |email|--email &lt;address&gt;|Email HTML index of matching programmes to specified address|
 |emailpassword|--email-password &lt;password&gt;|Email password|
@@ -139,13 +141,15 @@
 |emailsender|--email-sender &lt;address&gt;|Optional email sender address|
 |emailsmtp|--email-smtp &lt;hostname&gt;|SMTP server IP address to use to send email (default: localhost)|
 |emailuser|--email-user &lt;username&gt;|Email username|
-|fatfilename|--fatfilename|Omit characters forbidden by FAT filesystems from filenames but keep whitespace|
+|fatfilename|--fatfilename|Omit characters forbidden by FAT filesystems from file and directory names.  Removes non-ASCII (accented) characters. Ignored unless --whitespace also specified. Set by default on Windows.|
 |fileprefix|--file-prefix &lt;format&gt;|The filename prefix (excluding dir and extension) using formatting fields. e.g. &#39;&lt;name&gt;-&lt;episode&gt;-&lt;pid&gt;&#39;|
 |fxd|--fxd &lt;file&gt;|Create Freevo FXD XML of matching programmes in specified file|
+|hfsfilename|--hfsfilename|Remove colons in file and directory names. Useful ONLY to prevent OS X Finder displaying colon as forward slash. Ignored unless --whitespace also specified.|
 |html|--html &lt;file&gt;|Create basic HTML index of matching programmes in specified file|
-|isodate|--isodate|Use ISO8601 dates (YYYY-MM-DD) in filenames|
+|isodate|--isodate|Use ISO8601 dates (YYYY-MM-DD) in filenames and subdirectory paths|
 |metadata|--metadata &lt;type&gt;|Create metadata info file after recording. Valid types are: xbmc, xbmc_movie, freevo, generic|
-|mkv|--mkv|Output video in MKV container instead of MP4. Currently no tagging supported from get_iplayer for MKV output|
+|mkv|--mkv|Output video in MKV container instead of MP4. There is no metadata tagging support for MKV output.|
+|mp3vbr|--mp3vbr|Set LAME VBR mode to N (0 to 9) for AAC transcoding. 0 = target bitrate 245 Kbit/s, 9 = target bitrate 65 Kbit/s (requires --aactomp3). Applied only to radio programmes.|
 |mythtv|--mythtv &lt;file&gt;|Create Mythtv streams XML of matching programmes in specified file|
 |nowrite|--nowrite, -n|No writing of file to disk (use with -x to prevent a copy being stored on disk)|
 |output|--output, -o &lt;dir&gt;|Recording output directory|
@@ -164,7 +168,7 @@
 |thumbext|--thumb-ext &lt;ext&gt;|Thumbnail filename extension to use|
 |thumbsize|--thumbsize &lt;index&#124;width&gt;|Default thumbnail size/index to use for the current recording and metadata (see --info for thumbnailN: to get size/index)|
 |thumbsizecache|--thumbsizecache &lt;index&#124;width&gt;|Default thumbnail size/index to use when building cache and index (see --info for thumbnailN: to get size/index)|
-|whitespace|--whitespace, -w|Keep whitespace (and escape chars) in filenames|
+|whitespace|--whitespace, -w|Keep whitespace, punctuation chars and non-ASCII chars in filenames. Without --whitespace most punctuation chars and all non-ASCII chars are removed and all whitespace is converted to underscores.|
 |xmlalpha|--xml-alpha|Create freevo/Mythtv menu sorted alphabetically by programme name|
 |xmlchannels|--xml-channels|Create freevo/Mythtv menu of channels -&gt; programme names -&gt; episodes|
 |xmlnames|--xml-names|Create freevo/Mythtv menu of programme names -&gt; episodes|
@@ -239,9 +243,18 @@
 |tag_cnid|--tag-cnid|Use AtomicParsley --cnID argument (if supported) to add catalog ID used for combining HD and SD versions in iTunes|
 |tag_fulltitle|--tag-fulltitle|Use complete title (including series) instead of shorter episode title|
 |tag_hdvideo|--tag-hdvideo|AtomicParsley supports --hdvideo argument for HD video flag|
+|tag_id3sync|--tag-id3sync|Save ID3 tags for MP3 files in synchronised form. Provides workaround for corruption of thumbnail images in Windows. Has no effect unless using MP3::Tag Perl module.|
 |tag_longdesc|--tag-longdesc|AtomicParsley supports --longdesc argument for long description text|
 |tag_longdescription|--tag-longdescription|AtomicParsley supports --longDescription argument for long description text|
 |tag_podcast|--tag-podcast|Tag downloaded radio and tv programmes as iTunes podcasts (requires MP3::Tag module for AAC/MP3 files)|
 |tag_podcast_radio|--tag-podcast-radio|Tag only downloaded radio programmes as iTunes podcasts (requires MP3::Tag module for AAC/MP3 files)|
 |tag_podcast_tv|--tag-podcast-tv|Tag only downloaded tv programmes as iTunes podcasts|
 |tag_utf8|--tag-utf8|AtomicParsley accepts UTF-8 input|
+
+<a id="misc-options"></a>
+
+## Misc Options
+
+|Options file|Command line|Description|
+|------------|------------|-----------|
+|trimhistory|--trim-history &lt;# days to retain| Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history|
