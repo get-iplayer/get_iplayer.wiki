@@ -8,7 +8,7 @@ These instructions are for Arch Linux 3.13
 
 		sudo pacman -S rtmpdump ffmpeg mplayer id3v2 perl-xml-simple perl-mp3-info
 
-2. Install remaining packages from Arch User Repository (AUR)
+2. Prepare to build packages from Arch User Repository (AUR)
 
 	Although not covered here, you may also be able to install the AUR packages with [Yaourt](https://wiki.archlinux.org/index.php/Yaourt).
 
@@ -16,9 +16,11 @@ These instructions are for Arch Linux 3.13
 
 		mkdir ~/packages
 
-	Then download, build and install each package in turn:
+	Then download, build and install each package in turn, as shown below.
 
-	get_iplayer: There are 2 AUR packages for get_iplayer. The *get_iplayer* package installs a release version of get_iplayer. The *get_iplayer-git* package installs the latest development version of get_iplayer, so it will contain new features or changes not incorporated in the current release version.
+3. Install get_iplayer
+
+	There are 2 AUR packages for get_iplayer. The *get_iplayer* package installs a release version of get_iplayer. The *get_iplayer-git* package installs a later development snapshot of get_iplayer, so it may contain new features or changes not incorporated in the current release version.
 
 		cd ~/packages
 		curl -kLO https://aur.archlinux.org/packages/ge/get_iplayer/get_iplayer.tar.gz
@@ -36,18 +38,9 @@ These instructions are for Arch Linux 3.13
 		makepkg -s
 		sudo pacman -U get_iplayer-git*.tar.xz
 
-    AtomicParsley: You are encouraged to install a modern version of AtomicParsley from source.  Use the following procedure to build the latest version:
+4. Install AtomicParsley
 
-        sudo pacman -S --needed base-devel
-        curl -kLO https://bitbucket.org/wez/atomicparsley/get/tip.zip
-        unzip tip.zip
-        cd wez*
-        ./autogen.sh
-        ./configure
-        make
-        sudo make install
-
-    If you can't install from source, there are 2 AUR packages for AtomicParsley.  The *atomicparsley* package is quite old but will still work with get_iplayer.  The *atomicparsley-largefiles* package installs the latest development version of AtomicParsley, so it will contain new features or changes not incorporated in the current release version.
+	There are 2 AUR packages for AtomicParsley.  The *atomicparsley* package is very old and not recommended for use with get_iplayer.  The *atomicparsley-largefiles* package installs the latest development version of AtomicParsley.  However, it requires to install Mercurial and its dependencies.
 
 		cd ~/packages
 		curl -kLO https://aur.archlinux.org/packages/at/atomicparsley/atomicparsley.tar.gz
@@ -65,8 +58,20 @@ These instructions are for Arch Linux 3.13
 		makepkg -s
 		sudo pacman -U atomicparsley-largefiles*.tar.xz
 
-	Perl modules:
-	
+	If you want to install a modern version of AtomicParsley without also installing Mercurial and its dependencies, you can build from source.  Use the following procedure to build the latest version:
+
+        sudo pacman -S --needed base-devel
+        curl -kLO https://bitbucket.org/wez/atomicparsley/get/tip.zip
+        unzip tip.zip
+        cd wez*
+        ./autogen.sh
+        ./configure
+        make
+        sudo make install
+
+
+5. Install Perl modules
+
 		cd ~/packages
 		curl -kLO https://aur.archlinux.org/packages/pe/perl-mp3-tag/perl-mp3-tag.tar.gz
 		tar xzf perl-mp3-tag.tar.gz
@@ -80,8 +85,6 @@ These instructions are for Arch Linux 3.13
 		cd perl-net-smtp-tls-butmaintained
 		makepkg -s
 		sudo pacman -U perl-net-smtp-tls-butmaintained*.tar.xz
-
-NOTE: If you use SSL email, you may see a deprecation warning about the use of SSL_verify_mode, a parameter used by the IO::Socket::SSL module.  However, your emails should still be transmitted successfully.
 
 ### Web PVR Manager (WPM)
 
