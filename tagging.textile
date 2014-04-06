@@ -9,6 +9,7 @@ h3. Options
 |==--==tag-cnid|tag_cnid (0/1)|Use AtomicParsley ==--==cnID option (if supported) to add catalog ID used for combining HD and SD versions in iTunes|
 |==--==tag-fulltitle|tag_fulltitle (0/1)|Use complete title (including series) instead of shorter episode title|
 |==--==tag-hdvideo|tag_hdvideo (0/1)|AtomicParsley accepts ==--==hdvideo option for HD video flag|
+|==--==tag-id3sync|tag_id3sync (0/1)|Save ID3 tags for MP3 files in synchronised form. Provides workaround for corruption of thumbnail images in Windows. Has no effect unless using MP3::Tag Perl module.|
 |==--==tag-longdesc|tag_longdesc (0/1)|AtomicParsley accepts ==--==longdesc option for long description text|
 |==--==tag-longdescription|tag_longdescription (0/1)|AtomicParsley accepts ==--==longDescription option for long description text|
 |==--==tag-podcast|tag_podcast (0/1)|Tag downloaded radio and tv programmes as iTunes podcasts|
@@ -98,4 +99,3 @@ fn16. Uses same rules as genre [6]
 fn17. Used with TYER to record full date
 
 fn18. Podcast release date for iTunes
-
