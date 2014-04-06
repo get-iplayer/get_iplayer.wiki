@@ -1,3 +1,5 @@
+### Known Issues
+
 [2014-04-02: Google Chrome does not show download progress with Web PVR Manager](wpmchrome)
 
 [2014-04-02: Thumbnails appear as grey rectangles](greythumb) [FIXED in v2.86]
