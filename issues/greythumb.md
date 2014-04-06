@@ -1,3 +1,5 @@
+### Thumbnails appear as grey rectangles
+
 **2014-04-02**: The BBC recently changed the way that programme thumbnail images are generated.  For some programmes, this change means that get_iplayer produces a thumbnail that is a grey rectangle rather than the appropriate image.  The workaround for this problem is to set an explicit value for --thumbsize in your preferences:
 
 	get_iplayer --prefs-add --thumbsize=2
