@@ -59,7 +59,7 @@ N is an integer value &gt;= 1 that represents the number of days to retain in yo
 - `--isodate` is now applied to the value of `--subdir`, if present.
 - `--mp3` may now be used as an alias for `--aactomp3`.
 - New `--hfsfilename` option to replace colons in output file names when `--whitespace` is also in use.  This is a minor convenience for OSX users who don't like the fact that Finder displays colons as forward slashes.
-- New `--tag-id3sync` option to save ID3 tags for MP3 files in synchronised form.  This provides a workaround for a Windows bug that corrupts the display of thumbnail images in Windows Explorer and Windows Media Player.  Has no effect unless using MP3::Tag Perl module (supplied by Windows installer).
+- New `--tag-id3sync` option to save ID3 tags for MP3 files in synchronised form.  This provides a workaround for a Windows bug that corrupts the display of MP3 thumbnail images in Windows Explorer and Windows Media Player.  This option only applies to MP3 files (local/regional radio programmes or national radio programmes converted with `--aactomp3`.  It aas no effect unless you are using the MP3::Tag Perl module (supplied by Windows installer).
 
 ## Changelog
 
