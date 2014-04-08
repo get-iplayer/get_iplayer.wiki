@@ -53,6 +53,6 @@ Below are some examples showing how the output file prefix is altered by the cha
 
 Some programmes (EastEnders, for example) have episode names that contain only the date of broadcast in UK short format: dd/mm/yyyy.  By default, the date will be interpolated into the name of the output file as dd_mm_yyyy.  XBMC/Plex scrapers may only be able to recognise a date in ISO yyyy-mm-dd format.  In order to convert dates to ISO format, use the `--isodate` option.
 
-### Zero-padding in `<episodenum>` and `<seriesnum>` (get_iplayer 2.86+)
+### Zero-padding in `<episodenum>` and `<seriesnum>`
 
-`--fileprefix` or `--subdir-format`, you can now use parameters in the form `<00episodenum>` or `<00seriesnum>` to produce values padded with zeroes. Padded string width is determined by number of zeroes, so the above would pad "5" to "05". If you are also using an optional prefix character, it must come before the padding indicator, e.g., `<.00episodenum>`.
+`--fileprefix` or `--subdir-format`, you can now use parameters in the form `<00episodenum>` or `<00seriesnum>` to produce values padded with zeroes. Padded string width is determined by number of zeroes, so the above would pad "5" to "05". If you are also using an optional prefix character, it must come before the padding indicator, e.g., `<.00episodenum>`.  Zero-padding is supported in get_iplayer 2.86+.
