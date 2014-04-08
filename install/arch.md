@@ -40,7 +40,7 @@ These instructions are for Arch Linux 3.13
 
 4. Install AtomicParsley
 
-	There are 2 AUR packages for AtomicParsley.  The *atomicparsley* package is very old and not recommended for use with get_iplayer.  The *atomicparsley-largefiles* package installs the latest development version of AtomicParsley.  However, it requires to install Mercurial and its dependencies.
+	There are 2 AUR packages for AtomicParsley.  The *atomicparsley* package is very old and not recommended for use with get_iplayer.  The *atomicparsley-largefiles* package installs the latest development version of AtomicParsley.  However, it requires you to install Mercurial and its dependencies.
 
 		cd ~/packages
 		curl -kLO https://aur.archlinux.org/packages/at/atomicparsley/atomicparsley.tar.gz
