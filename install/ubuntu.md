@@ -2,7 +2,7 @@
 
 These instructions are for Ubuntu 13.10 (Saucy Salamander) / Mint 16 (Petra).
 
-The get-iplayer versions incorporated in Ubuntu repositories are nearly always out of date or broken, so Ubuntu/Mint users should install from the get_iplayer PPA.  Users of Ubuntu/Mint editions that have reached end-of-life ([Ubuntu](https://wiki.ubuntu.com/Releases), [Mint](http://www.linuxmint.com/oldreleases.php)) - or do not have a PPA build available - should use the [manual installation procedure](manual).
+The get-iplayer versions incorporated in Ubuntu repositories are nearly always out of date or broken, so Ubuntu/Mint users should install from the get_iplayer PPA.  Users of Ubuntu/Mint editions that have reached end-of-life ([Ubuntu](https://wiki.ubuntu.com/Releases), [Mint](http://www.linuxmint.com/oldreleases.php)) or do not have a PPA build available should use the [manual installation procedure](manual).
 
 ### get_iplayer PPA
 
