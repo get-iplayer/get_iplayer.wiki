@@ -40,7 +40,7 @@ If you install the PBI version, skip steps 1-4 below.
 
 ### Web PVR Manager (WPM)
 
-The WPM is installed as a system service, but it requires additional configuration and a small patch to work, as described below.  You may also use the [manual installation procedure](manual).
+The WPM is installed as a system service, but it is broken as delivered.  Instructions to fix it are given below, but you are encouraged to use the [manual installation procedure](manual).
 
 1. Create a location to store preferences, caches, and downloads
 
