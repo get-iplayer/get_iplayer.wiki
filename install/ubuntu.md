@@ -1,6 +1,6 @@
 ## Ubuntu / Mint
 
-These instructions are for Ubuntu 13.10 (Saucy Salamander) / Mint 16 (Petra).
+These instructions are for Ubuntu 14.10 (Trusty Tahr) / Mint 16 (Petra).
 
 The get-iplayer versions incorporated in Ubuntu repositories are nearly always out of date or broken, so Ubuntu/Mint users should install from the get_iplayer PPA.  Users of Ubuntu/Mint editions that have reached end-of-life ([Ubuntu](https://wiki.ubuntu.com/Releases), [Mint](http://www.linuxmint.com/oldreleases.php)), or that do not have a PPA build available, should use the [manual installation procedure](manual).
 
@@ -29,9 +29,7 @@ The [get-iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer)
 
 4. Install additional dependencies
 
-        sudo apt-get install mplayer libavcodec-extra-53
-
-    Installing the libavcodec-extra-53 and dependent libavutil-extra-51 packages will replace the libavcodec53 and libavutil51 packages if already installed.  The "extra" version is required for MP3 encoding.  NOTE: The version number (53) may be different in earlier or later editions of Ubuntu.
+        sudo apt-get install mplayer
 
 5. Run CLI with:
 
