@@ -30,7 +30,13 @@ The [get-iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer)
 4. Install additional dependencies
 
         sudo apt-get install mplayer
+    
+    **Mint Only:**
 
+        sudo apt-get install libavcodec-extra-53
+
+    Required for MP3 encoding to support `--aactomp3` option.
+    
 5. Run CLI with:
 
     	get_iplayer [...]
