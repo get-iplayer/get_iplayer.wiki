@@ -482,7 +482,7 @@ Save **only** the thumbnail(s) for a specific search (and don't record the progr
 
 #### Update Your Entire Recording Collection with Thumbnails, Metadata and Subtitles
 
-As long as your programmes remain in the directory they were originally recorded into you can retrospecitvely download the thumbnail, metadata or subtitles of the shows in your recordings history.
+As long as your programmes remain in the directory they were originally recorded into you can retrospecitvely download the thumbnail, metadata or subtitles of the shows in your recordings history, provided that the resources are still available from the iPlayer site.
 
 Get all thumbnails for files that still exist (in this case for programmes matching 'Doctor Who'):
 
