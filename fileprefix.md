@@ -55,4 +55,4 @@ Some programmes (EastEnders, for example) have episode names that contain only t
 
 ### Zero-padding in `<episodenum>` and `<seriesnum>`
 
-`--fileprefix` or `--subdir-format`, you can now use parameters in the form `<00episodenum>` or `<00seriesnum>` to produce values padded with zeroes. Padded string width is determined by number of zeroes, so the above would pad "5" to "05". If you are also using an optional prefix character, it must come before the padding indicator, e.g., `<.00episodenum>`.  Zero-padding is supported in get_iplayer 2.86+.
+In `--fileprefix` or `--subdir-format`, you can now use parameters in the form `<00episodenum>` or `<00seriesnum>` to produce values padded with zeroes. Padded string width is determined by number of zeroes, so the above would pad "5" to "05". If you are also using an optional prefix character, it must come before the padding indicator, e.g., `<.00episodenum>`.  Zero-padding is supported in get_iplayer 2.86+.
