@@ -1,6 +1,6 @@
 ## Ubuntu / Mint
 
-These instructions are for Ubuntu 14.04 (Trusty Tahr) / Mint 16 (Petra).
+These instructions are for Ubuntu 14.04 (Trusty Tahr) / Mint 17 (Qiana).
 
 The get-iplayer versions incorporated in Ubuntu repositories are nearly always out of date or broken, so Ubuntu/Mint users should install from the get_iplayer PPA.  Users of Ubuntu/Mint editions that have reached end-of-life ([Ubuntu](https://wiki.ubuntu.com/Releases), [Mint](http://www.linuxmint.com/oldreleases.php)), or that do not have a PPA build available, should use the [manual installation procedure](manual).
 
@@ -30,12 +30,6 @@ The [get-iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer)
 4. Install additional dependencies
 
         sudo apt-get install mplayer
-    
-    **Mint Only:**
-
-        sudo apt-get install libavcodec-extra-53
-
-    Required for MP3 encoding to support `--aactomp3` option.
     
 5. Run CLI with:
 
