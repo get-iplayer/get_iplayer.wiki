@@ -4,4 +4,4 @@
 
 <http://squarepenguin.co.uk/forums/topic/podcast-downloads-too-large-since-2-86-upgrade/>
 
-This bug will be fixed in the next release.  The current workaround is to install the Git HEAD version of get_iplayer.  Instructions can be found [here](githeadwin). Note that only the CLI needs to updated.  The Web PVR can remain as-is.
+This bug will be fixed in the next release.  The current workaround is to install the Git HEAD version of get_iplayer.  Instructions can be found [here](githeadwin). Note that only the CLI needs to be updated.  The Web PVR can remain as-is.
