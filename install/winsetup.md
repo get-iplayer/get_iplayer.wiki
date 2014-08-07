@@ -4,7 +4,7 @@ Windows users should install get_iplayer with the provided installer.  Download 
 
 <http://www.infradead.org/get_iplayer_win/get_iplayer_setup_latest.exe>
 
-**NOTE:** You must have administrator privileges to install get_iplayer.  If you are the only user on your PC you should already have administrator privileges.
+**NOTE:** You must run the installer while logged in as a user that has administrator privileges.  If you are the only user on your PC you should already have administrator privileges. If you are logged in as a normal user and elevate your privileges by signing in as an administrator at the UAC prompt or by invoking the installer via "Run as Administrator", the menu shortcuts and output directory will be installed for the administrator account, not the logged-in user.  You can temporarily assign your user account to the Administrators group to run the installer.
 
 ### Perl Support
 
