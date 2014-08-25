@@ -631,12 +631,15 @@ With the latest installer there will be an entry in the Start menu to 'Run PVR S
 The following substitutions may be available to certain options such as --command and --fileprefix. To see a list of all available parameters for a specific programme use the --info option.
 
     <index>          = Index number
+    <pid>            = Programme ID
     <name>           = Programme short name
-    <seriesnum>      = Series number
+    <longname>       = Programme long name
+    <title>          = Programme full title
     <nameshort>      = Programme name with series number stripped.
     <episode>        = Episode info
-    <episodenum>     = Episode number
     <episodeshort>   = programme episode with episode number stripped.
+    <episodenum>     = Episode number
+    <seriesnum>      = Series number
     <senum>          = Series and episode numbers in the s##e## format.
     <desc>           = Long description
     <descshort>      = Short description
