@@ -24,7 +24,7 @@ The file is in INI format.  The "url" value in each section contains the  downlo
 
 1. Download an archive of the latest get_iplayer release from:
 
-	<https://github.com/dinkypumpkin/get_iplayer/tags>
+	<https://github.com/dinkypumpkin/get_iplayer/releases/latest>
 
 2. After downloading, extract the archive.  These instructions assume the archive has been extracted to `C:\tmp\get_iplayer`.
 
