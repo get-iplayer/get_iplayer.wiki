@@ -34,7 +34,7 @@ to see if your question has already been asked and answered.
 
 ### Support Requests
 
-* **ALL** usage queries, feature requests or problem reports should go to the user forums or mailing list.
+* **ALL** usage queries, feature requests or problem reports should go to the user forums or mailing list.  Only **verifiable** bug reports should be posted to the GitHub issues list.
 
 * Do **NOT** contact the maintainer(s) directly with support requests.  Your query will go unanswered.
 
