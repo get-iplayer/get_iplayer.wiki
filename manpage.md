@@ -180,7 +180,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Number of matches displayed on a page for multipage output
 
 **--quiet, -q**
-: No logging output
+: Reduce logging output
 
 **--series**
 : Display Programme series names only with number of episodes
@@ -190,6 +190,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 
 **--show-options**
 : Shows options which are set and where they are defined
+
+**--silent**
+: No logging output except PVR download report.  Cannot be saved in preferences or PVR searches.
 
 **--sort &lt;fieldname&gt;**
 : Field to use to sort displayed matches
@@ -225,6 +228,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 
 **--bandwidth**
 : In radio realaudio mode specify the link bandwidth in bps for rtsp streaming (default 512000)
+
+**--check-duration**
+: Print message showing recorded duration, expected duration and difference between them.
 
 **--ffmpeg-liveradio-opts &lt;options&gt;**
 : Add custom options to ffmpeg re-muxing for liveradio
@@ -325,6 +331,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--subtitles-required**
 : Do not download TV programme if subtitles are not available.
 
+**--swfurl &lt;URL&gt;**
+: URL of Flash player used by rtmpdump for verification.  Only use if default Flash player URL is not working.
+
 **--tag-only**
 : Only update the programme tag and not download the programme (can also be used with --history)
 
@@ -382,7 +391,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Email username
 
 **--fatfilename**
-: Omit characters forbidden by FAT filesystems from file and directory names.  Removes non-ASCII (accented) characters. Ignored unless --whitespace also specified. Set by default on Windows.
+: Remove FAT forbidden characters in file and directory names.  Always applied on Windows. Overrides --punctuation.
 
 **--file-prefix &lt;format&gt;**
 : The filename prefix (excluding dir and extension) using formatting fields. e.g. &#39;&lt;name&gt;-&lt;episode&gt;-&lt;pid&gt;&#39;
@@ -391,7 +400,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Create Freevo FXD XML of matching programmes in specified file
 
 **--hfsfilename**
-: Remove colons in file and directory names. Useful ONLY to prevent OS X Finder displaying colon as forward slash. Ignored unless --whitespace also specified.
+: Remove colons in file and directory names. Prevents OS X Finder displaying colon as forward slash. Always applied on OS X. Overrides --punctuation.
 
 **--html &lt;file&gt;**
 : Create basic HTML index of matching programmes in specified file
@@ -399,8 +408,11 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--isodate**
 : Use ISO8601 dates (YYYY-MM-DD) in filenames and subdirectory paths
 
+**--keep-all**
+: Keep whitespace, all possible punctuation and non-ASCII characters in file and directory names. Shortcut for: --whitespace --non-ascii --punctuation.
+
 **--metadata &lt;type&gt;**
-: Create metadata info file after recording. Valid types are: xbmc, xbmc_movie, freevo, generic
+: Create metadata info file after recording. Valid types are: xbmc (or kodi), xbmc_movie (or kodi_movie), freevo, generic
 
 **--mkv**
 : Output video in MKV container instead of MP4. There is no metadata tagging support for MKV output.
@@ -410,6 +422,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 
 **--mythtv &lt;file&gt;**
 : Create Mythtv streams XML of matching programmes in specified file
+
+**--non-ascii, --na**
+: Keep non-ASCII characters in file and directory names. Default behaviour is to remove all non-ASCII characters.
 
 **--nowrite, -n**
 : No writing of file to disk (use with -x to prevent a copy being stored on disk)
@@ -438,6 +453,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--player &#39;&lt;command&gt; &lt;options&gt;&#39;**
 : Use specified command to directly play the stream
 
+**--punctuation, --pu**
+: Keep punctuation characters and symbols in file and directory names, with ellipsis always replaced by underscore. Default behaviour is to remove all punctuation and symbols except underscore, hyphen and full stop. Overridden by --fatfilename and --hfsfilename.
+
 **--stdout, -x**
 : Additionally stream to STDOUT (so you can pipe output to a player)
 
@@ -463,7 +481,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Default thumbnail size/index to use when building cache and index (see --info for thumbnailN: to get size/index)
 
 **--whitespace, -w**
-: Keep whitespace, punctuation chars and non-ASCII chars in filenames. Without --whitespace most punctuation chars and all non-ASCII chars are removed and all whitespace is converted to underscores.
+: Keep whitespace in file and directory names. Default behaviour is to replace whitespace with underscores.
 
 **--xml-alpha**
 : Create freevo/Mythtv menu sorted alphabetically by programme name
@@ -588,6 +606,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--ffmpeg &lt;path&gt;**
 : Location of ffmpeg or avconv binary. Synonyms: --avconv
 
+**--ffmpeg-obsolete**
+: Indicates you are using an obsolete version of ffmpeg (&lt;0.7) that does not support the -loglevel option, so  --quiet, --verbose and --debug will not be applied to ffmpeg. Synonym: --avconv-obsolete
+
 **--id3v2 &lt;path&gt;**
 : Location of id3v2 or id3tag binary
 
@@ -649,6 +670,18 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 ## Misc Options
 
 
+**--encoding-console-in &lt;name&gt;**
+: Character encoding for standard input (currently unused). Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp850
+
+**--encoding-console-out &lt;name&gt;**
+: Character encoding used to encode search results and other output. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp850
+
+**--encoding-locale &lt;name&gt;**
+: Character encoding used to decode command-line arguments. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
+
+**--encoding-locale-fs &lt;name&gt;**
+: Character encoding used to encode file and directory names. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
+
 **--trim-history &lt;# days to retain&gt;**
 : Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history
 
@@ -664,7 +697,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 # COPYRIGHT NOTICE
 
-get_iplayer v2.86, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v2.87, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

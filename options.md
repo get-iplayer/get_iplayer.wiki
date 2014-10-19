@@ -63,11 +63,12 @@
 |nocopyright|--nocopyright|Don&#39;t display copyright header|
 |page|--page &lt;number&gt;|Page number to display for multipage output|
 |pagesize|--pagesize &lt;number&gt;|Number of matches displayed on a page for multipage output|
-|quiet|--quiet, -q|No logging output|
+|quiet|--quiet, -q|Reduce logging output|
 |series|--series|Display Programme series names only with number of episodes|
 |showcacheage|--show-cache-age|Displays the age of the selected programme caches then exit|
 |showoptions|--show-options|Shows options which are set and where they are defined|
 |showver|-V|Show get_iplayer version and exit.|
+|silent|--silent|No logging output except PVR download report.  Cannot be saved in preferences or PVR searches.|
 |sortmatches|--sort &lt;fieldname&gt;|Field to use to sort displayed matches|
 |sortreverse|--sortreverse|Reverse order of sorted matches|
 |streaminfo|--streaminfo|Returns all of the media stream urls of the programme(s)|
@@ -84,6 +85,7 @@
 |------------|------------|-----------|
 |attempts|--attempts &lt;number&gt;|Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  TV modes typically have two streams available.|
 |bandwidth|--bandwidth|In radio realaudio mode specify the link bandwidth in bps for rtsp streaming (default 512000)|
+|checkduration|--check-duration|Print message showing recorded duration, expected duration and difference between them.|
 |ffmpegliveradioopts|--ffmpeg-liveradio-opts &lt;options| Add custom options to ffmpeg re-muxing for liveradio|
 |ffmpeglivetvopts|--ffmpeg-livetv-opts &lt;options&gt;|Add custom options to ffmpeg re-muxing for livetv|
 |ffmpegradioopts|--ffmpeg-radio-opts &lt;options&gt;|Add custom options to ffmpeg re-muxing for radio|
@@ -117,6 +119,7 @@
 |subsraw|--subsraw|Additionally save the raw subtitles file|
 |subsrequired|--subtitles-required|Do not download TV programme if subtitles are not available.|
 |subtitles|--subtitles|Download subtitles into srt/SubRip format if available and supported|
+|swfurl|--swfurl &lt;URL&gt;|URL of Flash player used by rtmpdump for verification.  Only use if default Flash player URL is not working.|
 |tagonly|--tag-only|Only update the programme tag and not download the programme (can also be used with --history)|
 |test|--test, -t|Test only - no recording (will show programme type)|
 |thumb|--thumb|Download Thumbnail image if available|
@@ -141,16 +144,18 @@
 |emailsender|--email-sender &lt;address&gt;|Optional email sender address|
 |emailsmtp|--email-smtp &lt;hostname&gt;|SMTP server IP address to use to send email (default: localhost)|
 |emailuser|--email-user &lt;username&gt;|Email username|
-|fatfilename|--fatfilename|Omit characters forbidden by FAT filesystems from file and directory names.  Removes non-ASCII (accented) characters. Ignored unless --whitespace also specified. Set by default on Windows.|
+|fatfilename|--fatfilename|Remove FAT forbidden characters in file and directory names.  Always applied on Windows. Overrides --punctuation.|
 |fileprefix|--file-prefix &lt;format&gt;|The filename prefix (excluding dir and extension) using formatting fields. e.g. &#39;&lt;name&gt;-&lt;episode&gt;-&lt;pid&gt;&#39;|
 |fxd|--fxd &lt;file&gt;|Create Freevo FXD XML of matching programmes in specified file|
-|hfsfilename|--hfsfilename|Remove colons in file and directory names. Useful ONLY to prevent OS X Finder displaying colon as forward slash. Ignored unless --whitespace also specified.|
+|hfsfilename|--hfsfilename|Remove colons in file and directory names. Prevents OS X Finder displaying colon as forward slash. Always applied on OS X. Overrides --punctuation.|
 |html|--html &lt;file&gt;|Create basic HTML index of matching programmes in specified file|
 |isodate|--isodate|Use ISO8601 dates (YYYY-MM-DD) in filenames and subdirectory paths|
-|metadata|--metadata &lt;type&gt;|Create metadata info file after recording. Valid types are: xbmc, xbmc_movie, freevo, generic|
+|keepall|--keep-all|Keep whitespace, all possible punctuation and non-ASCII characters in file and directory names. Shortcut for: --whitespace --non-ascii --punctuation.|
+|metadata|--metadata &lt;type&gt;|Create metadata info file after recording. Valid types are: xbmc (or kodi), xbmc_movie (or kodi_movie), freevo, generic|
 |mkv|--mkv|Output video in MKV container instead of MP4. There is no metadata tagging support for MKV output.|
 |mp3vbr|--mp3vbr|Set LAME VBR mode to N (0 to 9) for AAC transcoding. 0 = target bitrate 245 Kbit/s, 9 = target bitrate 65 Kbit/s (requires --aactomp3). Applied only to radio programmes.|
 |mythtv|--mythtv &lt;file&gt;|Create Mythtv streams XML of matching programmes in specified file|
+|nonascii|--non-ascii, --na|Keep non-ASCII characters in file and directory names. Default behaviour is to remove all non-ASCII characters.|
 |nowrite|--nowrite, -n|No writing of file to disk (use with -x to prevent a copy being stored on disk)|
 |output|--output, -o &lt;dir&gt;|Recording output directory|
 |outputliveradio|--outputliveradio &lt;dir&gt;|Output directory for live radio recordings (overrides --output)|
@@ -160,6 +165,7 @@
 |outputradio|--outputradio &lt;dir&gt;|Output directory for radio recordings (overrides --output)|
 |outputtv|--outputtv &lt;dir&gt;|Output directory for tv recordings (overrides --output)|
 |player|--player &#39;&lt;command&gt; &lt;options&gt;&#39;|Use specified command to directly play the stream|
+|punctuation|--punctuation, --pu|Keep punctuation characters and symbols in file and directory names, with ellipsis always replaced by underscore. Default behaviour is to remove all punctuation and symbols except underscore, hyphen and full stop. Overridden by --fatfilename and --hfsfilename.|
 |stdout|--stdout, -x|Additionally stream to STDOUT (so you can pipe output to a player)|
 |stream|--stream|Stream to STDOUT (so you can pipe output to a player)|
 |subdir|--subdir, -s|Put Recorded files into Programme name subdirectory|
@@ -168,7 +174,7 @@
 |thumbext|--thumb-ext &lt;ext&gt;|Thumbnail filename extension to use|
 |thumbsize|--thumbsize &lt;index&#124;width&gt;|Default thumbnail size/index to use for the current recording and metadata (see --info for thumbnailN: to get size/index)|
 |thumbsizecache|--thumbsizecache &lt;index&#124;width&gt;|Default thumbnail size/index to use when building cache and index (see --info for thumbnailN: to get size/index)|
-|whitespace|--whitespace, -w|Keep whitespace, punctuation chars and non-ASCII chars in filenames. Without --whitespace most punctuation chars and all non-ASCII chars are removed and all whitespace is converted to underscores.|
+|whitespace|--whitespace, -w|Keep whitespace in file and directory names. Default behaviour is to replace whitespace with underscores.|
 |xmlalpha|--xml-alpha|Create freevo/Mythtv menu sorted alphabetically by programme name|
 |xmlchannels|--xml-channels|Create freevo/Mythtv menu of channels -&gt; programme names -&gt; episodes|
 |xmlnames|--xml-names|Create freevo/Mythtv menu of programme names -&gt; episodes|
@@ -226,6 +232,7 @@
 |------------|------------|-----------|
 |atomicparsley|--atomicparsley &lt;path&gt;|Location of AtomicParsley tagger binary|
 |ffmpeg|--ffmpeg &lt;path&gt;|Location of ffmpeg or avconv binary. Synonyms: --avconv|
+|ffmpegobsolete|--ffmpeg-obsolete|Indicates you are using an obsolete version of ffmpeg (&lt;0.7) that does not support the -loglevel option, so  --quiet, --verbose and --debug will not be applied to ffmpeg. Synonym: --avconv-obsolete|
 |id3v2|--id3v2 &lt;path&gt;|Location of id3v2 or id3tag binary|
 |lame|--lame &lt;path&gt;|Location of lame binary|
 |mplayer|--mplayer &lt;path&gt;|Location of mplayer binary|
@@ -257,4 +264,8 @@
 
 |Options file|Command line|Description|
 |------------|------------|-----------|
+|encodingconsolein|--encoding-console-in &lt;name&gt;|Character encoding for standard input (currently unused). Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp850|
+|encodingconsoleout|--encoding-console-out &lt;name&gt;|Character encoding used to encode search results and other output. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp850|
+|encodinglocale|--encoding-locale &lt;name&gt;|Character encoding used to decode command-line arguments. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252|
+|encodinglocalefs|--encoding-locale-fs &lt;name&gt;|Character encoding used to encode file and directory names. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252|
 |trimhistory|--trim-history &lt;# days to retain| Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history|
