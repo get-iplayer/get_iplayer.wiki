@@ -50,4 +50,4 @@ There are many possible permutations of locale/language/encoding.  get_iplayer i
 
 #### Extra Esoteric Encoding Goodness
 
-get_iplayer respects PERL_UNICODE and perl -C values, which are show in the output above as the value of `${^UNICODE}`.
+get_iplayer respects PERL_UNICODE and perl -C values, which are shown in the output above as the value of `${^UNICODE}`.
