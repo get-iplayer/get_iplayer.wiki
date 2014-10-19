@@ -6,7 +6,7 @@ The BBC recently made some changes to the iPlayer service and web site that affe
 
 - Programmes more than 7 days old are **NOT** available for caching by get_iplayer and therefore will **NOT** appear in search results.  
 - It **DOES NOT MATTER** that a programme is still available on the iPlayer site up to its 30-day expiry.  Once 7 days pass from its last broadcast, it is no longer available for caching by get_iplayer.
-- You **MUST** download programmes more than 7 days old directly via PID or URL.  If you don't know what that means, it's time to refresh yourself [here](../documentation#recording).
+- You **MUST** download programmes more than 7 days old directly via PID or URL.  If you don't know what that means, it's time to refresh yourself [here](../wiki/documentation#recording).
 - get_iplayer 2.87 or higher is **REQUIRED** to download programmes more than 7 days old via PID or URL.  If you're using your own hacked version of get_iplayer, you'll need to do some more hacking.
 - There are a few exceptions to the 7-day rule, such as series like Doctor Who that have a full series catch-up policy.  The episodes of those series remain available until the final episode reaches its expiry date.  But again, once 7 days pass from the broadcast of the final episode you should expect those episodes to disappear from the get_iplayer cache.
 - If a programme you're looking for does not appear in get_iplayer search results, check it on the iPlayer site **BEFORE** reporting it as an error.  If the programme is more than 7 days old (or its availability is shown as less than 23 days), you must download it directly via PID or URL.
@@ -56,7 +56,7 @@ As noted above, programmes more than 7 days old must be downloaded via PID or UR
 
 In previous versions of get_iplayer the `--whitespace` option not only preserved white space in file names, but also retained non-ASCII characters and some punctuation.  This was more by accident than design, but has now been tightened up.  `--whitespace` now only controls whether or not white space is retained in file names (off by default).
 
-New options have been introduced to enable the former behaviour of `--whitespace` and retain non-ASCII characters and punctuation in file names.  They are not described here because their use is strongly - nay, super extra extremely strongly - discouraged. You will find them listed in the Output section of the options list [here](../options#output-options).
+New options have been introduced to enable the former behaviour of `--whitespace` and retain non-ASCII characters and punctuation in file names.  They are not described here because their use is strongly - nay, super extra extremely strongly - discouraged. You will find them listed in the Output section of the options list [here](../wiki/options#output-options).
 
 > Just say no to non-ASCII characters in file names.
 
@@ -115,7 +115,7 @@ In order to apply `--quiet`, `--silent`, `--verbose` or `--debug` to ffmpeg/avco
 
 get_iplayer can now correctly process non-ASCII characters in search arguments and display them in results.  However, there is **VERY** little use for non-ASCII characters in search arguments.  Only a tiny fraction of BBC programmes have non-ASCII characters anywhere in their searchable metadata, and you can almost always formulate successful searches without them.  This feature was implemented primarily to fix bugs in the Web PVR Manager, where the user isn't always able to control the search arguments used.
 
-In order to support non-ASCII characters, get_iplayer is now character encoding-aware, meaning that it depends on knowing the encoding used for your search arguments and how your console expects output to be encoded.  These encodings are almost always different between Windows and Linux systems, even for similar location and language.  In virtually every case, get_iplayer should be able to automatically detect the necessary encodings at run time. In the unlikely event you ever need to adjust the encodings detected by get_iplayer, more information can be found [here](../encodings).
+In order to support non-ASCII characters, get_iplayer is now character encoding-aware, meaning that it depends on knowing the encoding used for your search arguments and how your console expects output to be encoded.  These encodings are almost always different between Windows and Linux systems, even for similar location and language.  In virtually every case, get_iplayer should be able to automatically detect the necessary encodings at run time. In the unlikely event you ever need to adjust the encodings detected by get_iplayer, more information can be found [here](../wiki/encodings).
 
 There are many possible permutations of locale/language/encoding.  get_iplayer is developed to work with iPlayer, which is a UK-only service that uses the English language.  Inasmuch as get_iplayer has any sort of support policy, there is no promise to support Windows system locales other than UK English (with default code page settings) or Linux/Unix/OSX locales other en_GB.UTF-8.
 
