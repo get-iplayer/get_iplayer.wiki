@@ -29,6 +29,8 @@ All Windows users **must** use the most recent get_iplayer installer to upgrade 
 
 <http://www.infradead.org/get_iplayer_win/get_iplayer_setup_latest.exe>
 
+The embedded version of Perl has been updated for get_iplayer 2.87, so previous installers **will not work**.
+
 The installer will update the following components to the indicated versions:
 
 |Component|Version|  
