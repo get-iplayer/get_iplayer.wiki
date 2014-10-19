@@ -78,6 +78,10 @@ For example, to display the metadata for a programme:
 
 This can be used for all programmes, including those more than 7 days old.  
 
+### `--swfurl` option
+
+Using `--swfurl="<URL>"` provides a means to quickly update to a new Flash player URL for rtmpdump if the value embedded in get_iplayer should become obsolete before a new release. `--swfurl=<URL>` is a shortcut for `--rtmp-tv-opts="--swfVfy=<URL>" --rtmp-radio-opts="--swfVfy=<URL>"`.
+
 ### Return non-zero exit code if downloads fail
 
 get_iplayer now returns a non-zero exit code when one or more downloads fail.  This is for use when scripting get_iplayer externally, e.g., from shell script or batch file.  Do not depend on the actual value of the exit code, only that it is non-zero. It will usually be the number of failed downloads, but not always.
