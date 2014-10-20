@@ -23,7 +23,7 @@ Installation information for all platforms can be found here:
 
 <https://github.com/dinkypumpkin/get_iplayer/wiki/installation>
 
-**IMPORTANT:** For the time being, do not use the self update facility (`get_iplayer -u`). It will result in a script that cannot be executed.  Download the 2.87 tarball or zip archive and use the get_iplayer script from there.
+**IMPORTANT:** On Linux/Unix/OSX/ do not use the self update facility (`get_iplayer -u`). It will result in a script that cannot be executed.  Download the 2.87 tarball or zip archive and use the get_iplayer script from there.
 
 #### Windows
 
