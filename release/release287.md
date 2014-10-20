@@ -25,6 +25,10 @@ Installation information for all platforms can be found here:
 
 **IMPORTANT:** Do not use the self update facility (`get_iplayer -u`). It will result in a script that cannot be executed.  Download the 2.87 tarball or zip archive and use the get_iplayer script from there.
 
+### Linux/Unix
+
+Note that it may take some time for get_iplayer 2.87 to be packaged for your system.  Until then, use the manual installation instructions at the link above.  
+
 #### Windows
 
 All Windows users **must** use the most recent get_iplayer installer to upgrade to get_iplayer 2.87:
