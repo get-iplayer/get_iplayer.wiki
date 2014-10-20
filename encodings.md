@@ -46,7 +46,7 @@ If you use Windows with a system locale outside Western/Central Europe or the Am
 
 > Just say no to non-ASCII characters in file names
 
-There are many possible permutations of locale/language/encoding.  get_iplayer is developed work with iPlayer which nominally is a UK-only service that uses the English language.  Inasmuch as get_iplayer has any sort of support policy, there is no promise to support Windows system locales other than UK English (with default code page settings) or Linux/Unix/OSX locales other en_GB.UTF-8.
+There are many possible permutations of locale/language/encoding.  get_iplayer is developed to work with iPlayer which is (mostly) a UK-only service that uses the English language.  Inasmuch as get_iplayer has any sort of support policy, there is no promise to support Windows system locales other than UK English (with default code page settings) or Linux/Unix/OSX locales other en_GB.UTF-8.
 
 #### Extra Esoteric Encoding Goodness
 
