@@ -1,6 +1,6 @@
 ## get_iplayer FAQ
 
-1. I see a programme that is available on the iPlayer web site, but I can't find it with a get_iplayer search.  What's wrong?
+Q1: I see a programme that is available on the iPlayer web site, but I can't find it with a get_iplayer search.  What's wrong?
 
 First ascertain whether or not the programme was last broadcast within the last 7 days.  If so, feel free to post the relevant information the get_iplayer mailing list.  In the likely event that it was **NOT** broadcast within the last 7 days, read on.
 
