@@ -125,4 +125,4 @@ A few distros do not provide all the necessary external programs in their offici
 
 If you would prefer to download an archive of any get_iplayer release, you can find it here:
 
-<https://github.com/dinkypumpkin/get_iplayer/tags>
+<https://github.com/dinkypumpkin/get_iplayer/releases>
