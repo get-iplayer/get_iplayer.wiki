@@ -76,7 +76,7 @@ If you use a system locale outside Western/Central Europe or the Americas with n
 
 > Just say no to non-ASCII characters in file names
 
-`--fatfilename` is no always applied on Windows and `--hfsfilename` is always applied on OSX.  Both options may be used on Linux/Unix if desired.
+`--fatfilename` is now always applied on Windows and `--hfsfilename` is always applied on OSX.  Both options may be used on Linux/Unix if desired.
 
 ### `--info` and `--{metadata,subtitles,thumbnail}-only` now work with `--pid`
 
