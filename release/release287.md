@@ -111,9 +111,9 @@ The `--quiet` and `--silent` options were previously synonyms, but are now separ
 
 The PVR report messages are displayed for the benefit of users running get_iplayer via cron in order to have a visible report of activity in a PVR run.
 
-Use of `--quiet` and `--silent` is strongly discouraged.  The most likely causes of download problems relate to rtmpdump, so it could be counterproductive to suppress its output.
+Use of `--quiet` and `--silent` is strongly discouraged.  The most likely causes of download problems relate to rtmpdump, so it could be counterproductive to suppress its output.  The `--silent` option cannot be saved in preferences or presets.
 
-The `--silent` option cannot be saved in preferences or presets.
+**NOTE:** In order to suppress output from `get_iplayer --refresh` use `--silent`.  This is a change from 2.86.
 
 ### `--verbose` and `--debug` now applied to ffmpeg/avconv
 
