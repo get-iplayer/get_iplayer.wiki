@@ -78,15 +78,15 @@ If you use a system locale outside Western/Central Europe or the Americas with n
 
 `--fatfilename` is now always applied on Windows and `--hfsfilename` is always applied on OSX.  Both options may be used on Linux/Unix if desired.
 
-### `--info` and `--{metadata,subtitles,thumbnail}-only` now work with `--pid`
+### `--info` with works with `--pid`
 
-The `--pid` option previously invoked an immediate download regardless of the other options specified.  Now `--info`, `--metadata-only`, `--subtitles-only` or `--thumbnail-only` will short-circuit that behaviour and perform their usual functions.  If `--pid` is used without any of those options, it will revert to previous behaviour and start an immediate download. 
-
-For example, to display the metadata for a programme:
+The `--pid` option previously invoked an immediate download even if `--info` was specified.  Now `--info` will short-circuit that behaviour and display metadata as expected.  If `--pid` is used without `--info`, it will revert to previous behaviour and start an immediate download. This can be used for all programmes, including those more than 7 days old.  For example, to display the metadata for a programme:
 
     get_iplayer --info --pid=<PID>
 
-This can be used for all programmes, including those more than 7 days old.  
+### `--{metadata,subtitles,thumbnail}-only` now work with `--pid` for programmes not in cache
+
+When `--metadata-only`, `--subtitles-only` or `--thumbnail-only` was used with `--pid`, get_iplayer would stop if the indicated PID was not found in its cache.  Now those options will perform their usual functions with `--pid` for programmes not in the cache. This can be used for all programmes, including those more than 7 days old.  
 
 ### `--swfurl` option
 
