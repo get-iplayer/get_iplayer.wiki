@@ -6,9 +6,9 @@ First ascertain:
 
 1. If you're looking for a radio programme, did you use `--type=radio` in your get_iplayer command? 
 
-2. If you're looking for a TV programme with audio description, did you use `--versions=audiodescribed,default` in your get_iplayer command? 
+2. If you're looking for a TV programme with audio description, did you use `--versions=audiodescribed` in your get_iplayer command? 
 
-3. If you're looking for a TV programme that is signed, did you use `--versions=signed,default` in your get_iplayer command? 
+3. If you're looking for a TV programme that is signed, did you use `--versions=signed` in your get_iplayer command? 
 
 4. Was the programme last broadcast within the last 7 days?  If so, feel free to post the relevant information the get_iplayer mailing list.  In the likely event that it was **NOT** broadcast within the last 7 days, read on.
 
