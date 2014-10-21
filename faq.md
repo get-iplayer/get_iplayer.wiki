@@ -2,11 +2,15 @@
 
 **Q1: I see a programme that is available on the iPlayer web site, but I can't find it with a get_iplayer search.  What's wrong?**
 
-First ascertain two things: 
+First ascertain: 
 
 1. If you're looking for a radio programme, did you use `--type=radio` in your get_iplayer command? 
 
-2. Was the programme last broadcast within the last 7 days?  If so, feel free to post the relevant information the get_iplayer mailing list.  In the likely event that it was **NOT** broadcast within the last 7 days, read on.
+2. If you're looking for a TV programme with audio description, did you use `--versions=audiodescribed,default` in your get_iplayer command? 
+
+3. If you're looking for a TV programme that is signed, did you use `--versions=signed,default` in your get_iplayer command? 
+
+4. Was the programme last broadcast within the last 7 days?  If so, feel free to post the relevant information the get_iplayer mailing list.  In the likely event that it was **NOT** broadcast within the last 7 days, read on.
 
 In early October 2014, the BBC made some changes to the iPlayer service and web site that affected get_iplayer.  This is what you need to know:
 
@@ -22,4 +26,3 @@ In early October 2014, the BBC made some changes to the iPlayer service and web 
         
         Radio: get_iplayer --pid=<PID> --type=radio ...
     
-
