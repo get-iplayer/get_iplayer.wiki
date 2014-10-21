@@ -78,11 +78,9 @@ If you use a system locale outside Western/Central Europe or the Americas with n
 
 `--fatfilename` is now always applied on Windows and `--hfsfilename` is always applied on OSX.  Both options may be used on Linux/Unix if desired.
 
-### `--info` with works with `--pid`
+### `--info` now short-circuits `--pid`
 
-The `--pid` option previously invoked an immediate download even if `--info` was specified.  Now `--info` will short-circuit that behaviour and display metadata as expected.  If `--pid` is used without `--info`, it will revert to previous behaviour and start an immediate download. This can be used for all programmes, including those more than 7 days old.  For example, to display the metadata for a programme:
-
-    get_iplayer --info --pid=<PID>
+The `--pid` option previously invoked an immediate download even if `--info` was specified.  Now `--info` will short-circuit that behaviour and only display metadata.  If `--pid` is used without `--info`, it will revert to previous behaviour and start an immediate download. This change was made so that you view the metadata for programmes older than 7 days without triggering a download, as you can for programmes in the cache.
 
 ### `--{metadata,subtitles,thumbnail}-only` now work with `--pid` for programmes not in cache
 
