@@ -129,7 +129,7 @@ get_iplayer can now correctly process non-ASCII characters in search arguments a
 
 In order to support non-ASCII characters, get_iplayer is now character encoding-aware, meaning that it depends on knowing the encoding used for your search arguments and how your console expects output to be encoded.  These encodings are almost always different between Windows and Linux systems, even for similar location and language.  In virtually every case, get_iplayer should be able to automatically detect the necessary encodings at run time. In the unlikely event you ever need to adjust the encodings detected by get_iplayer, more information can be found [here](../wiki/encodings).
 
-There are many possible permutations of locale/language/encoding.  get_iplayer is developed to work with iPlayer, which is a UK-only service that uses the English language.  Inasmuch as get_iplayer has any sort of support policy, there is no promise to support Windows system locales other than UK English (with default code page settings) or Linux/Unix/OSX locales other en_GB.UTF-8.
+There are many possible permutations of locale/language/encoding.  get_iplayer is developed to work with iPlayer, which is a UK-based service that uses the English language.  Inasmuch as get_iplayer has any sort of support policy, there is no promise to support Windows system locales other than UK English (with default code page settings) or Linux/Unix/OSX locales other en_GB.UTF-8.
 
 ### Web PVR Manager now speaks UTF-8
 
