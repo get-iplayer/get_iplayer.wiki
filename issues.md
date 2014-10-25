@@ -2,7 +2,7 @@
 
 **2.86**: [Podcasts downloaded on Windows cannot be played](winpodcast) [FIXED in 2.87]
 
-**2.86**: [Google Chrome does not show download progress with Web PVR Manager](wpm chrome) [FIXED in Chrome 38]
+**2.86**: [Google Chrome does not show download progress with Web PVR Manager](wpmchrome) [FIXED in Chrome 38]
 
 **2.85**: [Thumbnails appear as grey rectangles](greythumb) [FIXED in v2.86]
 
