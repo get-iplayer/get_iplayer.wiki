@@ -1,3 +1,5 @@
+**Before you begin**: The version of get_iplayer packaged for your system may be obsolete. You can find the version number of the latest get_iplayer release [here](https://github.com/dinkypumpkin/get_iplayer/releases). If the version packaged for your system is older than the latest release, it is likely that some functionality is broken. You may wish to uninstall the get_iplayer package and use the [manual installation instructions](../wiki/manual) to install the latest get_iplayer CLI and Web PVR Manager.
+
 ## Slackware / Salix
 
 These instructions are for Slackware / Salix 14.1. Differences between the two are noted where appropriate. The instructions assume you have a done a full install of Slackware / Salix.  If not, you may need to install additional packages. The instructions below assume you are logged in as root on Slackware and you are using `sudo` on Salix.
