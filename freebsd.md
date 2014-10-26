@@ -1,3 +1,5 @@
+**Before you begin**: The version of get_iplayer packaged for your system may be obsolete. You can find the version number of the latest get_iplayer release [here](https://github.com/dinkypumpkin/get_iplayer/releases). If the version packaged for your system is older than the latest release, it is likely that some functionality is broken. You may wish to uninstall the get_iplayer package and use the [manual installation instructions](../wiki/manual) to install the latest get_iplayer CLI and Web PVR Manager.
+
 ## FreeBSD / PC-BSD
 
 These instructions are for FreeBSD / PC-BSD 10.0-RELEASE.  The instructions assume that you are logged in as root, but the installation commands may also be performed with `sudo`.
