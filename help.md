@@ -36,6 +36,6 @@ to see if your question has already been asked and answered.
 
 * **ALL** usage queries, feature requests or problem reports should go to the user forums or mailing list.  Only **verifiable** bug reports should be posted to the GitHub issues list.
 
-* Do **NOT** contact the maintainer(s) directly with support requests.  Your query will go unanswered.
+* Do **NOT** contact the maintainer(s) directly.  Your query will go unanswered.
 
 * Do **NOT** ask for help in using get_iplayer from outside the UK.  This includes any queries about proxy servers or VPNs.
