@@ -16,9 +16,7 @@ You will need to locate or build the external programs yourself.  You can see th
 
 <http://www.infradead.org/get_iplayer_win/get_iplayer_config_latest.ini>
 
-The file is in INI format.  The "url" value in each section contains the  download URL for that program.  Extract the downloaded archives and install the binaries to your location of choice. If the binaries are not located somewhere in PATH (system environment variable), you'll need to configure get_iplayer with the correct locations:
-
-    get_iplayer --prefs-add --rtmpdump=... --ffmpeg=... --mplayer=... --atomicparsley=... etc.
+The file is in INI format.  The "url" value in each section contains the  download URL for that program.  Extract the downloaded archives and install the binaries to your location of choice.
 
 **NOTE:** LAME and VLC support obsolete functionality and thus are not generally required for manual installation.  They appear in the above .INI file for use by the Windows installer.  If you wish to use VLC as media viewer, perform a full VLC installation separately.
 
