@@ -26,22 +26,22 @@ The file is in INI format.  The "url" value in each section contains the  downlo
 
 1. Download an archive of the latest get_iplayer release from:
 
-	<https://github.com/dinkypumpkin/get_iplayer/releases/latest>
+	<https://github.com/dinkypumpkin/get_iplayer/releases>
 
 2. After downloading, extract the archive.  These instructions assume the archive has been extracted to `C:\tmp\get_iplayer`.
 
-3. Create an installation directory for the get_iplayer scripts.  These instructions assume you are using `C:\bin\get_iplayer`.
+3. Create an installation directory for the get_iplayer scripts.  These instructions assume you are using `C:\get_iplayer`.
 
 4. Copy the scripts to the installation directory.  You need both the get_iplayer script and its batch file wrapper:
 
 		cd C:\tmp\get_iplayer
 		rem main script must have .pl extension added
-		copy get_iplayer C:\bin\get_iplayer\get_iplayer.pl
-		copy windows\get_iplayer\get_iplayer.cmd C:\bin\get_iplayer
+		copy get_iplayer C:\get_iplayer\get_iplayer.pl
+		copy windows\get_iplayer\get_iplayer.cmd C:\get_iplayer
 
 5. Go to installation directory
 	
-		cd C:\bin\get_iplayer
+		cd C:\get_iplayer
 
 6. Fix batch file wrapper (`get_iplayer.cmd`) for standalone use
 
@@ -88,12 +88,12 @@ Ensure the CLI has been installed as described above.
 1. Copy the scripts to installation directory.   You need both the get_iplayer.cgi script and its batch file wrapper:
 
 		cd C:\tmp\get_iplayer
-		copy get_iplayer.cgi C:\bin\get_iplayer
-		copy windows\get_iplayer\get_iplayer.cgi.cmd C:\bin\get_iplayer
+		copy get_iplayer.cgi C:\get_iplayer
+		copy windows\get_iplayer\get_iplayer.cgi.cmd C:\get_iplayer
 	
 2. Go to installation directory
 	
-		cd C:\bin\get_iplayer
+		cd C:\get_iplayer
 
 3. Fix batch file wrapper (`get_iplayer.cgi.cmd`) for standalone use
 
