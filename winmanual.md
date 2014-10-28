@@ -16,7 +16,7 @@ You will need to locate or build the external programs yourself.  You can see th
 
 <http://www.infradead.org/get_iplayer_win/get_iplayer_config_latest.ini>
 
-The file is in INI format.  The "url" value in each section contains the  download URL for that program.  Extract the downloaded archives and install the binaries to your location of choice. If the binaries are not in your system PATH, you'll need to configure get_iplayer with the correct locations:
+The file is in INI format.  The "url" value in each section contains the  download URL for that program.  Extract the downloaded archives and install the binaries to your location of choice. If the binaries are not located somewhere in PATH (system environment variable), you'll need to configure get_iplayer with the correct locations:
 
     get_iplayer --prefs-add --rtmpdump=... --ffmpeg=... --mplayer=... --atomicparsley=... etc.
 
