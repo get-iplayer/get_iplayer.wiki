@@ -580,11 +580,29 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--refresh-exclude &lt;string&gt;**
 : Exclude matched channel(s) when refreshing cache (regex or comma separated values)
 
+**--refresh-feeds &lt;string&gt;**
+: Alternate source for programme data.  Valid values: &#39;schedule&#39;
+
+**--refresh-feeds-radio &lt;string&gt;**
+: Alternate source for radio programme data.  Valid values: &#39;schedule&#39;
+
+**--refresh-feeds-tv &lt;string&gt;**
+: Alternate source for TV programme data.  Valid values: &#39;schedule&#39;
+
 **--refresh-future**
 : Obtain future programme schedule when refreshing cache (between 7-14 days)
 
 **--refresh-include &lt;string&gt;**
 : Include matched channel(s) when refreshing cache (regex or comma separated values)
+
+**--refresh-limit &lt;integer&gt;**
+: Number of days of programmes to cache. Only applied with --refresh-feeds=schedule. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30
+
+**--refresh-limit-radio &lt;integer&gt;**
+: Number of days of radio programmes to cache. Only applied with --refresh-feeds=schedule. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30
+
+**--refresh-limit-tv &lt;integer&gt;**
+: Number of days of TV programmes to cache. Only applied with --refresh-feeds=schedule. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30
 
 **--skipdeleted**
 : Skip the download of metadata/thumbs/subs if the media file no longer exists. Use with --history &amp; --metadataonly/subsonly/thumbonly.
@@ -697,7 +715,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 # COPYRIGHT NOTICE
 
-get_iplayer v2.87, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v2.88, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

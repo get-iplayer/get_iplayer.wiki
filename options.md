@@ -218,8 +218,14 @@
 |profiledir|--profile-dir &lt;dir&gt;|Override the user profile directory/folder|
 |refresh|--refresh, --flush, -f|Refresh cache|
 |refreshexclude|--refresh-exclude &lt;string&gt;|Exclude matched channel(s) when refreshing cache (regex or comma separated values)|
+|refreshfeeds|--refresh-feeds &lt;string&gt;|Alternate source for programme data.  Valid values: &#39;schedule&#39;|
+|refreshfeedsradio|--refresh-feeds-radio &lt;string&gt;|Alternate source for radio programme data.  Valid values: &#39;schedule&#39;|
+|refreshfeedstv|--refresh-feeds-tv &lt;string&gt;|Alternate source for TV programme data.  Valid values: &#39;schedule&#39;|
 |refreshfuture|--refresh-future|Obtain future programme schedule when refreshing cache (between 7-14 days)|
 |refreshinclude|--refresh-include &lt;string&gt;|Include matched channel(s) when refreshing cache (regex or comma separated values)|
+|refreshlimit|--refresh-limit &lt;integer&gt;|Number of days of programmes to cache. Only applied with --refresh-feeds=schedule. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30|
+|refreshlimitradio|--refresh-limit-radio &lt;integer&gt;|Number of days of radio programmes to cache. Only applied with --refresh-feeds=schedule. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30|
+|refreshlimittv|--refresh-limit-tv &lt;integer&gt;|Number of days of TV programmes to cache. Only applied with --refresh-feeds=schedule. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30|
 |skipdeleted|--skipdeleted|Skip the download of metadata/thumbs/subs if the media file no longer exists. Use with --history &amp; --metadataonly/subsonly/thumbonly.|
 |update|--update, -u|Update get_iplayer if a newer one exists|
 |webrequest|--webrequest &lt;urlencoded string&gt;|Specify all options as a urlencoded string of &quot;name=val&amp;name=val&amp;...&quot;|
