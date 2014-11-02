@@ -88,6 +88,10 @@ and (hopefully) continue as normal.  This will switch get_iplayer to use differe
 
 No idea. All the data sources now employed by get_iplayer to support programme searches are very likely to disappear in the near future. A number of different solutions have been proposed, but much work needs to be done.  It is likely that get_iplayer's search capabilities will be greatly reduced, or perhaps removed altogether in favour of a separate application.  There are further changes in store at the BBC which may kill get_iplayer completely, so only time will tell. 
 
+If you have some contribution to make towards future solutions, subscribe to the get_iplayer mailing list and have your say: 
+
+<http://lists.infradead.org/mailman/listinfo/get_iplayer>
+
 ## What about BBC podcasts?
 
 get_iplayer's podcast indexing and search functions were never affected.  They work just as they always have.
