@@ -48,7 +48,7 @@ The installer will update the following components to the indicated versions:
 
 ## Partial restoration of search functions broken by removal of BBC data feeds in late Oct 2014
 
-As you're probably aware, the BBC killed the data feeds get_iplayer used to populate its local programme data cache.  The cache is what supports searching in get_iplayer, and thus also supports the PVR functionality.  Those functions have been partially restored, but you consider those repairs as only a stopgap solution until the BBC blow up get_iplayer again.
+As you're probably aware, the BBC killed the data feeds get_iplayer used to populate its programme data cache.  The cache is what supports searching in get_iplayer, and thus also supports the PVR functionality.  Those functions have been partially restored, but you consider those repairs as only a stopgap solution until the BBC blow up get_iplayer again.
 
 You should now once again be able to search for TV and radio programmes from the the past 7 days.  However, there are serious limitations you should be aware of:
 
