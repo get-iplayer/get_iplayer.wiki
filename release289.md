@@ -58,8 +58,7 @@ You should now once again be able to search for TV and radio programmes from the
 - Metadata fields such as episode and series numbers may be missing.  In the absence of the previous data feeds, this information may no longer be available.  Use caution if customising `--fileprefix` for your output files.  The default value of `--fileprefix` contains `<pid>` in avoid to avoid collisions.
 - No episode thumbnails are cached for radio programmes - they are no longer available.  Station logos are used as a substitute.  However, the episode thumbnail should be applied when a radio programme is downloaded.  You will only notice this if you use the Web PVR Manager. Some old episode thumbnails my remain in your cache for a few days until those entries expire.
 - It is not possible to search for audiodescribed versions of TV programmes. You can still download audiodescribed versions, but you'll have to search for them on the iPlayer site to find the PIDs.  Signed versions of TV programmes should still be searchable, but check the iPlayer site if in doubt.
-- It is not possible to search radio programmes by category (`--category` option). TV programmes still have category information, though it may be less complete than before.  If you have PVR searches that rely on category information, check them ASAP and adjust as necessary.
-- Future schedule entries do not have category information.
+- It is not possible to search radio programmes by category (`--category` option). TV programmes still have category information, though it may be less complete than before.  If you have PVR searches that rely on category information, check them ASAP and adjust as necessary.  In general, it would be wise for you to stop using category information in searches.
 
 > Programmes can be downloaded via PID if they are not available in your search results.
 
@@ -79,14 +78,13 @@ and (hopefully) continue as normal.  This will switch get_iplayer to use differe
 - Metadata fields such as episode and series numbers may be missing.  In the absence of the previous data feeds, this information may no longer be available.  Use caution if customising `--fileprefix` for your output files.  The default value of `--fileprefix` contains `<pid>` in avoid to avoid collisions.
 - It will not be possible to search for audiodescribed **OR** signed versions of TV programmes. You will still be able to download audiodescribed and signed versions, but you'll have to search for them on the iPlayer site to find the PIDs.
 - It will not be possible to search radio **OR** TV programmes by category.  If you have PVR searches that rely on category information, you will need to check them ASAP and adjust as necessary.
-- Future schedule entries will not have category information.
 
 
 > Programmes can be downloaded via PID if they are not available in your search results.
 
 ## What happens when the BBC blows up get_iplayer yet again?
 
-No idea. A number of different solutions have been proposed, but much work needs to be done.  It is likely that get_iplayer's search capabilities will be greatly reduced, or perhaps removed altogether in favour of a separate application.  There are further changes in store at the BBC which may kill get_iplayer completely, so only time will tell. 
+No idea. All the data sources now employed by get_iplayer to support programme searches are likely to disappear in the near future. A number of different solutions have been proposed, but much work needs to be done.  It is likely that get_iplayer's search capabilities will be greatly reduced, or perhaps removed altogether in favour of a separate application.  There are further changes in store at the BBC which may kill get_iplayer completely, so only time will tell. 
 
 ## What about BBC podcasts?
 
