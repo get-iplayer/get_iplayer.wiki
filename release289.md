@@ -48,7 +48,7 @@ The installer will update the following components to the indicated versions:
 
 ## Partial restoration of search functions broken by removal of BBC data feeds in late Oct 2014
 
-As you're probably aware, the BBC killed the data feeds get_iplayer used to populate its local programme data cache.  The cache is what supports searching in get_iplayer, and thus also supports the PVR functionality.
+As you're probably aware, the BBC killed the data feeds get_iplayer used to populate its local programme data cache.  The cache is what supports searching in get_iplayer, and thus also supports the PVR functionality.  Those functions have been partially restored, but you consider those repairs as only a stopgap solution until the BBC blow up get_iplayer again.
 
 You should now once again be able to search for TV and radio programmes from the the past 7 days.  However, there are serious limitations you should be aware of:
 
@@ -79,12 +79,14 @@ and (hopefully) continue as normal.  This will switch get_iplayer to use differe
 - It will not be possible to search for audiodescribed **OR** signed versions of TV programmes. You will still be able to download audiodescribed and signed versions, but you'll have to search for them on the iPlayer site to find the PIDs.
 - It will not be possible to search radio **OR** TV programmes by category.  If you have PVR searches that rely on category information, you will need to check them ASAP and adjust as necessary.
 
+**NOTE:** This fallback mechanism may be killed by the BBC before it can be used by get_iplayer, so there is no guarantee it will work when the time comes.
+
 
 > Programmes can be downloaded via PID if they are not available in your search results.
 
 ## What happens when the BBC blows up get_iplayer yet again?
 
-No idea. All the data sources now employed by get_iplayer to support programme searches are likely to disappear in the near future. A number of different solutions have been proposed, but much work needs to be done.  It is likely that get_iplayer's search capabilities will be greatly reduced, or perhaps removed altogether in favour of a separate application.  There are further changes in store at the BBC which may kill get_iplayer completely, so only time will tell. 
+No idea. All the data sources now employed by get_iplayer to support programme searches are very likely to disappear in the near future. A number of different solutions have been proposed, but much work needs to be done.  It is likely that get_iplayer's search capabilities will be greatly reduced, or perhaps removed altogether in favour of a separate application.  There are further changes in store at the BBC which may kill get_iplayer completely, so only time will tell. 
 
 ## What about BBC podcasts?
 
