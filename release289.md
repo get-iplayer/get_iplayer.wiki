@@ -1,6 +1,6 @@
 ## get_iplayer 2.89-2.90 Release Notes
 
-**NOTE:** get_iplayer v2.88 was withdrawn before general release.  v2.89 is the successor to v2.87.
+**NOTE:** get_iplayer v2.88 was withdrawn before general release. get_iplayer v2.90 was a quick repair to 2.89.  v2.90 is the successor to v2.87.
 
 ## Read This First
 
