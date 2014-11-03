@@ -1,4 +1,4 @@
-## get_iplayer 2.89 Release Notes
+## get_iplayer 2.89-2.90 Release Notes
 
 **NOTE:** get_iplayer v2.88 was withdrawn before general release.  v2.89 is the successor to v2.87.
 
@@ -136,4 +136,4 @@ Prefer `--pid` to `--url` where possible - it is slightly quicker and more relia
 
 The full log of changes since v2.87 can be viewed here:
 
-<https://github.com/dinkypumpkin/get_iplayer/compare/v2.87...v2.89>
+<https://github.com/dinkypumpkin/get_iplayer/compare/v2.87...v2.90>
