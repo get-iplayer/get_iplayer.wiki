@@ -59,6 +59,7 @@ You should now once again be able to search for TV and radio programmes from the
 - No episode thumbnails are cached for radio programmes - they are no longer available.  Station logos are used as a substitute.  However, the episode thumbnail should be applied when a radio programme is downloaded.  You will only notice this if you use the Web PVR Manager. Some old episode thumbnails my remain in your cache for a few days until those entries expire.
 - It is not possible to search for audiodescribed versions of TV programmes. You can still download audiodescribed versions, but you'll have to search for them on the iPlayer site to find the PIDs.  Signed versions of TV programmes should still be searchable, but check the iPlayer site if in doubt.
 - It is not possible to search radio programmes by category (`--category` option). TV programmes still have category information, though it may be less complete than before.  If you have PVR searches that rely on category information, check them ASAP and adjust as necessary.  In general, it would be wise for you to stop using category information in searches.
+- Radio programmes are tagged with only a top level category (e.g., Comedy or Drama).  Subcategories my return in the next release.
 
 > Programmes can be downloaded via PID if they are not available in your search results.
 
