@@ -26,7 +26,7 @@
 - Windows
     * [Installer](winsetup)
     * [Manual Installation](winmanual)
-<a name="tithed"></a>
+<a name="githead"></a>
 - Git HEAD
     - [Using Git (all platforms)](githeadgit)
     - [Linux/Unix/OS X](githeadunix)
