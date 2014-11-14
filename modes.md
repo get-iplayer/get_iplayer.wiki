@@ -206,14 +206,15 @@ The table below shows the external programmes required to download and - if appl
 
 |Type|Mode|Format|rtmpdump|ffmpeg|mplayer|atomicparsley|id3v2/MP3::Tag|
 |----|----|------|--------|------|-------|-------------|--------------|
-|TV|flashhd<br/>flashvhigh<br/>flashhigh<br/>flashstd<br/>flashnormal<br/>flashlow|mp4<br/>mp4<br/>mp4<br/>mp4<br/>avi<br/>mp4<br/>(h264/aac)|X|X|---|X|---|
-|TV|flashhd<br/>flashvhigh<br/>flashhigh<br/>flashstd<br/>flashnormal<br/>flashlow<br/>(with --raw)|flv<br/>(h264/aac)|X|---|---|---|---|
-|TV|flashhd<br/>flashvhigh<br/>flashhigh<br/>flashstd<br/>flashnormal<br/>flashlow<br/>(with --mkv)|mkv<br/>(h264/aac)|X|X|---|---|---|
+|TV|flashhd, flashvhigh, flashhigh, flashstd, flashnormal, flashlow|mp4 (h264/aac)|X|X|---|X|---|
+|TV|flashnormal|avi (h264/aac)|X|X|---|X|---|
+|TV|flashhd, flashvhigh, flashhigh, flashstd, flashnormal, flashlow (with --raw)|flv (h264/aac)|X|---|---|---|---|
+|TV|flashhd, flashvhigh, flashhigh, flashstd, flashnormal, flashlow (with --mkv)|mkv (h264/aac)|X|X|---|---|---|
 |Radio|flashaudio|mp3|X|---|X|---|X|
-|Radio|flashaudio<br/>(with --raw)|flv<br/>(mp3)|X|---|---|---|---|
-|Radio|flashaachigh<br/>flashaacstd<br/>flashaaclow|m4a<br/>(aac)|X|X|---|X|---|
-|Radio|flashaachigh<br/>flashaacstd<br/>flashaaclow<br/>(with --raw)|flv<br/>(aac)|X|---|---|---|---|
-|Radio|flashaachigh<br/>flashaacstd<br/>flashaaclow<br/>(with --aactomp3)|mp3|X|X|---|---|X|
+|Radio|flashaudio (with --raw)|flv (mp3)|X|---|---|---|---|
+|Radio|flashaachigh, flashaacstd, flashaaclow|m4a (aac)|X|X|---|X|---|
+|Radio|flashaachigh, flashaacstd, flashaaclow (with --raw)|flv (aac)|X|---|---|---|---|
+|Radio|flashaachigh, flashaacstd, flashaaclow (with --aactomp3)|mp3|X|X|---|---|X|
 |Radio|wma|wma|---|---|X|---|---|
 |Podcast|podcast|mp3|---|---|---|---|---|
 
