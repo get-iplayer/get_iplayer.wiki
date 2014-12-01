@@ -29,7 +29,7 @@ The [get-iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer)
     
     You may install from the PPA over an existing get_iplayer installation from the Ubuntu repositories.  Dependencies will be updated if necessary.
 
-4. Optionally, install additional dependencies
+4. Optionally, install additional dependencies (required for regional/local radio programmes)
 
         sudo apt-get install mplayer
     
