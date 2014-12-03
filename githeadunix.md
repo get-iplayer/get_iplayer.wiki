@@ -2,6 +2,8 @@
 
 "Git HEAD" is the latest development version of get_iplayer from the Git repository. There may be occasions when you wish to use the Git HEAD version of get_iplayer in order to test bug fixes or new features.
 
+**IMPORTANT: The Git HEAD version of get_iplayer may contain new bugs and breaking changes - use with caution. Before installing Git HEAD, be sure you know how to restore your previous version.**
+
 ### Command-line Interface (CLI)
 
 1. Download the Git HEAD version to working directory
