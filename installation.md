@@ -26,8 +26,9 @@
 - Windows
     * [Installer](winsetup)
     * [Manual Installation](winmanual)
+<a name="updates"></a>
 <a name="githead"></a>
-- Git HEAD
+- Updates Since Last Release
     - [Using Git (all platforms)](githeadgit)
     - [Linux/Unix/OS X](githeadunix)
     - [Windows](githeadwin)
