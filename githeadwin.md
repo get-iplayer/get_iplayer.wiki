@@ -10,11 +10,7 @@ Updating an existing Windows installation is different from updating a Linux/Uni
 
 ### Read this first
 
-In order to copy the updated get_iplayer scripts into the install directory, you must use a Windows command prompt opened with adminstrator privileges.  Instructions for doing this can be found at the links below.
-
-Windows 7: http://www.howtogeek.com/howto/windows-vista/run-a-command-as-administrator-from-the-windows-vista-run-box/
-
-Windows 8: http://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/
+In order to copy the updated get_iplayer scripts into the install directory, you must use a Windows command prompt opened with adminstrator privileges.  Instructions for doing this can be found via these links: [Windows 7/Vista](http://www.howtogeek.com/howto/windows-vista/run-a-command-as-administrator-from-the-windows-vista-run-box/) [Windows 8](http://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/)
 
 #### Command-line Interface (CLI)
 
