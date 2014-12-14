@@ -16,15 +16,15 @@ In order to copy the updated get_iplayer scripts into the install directory, you
 
 1. Download the development version to a working directory
 
-    **Your working directory should not be `C:\Program Files\get_iplayer` or `C:\Program Files (x86)\get_iplayer`.  Do not download any files to those directories**.
+    **Your working directory should not be `C:\Program Files\get_iplayer` or `C:\Program Files (x86)\get_iplayer`.  Do not download any files to those directories. Your working directory can be any other directory, including your normal browser download directory.**
 
 	Click link below to open file in your browser, then type Ctrl-S to save after file loads:
 
 	<https://raw.github.com/dinkypumpkin/get_iplayer/master/get_iplayer>
 
-	**NOTE:** Make sure the file is saved as a plain text file (Text Document). Your web browser may prompt you to save the file as "get_iplayer.txt".  If so, change the file name to "get_iplayer.pl" after downloading.
+	**NOTE:** Make sure the file is saved as a plain text file (Text Document).  Save the file as "get_iplayer.pl.txt", then use Windows Explorer to rename the file to "get_iplayer.pl" after downloading.  This is required if you are using Internet Explorer. 
 
-2. Back up and replace existing CLI (requires admin privileges)
+2. Back up and replace existing CLI (requires administrator privileges)
 
     **Do not perform the commands below in the get_iplayer console window.  Open a command prompt with administrator privileges as described above and then navigate to your working directory with the CD system command.  Replace `\path\to\working\directory` with your chosen working directory.**
 
@@ -32,21 +32,23 @@ In order to copy the updated get_iplayer scripts into the install directory, you
         copy "C:\Program Files\get_iplayer\get_iplayer.pl" get_iplayer.pl.bak
         copy get_iplayer.pl "C:\Program Files\get_iplayer\get_iplayer.pl"
 
-	NOTE: Replace `C:\Program Files` with `C:\Program Files (x86)` for 64-bit Windows.
+    You should be prompted to overwrite the target file - answer Yes.        
+
+    NOTE: Replace `C:\Program Files` with `C:\Program Files (x86)` for 64-bit Windows.
 
 #### Web PVR Manager (WPM)
 
 1. Download the development version to a working directory
 
-    **Your working directory should not be `C:\Program Files\get_iplayer` or `C:\Program Files (x86)\get_iplayer`.  Do not download any files to those directories**.
+    **Your working directory should not be `C:\Program Files\get_iplayer` or `C:\Program Files (x86)\get_iplayer`.  Do not download any files to those directories. Your working directory can be any other directory, including your normal browser download directory.**
 
 	Click link below to open file in your browser, then type Ctrl-S to save after file loads:
 
 	<https://raw.github.com/dinkypumpkin/get_iplayer/master/get_iplayer.cgi>
 
-	**NOTE:** Make sure the file is saved as a plain text file (Text Document).  Your web browser may prompt you to save the file as "get_iplayer.txt" or "get_iplayer.cgi.txt".  If so, change the file name to "get_iplayer.cgi" after downloading.
+	**NOTE:** Make sure the file is saved as a plain text file (Text Document).  Save the file as "get_iplayer.cgi.txt", then use Windows Explorer to rename the file to "get_iplayer.cgi" after downloading.  This is required if you are using Internet Explorer. 
 
-2. Back up and replace existing WPM (requires admin privileges)
+2. Back up and replace existing WPM (requires administrator privileges)
 
     **Do not perform the commands below in the get_iplayer console window.  Open a command prompt with administrator privileges as described above and then navigate to your working directory with the CD system command.  Replace `\path\to\working\directory` with your chosen working directory.**
 
@@ -54,4 +56,6 @@ In order to copy the updated get_iplayer scripts into the install directory, you
         copy "C:\Program Files\get_iplayer\get_iplayer.cgi" get_iplayer.cgi.bak
         copy get_iplayer.cgi "C:\Program Files\get_iplayer\get_iplayer.cgi"
 
-	NOTE: Replace `C:\Program Files` with `C:\Program Files (x86)` for 64-bit Windows.
+    You should be prompted to overwrite the target file - answer Yes.        
+
+    NOTE: Replace `C:\Program Files` with `C:\Program Files (x86)` for 64-bit Windows.
