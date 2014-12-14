@@ -10,7 +10,9 @@ Updating an existing Windows installation is different from updating a Linux/Uni
 
 #### Command-line Interface (CLI)
 
-1. Download the development version to working directory
+1. Download the development version to a working directory
+
+    **Your working directory should not be `C:\Program Files\get_iplayer` or `C:\Program Files (x86)\get_iplayer`.  Do not download any files to those directories**.
 
 	Click link below to open file in your browser, then type Ctrl-S to save after file loads:
 
@@ -20,14 +22,19 @@ Updating an existing Windows installation is different from updating a Linux/Uni
 
 2. Back up and replace existing CLI (requires admin privileges)
 
-		copy "C:\Program Files\get_iplayer\get_iplayer.pl" get_iplayer.pl.bak
-		copy get_iplayer.pl "C:\Program Files\get_iplayer\get_iplayer.pl"
+    **Do not perform the commands below in the get_iplayer console window.  Open a normal Windows console window (e.g., Start -> Run-> cmd.exe) and then navigate to your working directory with the CD system command.  Replace `\path\to\working\directory` with your chosen working directory.**
+
+        cd \path\to\working\directory
+        copy "C:\Program Files\get_iplayer\get_iplayer.pl" get_iplayer.pl.bak
+        copy get_iplayer.pl "C:\Program Files\get_iplayer\get_iplayer.pl"
 
 	NOTE: Replace `C:\Program Files` with `C:\Program Files (x86)` for 64-bit Windows.
 
 #### Web PVR Manager (WPM)
 
-1. Download the development version to working directory
+1. Download the development version to a working directory
+
+    **Your working directory should not be `C:\Program Files\get_iplayer` or `C:\Program Files (x86)\get_iplayer`.  Do not download any files to those directories**.
 
 	Click link below to open file in your browser, then type Ctrl-S to save after file loads:
 
@@ -37,7 +44,10 @@ Updating an existing Windows installation is different from updating a Linux/Uni
 
 2. Back up and replace existing WPM (requires admin privileges)
 
-		copy "C:\Program Files\get_iplayer\get_iplayer.cgi" get_iplayer.cgi.bak
-		copy get_iplayer.cgi "C:\Program Files\get_iplayer\get_iplayer.cgi"
+    **Do not perform the commands below in the get_iplayer console window.  Open a normal Windows console window (e.g., Start -> Run-> cmd.exe) and then navigate to your working directory with the CD system command.  Replace `\path\to\working\directory` with your chosen working directory.**
+
+        cd \path\to\working\directory
+        copy "C:\Program Files\get_iplayer\get_iplayer.cgi" get_iplayer.cgi.bak
+        copy get_iplayer.cgi "C:\Program Files\get_iplayer\get_iplayer.cgi"
 
 	NOTE: Replace `C:\Program Files` with `C:\Program Files (x86)` for 64-bit Windows.
