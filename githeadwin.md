@@ -8,6 +8,14 @@ Windows lacks a built-in command line downloader, but you may install either [cu
 
 Updating an existing Windows installation is different from updating a Linux/Unix/OS X installation.  Regardless of how you download the Git HEAD scripts, use the update instructions below.
 
+### Read this first
+
+In order to copy the updated get_iplayer scripts into the install directory, you must use a Windows command prompt opened with adminstrator privileges.  Instructions for doing this can be found at the links below.
+
+Windows 7: http://www.howtogeek.com/howto/windows-vista/run-a-command-as-administrator-from-the-windows-vista-run-box/
+
+Windows 8: http://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/
+
 #### Command-line Interface (CLI)
 
 1. Download the development version to a working directory
@@ -22,7 +30,7 @@ Updating an existing Windows installation is different from updating a Linux/Uni
 
 2. Back up and replace existing CLI (requires admin privileges)
 
-    **Do not perform the commands below in the get_iplayer console window.  Open a normal Windows console window (e.g., Start -> Run-> cmd.exe) and then navigate to your working directory with the CD system command.  Replace `\path\to\working\directory` with your chosen working directory.**
+    **Do not perform the commands below in the get_iplayer console window.  Open a command prompt with administrator privileges as described above and then navigate to your working directory with the CD system command.  Replace `\path\to\working\directory` with your chosen working directory.**
 
         cd \path\to\working\directory
         copy "C:\Program Files\get_iplayer\get_iplayer.pl" get_iplayer.pl.bak
@@ -44,7 +52,7 @@ Updating an existing Windows installation is different from updating a Linux/Uni
 
 2. Back up and replace existing WPM (requires admin privileges)
 
-    **Do not perform the commands below in the get_iplayer console window.  Open a normal Windows console window (e.g., Start -> Run-> cmd.exe) and then navigate to your working directory with the CD system command.  Replace `\path\to\working\directory` with your chosen working directory.**
+    **Do not perform the commands below in the get_iplayer console window.  Open a command prompt with administrator privileges as described above and then navigate to your working directory with the CD system command.  Replace `\path\to\working\directory` with your chosen working directory.**
 
         cd \path\to\working\directory
         copy "C:\Program Files\get_iplayer\get_iplayer.cgi" get_iplayer.cgi.bak
