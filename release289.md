@@ -19,7 +19,7 @@ See information below about downloading multiple PIDs.
 
 Installation information for all platforms can be found here:
 
-<https://github.com/get_iplayer/get_iplayer/wiki/installation>
+<https://github.com/get-iplayer/get_iplayer/wiki/installation>
 
 After installing, **immediately** refresh your TV and radio cache information:
 
@@ -137,4 +137,4 @@ Prefer `--pid` to `--url` where possible - it is slightly quicker and more relia
 
 The full log of changes since v2.87 can be viewed here:
 
-<https://github.com/get_iplayer/get_iplayer/compare/v2.87...v2.90>
+<https://github.com/get-iplayer/get_iplayer/compare/v2.87...v2.90>

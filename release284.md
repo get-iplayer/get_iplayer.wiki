@@ -4,7 +4,7 @@
 
 Installation information for all platforms may be found here:
 
-<https://github.com/get_iplayer/get_iplayer/wiki/installation>
+<https://github.com/get-iplayer/get_iplayer/wiki/installation>
 
 Please note that it may take some time for get_iplayer 2.84 to be packaged for your particular system.
 
@@ -74,4 +74,4 @@ The new metadata fields may be used as substitution parameters for `--file-prefi
 
 The full log of changes since v2.83 can be viewed here:
 
-<https://github.com/get_iplayer/get_iplayer/compare/v2.83...v2.84>
+<https://github.com/get-iplayer/get_iplayer/compare/v2.83...v2.84>

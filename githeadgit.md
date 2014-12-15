@@ -6,7 +6,7 @@
 
 1. Clone the get_iplayer repository
 
-		git clone git://github.com/get_iplayer/get_iplayer
+		git clone git://github.com/get-iplayer/get_iplayer
 
 2. The get_iplayer code will now be in a sub directory named `get_iplayer`:
 

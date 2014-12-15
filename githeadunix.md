@@ -8,7 +8,7 @@
 
 1. Download the Git HEAD version to working directory
 
-	    curl -kLO https://raw.github.com/get_iplayer/get_iplayer/master/get_iplayer
+	    curl -kLO https://raw.github.com/get-iplayer/get_iplayer/master/get_iplayer
 
 	NOTE: If your system does not have `curl` try `wget`.  Replace `curl -kLO` with `wget --no-check-certificate`.
 
@@ -22,7 +22,7 @@
 
 1. Download the Git HEAD version to working directory
 
-		curl -kLO https://raw.github.com/get_iplayer/get_iplayer/master/get_iplayer.cgi
+		curl -kLO https://raw.github.com/get-iplayer/get_iplayer/master/get_iplayer.cgi
 
 	NOTE: If your system does not have `curl` try `wget`.  Replace `curl -kLO` with `wget --no-check-certificate`.
 

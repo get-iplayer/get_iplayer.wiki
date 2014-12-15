@@ -1,1 +1,1 @@
-See: <https://github.com/get_iplayer/get_iplayer/issues/54>
+See: <https://github.com/get-iplayer/get_iplayer/issues/54>

@@ -4,7 +4,7 @@
 
 If you would like to contribute to get_iplayer development, fork the repository on GitHub and submit a pull request with your changes:
 
-<https://github.com/get_iplayer/get_iplayer>
+<https://github.com/get-iplayer/get_iplayer>
 
 You will need a GitHub account in order to fork the repository and submit pull requests.
 
@@ -28,6 +28,6 @@ GitHub pull requests are strongly preferred.  However, you may also submit patch
 
 If you would like to contribute new documentation or correct errors in existing documentation, you can edit the project wiki.  Register with GitHub if necessary, then sign in and access the wiki at:
 
-<https://github.com/get_iplayer/get_iplayer/wiki>
+<https://github.com/get-iplayer/get_iplayer/wiki>
 
 Markdown content is preferred.

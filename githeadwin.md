@@ -20,7 +20,7 @@ In order to copy the updated get_iplayer scripts into the install directory, you
 
 	Click link below to open file in your browser, then type Ctrl-S to save after file loads:
 
-	<https://raw.github.com/get_iplayer/get_iplayer/master/get_iplayer>
+	<https://raw.github.com/get-iplayer/get_iplayer/master/get_iplayer>
 
 	**NOTE:** Make sure the file is saved as a plain text file (Text Document).  Save the file as `get_iplayer.pl.txt`.
 
@@ -45,7 +45,7 @@ In order to copy the updated get_iplayer scripts into the install directory, you
 
 	Click link below to open file in your browser, then type Ctrl-S to save after file loads:
 
-	<https://raw.github.com/get_iplayer/get_iplayer/master/get_iplayer.cgi>
+	<https://raw.github.com/get-iplayer/get_iplayer/master/get_iplayer.cgi>
 
 	**NOTE:** Make sure the file is saved as a plain text file (Text Document).  Save the file as `get_iplayer.cgi.txt`. 
 
