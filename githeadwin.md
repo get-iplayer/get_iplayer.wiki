@@ -22,13 +22,14 @@ In order to copy the updated get_iplayer scripts into the install directory, you
 
 	<https://raw.github.com/dinkypumpkin/get_iplayer/master/get_iplayer>
 
-	**NOTE:** Make sure the file is saved as a plain text file (Text Document).  Save the file as "get_iplayer.pl.txt", then use Windows Explorer to rename the file to "get_iplayer.pl" after downloading.  This is required if you are using Internet Explorer. 
+	**NOTE:** Make sure the file is saved as a plain text file (Text Document).  Save the file as `get_iplayer.pl.txt`.
 
 2. Back up and replace existing CLI (requires administrator privileges)
 
     **Do not perform the commands below in the get_iplayer console window.  Open a command prompt with administrator privileges as described above and then navigate to your working directory with the CD system command.  Replace `\path\to\working\directory` with your chosen working directory.**
 
         cd \path\to\working\directory
+        rename get_iplayer.pl.txt get_iplayer.pl
         copy "C:\Program Files\get_iplayer\get_iplayer.pl" get_iplayer.pl.bak
         copy get_iplayer.pl "C:\Program Files\get_iplayer\get_iplayer.pl"
 
@@ -46,13 +47,14 @@ In order to copy the updated get_iplayer scripts into the install directory, you
 
 	<https://raw.github.com/dinkypumpkin/get_iplayer/master/get_iplayer.cgi>
 
-	**NOTE:** Make sure the file is saved as a plain text file (Text Document).  Save the file as "get_iplayer.cgi.txt", then use Windows Explorer to rename the file to "get_iplayer.cgi" after downloading.  This is required if you are using Internet Explorer. 
+	**NOTE:** Make sure the file is saved as a plain text file (Text Document).  Save the file as `get_iplayer.cgi.txt`. 
 
 2. Back up and replace existing WPM (requires administrator privileges)
 
-    **Do not perform the commands below in the get_iplayer console window.  Open a command prompt with administrator privileges as described above and then navigate to your working directory with the CD system command.  Replace `\path\to\working\directory` with your chosen working directory.**
+    **Do not perform the commands below in the get_iplayer console window.  Open a command prompt with administrator privileges as described above and then execute the commands below.  Replace `\path\to\working\directory` below with your chosen working directory.**
 
         cd \path\to\working\directory
+        rename get_iplayer.cgi.txt get_iplayer.cgi
         copy "C:\Program Files\get_iplayer\get_iplayer.cgi" get_iplayer.cgi.bak
         copy get_iplayer.cgi "C:\Program Files\get_iplayer\get_iplayer.cgi"
 
