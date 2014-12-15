@@ -4,7 +4,7 @@
 
 Installation information for all platforms can be found here:
 
-<https://github.com/dinkypumpkin/get_iplayer/wiki/installation>
+<https://github.com/get_iplayer/get_iplayer/wiki/installation>
 
 Please note that it may take some time for get_iplayer 2.86 to be packaged for your particular system.
 
@@ -65,4 +65,4 @@ N is an integer value &gt;= 1 that represents the number of days to retain in yo
 
 The full log of changes since v2.85 can be viewed here:
 
-<https://github.com/dinkypumpkin/get_iplayer/compare/v2.85...v2.86>
+<https://github.com/get_iplayer/get_iplayer/compare/v2.85...v2.86>

@@ -21,7 +21,7 @@ The BBC recently made some changes to the iPlayer service and web site that affe
 
 Installation information for all platforms can be found here:
 
-<https://github.com/dinkypumpkin/get_iplayer/wiki/installation>
+<https://github.com/get_iplayer/get_iplayer/wiki/installation>
 
 **WARNING:** Do not use the self update facility (`get_iplayer -u`). It will result in a script that cannot be executed.  Follow the manual installation instructions at the link above.
 
@@ -158,4 +158,4 @@ This should be transparent to users, though there are some edge cases to be awar
 
 The full log of changes since v2.86 can be viewed here:
 
-<https://github.com/dinkypumpkin/get_iplayer/compare/v2.86...v2.87>
+<https://github.com/get_iplayer/get_iplayer/compare/v2.86...v2.87>

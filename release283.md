@@ -4,7 +4,7 @@
 
 Installation information for all platforms may be found here:
 
-<https://github.com/dinkypumpkin/get_iplayer/wiki/installation>
+<https://github.com/get_iplayer/get_iplayer/wiki/installation>
 
 Please note that it may take some time for get_iplayer 2.83 to be packaged for your particular system.
 
@@ -32,7 +32,7 @@ get_iplayer 2.83 contains an updated SWF player URL to fix the unpleasantness en
 
 If you used the workaround described here:
 
-<https://github.com/dinkypumpkin/get_iplayer/wiki/swfurl>
+<https://github.com/get_iplayer/get_iplayer/wiki/swfurl>
 
 you should remove the associated changes to your preferences when you upgrade to 2.83.  Revisit that page and read the section on reverting your changes.  For experienced users:
 
@@ -46,7 +46,7 @@ Yes, that is a single "X" for each option. Any non-empty value will suffice when
 
 All get_iplayer documentation has been moved to the project wiki:
 
-<https://github.com/dinkypumpkin/get_iplayer/wiki>
+<https://github.com/get_iplayer/get_iplayer/wiki>
 
 The old linuxcentre.net site has been dead for three years and cannot be updated, so this move is long overdue.  The wiki is a work in progress, but it still contains useful information.  The wiki may be edited by any registered GitHub user, so please feel free to make additions and corrections.
 
@@ -54,7 +54,7 @@ The old linuxcentre.net site has been dead for three years and cannot be updated
 
 Recording modes have changed slightly in 2.83. The built-in mode for TV programmes has changed so that the best SD quality TV will now be downloaded by default.  Additional mode shortcuts have also been introduced which should simplify the configuration of recording modes for most users. Read the **Shortcuts** section in the document below for an explanation of the changes:
 
-<https://github.com/dinkypumpkin/get_iplayer/wiki/modes>
+<https://github.com/get_iplayer/get_iplayer/wiki/modes>
 
 One thing to emphasise here in case you decide to ignore the documentation: If you normally run get_iplayer without specifying a recording mode, your TV downloads will be nearly twice as large and may take up to twice as long as with 2.83.  Read the modes documentation referenced above for instructions on how to revert to pre-2.83 behaviour.
 
@@ -66,7 +66,7 @@ If get_iplayer detects that avconv is installed, it will use it in preference to
 
 The syntax for substitution parameters has been extended slightly.  It is now possible to define separators in `fileprefix` that are omitted when the associated parameter is empty.  You should now be able to use a single `fileprefix` setting that will make XBMC happy (most of the time).  Details here:  
 
-<https://github.com/dinkypumpkin/get_iplayer/wiki/fileprefix>
+<https://github.com/get_iplayer/get_iplayer/wiki/fileprefix>
 
 ### Support for Secure Email
 
@@ -93,4 +93,4 @@ An example:
 
 The full log of changes since v2.82 can be viewed here:
 
-<https://github.com/dinkypumpkin/get_iplayer/compare/v2.82...v2.83>
+<https://github.com/get_iplayer/get_iplayer/compare/v2.82...v2.83>

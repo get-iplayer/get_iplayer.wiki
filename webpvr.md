@@ -112,7 +112,7 @@ Logitech Squeezebox by creating URLs for the following:
 - Stream pre-recorded programmes losslessly or by transcoding on-the-fly
 - Stream mp3 files using the localfiles get_iplayer plugin
 
-The [README](https://raw.github.com/dinkypumpkin/get_iplayer/master/README-get_iplayer.cgi.txt) gives examples.
+The [README](https://raw.github.com/get_iplayer/get_iplayer/master/README-get_iplayer.cgi.txt) gives examples.
 
 ### Automatic Playlist URLs
 
@@ -122,11 +122,11 @@ Web PVR Manager allows you to create M3U playlists on-the-fly from searches to e
 - Create playlists of pre-recorded programmes based on user defined search criteria
 - Create OPML playlists which can be used to selectively navigate on devices like the Logitech Squeezebox
 
-The [README](https://raw.github.com/dinkypumpkin/get_iplayer/master/README-get_iplayer.cgi.txt) gives examples.
+The [README](https://raw.github.com/get_iplayer/get_iplayer/master/README-get_iplayer.cgi.txt) gives examples.
 
 ## CGI Deployment
 
-The [README](https://raw.github.com/dinkypumpkin/get_iplayer/master/README-get_iplayer.cgi.txt) contains instructions.
+The [README](https://raw.github.com/get_iplayer/get_iplayer/master/README-get_iplayer.cgi.txt) contains instructions.
 
 ## Relationship to CLI
 
