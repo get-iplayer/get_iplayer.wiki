@@ -14,7 +14,7 @@ The update process requires you run several commands at the Windows command prom
 
 In order to copy the updated get_iplayer scripts into the install directory, you must use a Windows command prompt opened with adminstrator privileges.  Instructions for doing this can be found via these links: [Windows 7/Vista](http://www.howtogeek.com/howto/windows-vista/run-a-command-as-administrator-from-the-windows-vista-run-box/) or [Windows 8](http://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/)
 
-If, after reading the linked information linked, you do not understand the instructions below, stop here and do not attempt to update get_iplayer.  Wait for the next formal release.
+If, after reading the linked information, you do not understand the instructions below, stop here and do not attempt to update get_iplayer.  Wait for the next formal release.
 
 #### Command-line Interface (CLI)
 
