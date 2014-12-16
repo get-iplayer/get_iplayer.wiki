@@ -10,13 +10,17 @@ Updating an existing Windows installation is different from updating a Linux/Uni
 
 ### Read this first
 
+The update process requires you run several commands at the Windows command prompt.  If you don't know how to use the command prompt, some basic information can be found [here](http://www.7tutorials.com/7-ways-launch-command-prompt-windows-7-windows-8) and [here](http://www.7tutorials.com/command-prompt-how-use-basic-commands).
+
 In order to copy the updated get_iplayer scripts into the install directory, you must use a Windows command prompt opened with adminstrator privileges.  Instructions for doing this can be found via these links: [Windows 7/Vista](http://www.howtogeek.com/howto/windows-vista/run-a-command-as-administrator-from-the-windows-vista-run-box/) or [Windows 8](http://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/)
+
+If, after reading the linked information linked, you do not understand the instructions below, stop here and do not attempt to update get_iplayer.  Wait for the next formal release.
 
 #### Command-line Interface (CLI)
 
-1. Download the development version to a working directory
+1. Download the updated CLI script
 
-    **Your working directory should not be `C:\Program Files\get_iplayer` or `C:\Program Files (x86)\get_iplayer`.  Do not download any files to those directories. Your working directory can be any other directory, including your normal browser download directory.**
+    **Do not attempt to download the script to `C:\Program Files\get_iplayer` or `C:\Program Files (x86)\get_iplayer`. Download the script  to your browser download directory.**
 
 	Click link below to open file in your browser, then type Ctrl-S to save after file loads:
 
@@ -24,11 +28,11 @@ In order to copy the updated get_iplayer scripts into the install directory, you
 
 	**NOTE:** Make sure the file is saved as a plain text file (Text Document).  Save the file as `get_iplayer.pl.txt`.
 
-2. Back up and replace existing CLI (requires administrator privileges)
+2. Back up and replace existing CLI script (requires administrator privileges)
 
-    **Do not perform the commands below in the get_iplayer console window.  Open a command prompt with administrator privileges as described above and then navigate to your working directory with the CD system command.  Replace `\path\to\working\directory` with your chosen working directory.**
+    **Do not perform the commands below in the get_iplayer console window.  Open a command prompt with administrator privileges as described above and then navigate to your working directory with the CD system command.  Replace `\path\to\working\directory` with the path to your browser download directory.  Do not use `\path\to\download\directory` verbatim.**
 
-        cd \path\to\working\directory
+        cd \path\to\download\directory
         rename get_iplayer.pl.txt get_iplayer.pl
         copy "C:\Program Files\get_iplayer\get_iplayer.pl" get_iplayer.pl.bak
         copy get_iplayer.pl "C:\Program Files\get_iplayer\get_iplayer.pl"
@@ -39,9 +43,10 @@ In order to copy the updated get_iplayer scripts into the install directory, you
 
 #### Web PVR Manager (WPM)
 
-1. Download the development version to a working directory
+1. Download the updated WPM script to a working directory
 
-    **Your working directory should not be `C:\Program Files\get_iplayer` or `C:\Program Files (x86)\get_iplayer`.  Do not download any files to those directories. Your working directory can be any other directory, including your normal browser download directory.**
+    **Do not attempt to download the script to `C:\Program Files\get_iplayer` or `C:\Program Files (x86)\get_iplayer`. Download the script to your browser download directory.**
+
 
 	Click link below to open file in your browser, then type Ctrl-S to save after file loads:
 
@@ -49,11 +54,11 @@ In order to copy the updated get_iplayer scripts into the install directory, you
 
 	**NOTE:** Make sure the file is saved as a plain text file (Text Document).  Save the file as `get_iplayer.cgi.txt`. 
 
-2. Back up and replace existing WPM (requires administrator privileges)
+2. Back up and replace existing WPM script (requires administrator privileges)
 
-    **Do not perform the commands below in the get_iplayer console window.  Open a command prompt with administrator privileges as described above and then execute the commands below.  Replace `\path\to\working\directory` below with your chosen working directory.**
+    **Do not perform the commands below in the get_iplayer console window.  Open a command prompt with administrator privileges as described above and then navigate to your working directory with the CD system command.  Replace `\path\to\download\directory` with the path to your browser download directory.  Do not use `\path\to\download\directory` verbatim.**
 
-        cd \path\to\working\directory
+        cd \path\to\download\directory
         rename get_iplayer.cgi.txt get_iplayer.cgi
         copy "C:\Program Files\get_iplayer\get_iplayer.cgi" get_iplayer.cgi.bak
         copy get_iplayer.cgi "C:\Program Files\get_iplayer\get_iplayer.cgi"
