@@ -16,7 +16,7 @@ These instructions are for Arch Linux
 
 	First, make a base directory for the package builds:
 
-		mkdir ~/packages
+		mkdir ~/abs
 
 	Then download, build and install each package in turn, as shown below.
 
@@ -24,7 +24,7 @@ These instructions are for Arch Linux
 
 	There are 2 AUR packages for get_iplayer. The *get_iplayer* package installs a release version of get_iplayer. The *get_iplayer-git* package installs a later development snapshot of get_iplayer, so it may contain new features or changes not incorporated in the current release version.
 
-		cd ~/packages
+		cd ~/abs
 		curl -kLO https://aur.archlinux.org/packages/ge/get_iplayer/get_iplayer.tar.gz
 		tar xzf get_iplayer.tar.gz
 		cd get_iplayer
@@ -33,7 +33,7 @@ These instructions are for Arch Linux
 
 	OR
 
-		cd ~/packages
+		cd ~/abs
 		curl -kLO https://aur.archlinux.org/packages/ge/get_iplayer-git/get_iplayer-git.tar.gz
 		tar xzf get_iplayer-git.tar.gz
 		cd get_iplayer-git
@@ -44,7 +44,7 @@ These instructions are for Arch Linux
 
 	There are 2 AUR packages for AtomicParsley.  The *atomicparsley* package is very old and not recommended for use with get_iplayer.  The *atomicparsley-largefiles* package installs the latest development version of AtomicParsley.  However, it requires you to install Mercurial and its dependencies.
 
-		cd ~/packages
+		cd ~/abs
 		curl -kLO https://aur.archlinux.org/packages/at/atomicparsley/atomicparsley.tar.gz
 		tar xzf atomicparsley.tar.gz
 		cd atomicparsley
@@ -53,7 +53,7 @@ These instructions are for Arch Linux
 
 	OR
 
-		cd ~/packages
+		cd ~/abs
 		curl -kLO https://aur.archlinux.org/packages/at/atomicparsley-largefiles/atomicparsley-largefiles.tar.gz
 		tar xzf atomicparsley-largefiles.tar.gz
 		cd atomicparsley-largefiles
@@ -74,14 +74,14 @@ These instructions are for Arch Linux
 
 5. Install Perl modules
 
-		cd ~/packages
+		cd ~/abs
 		curl -kLO https://aur.archlinux.org/packages/pe/perl-mp3-tag/perl-mp3-tag.tar.gz
 		tar xzf perl-mp3-tag.tar.gz
 		cd perl-mp3-tag
 		makepkg -s
 		sudo pacman -U perl-mp3-tag*.tar.xz
 	
-		cd ~/packages
+		cd ~/abs
 		curl -kLO https://aur.archlinux.org/packages/pe/perl-net-smtp-tls-butmaintained/perl-net-smtp-tls-butmaintained.tar.gz
 		tar xzf perl-net-smtp-tls-butmaintained.tar.gz
 		cd perl-net-smtp-tls-butmaintained
