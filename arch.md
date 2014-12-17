@@ -90,4 +90,4 @@ These instructions are for Arch Linux
 
 ### Web PVR Manager (WPM)
 
-The WPM is not installed with the get_iplayer package.  Use the [manual installation procedure](manual).
+The WPM is installed with the get_iplayer package.  Alternatively, use the [manual installation procedure](manual).
