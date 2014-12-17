@@ -12,7 +12,7 @@ These instructions are for Arch Linux
 
 2. Prepare to build packages from Arch User Repository (AUR)
 
-	Although not covered here, you may also be able to install the AUR packages with [Yaourt](https://wiki.archlinux.org/index.php/Yaourt).
+	Although not covered here, you may also be able to install the AUR packages with an AUR helper, for example, [Yaourt](https://wiki.archlinux.org/index.php/Yaourt).
 
 	First, make a base directory for the package builds:
 
