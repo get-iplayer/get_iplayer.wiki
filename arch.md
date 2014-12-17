@@ -81,12 +81,7 @@ These instructions are for Arch Linux
 		makepkg -s
 		sudo pacman -U perl-mp3-tag*.tar.xz
 	
-		cd ~/abs
-		curl -kLO https://aur.archlinux.org/packages/pe/perl-net-smtp-tls-butmaintained/perl-net-smtp-tls-butmaintained.tar.gz
-		tar xzf perl-net-smtp-tls-butmaintained.tar.gz
-		cd perl-net-smtp-tls-butmaintained
-		makepkg -s
-		sudo pacman -U perl-net-smtp-tls-butmaintained*.tar.xz
+	To install **Net::SMTP::TLS::ButMaintained** use the [manual instructions](https://github.com/get-iplayer/get_iplayer/wiki/manual#manual-perl-locallib).
 
 ### Web PVR Manager (WPM)
 
