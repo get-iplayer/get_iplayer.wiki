@@ -74,12 +74,6 @@ These instructions are for Arch Linux
 
 5. Install Perl modules
 
-	If you haven't already done so, install required development tools:
-
-		sudo pacman -S --needed base-devel
-		
-	Then proceed to installing the remaining Perl modules:
-
 		cd ~/abs
 		curl -kLO https://aur.archlinux.org/packages/pe/perl-mp3-tag/perl-mp3-tag.tar.gz
 		tar xzf perl-mp3-tag.tar.gz
