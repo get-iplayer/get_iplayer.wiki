@@ -62,7 +62,13 @@ These instructions are for Arch Linux
 
 	If you want to install a modern version of AtomicParsley without also installing Mercurial and its dependencies, you can build from source.  Use the following procedure to build the latest version:
 
+	If you haven't already done so, install required development tools:
+
         sudo pacman -S --needed base-devel
+        
+    Now download and build AtomicParsley
+
+		cd ~/abs
         curl -kLO https://bitbucket.org/wez/atomicparsley/get/tip.zip
         unzip tip.zip
         cd wez*
@@ -88,12 +94,24 @@ These instructions are for Arch Linux
 		sudo pacman -U perl-mp3-tag*.tar.xz
 	
 		cd ~/abs
-		curl -kLO https://aur.archlinux.org/packages/pe/perl-net-smtp-tls-butmaintained/perl-net-smtp-tls-butmaintained.tar.gz
-		tar xzf perl-net-smtp-tls-butmaintained.tar.gz
-		cd perl-net-smtp-tls-butmaintained
+		curl -kLO https://aur.archlinux.org/packages/pe/perl-net-smtp-tls/perl-net-smtp-tls.tar.gz
+		tar xzf perl-net-smtp-tls.tar.gz
+		cd perl-net-smtp-tls
 		makepkg -s
-		sudo pacman -U perl-net-smtp-tls-butmaintained*.tar.xz
+		sudo pacman -U perl-net-smtp-tls*.tar.xz
 
 ### Web PVR Manager (WPM)
 
-The WPM is installed with the get_iplayer package.  Alternatively, use the [manual installation procedure](manual).
+The WPM is installed along with the CLI.
+
+1. Launch the WPM in a terminal window with this command:
+
+        get_iplayer.cgi --listen 127.0.0.1 --port 1935
+
+2. Once the WPM is running, connect to it by opening this URL in your browser:
+
+    <http://127.0.0.1:1935>
+
+3. After the WPM has opened in your browser, click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed.  Leave that tab or window open to have the cache refreshed automatically every hour.  You can also manually refresh the cache at any time.
+
+4. Stop the WPM by typing Ctrl-C.
