@@ -47,7 +47,7 @@ iPlayer programmes have an associated brand name - a top-level name - and an opt
 
 |brand|series|name|nameshort|episode|episodeshort|  
 |-----|------|----|---------|-------|------------|  
-|15 Minute Drama|Carol|15 Minute Drama: Carol|15 Minute Drama|1.&#160;Episode&#160;1|Episode&#160;1|
+|15 Minute Drama|Carol|15 Minute Drama: Carol|15 Minute Drama|1. Episode 1|Episode 1|
 |The Archers||The Archers|The Archers|17524. 30/11/2014|30/11/2014|
 |Doctor Who|Series 8|Doctor Who: Series 8|Doctor Who|12. Death in Heaven|Death in Heaven|
 |Horizon|2000-2001|Horizon: 2000-2001|Horizon|Vanished: The Plane That Disappeared|Vanished: The Plane That Disappeared|
@@ -68,7 +68,7 @@ Several new tagging options have been introduced to allow more flexibility in po
 
 |brand|series|name|nameshort|episode|episodeshort|  
 |-----|------|----|---------|-------|------------|  
-|15 Minute Drama|Carol|15 Minute Drama: Carol|15 Minute Drama|1. Episode 1|Episode 1|
+|15 Minute Drama|Carol|15 Minute Drama: Carol|15 Minute Drama|1.&#160;Episode&#160;1|Episode&#160;1|
 
 Default:
 
