@@ -226,8 +226,8 @@
 |refreshabortonerror|--refresh-abortonerror|Abort cache refresh for programme type if data for any channel fails to download. Use --refresh-exclude to temporarily skip failing channels.|
 |refreshexclude|--refresh-exclude &lt;string&gt;|Exclude matched channel(s) when refreshing cache (regex or comma separated values)|
 |refreshexcludegroups|--refresh-exclude-groups|Exclude channel groups when refreshing radio or tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;|
-|refreshexcludegroups|adio --refresh-exclude-groups-ra|io   Exclude channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;|
-|refreshexcludegroups|v --refresh-exclude-groups-tv|  Exclude channel groups when refreshing tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;|
+|refreshexcludegroupsradio|--refresh-exclude-groups-radio|Exclude channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;|
+|refreshexcludegroupstv|--refresh-exclude-groups-tv|Exclude channel groups when refreshing tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;|
 |refreshfeeds|--refresh-feeds &lt;string&gt;|Alternate source for programme data.  Valid values: &#39;ion&#39;,&#39;ion2&#39;,&#39;schedule&#39;|
 |refreshfeedsradio|--refresh-feeds-radio &lt;string&gt;|Alternate source for radio programme data.  Valid values: &#39;ion&#39;,&#39;ion2&#39;,&#39;schedule&#39;|
 |refreshfeedstv|--refresh-feeds-tv &lt;string&gt;|Alternate source for TV programme data.  Valid values: &#39;ion&#39;,&#39;ion2&#39;,&#39;schedule&#39;|
