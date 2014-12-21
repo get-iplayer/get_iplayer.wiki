@@ -253,11 +253,29 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--hash**
 : Show recording progress as hashes
 
+**--hds-livetv**
+: Use Adobe HDS manifests to locate live tv streams (for live HD tv where available)
+
+**--hls-liveradio-opts &lt;options&gt;**
+: Add custom options to ffmpeg HLS download re-muxing for liveradio
+
+**--hls-livetv-opts &lt;options&gt;**
+: Add custom options to ffmpeg HLS download encoding for livetv
+
+**--hls-radio-opts &lt;options&gt;**
+: Add custom options to ffmpeg HLS download re-muxing for radio
+
+**--hls-tv-opts &lt;options&gt;**
+: Add custom options to ffmpeg HLS download re-muxing for tv
+
 **--liveradiomode &lt;mode&gt;,&lt;mode&gt;,..**
 : Live Radio recording modes: flashaachigh,flashaacstd,flashaudio,flashaaclow,wma. Shortcuts: default,good,better(=default),best,rtmp,flash,flashaac. (&#39;default&#39;=flashaachigh,flashaacstd,flashaaclow)
 
 **--livetvmode &lt;mode&gt;,&lt;mode&gt;,...**
-: Live TV recording modes: flashhd,flashvhigh,flashhigh,flashstd,flashnormal,flashlow. Shortcuts: default,good,better(=default),best,rtmp,flash. (&#39;default&#39;=flashvhigh,flashhigh,flashstd,flashnormal,flashlow)
+: Live TV recording modes: hlshd,hlssd,hlsvhigh,hlshigh,hlsstd,hlsnormal,hlslow. Shortcuts: default,good,better(=default),vbetter,best,hls. (&#39;default&#39;=hlsvhigh,hlshigh,hlsstd,hlslow)
+
+**--mediaselector &lt;identifier&gt;**
+: Identifier of mediaselector API to use when searching for media streams. One of: 4,5 Default: 5
 
 **--metadata-only**
 : Create specified metadata info file without any recording or streaming (can also be used with thumbnail option).
@@ -284,7 +302,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : When used with --pid record all the embedded pids if the pid is a series or brand pid.
 
 **--proxy, -p &lt;url&gt;**
-: Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;
+: Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;. Sets http_proxy environment variable for child processes, e.g., ffmpeg.
 
 **--radiomode &lt;mode&gt;,&lt;mode&gt;,...**
 : Radio recording modes: flashaachigh,flashaacstd,flashaudio,flashaaclow,wma. Shortcuts: default,good,better(=default),best,rtmp,flash,flashaac. (&#39;default&#39;=flashaachigh,flashaacstd,flashaudio,flashaaclow)
@@ -475,10 +493,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Thumbnail filename extension to use
 
 **--thumbsize &lt;index|width&gt;**
-: Default thumbnail size/index to use for the current recording and metadata (see --info for thumbnailN: to get size/index)
+: Default thumbnail size/index to use for the current recording and metadata. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
 
 **--thumbsizecache &lt;index|width&gt;**
-: Default thumbnail size/index to use when building cache and index (see --info for thumbnailN: to get size/index)
+: Default thumbnail size/index to use when building cache. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
 
 **--whitespace, -w**
 : Keep whitespace in file and directory names. Default behaviour is to replace whitespace with underscores.
@@ -577,17 +595,29 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--refresh, --flush, -f**
 : Refresh cache
 
+**--refresh-abortonerror**
+: Abort cache refresh for programme type if data for any channel fails to download. Use --refresh-exclude to temporarily skip failing channels.
+
 **--refresh-exclude &lt;string&gt;**
 : Exclude matched channel(s) when refreshing cache (regex or comma separated values)
 
+**--refresh-exclude-groups**
+: Exclude channel groups when refreshing radio or tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
+
+**--refresh-exclude-groups-radio**
+: Exclude channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
+
+**--refresh-exclude-groups-tv**
+: Exclude channel groups when refreshing tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
+
 **--refresh-feeds &lt;string&gt;**
-: Alternate source for programme data.  Valid values: &#39;schedule&#39;
+: Alternate source for programme data.  Valid values: &#39;ion&#39;,&#39;ion2&#39;,&#39;schedule&#39;
 
 **--refresh-feeds-radio &lt;string&gt;**
-: Alternate source for radio programme data.  Valid values: &#39;schedule&#39;
+: Alternate source for radio programme data.  Valid values: &#39;ion&#39;,&#39;ion2&#39;,&#39;schedule&#39;
 
 **--refresh-feeds-tv &lt;string&gt;**
-: Alternate source for TV programme data.  Valid values: &#39;schedule&#39;
+: Alternate source for TV programme data.  Valid values: &#39;ion&#39;,&#39;ion2&#39;,&#39;schedule&#39;
 
 **--refresh-future**
 : Obtain future programme schedule when refreshing cache (between 7-14 days)
@@ -657,19 +687,28 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Use AtomicParsley --cnID argument (if supported) to add catalog ID used for combining HD and SD versions in iTunes
 
 **--tag-fulltitle**
-: Use complete title (including series) instead of shorter episode title
+: Prepend album/show title to track title
 
 **--tag-hdvideo**
-: AtomicParsley supports --hdvideo argument for HD video flag
+: AtomicParsley accepts --hdvideo argument for HD video flag
 
 **--tag-id3sync**
 : Save ID3 tags for MP3 files in synchronised form. Provides workaround for corruption of thumbnail images in Windows. Has no effect unless using MP3::Tag Perl module.
 
+**--tag-isodate**
+: Use ISO8601 dates (YYYY-MM-DD) in album/show names and track titles
+
 **--tag-longdesc**
-: AtomicParsley supports --longdesc argument for long description text
+: AtomicParsley accepts --longdesc argument for long description text
 
 **--tag-longdescription**
-: AtomicParsley supports --longDescription argument for long description text
+: AtomicParsley accepts --longDescription argument for long description text
+
+**--tag-longepisode**
+: Use &lt;episode&gt; instead of &lt;episodeshort&gt; for track title
+
+**--tag-longtitle**
+: Prepend &lt;series&gt; (if available) to track title. Ignored with --tag-fulltitle.
 
 **--tag-podcast**
 : Tag downloaded radio and tv programmes as iTunes podcasts (requires MP3::Tag module for AAC/MP3 files)
@@ -679,6 +718,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 
 **--tag-podcast-tv**
 : Tag only downloaded tv programmes as iTunes podcasts
+
+**--tag-shortname**
+: Use &lt;nameshort&gt; instead of &lt;name&gt; for album/show title
 
 **--tag-utf8**
 : AtomicParsley accepts UTF-8 input
@@ -700,6 +742,12 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--encoding-locale-fs &lt;name&gt;**
 : Character encoding used to encode file and directory names. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
 
+**--no-scrape-versions**
+: Do not scrape episode web pages as extra measure to find audiodescribed/signed versions (only applies with --playlist-metadata).
+
+**--playlist-metadata**
+: Force use of playlists (XML and JSON) for programme metadata instead of /programmes data endpoints.
+
 **--trim-history &lt;# days to retain&gt;**
 : Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history
 
@@ -715,7 +763,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 # COPYRIGHT NOTICE
 
-get_iplayer v2.88, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v2.91, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

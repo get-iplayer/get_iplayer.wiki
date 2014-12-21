@@ -93,8 +93,14 @@
 |force|--force|Ignore programme history (unsets --hide option also). Forces a script update if used with -u|
 |get|--get, -g|Start recording matching programmes. Search terms required unless --pid specified. Use  --search=.* to force download of all available programmes.|
 |hash|--hash|Show recording progress as hashes|
+|hdslivetv|--hds-livetv|Use Adobe HDS manifests to locate live tv streams (for live HD tv where available)|
+|hlsliveradioopts|--hls-liveradio-opts &lt;options&gt;|Add custom options to ffmpeg HLS download re-muxing for liveradio|
+|hlslivetvopts|--hls-livetv-opts &lt;options&gt;|Add custom options to ffmpeg HLS download encoding for livetv|
+|hlsradioopts|--hls-radio-opts &lt;options&gt;|Add custom options to ffmpeg HLS download re-muxing for radio|
+|hlstvopts|--hls-tv-opts &lt;options&gt;|Add custom options to ffmpeg HLS download re-muxing for tv|
 |liveradiomode|--liveradiomode &lt;mode&gt;,&lt;mode&gt;,...|Live Radio recording modes: flashaachigh,flashaacstd,flashaudio,flashaaclow,wma. Shortcuts: default,good,better(=default),best,rtmp,flash,flashaac. (&#39;default&#39;=flashaachigh,flashaacstd,flashaaclow)|
-|livetvmode|--livetvmode &lt;mode&gt;,&lt;mode&gt;,...|Live TV recording modes: flashhd,flashvhigh,flashhigh,flashstd,flashnormal,flashlow. Shortcuts: default,good,better(=default),best,rtmp,flash. (&#39;default&#39;=flashvhigh,flashhigh,flashstd,flashnormal,flashlow)|
+|livetvmode|--livetvmode &lt;mode&gt;,&lt;mode&gt;,...|Live TV recording modes: hlshd,hlssd,hlsvhigh,hlshigh,hlsstd,hlsnormal,hlslow. Shortcuts: default,good,better(=default),vbetter,best,hls. (&#39;default&#39;=hlsvhigh,hlshigh,hlsstd,hlslow)|
+|mediaselector|--mediaselector &lt;identifier&gt;|Identifier of mediaselector API to use when searching for media streams. One of: 4,5 Default: 5|
 |metadataonly|--metadata-only|Create specified metadata info file without any recording or streaming (can also be used with thumbnail option).|
 |mmsnothread|--mmsnothread|Disable parallel threaded recording for mms|
 |modes|--modes &lt;mode&gt;,&lt;mode&gt;,...|Recording modes.  See --tvmode and --radiomode for available modes and defaults. Shortcuts: default,good,better(=default),best. Use --modes=best to select highest quality available (incl. HD TV).|
@@ -103,7 +109,7 @@
 |partialproxy|--partial-proxy|Only uses web proxy where absolutely required (try this extra option if your proxy fails)|
 |pid|--pid &lt;pid&gt;|Record an arbitrary pid that does not necessarily appear in the index.|
 |pidrecursive|--pid-recursive|When used with --pid record all the embedded pids if the pid is a series or brand pid.|
-|proxy|--proxy, -p &lt;url&gt;|Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;|
+|proxy|--proxy, -p &lt;url&gt;|Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;. Sets http_proxy environment variable for child processes, e.g., ffmpeg.|
 |radiomode|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes: flashaachigh,flashaacstd,flashaudio,flashaaclow,wma. Shortcuts: default,good,better(=default),best,rtmp,flash,flashaac. (&#39;default&#39;=flashaachigh,flashaacstd,flashaudio,flashaaclow)|
 |raw|--raw|Don&#39;t transcode or change the recording/stream in any way (i.e. radio/realaudio, rtmp/flv)|
 |rtmpliveradioopts|--rtmp-liveradio-opts &lt;options&gt;|Add custom options to rtmpdump for liveradio|
@@ -172,8 +178,8 @@
 |subdirformat|--subdir-format &lt;format&gt;|The format to be used for the subdirectory naming using formatting fields. e.g. &#39;&lt;nameshort&gt;-&lt;seriesnum&gt;&#39;|
 |symlink|--symlink &lt;file&gt;|Create symlink to &lt;file&gt; once we have the header of the recording|
 |thumbext|--thumb-ext &lt;ext&gt;|Thumbnail filename extension to use|
-|thumbsize|--thumbsize &lt;index&#124;width&gt;|Default thumbnail size/index to use for the current recording and metadata (see --info for thumbnailN: to get size/index)|
-|thumbsizecache|--thumbsizecache &lt;index&#124;width&gt;|Default thumbnail size/index to use when building cache and index (see --info for thumbnailN: to get size/index)|
+|thumbsize|--thumbsize &lt;index&#124;width&gt;|Default thumbnail size/index to use for the current recording and metadata. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920|
+|thumbsizecache|--thumbsizecache &lt;index&#124;width&gt;|Default thumbnail size/index to use when building cache. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920|
 |whitespace|--whitespace, -w|Keep whitespace in file and directory names. Default behaviour is to replace whitespace with underscores.|
 |xmlalpha|--xml-alpha|Create freevo/Mythtv menu sorted alphabetically by programme name|
 |xmlchannels|--xml-channels|Create freevo/Mythtv menu of channels -&gt; programme names -&gt; episodes|
@@ -217,10 +223,14 @@
 |presetlist|--preset-list|Show all valid presets|
 |profiledir|--profile-dir &lt;dir&gt;|Override the user profile directory/folder|
 |refresh|--refresh, --flush, -f|Refresh cache|
+|refreshabortonerror|--refresh-abortonerror|Abort cache refresh for programme type if data for any channel fails to download. Use --refresh-exclude to temporarily skip failing channels.|
 |refreshexclude|--refresh-exclude &lt;string&gt;|Exclude matched channel(s) when refreshing cache (regex or comma separated values)|
-|refreshfeeds|--refresh-feeds &lt;string&gt;|Alternate source for programme data.  Valid values: &#39;schedule&#39;|
-|refreshfeedsradio|--refresh-feeds-radio &lt;string&gt;|Alternate source for radio programme data.  Valid values: &#39;schedule&#39;|
-|refreshfeedstv|--refresh-feeds-tv &lt;string&gt;|Alternate source for TV programme data.  Valid values: &#39;schedule&#39;|
+|refreshexcludegroups|--refresh-exclude-groups|Exclude channel groups when refreshing radio or tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;|
+|refreshexcludegroups|adio --refresh-exclude-groups-ra|io   Exclude channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;|
+|refreshexcludegroups|v --refresh-exclude-groups-tv|  Exclude channel groups when refreshing tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;|
+|refreshfeeds|--refresh-feeds &lt;string&gt;|Alternate source for programme data.  Valid values: &#39;ion&#39;,&#39;ion2&#39;,&#39;schedule&#39;|
+|refreshfeedsradio|--refresh-feeds-radio &lt;string&gt;|Alternate source for radio programme data.  Valid values: &#39;ion&#39;,&#39;ion2&#39;,&#39;schedule&#39;|
+|refreshfeedstv|--refresh-feeds-tv &lt;string&gt;|Alternate source for TV programme data.  Valid values: &#39;ion&#39;,&#39;ion2&#39;,&#39;schedule&#39;|
 |refreshfuture|--refresh-future|Obtain future programme schedule when refreshing cache (between 7-14 days)|
 |refreshinclude|--refresh-include &lt;string&gt;|Include matched channel(s) when refreshing cache (regex or comma separated values)|
 |refreshlimit|--refresh-limit &lt;integer&gt;|Number of days of programmes to cache. Only applied with --refresh-feeds=schedule. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30|
@@ -254,14 +264,18 @@
 |noartwork|--no-artwork|Do not embed thumbnail image in output file.  All other metadata values will be written.|
 |notag|--no-tag|Do not tag downloaded programmes|
 |tag_cnid|--tag-cnid|Use AtomicParsley --cnID argument (if supported) to add catalog ID used for combining HD and SD versions in iTunes|
-|tag_fulltitle|--tag-fulltitle|Use complete title (including series) instead of shorter episode title|
-|tag_hdvideo|--tag-hdvideo|AtomicParsley supports --hdvideo argument for HD video flag|
+|tag_fulltitle|--tag-fulltitle|Prepend album/show title to track title|
+|tag_hdvideo|--tag-hdvideo|AtomicParsley accepts --hdvideo argument for HD video flag|
 |tag_id3sync|--tag-id3sync|Save ID3 tags for MP3 files in synchronised form. Provides workaround for corruption of thumbnail images in Windows. Has no effect unless using MP3::Tag Perl module.|
-|tag_longdesc|--tag-longdesc|AtomicParsley supports --longdesc argument for long description text|
-|tag_longdescription|--tag-longdescription|AtomicParsley supports --longDescription argument for long description text|
+|tag_isodate|--tag-isodate|Use ISO8601 dates (YYYY-MM-DD) in album/show names and track titles|
+|tag_longdesc|--tag-longdesc|AtomicParsley accepts --longdesc argument for long description text|
+|tag_longdescription|--tag-longdescription|AtomicParsley accepts --longDescription argument for long description text|
+|tag_longepisode|--tag-longepisode|Use &lt;episode&gt; instead of &lt;episodeshort&gt; for track title|
+|tag_longtitle|--tag-longtitle|Prepend &lt;series&gt; (if available) to track title. Ignored with --tag-fulltitle.|
 |tag_podcast|--tag-podcast|Tag downloaded radio and tv programmes as iTunes podcasts (requires MP3::Tag module for AAC/MP3 files)|
 |tag_podcast_radio|--tag-podcast-radio|Tag only downloaded radio programmes as iTunes podcasts (requires MP3::Tag module for AAC/MP3 files)|
 |tag_podcast_tv|--tag-podcast-tv|Tag only downloaded tv programmes as iTunes podcasts|
+|tag_shortname|--tag-shortname|Use &lt;nameshort&gt; instead of &lt;name&gt; for album/show title|
 |tag_utf8|--tag-utf8|AtomicParsley accepts UTF-8 input|
 
 <a id="misc-options"></a>
@@ -274,4 +288,6 @@
 |encodingconsoleout|--encoding-console-out &lt;name&gt;|Character encoding used to encode search results and other output. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp850|
 |encodinglocale|--encoding-locale &lt;name&gt;|Character encoding used to decode command-line arguments. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252|
 |encodinglocalefs|--encoding-locale-fs &lt;name&gt;|Character encoding used to encode file and directory names. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252|
+|noscrapeversions|--no-scrape-versions|Do not scrape episode web pages as extra measure to find audiodescribed/signed versions (only applies with --playlist-metadata).|
+|playlistmetadata|--playlist-metadata|Force use of playlists (XML and JSON) for programme metadata instead of /programmes data endpoints.|
 |trimhistory|--trim-history &lt;# days to retain| Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history|
