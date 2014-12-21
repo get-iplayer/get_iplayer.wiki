@@ -221,6 +221,7 @@ As in earlier versions of get_iplayer, recording live TV on Windows is not recom
 - The `<desc>` substitution parameter now contains the brief programme description from the cache.  A new `<desclong>` parameter has been added for the full programme description. Any white space and line breaks are stripped from `<desclong>` in `--info` output, but are retained in the various XML metadata files.
 - Added additional thumbnail sizes.  `--thumbsize` can now be in range 1-11 or one of width values in: 86,150,178,512,528,640,832,1024,1280,1600,1920.
 - Switched to mediaselector/5 API as default for retrieving stream data.  In the unlikely event you wish to revert to mediaselector/4 API, use `--mediaselector=4`
+- get_iplayer now works in Cygwin
 
 ## Fixes in get_iplayer 2.91
 
