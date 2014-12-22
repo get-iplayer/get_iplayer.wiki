@@ -176,7 +176,7 @@ NOTE: You cannot set `--refresh-exclude-groups{-radio,-tv}` in the Web PVR Manag
 
 ### 4. HLS recording modes
 
-The BBC have announced that they will be removing WMA and RTMP streams for live and on-demand audio in favour of Apple HLS (HTTP Live Streaming) and Adobe HDS (HTTP Dynamic Streaming).  They are already using HLS for live/on-demand radio and on-demand TV, and HDS for live TV, so it's not inconceivable that all RMTP streams may disappear in the near future.  HLS streaming is not yet the default for get_iplayer, except for live TV (see below), but it will be the default - for radio at least - in the near future, so please give it a try so that any problems can be identified. HLS streaming requires `ffmpeg` or `avconv`.
+The BBC have announced that they will be removing WMA and RTMP streams for live and on-demand audio in favour of Apple HLS (HTTP Live Streaming).  They are already using HLS for live/on-demand radio and on-demand TV, and Adobe HDS (HTTP Dynamic Streaming) for live TV, so it's not inconceivable that all RMTP streams may disappear in the near future.  HLS streaming is not yet the default for get_iplayer, except for live TV (see below), but it will be the default - for radio at least - in the near future, so please give it a try so that any problems can be identified. HLS streaming requires `ffmpeg` or `avconv`.
 
 HLS recording modes analogous to the existing Flash modes have been implemented:
 
