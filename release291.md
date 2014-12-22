@@ -122,7 +122,7 @@ NOTE: You cannot set any tagging options in the Web PVR Manager.
 
 #### Prevent cache file writes if errors encountered in data download
 
-If the new `--refresh-abortonerror` option is set, no changes will be made to a cache file if any of the associated feeds fail to download.  Each feed gets 3 download attempts, and the full URL of the feed is printed on failure. You uset `--refresh-exclude` to temporarily exclude problem feeds, though no programmes for the associated channel will be saved in the cache.
+If the new `--refresh-abortonerror` option is set, no changes will be made to a cache file if any of the associated feeds fail to download.  Each feed gets 3 download attempts, and the full URL of the feed is printed on failure. You can use `--refresh-exclude` to temporarily exclude problem feeds, though no programmes for the associated channel will be saved in the cache.
 
 NOTE: You cannot set `--refresh-abortonerror` in the Web PVR Manager.
 
