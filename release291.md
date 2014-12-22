@@ -54,7 +54,7 @@ iPlayer programmes have an associated brand name - a top-level name - and an opt
 
 #### Subdirectory naming
 
-If you use `--subdir`, you may find that the subdirectory names in your output directory for anthology series like "15 Minute Drama" become noticeably longer with the brand/series parsing described above, e.g. `15_Minute_Drama_Heinrich_Boll_-_The_Lost_Honour_of_Katharina_Blum`. If you don't like that, use `--subdir-format="<nameshort>""` or `--subdir-format="<brand>""` for shorter subdirectory names.
+If you use `--subdir`, you may find that the subdirectory names in your output directory for anthology series like "15 Minute Drama" become noticeably longer with the brand/series parsing described above, e.g. `15_Minute_Drama_Heinrich_Boll_-_The_Lost_Honour_of_Katharina_Blum`. If you don't like that, use `--subdir-format="<nameshort>"` or `--subdir-format="<brand>"` for shorter subdirectory names.
 
 NOTE: You cannot set `--subdir-format` in the Web PVR Manager.
 
