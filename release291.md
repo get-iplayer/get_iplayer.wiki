@@ -182,7 +182,7 @@ HLS recording modes analogous to the existing Flash modes have been implemented:
 
 	tv     : hlshd hlsvhigh hlshigh hlsstd hlslow 
 	radio  : hlsaachigh hlsaacstd hlsaaclow
-	aliases: hls hlsdefault hlsbest hlsdefault hlsbetter hlsgood
+	aliases: hls hlsdefault hlsbest hlsvbetter hlsbetter hlsgood
 
 The output file formats are the same as for the Flash streams: TV is MP4 with H264 video/AAC audio, radio is M4A with AAC audio.  If you use `--raw` or stop recording manually, you will be left with a `.ts` (MPEG Transport Stream) file in your output directory, not a `.flv` file as with the `flash` modes.
 
