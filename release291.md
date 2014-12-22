@@ -200,9 +200,14 @@ Live TV streaming has been restored.  Before using it, you **must** refresh your
 
 In the Web PVR Manager, select "Live BBC TV" in "Programme types" and click "Refresh Cache".  When the refresh is complete, deselect "Live BBC TV" in "Programme types".
 
+### Live TV with HLS streams
+
 get_iplayer now uses the live TV HLS streams employed for mobile devices.  The same `--modes` aliases (best, default, better, good) can still be used, but there are no longer any `flash` modes for live TV.  Instead, there are equivalent `hls` modes: `hlsvhigh, hlshigh, hlsstd, hlslow`.  Live TV recording produces a `.ts` (MPEG Transport Stream) file in your output directory, not a `.flv` file as with the `flash` modes in earlier releases. The stream formats are still the same: H264 video/AAC audio,
 
-As with previous versions of get_iplayer, there are no HD or SD streams available for live TV.  However, it is currently possible to get HD/SD streams for BBC One/Two/Three by using the `--hds-livetv` option.  Other HD/SD streams are not known to be available.  The `--hds-livetv` option tells get_iplayer to download HDS manifests (files with stream information) and uses them to generate HLS stream URLs from the HDS stream URLs.  The HDS manifests contain HD/SD streams, but the equivalent HLS data does not.  get_iplayer does not support HDS itself - it merely uses HDS data to find the HD/SD streams. With `--hds-livetv`, get_iplayer makes available the `hlshd` mode, plus an additional `hlssd` mode that designates a 1024x576 2000kbps SD stream. Or simply use the `best` alias.  The `--hds-livetv` option requires the `XML::Simple` Perl module described above.
+Live TV HD streams via HDS workaround
+
+There are no HD or SD streams available for live TV using the mobile HLS streams described above.  However, it is currently possible to get HD/SD streams for 3 channels (BBC One/Two/Three) by using the `--hds-livetv` option.  Other HD/SD streams are not known to be available.  The `--hds-livetv` option instructs get_iplayer to use a different data source (HDS manifests - files with stream information) to find the HD/SD streams. get_iplayer does not support HDS itself - it merely uses HDS data to find the streams. With `--hds-livetv`, you can use the `hlshd` mode for a HD 1280x720 3500kbps HD stream, and the `hlssd` mode form a 1024x576 2000kbps SD stream. Or simply use the `best` alias. Remember that only 3 channels have available HD/SD streams. The `--hds-livetv` option requires the `XML::Simple` Perl module described above.  
+
 NOTE: Consider the `--hds-livetv` feature as experimental and subject to removal in a future release. 
 
 NOTE: You cannot set `--hds-livetv` in the Web PVR Manager.
