@@ -11,17 +11,17 @@ Additional Perl modules may be installed using the [local::lib method](manual#ma
 
     OS X 10.6 (Snow Leopard) or higher, 64-bit Intel only:
 
-    <http://sourceforge.net/projects/get-iplayer/files/osx/utils/x86_64/20140122/get_iplayer-osx-utils-x86_64-20140122.zip>
+    <http://sourceforge.net/projects/get-iplayer/files/osx/utils/x86_64/20141227/get_iplayer-osx-utils-x86_64-20141227.zip>
 
     OS X 10.5 (Leopard), 32-bit Intel only:
 
-    <http://sourceforge.net/projects/get-iplayer/files/osx/utils/i386/20140122/get_iplayer-osx-utils-i386-20140122.zip>
+    <http://sourceforge.net/projects/get-iplayer/files/osx/utils/i386/20141227/get_iplayer-osx-utils-i386-20141227.zip>
 
     **NOTE:** There is no bundle available for PowerPC machines.
 
 2. Extract the zip file, open a command prompt and navigate to the directory containing the extracted files.  For example:
 
-        cd ~/Downloads/get_iplayer-osx-utils-x86_64-20140122
+        cd ~/Downloads/get_iplayer-osx-utils-x86_64-20141227
 
 3. Create the installation directory if it does not exist:
 
@@ -29,7 +29,7 @@ Additional Perl modules may be installed using the [local::lib method](manual#ma
 
 4. Install the external programs:
 
-        sudo install -m 755 AtomicParsley ffmpeg id3v2 mplayer rtmpdump /usr/local/bin
+        sudo install -m 755 AtomicParsley id3v2 rtmpdump ffmpeg ffplay ffprobe ffserver mplayer mencoder /usr/local/bin
 
 ### Command-line Interface (CLI)
 
