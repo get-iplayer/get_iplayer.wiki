@@ -10,9 +10,9 @@ Because MacPorts is a self-contained system, you must install the MacPorts build
  
 		sudo port install perl5
 
-    This installs the default Perl version (currently 5.12). If you wish to install a newer version such as 5.16, add the necessary variant flag:
+    This installs the default Perl version (currently 5.16). If you wish to install a newer version such as 5.20, add the necessary variant flag:
 
-		sudo port install perl5 +perl5_16
+		sudo port install perl5 +perl5_20
 
 2. Install Perl modules
 
