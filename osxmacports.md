@@ -18,7 +18,7 @@ Because MacPorts is a self-contained system, you must install the MacPorts build
 
 		sudo port install p5-libwww-perl p5-xml-simple p5-mp3-tag p5-mp3-info p5-net-smtp-ssl p5-authen-sasl
 
-3. The Perl module to support TLS secure email are not packaged in MacPorts.  However, it can be installed with a [CPAN](http://www.cpan.org) client into the MacPorts Perl library:
+3. The Perl module to support TLS secure email is not packaged in MacPorts.  However, it can be installed with a [CPAN](http://www.cpan.org) client into the MacPorts Perl library:
 
 		sudo cpan Net::SMTP::TLS::ButMaintained
 
@@ -30,7 +30,7 @@ Because MacPorts is a self-contained system, you must install the MacPorts build
 
 2. Install ffmpeg and mplayer
 
-    The default installations of ffmpeg and mplayer pull in X11, Python and other dependencies you probably don't want or need, so use the "-x11" flag:
+    The default installations of ffmpeg and mplayer pull in X11, Python and other dependencies you probably don't want or need, so use the "-x11" flag to prevent building an x11 variant:
 
 		sudo port install ffmpeg -x11
 		sudo port install mplayer -x11
