@@ -22,20 +22,18 @@ Because MacPorts is a self-contained system, you must install the MacPorts build
 
 		sudo cpan Net::SMTP::TLS::ButMaintained
 
-
 ### External Programs
 
-1. Install external programs (except ffmpeg)
+1. Install external programs (except ffmpeg and player)
 
-		sudo port install rtmpdump mplayer atomicparsley id3v2
+		sudo port install rtmpdump atomicparsley id3v2
 
-2. Install ffmpeg
+2. Install ffmpeg and mplayer
 
-		sudo port install ffmpeg
+    The default installations of ffmpeg and mplayer pull in X11, Python and other dependencies you probably don't want or need, so use the "-x11" flag:
 
-    This example pulls in X11, Python and other dependencies you may not want or need.  If you want a slimmed-down installation of ffmpeg, use the "no_X11" variant:
-
-		sudo port install ffmpeg +no_x11
+		sudo port install ffmpeg -x11
+		sudo port install mplayer -x11
     
 ### Command-line Interface (CLI)
 
