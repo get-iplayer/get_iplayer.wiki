@@ -16,11 +16,11 @@ Because MacPorts is a self-contained system, you must install the MacPorts build
 
 2. Install Perl modules
 
-		sudo port install p5-libwww-perl p5-xml-simple p5-mp3-tag p5-mp3-info
+		sudo port install p5-libwww-perl p5-xml-simple p5-mp3-tag p5-mp3-info p5-net-smtp-ssl p5-authen-sasl
 
-3. The Perl modules to support secure email are not packaged in  MacPorts.  However, they can be installed with a [CPAN](http://www.cpan.org) client into the MacPorts Perl library:
+3. The Perl module to support TLS secure email are not packaged in MacPorts.  However, it can be installed with a [CPAN](http://www.cpan.org) client into the MacPorts Perl library:
 
-		sudo cpan Net::SMTP::SSL Authen::SASL Net::SMTP::TLS::ButMaintained
+		sudo cpan Net::SMTP::TLS::ButMaintained
 
 
 ### External Programs
