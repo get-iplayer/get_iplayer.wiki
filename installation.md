@@ -26,13 +26,8 @@
 - Windows
     * [Installer](winsetup)
     * [Manual Installation](winmanual)
-<a name="updates"></a>
-<a name="githead"></a>
-- Updates Since Last Release
-    - [Using Git (all platforms)](githeadgit)
-    - [Linux/Unix/OS X](githeadunix)
-    - [Windows](githeadwin)
-- Miscellaneous
+- Other
+    - [Development Version](gipdev)
 	- [Perlbrew](perlbrew)
 
 <a name="requirements"></a>
