@@ -54,11 +54,11 @@ These instructions are for Arch Linux
 	OR
 
 		cd ~/abs
-		curl -kLO https://aur.archlinux.org/packages/at/atomicparsley-largefiles/atomicparsley-largefiles-hg.tar.gz
-		tar xzf atomicparsley-largefiles.tar.gz
-		cd atomicparsley-largefiles
+		curl -kLO https://aur.archlinux.org/packages/at/atomicparsley-largefile-hg/atomicparsley-largefile-hg.tar.gz
+		tar xzf atomicparsley-largefile-hg.tar.gz
+		cd atomicparsley-largefile-hg
 		makepkg -s
-		sudo pacman -U atomicparsley-largefiles*.tar.xz
+		sudo pacman -U atomicparsley-largefile-hg*.tar.xz
 
 	If you want to install a modern version of AtomicParsley without also installing Mercurial and its dependencies, you can build from source.  Use the following procedure to build the latest version:
 
