@@ -137,7 +137,7 @@ get_iplayer now parses the brand and series titles separately for a programme wh
 
 #### Category information for radio programmes
 
-You can now use `--refresh-feeds-radio=ion` to populate the cache with category information for radio programmes.  However, this comes at a price: The ION feeds are **MUCH** slower that the default radio feeds, many repeats will be missing for Radio 3, Radio 4 and World Service, and virtually all recent programmes from Radio Nan Gaidheal/Cymru/Wales/Foyle/Ulster will be missing.  There may be other yet-to-be-discovered lacunae in the cache data. These alternate feeds were implemented for testing purposes, but use them if you want to do category searches and can live with the limitations. Also keep in mind that the BBC are likely to kill the ION feeds at any time without warning.
+You can now use `--refresh-feeds-radio=ion` to populate the cache with category information for radio programmes.  However, this comes at a price: The ION feeds are **MUCH** slower that the default radio feeds, many repeats will be missing for Radio 3, Radio 4 and World Service, and virtually all recent programmes from Radio Nan Gaidheal/Cymru/Wales/Foyle/Ulster/2/6Music (and possible others) will be missing.  There may be other yet-to-be-discovered lacunae in the cache data. These alternate feeds were implemented for testing purposes, but use them if you want to do category searches and can live with the limitations. Also keep in mind that the BBC are likely to kill the ION feeds at any time without warning.
 
 You can use `--refresh-feeds-tv=ion`, but it is completely redundant: the ION feeds are already the default for TV.
 
@@ -190,7 +190,7 @@ You can use `--aactomp3` with HLS streams.
 
 #### Caveats
 
-The `hls` modes use the streams employed for mobile devices, so no on-demand HD TV streams are known to be available.  The 320k Radio 3 live stream also is not known to be available. You will need to use the existing `flash` modes to access those streams.
+The `hls` modes use the streams employed for mobile devices, so no on-demand HD TV streams are known to be available.  The 320k Radio 3 live stream also is not available. You will need to use the existing `flash` modes to access those streams.
 
 ### 5. Live TV
 
