@@ -137,7 +137,7 @@ get_iplayer now parses the brand and series titles separately for a programme wh
 
 #### Category information for radio programmes
 
-You can now use `--refresh-feeds-radio=ion` to populate the cache with category information for radio programmes.  However, this comes at a price: The ION feeds are **MUCH** slower that the default radio feeds, many repeats will be missing for Radio 3, Radio 4 and World Service, and virtually all recent programmes from Radio Nan Gaidheal/Cymru/Wales/Foyle/Ulster/2/6Music (and possible others) will be missing.  There may be other yet-to-be-discovered lacunae in the cache data. These alternate feeds were implemented for testing purposes, but use them if you want to do category searches and can live with the limitations. Also keep in mind that the BBC are likely to kill the ION feeds at any time without warning.
+You can now use `--refresh-feeds-radio=ion` to populate the cache with category information for radio programmes, thus allowing search by category.  However, this comes at a price: The ION feeds are **MUCH** slower that the default radio feeds, many repeats will be missing for Radio 3, Radio 4 and World Service, and virtually all recent programmes from Radio Nan Gaidheal/Cymru/Wales/Foyle/Ulster/2/6Music (and possible others) will be missing.  There may be other yet-to-be-discovered lacunae in the cache data. These alternate feeds were implemented for testing purposes, but use them if you want to do category searches and can live with the limitations. Also keep in mind that the BBC are likely to kill the ION feeds at any time without warning.
 
 You can use `--refresh-feeds-tv=ion`, but it is completely redundant: the ION feeds are already the default for TV.
 
