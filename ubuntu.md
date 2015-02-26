@@ -61,3 +61,11 @@ The WPM is installed along with the CLI.
 3. After the WPM has opened in your browser, click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed.  Leave that tab or window open to have the cache refreshed automatically every hour.  You can also manually refresh the cache at any time.
 
 4. Stop the WPM by typing Ctrl-C.
+
+### Graphical Interface (giPlayer)
+
+Although not officially connected to the get_iplayer project, there is a desktop graphical front end for get_iplayer called giPlayer.  It's a simple Python/GTK program that has a .deb for easy installation on Ubuntu.  It also comes with both Chrome and Firefox browser extensions to let you easily launch the program whilst browsing any TV or Radio entry on the iPlayer web site to let you download what you were viewing in your browser.
+
+For more information see their web site...
+
+    	http://sourceforge.net/projects/giplayer/files
