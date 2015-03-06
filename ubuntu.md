@@ -68,6 +68,6 @@ Although not officially connected to the get_iplayer project, there is a desktop
 
 See their web site...
 
-    <http://sourceforge.net/projects/giplayer/files>
+<http://sourceforge.net/projects/giplayer/files>
 
 For more information.
