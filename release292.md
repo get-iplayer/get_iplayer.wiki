@@ -45,7 +45,7 @@ The BBC is operating a new(ish) CDN for HLS on-demand TV streams.  This CDN is n
 - Restored ability to search for audio described programmes using `--versionlist=audiodescribed` (with default ION data feeds).
 - Implemented numbering scheme for programmes with episodes split over multiple broadcasts. A letter is appended to the episode number in `<senum>` (e.g., s18e05a), and the letter is available in `<episodepart>` substitution parameter.  You will probably never encounter this unless you download Silent Witness.  
 - Added `--exclude-supplier` option.  This has only one potential use: When the Level3 CDN (used only for HD TV streams) is causing problems by dropping connections or truncating downloads (as was the case for most of February), use `--exclude-supplier=level3` to bypass it and use the alternate CDN.  
-- The `rtsp` recording modes have been removed.
+- The `rtsp` recording modes have been removed. They are no longer available.
 - Programme clips now have full metadata applied.
 - Did some minor cleanup of Kodi .nfo metadata output.  See [issue #139](https://github.com/get-iplayer/get_iplayer/issues/139) for details.
 
