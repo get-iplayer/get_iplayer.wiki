@@ -121,10 +121,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Limit search to programmes added to the cache in the last N hours
 
 **--type &lt;type&gt;**
-: Only search in these types of programmes: livetv,tv,liveradio,radio,all (tv is default)
+: Only search in these types of programmes: liveradio,livetv,radio,tv,all (tv is default)
 
 **--versions &lt;versions&gt;**
-: Version of programme to search or record.  List is processed from left to right and first version found is downloaded.  Example: &#39;--versions signed,audiodescribed,default&#39; will prefer signed and audiodescribed programmes if available.  Default: &#39;default&#39;
+: Version of programme to search or record.  List is processed from left to right and first version found is downloaded.  Example: &#39;--versions signed,audiodescribed,default&#39; will prefer signed and audiodescribed programmes if available.  Default: &#39;default,signed,audiodescribed&#39;
 
 <a id="display-options"></a>
 
@@ -232,6 +232,12 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--check-duration**
 : Print message showing recorded duration, expected duration and difference between them.
 
+**--ddl-radio-opts &lt;options&gt;**
+: Add custom options to ffmpeg DDL download re-muxing for radio
+
+**--exclude-supplier &lt;suppliers&gt;**
+: Comma-delimited list of media stream suppliers to skip.  Possible values: akamai,limelight,level3,bidi
+
 **--ffmpeg-liveradio-opts &lt;options&gt;**
 : Add custom options to ffmpeg re-muxing for liveradio
 
@@ -253,7 +259,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--hash**
 : Show recording progress as hashes
 
-**--hds-livetv**
+**--hds-livetv (IGNORED)**
 : Use Adobe HDS manifests to locate live tv streams (for live HD tv where available)
 
 **--hls-liveradio-opts &lt;options&gt;**
@@ -268,11 +274,20 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--hls-tv-opts &lt;options&gt;**
 : Add custom options to ffmpeg HLS download re-muxing for tv
 
+**--liveradio-intl**
+: Force use of hard-coded international streams for HLS live radio.  Ignored for World Service
+
+**--liveradio-uk**
+: Force use of hard-coded UK streams for HLS live radio (overrides --liveradio-intl). Ignored for World Service
+
 **--liveradiomode &lt;mode&gt;,&lt;mode&gt;,..**
-: Live Radio recording modes: flashaachigh,flashaacstd,flashaudio,flashaaclow,wma. Shortcuts: default,good,better(=default),best,rtmp,flash,flashaac. (&#39;default&#39;=flashaachigh,flashaacstd,flashaaclow)
+: Live Radio recording modes: hlsaachigh,hlsaacstd,hlsaacmed,hlsaaclow,shoutcastmp3std,shoutcastaachigh(R3 only, UK only). Shortcuts: default,good,better(=default),best,hls. (&#39;default&#39;=hlsaachigh,hlsaacstd,hlsaacmed,hlsaaclow)
+
+**--livetv-uk**
+: Force use of hard-coded UK streams for HLS live tv
 
 **--livetvmode &lt;mode&gt;,&lt;mode&gt;,...**
-: Live TV recording modes: hlshd,hlssd,hlsvhigh,hlshigh,hlsstd,hlsnormal,hlslow. Shortcuts: default,good,better(=default),vbetter,best,hls. (&#39;default&#39;=hlsvhigh,hlshigh,hlsstd,hlslow)
+: Live TV recording modes: hlshd,hlssd,hlsvhigh,hlshigh,hlsstd,hlslow. Shortcuts: default,good,better(=default),vbetter,best,hls. (&#39;default&#39;=hlsvhigh,hlshigh,hlsstd,hlslow)
 
 **--mediaselector &lt;identifier&gt;**
 : Identifier of mediaselector API to use when searching for media streams. One of: 4,5 Default: 5
@@ -288,6 +303,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 
 **--multimode**
 : Allow the recording of more than one mode for the same programme - WARNING: will record all specified/default modes!!
+
+**--no-proxy**
+: Ignore --proxy setting in preferences
 
 **--overwrite**
 : Overwrite recordings if they already exist
@@ -324,6 +342,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 
 **--rtmpport &lt;port&gt;**
 : Override the RTMP port (e.g. 443)
+
+**--shoutcast-liveradio-opts &lt;options&gt;**
+: Add custom options to ffmpeg Shoutcast download re-muxing for liveradio
 
 **--start &lt;secs|hh:mm:ss&gt;**
 : Recording/streaming start offset (rtmp and realaudio only)
@@ -569,7 +590,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Tell the updater that we were installed using a package manager and don&#39;t update (use either: apt,rpm,deb,yum,disable)
 
 **--plugins-update**
-: Update get_iplayer plugins to the latest
+: Update get_iplayer plugins to the latest versions. get_iplayer main script also will be updated if a newer version is available.)
 
 **--prefs-add**
 : Add/Change specified saved user or preset options
@@ -638,7 +659,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Skip the download of metadata/thumbs/subs if the media file no longer exists. Use with --history &amp; --metadataonly/subsonly/thumbonly.
 
 **--update, -u**
-: Update get_iplayer if a newer one exists
+: Update get_iplayer if a newer version is available. If so, plugins also will be updated if newer versions available.
 
 **--webrequest &lt;urlencoded string&gt;**
 : Specify all options as a urlencoded string of &quot;name=val&amp;name=val&amp;...&quot;
@@ -705,7 +726,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : AtomicParsley accepts --longDescription argument for long description text
 
 **--tag-longepisode**
-: Use &lt;episode&gt; instead of &lt;episodeshort&gt; for track title
+: Use &lt;episode&gt; (incl. episode number) instead of &lt;episodeshort&gt; for track title
 
 **--tag-longtitle**
 : Prepend &lt;series&gt; (if available) to track title. Ignored with --tag-fulltitle.
@@ -763,7 +784,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 # COPYRIGHT NOTICE
 
-get_iplayer v2.91, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v2.92, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

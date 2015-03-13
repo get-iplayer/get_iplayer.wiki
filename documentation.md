@@ -190,11 +190,11 @@ Record a TV programme trying flashhigh, flashstd and flashlow modes in order unt
 
 **Note:** Possible modes are (in increasing order of quality): flashlow, flashnormal, flashstd, flashhigh, flashvhigh, flashhd. See [this page](modes) for more details. Use the `--info` option to see what modes are available for a programme.
 
-Record a radio programme trying flashaudio then flashaac modes in order until one succeeds (`--rtmpdump` is not required if your options tell get_iplayer where rtmpdump is located). 
+Record a radio programme trying flashaac modes in order until one succeeds (`--rtmpdump` is not required if your options tell get_iplayer where rtmpdump is located). 
 
-    get_iplayer --type=radio --get 12345 --modes=flashaudio,flashaac --rtmpdump="/path/to/rtmpdump"
+    get_iplayer --type=radio --get 12345 --modes=flashaac --rtmpdump="/path/to/rtmpdump"
 
-**Note:** Possible modes are (in increasing order of quality): flashaaclow, flashaudio, flashaacstd, flashaachigh. Use the `--info` option to see what modes are available for a programme.
+**Note:** Possible modes are (in increasing order of quality): flashaaclow, flashaacstd, flashaachigh. Use the `--info` option to see what modes are available for a programme.
 
 
 <a name="live-recording"></a>
@@ -211,14 +211,14 @@ List LiveTV:
 Record a Live BBC iPlayer TV programme (e.g. BBC2):
 
     get_iplayer --type=livetv --get "BBC Two"
-    get_iplayer --type=tv "http://www.bbc.co.uk/iplayer/playlive/bbc_two"
-    get_iplayer --type=tv --pid="bbc_two"
+    get_iplayer --type=livetv "http://www.bbc.co.uk/iplayer/playlive/bbc_two"
+    get_iplayer --type=tlivev --pid="bbc_two"
 
 Record a High Quality Live BBC iPlayer Radio programme (e.g. BBC Radio 1):
 
     get_iplayer --type=liveradio --get "Radio 1"
-    get_iplayer --type=radio "http://www.bbc.co.uk/iplayer/playlive/bbc_radio_one"
-    get_iplayer --type=radio --pid=bbc_radio_one
+    get_iplayer --type=liveradio "http://www.bbc.co.uk/iplayer/playlive/bbc_radio_one"
+    get_iplayer --type=liveradio --pid=bbc_radio_one
 
 <a name="searching-the-future-programme-schedule"></a>
 ### Searching the Future Programme Schedule
@@ -310,11 +310,11 @@ Optionally force updating the script and the plugins:
 
     get_iplayer --update --plugins-update --force
 
-If you installed using a package manager then please see the Install page for further details:
+If you installed using a package manager then please see the [installation page](installation) for further details.
 
 #### Updating on Windows (Installer method)
 
-Download the latest Installer and re-run it. You can then uninstall the get_iplayer component and then re-install that component. The same goes for each of the other components if you so wish.
+Download the latest installer and re-run it. You can also uninstall the get_iplayer component and then re-install that component. The same goes for each of the other components if you so wish.
 
 <a name="streaming"></a>
 ### Streaming
@@ -344,13 +344,13 @@ Stream a live BBC iPlayer TV programme to mplayer while not recording it to disk
 
     get_iplayer --stream --type=livetv "BBC Two" --player="mplayer -cache 512 -"
     get_iplayer --stream --type=tv "http://www.bbc.co.uk/iplayer/playlive/bbc_two" --player="mplayer -cache 512 -"
-    get_iplayer --stream --type=tv "http://www.bbc.co.uk/iplayer/playlive/bbc_two" | mplayer -cache 512 -
-    get_iplayer --stream --type=tv --pid="bbc_two" | mplayer -cache 512 -
+    get_iplayer --stream --type=livetv "http://www.bbc.co.uk/iplayer/playlive/bbc_two" | mplayer -cache 512 -
+    get_iplayer --stream --type=livetv --pid="bbc_two" | mplayer -cache 512 -
 
 Stream a live BBC iPlayer radio programme to mplayer while not recording it to disk (e.g. BBC Radio 1):
 
     get_iplayer --stream --type=liveradio "Radio 1" --player="mplayer -cache 64 -"
-    get_iplayer --stream --type=radio "http://www.bbc.co.uk/iplayer/playlive/bbc_radio_one" | mplayer -cache 64 -
+    get_iplayer --stream --type=liveradio "http://www.bbc.co.uk/iplayer/playlive/bbc_radio_one" | mplayer -cache 64 -
     get_iplayer --stream --pid='bbc_radio_one' | mplayer -cache 64 -
 
 <a name="using-a-web-proxy"></a>
@@ -362,7 +362,7 @@ If you are behind a web proxy you can use the following to specify it:
 
     get_iplayer --proxy=http://[username:password@]<server:<port
 
-All modes other than http will not work through a web proxy. To make only the meta-data web requests go through the proxy add the -partial-proxy option. This will only work if your network allows direct access to the streaming port (e.g. port 1935).
+All modes other than http will not work through a web proxy. To make only the meta-data web requests go through the proxy add the `--partial-proxy` option. This will only work if your network allows direct access to the streaming port (e.g. port 1935).
 
 <a name="saving-settings"></a>
 ### Saving Settings
@@ -410,7 +410,7 @@ The option key is the option name with hyphens removed.  For example, `--file-pr
 
 User defined groups of options can be added, removed or changed. They are referred to by the 'preset name' as follows:
 
-Save or update several options (-hide and -since) in the preset named 'my\_preset' (in `~/.get_iplayer/presets/my_preset` or `%USERPROFILE%\.get_iplayer\presets\my_preset` in Windows):
+Save or update several options (`--hide` and `--since`) in the preset named 'my\_preset' (in `~/.get_iplayer/presets/my_preset` or `%USERPROFILE%\.get_iplayer\presets\my_preset` in Windows):
 
     get_iplayer --preset=my_preset --prefs-add --hide --since=24
 
@@ -474,7 +474,7 @@ Display the programme metadata for index 123:
 
 #### Metadata Files
 
-The programme metadata can be additionally downloaded using the -metadata=[TYPE] option. Where [TYPE] is one of xbmc, xbmc\_movie, freevo, generic.
+The programme metadata can be additionally downloaded using the `--metadata=[TYPE]` option. Where [TYPE] is one of xbmc, xbmc\_movie, freevo, generic.
 
 Save all the metadata after a successful download into an xml file:
 
@@ -486,7 +486,7 @@ Save **only** the metadata for a specific search into an xml file (and don't rec
 
 #### Thumbnail
 
- A programme thumbnail can be automatically downloaded using the -thumbnail option.
+ A programme thumbnail can be automatically downloaded using the `--thumbnail` option.
 
     get_iplayer --thumbnail --get 123
 
@@ -656,9 +656,10 @@ The following substitutions may be available to certain options such as --comman
     <dir>            = directory of file
     <dldate>         = date when the file was obtained in YYYY-MM-DD format
     <dltime>         = time when the file was obtained in HH:MM:SS format
-    <duration>       = duration in HH:MM:SS or seconds
-    <episode>        = episode info
+    <duration>       = programme duration in seconds
+    <episode>        = episode info (incl. episode number)
     <episodenum>     = episode number
+    <episodepart>    = letter denoting part of multi-part episode
     <episodeshort>   = episode info with episode number stripped.
     <expiry>         = time when programme will expire from web
     <expiryrel>      = relative time when programme will expire from web
@@ -679,6 +680,7 @@ The following substitutions may be available to certain options such as --comman
     <nameshort>      = programme name with series number stripped.
     <pid>            = programme ID
     <player>         = programme URL
+    <runtime>        = programme runtime in minutes
     <senum>          = series and episode numbers in s##e## format. (may be absent)
     <series>         = series title (may be absent)
     <seriesnum>      = series number

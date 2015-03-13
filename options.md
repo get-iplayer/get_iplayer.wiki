@@ -38,8 +38,8 @@
 |long|--long, -l|Additionally search in programme descriptions and episode names (same as --fields=name,episode,desc )|
 |search|--search &lt;search term&gt;|GetOpt compliant way of specifying search args|
 |since|--since|Limit search to programmes added to the cache in the last N hours|
-|type|--type &lt;type&gt;|Only search in these types of programmes: livetv,tv,liveradio,radio,all (tv is default)|
-|versionlist|--versions &lt;versions&gt;|Version of programme to search or record.  List is processed from left to right and first version found is downloaded.  Example: &#39;--versions signed,audiodescribed,default&#39; will prefer signed and audiodescribed programmes if available.  Default: &#39;default&#39;|
+|type|--type &lt;type&gt;|Only search in these types of programmes: liveradio,livetv,radio,tv,all (tv is default)|
+|versionlist|--versions &lt;versions&gt;|Version of programme to search or record.  List is processed from left to right and first version found is downloaded.  Example: &#39;--versions signed,audiodescribed,default&#39; will prefer signed and audiodescribed programmes if available.  Default: &#39;default,signed,audiodescribed&#39;|
 
 <a id="display-options"></a>
 
@@ -86,6 +86,8 @@
 |attempts|--attempts &lt;number&gt;|Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  TV modes typically have two streams available.|
 |bandwidth|--bandwidth|In radio realaudio mode specify the link bandwidth in bps for rtsp streaming (default 512000)|
 |checkduration|--check-duration|Print message showing recorded duration, expected duration and difference between them.|
+|ddlradioopts|--ddl-radio-opts &lt;options&gt;|Add custom options to ffmpeg DDL download re-muxing for radio|
+|excludesupplier|--exclude-supplier &lt;suppliers&gt;|Comma-delimited list of media stream suppliers to skip.  Possible values: akamai,limelight,level3,bidi|
 |ffmpegliveradioopts|--ffmpeg-liveradio-opts &lt;options| Add custom options to ffmpeg re-muxing for liveradio|
 |ffmpeglivetvopts|--ffmpeg-livetv-opts &lt;options&gt;|Add custom options to ffmpeg re-muxing for livetv|
 |ffmpegradioopts|--ffmpeg-radio-opts &lt;options&gt;|Add custom options to ffmpeg re-muxing for radio|
@@ -93,18 +95,22 @@
 |force|--force|Ignore programme history (unsets --hide option also). Forces a script update if used with -u|
 |get|--get, -g|Start recording matching programmes. Search terms required unless --pid specified. Use  --search=.* to force download of all available programmes.|
 |hash|--hash|Show recording progress as hashes|
-|hdslivetv|--hds-livetv|Use Adobe HDS manifests to locate live tv streams (for live HD tv where available)|
+|hdslivetv|--hds-livetv (IGNORED)|Use Adobe HDS manifests to locate live tv streams (for live HD tv where available)|
 |hlsliveradioopts|--hls-liveradio-opts &lt;options&gt;|Add custom options to ffmpeg HLS download re-muxing for liveradio|
 |hlslivetvopts|--hls-livetv-opts &lt;options&gt;|Add custom options to ffmpeg HLS download encoding for livetv|
 |hlsradioopts|--hls-radio-opts &lt;options&gt;|Add custom options to ffmpeg HLS download re-muxing for radio|
 |hlstvopts|--hls-tv-opts &lt;options&gt;|Add custom options to ffmpeg HLS download re-muxing for tv|
-|liveradiomode|--liveradiomode &lt;mode&gt;,&lt;mode&gt;,...|Live Radio recording modes: flashaachigh,flashaacstd,flashaudio,flashaaclow,wma. Shortcuts: default,good,better(=default),best,rtmp,flash,flashaac. (&#39;default&#39;=flashaachigh,flashaacstd,flashaaclow)|
-|livetvmode|--livetvmode &lt;mode&gt;,&lt;mode&gt;,...|Live TV recording modes: hlshd,hlssd,hlsvhigh,hlshigh,hlsstd,hlsnormal,hlslow. Shortcuts: default,good,better(=default),vbetter,best,hls. (&#39;default&#39;=hlsvhigh,hlshigh,hlsstd,hlslow)|
+|liveradiointl|--liveradio-intl|Force use of hard-coded international streams for HLS live radio.  Ignored for World Service|
+|liveradiomode|--liveradiomode &lt;mode&gt;,&lt;mode&gt;,...|Live Radio recording modes: hlsaachigh,hlsaacstd,hlsaacmed,hlsaaclow,shoutcastmp3std,shoutcastaachigh(R3 only, UK only). Shortcuts: default,good,better(=default),best,hls. (&#39;default&#39;=hlsaachigh,hlsaacstd,hlsaacmed,hlsaaclow)|
+|liveradiouk|--liveradio-uk|Force use of hard-coded UK streams for HLS live radio (overrides --liveradio-intl). Ignored for World Service|
+|livetvmode|--livetvmode &lt;mode&gt;,&lt;mode&gt;,...|Live TV recording modes: hlshd,hlssd,hlsvhigh,hlshigh,hlsstd,hlslow. Shortcuts: default,good,better(=default),vbetter,best,hls. (&#39;default&#39;=hlsvhigh,hlshigh,hlsstd,hlslow)|
+|livetvuk|--livetv-uk|Force use of hard-coded UK streams for HLS live tv|
 |mediaselector|--mediaselector &lt;identifier&gt;|Identifier of mediaselector API to use when searching for media streams. One of: 4,5 Default: 5|
 |metadataonly|--metadata-only|Create specified metadata info file without any recording or streaming (can also be used with thumbnail option).|
 |mmsnothread|--mmsnothread|Disable parallel threaded recording for mms|
 |modes|--modes &lt;mode&gt;,&lt;mode&gt;,...|Recording modes.  See --tvmode and --radiomode for available modes and defaults. Shortcuts: default,good,better(=default),best. Use --modes=best to select highest quality available (incl. HD TV).|
 |multimode|--multimode|Allow the recording of more than one mode for the same programme - WARNING: will record all specified/default modes!!|
+|noproxy|--no-proxy|Ignore --proxy setting in preferences|
 |overwrite|--overwrite|Overwrite recordings if they already exist|
 |partialproxy|--partial-proxy|Only uses web proxy where absolutely required (try this extra option if your proxy fails)|
 |pid|--pid &lt;pid&gt;|Record an arbitrary pid that does not necessarily appear in the index.|
@@ -117,6 +123,7 @@
 |rtmpport|--rtmpport &lt;port&gt;|Override the RTMP port (e.g. 443)|
 |rtmpradioopts|--rtmp-radio-opts &lt;options&gt;|Add custom options to rtmpdump for radio|
 |rtmptvopts|--rtmp-tv-opts &lt;options&gt;|Add custom options to rtmpdump for tv|
+|shoutcastliveradioopts|--shoutcast-liveradio-opts &lt;opti|ns&gt; Add custom options to ffmpeg Shoutcast download re-muxing for liveradio|
 |start|--start &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming start offset (rtmp and realaudio only)|
 |stop|--stop &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming stop offset (can be used to limit live rtmp recording length) rtmp and realaudio only|
 |suboffset|--suboffset &lt;offset&gt;|Offset the subtitle timestamps by the specified number of milliseconds|
@@ -214,7 +221,7 @@
 |localfilesdirs|--localfilesdirs &lt;dir&gt;[,dir,]|Directories/Folders to scan for new files|
 |nopurge|--nopurge|Don&#39;t ask to delete programmes recorded over 30 days ago|
 |packagemanager|--packagemanager &lt;string&gt;|Tell the updater that we were installed using a package manager and don&#39;t update (use either: apt,rpm,deb,yum,disable)|
-|pluginsupdate|--plugins-update|Update get_iplayer plugins to the latest|
+|pluginsupdate|--plugins-update|Update get_iplayer plugins to the latest versions. get_iplayer main script also will be updated if a newer version is available.)|
 |prefsadd|--prefs-add|Add/Change specified saved user or preset options|
 |prefsclear|--prefs-clear|Remove *ALL* saved user or preset options|
 |prefsdel|--prefs-del|Remove specified saved user or preset options|
@@ -237,7 +244,7 @@
 |refreshlimitradio|--refresh-limit-radio &lt;integer&gt;|Number of days of radio programmes to cache. Only applied with --refresh-feeds=schedule. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30|
 |refreshlimittv|--refresh-limit-tv &lt;integer&gt;|Number of days of TV programmes to cache. Only applied with --refresh-feeds=schedule. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30|
 |skipdeleted|--skipdeleted|Skip the download of metadata/thumbs/subs if the media file no longer exists. Use with --history &amp; --metadataonly/subsonly/thumbonly.|
-|update|--update, -u|Update get_iplayer if a newer one exists|
+|update|--update, -u|Update get_iplayer if a newer version is available. If so, plugins also will be updated if newer versions available.|
 |webrequest|--webrequest &lt;urlencoded string&gt;|Specify all options as a urlencoded string of &quot;name=val&amp;name=val&amp;...&quot;|
 
 <a id="external-program-options"></a>
@@ -270,7 +277,7 @@
 |tag_isodate|--tag-isodate|Use ISO8601 dates (YYYY-MM-DD) in album/show names and track titles|
 |tag_longdesc|--tag-longdesc|AtomicParsley accepts --longdesc argument for long description text|
 |tag_longdescription|--tag-longdescription|AtomicParsley accepts --longDescription argument for long description text|
-|tag_longepisode|--tag-longepisode|Use &lt;episode&gt; instead of &lt;episodeshort&gt; for track title|
+|tag_longepisode|--tag-longepisode|Use &lt;episode&gt; (incl. episode number) instead of &lt;episodeshort&gt; for track title|
 |tag_longtitle|--tag-longtitle|Prepend &lt;series&gt; (if available) to track title. Ignored with --tag-fulltitle.|
 |tag_podcast|--tag-podcast|Tag downloaded radio and tv programmes as iTunes podcasts (requires MP3::Tag module for AAC/MP3 files)|
 |tag_podcast_radio|--tag-podcast-radio|Tag only downloaded radio programmes as iTunes podcasts (requires MP3::Tag module for AAC/MP3 files)|
