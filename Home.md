@@ -20,7 +20,7 @@
 
 [Metadata Tagging](tagging)
 
-[Output File Naming](fileprefix) (XBMC/Plex users - read this)
+[Output File Naming](fileprefix) (Kodi/Plex users - read this)
 
 [Using the PVR with cron](pvrcron)
 
