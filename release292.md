@@ -83,7 +83,7 @@ Installation information for all platforms can be found here:
 
 #### Linux/Unix
 
-Note that it may take some time for this release of get_iplayer to be packaged for your system.  Until then, use the manual installation instructions at the link above.  
+Linux/Unix packages are maintained by volunteers and may not be updated for a short time after a new release of get_iplayer.  Until then, use the manual installation instructions at the link above.  
 
 #### Windows
 
