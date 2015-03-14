@@ -190,7 +190,7 @@ The tables below detail how recording mode shortcuts are expanded into lists of 
 |**best**|same as 'good'||
 |**default**|synonym for 'better'||
 |**hlsaac**|hlshaachigh,hlsaacstd,hlsaaclow||
-|**hsl**|synonym for 'hslaac'||
+|**hls**|synonym for 'hlsaac'||
 |**ddlaac**|ddlhaachigh,ddlaacstd,ddlaaclow||
 |**ddl**|synonym for 'ddlaac'||
 
