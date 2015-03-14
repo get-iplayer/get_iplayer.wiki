@@ -103,3 +103,7 @@ After installing, **immediately** refresh all your tv/radio cache data:
     get_iplayer --refresh --type=tv,radio,livetv,liveradio
 
 For the Web PVR, select the equivalent "Programme type" options and click "Refresh Cache".  After the refresh, de-select the options you don't want to use for searching.
+
+## More Information
+
+See [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
