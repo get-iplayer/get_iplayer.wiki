@@ -69,7 +69,7 @@ The BBC is operating a new(ish) CDN for HLS on-demand TV streams.  This CDN is n
 
 ### On `--playlist-metadata`
 
-The `--playlist-metadata` was implemented as a fallback mechanism to locate stream information and programme metadata in case the new method implemented in 2.91 had any problems.  For a handful of programmes, a bug in 2.91 prevented the stream information from being located, so `--playlist-metadata` was required to download those programmes.  That problem should be fixed now.  If you use `--playlist-metadata` for every download, don't.  If you have `--playlist-metadata` saved in your preferences, remove it.  If no further related bugs are reported, the `--playlist-metadata` option will be removed in the next release.
+The `--playlist-metadata` was implemented as a fallback mechanism to locate stream information and programme metadata in case the new method implemented in 2.91 had any problems.  For a handful of programmes, a bug in 2.91 prevented the stream information from being located ("No programme versions found" error), so `--playlist-metadata` was required to download those programmes.  That problem should be fixed now.  If you use `--playlist-metadata` for every download, don't.  If you have `--playlist-metadata` saved in your preferences, remove it.  If no further related bugs are reported, the `--playlist-metadata` option will be removed in the next release.
 
 ### On "default" programme versions
 
