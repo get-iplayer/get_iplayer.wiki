@@ -22,6 +22,8 @@
 
 [Output File Naming](fileprefix) (Kodi/Plex users - read this)
 
+[Character Encodings](encodings)
+
 [Using the PVR with cron](pvrcron)
 
 [Web PVR Manager Help](webpvr)
