@@ -95,7 +95,7 @@ The installer will update the following components to the indicated versions:
 
 |Component|Version|  
 |---------|-------|  
-|get_iplayer main script|2.92|  
+|get_iplayer main script (incl. Web PVR Manager)|2.92|  
 
 
 After installing, **immediately** refresh all your tv/radio cache data:
