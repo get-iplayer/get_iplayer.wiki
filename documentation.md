@@ -77,13 +77,17 @@ List all tv programmes with categories containing the word 'News' and on channel
 
     get_iplayer --channel="BBC One" --category=News
 
+**NOTE: --category is not supported for radio programmes.**
+
 List all tv programmes added to the cache since 24 hours ago:
 
     get_iplayer --since=24
 
-List all available categories for BBC Radio and BBC TV programmes:
+List all available categories for BBC TV programmes:
 
-    get_iplayer --list=categories --type=tv,radio
+    get_iplayer --list=categories
+
+**NOTE: categories are not available for radio programmes.**
 
 List all available radio channels:
 
@@ -179,7 +183,7 @@ Record all programmes with 'comedy' in the title, episode or long description:
 
     get_iplayer --long --get comedy
 
-Record all programmes with categories containing 'music':
+Record all iPlayer TV programmes with categories containing 'music':
 
     get_iplayer --get --category=music
 
