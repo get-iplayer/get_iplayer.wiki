@@ -347,7 +347,7 @@ Stream a programme in mplayer/vlc/ffplay while not recording it to disk:
 Stream a live BBC iPlayer TV programme to mplayer while not recording it to disk (e.g. BBC 2):
 
     get_iplayer --stream --type=livetv "BBC Two" --player="mplayer -cache 512 -"
-    get_iplayer --stream --type=tv "http://www.bbc.co.uk/iplayer/playlive/bbc_two" --player="mplayer -cache 512 -"
+    get_iplayer --stream --type=livetv "http://www.bbc.co.uk/iplayer/playlive/bbc_two" --player="mplayer -cache 512 -"
     get_iplayer --stream --type=livetv "http://www.bbc.co.uk/iplayer/playlive/bbc_two" | mplayer -cache 512 -
     get_iplayer --stream --type=livetv --pid="bbc_two" | mplayer -cache 512 -
 
