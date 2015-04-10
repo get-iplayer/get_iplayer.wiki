@@ -355,7 +355,7 @@ Stream a live BBC iPlayer radio programme to mplayer while not recording it to d
 
     get_iplayer --stream --type=liveradio "Radio 1" --player="mplayer -cache 64 -"
     get_iplayer --stream --type=liveradio "http://www.bbc.co.uk/iplayer/playlive/bbc_radio_one" | mplayer -cache 64 -
-    get_iplayer --stream --pid='bbc_radio_one' | mplayer -cache 64 -
+    get_iplayer --stream --type=liveradio --pid='bbc_radio_one' | mplayer -cache 64 -
 
 <a name="using-a-web-proxy"></a>
 ### Using a Web Proxy
