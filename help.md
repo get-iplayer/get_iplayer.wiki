@@ -34,9 +34,9 @@ to see if your question has already been asked and answered.
 
 ### Support Requests
 
-* **ALL** usage queries, feature requests or problem reports should go to the user forums or mailing list.  Only **verifiable** bug reports should be posted to the GitHub [issue tracker](https://github.com/get-iplayer/get_iplayer/issues).
+* **ALL** usage queries, feature requests or problem reports should go to the user forums or mailing list.  Only **verifiable** bug reports should be posted to the GitHub [issue tracker](issues).
 
-* Bug fixes will be tracked only on GitHub.  If you post what you think is a bug on the user forums or mailing list, check the [issue tracker](https://github.com/get-iplayer/get_iplayer/issues) to see if it has been accepted.
+* Bug fixes will be tracked only on GitHub.  If you post what you think is a bug on the user forums or mailing list, check the [issue tracker](issues) to see if it has been accepted.
 
 * Do **NOT** contact the get_iplayer maintainer directly.  Your query will go unanswered.
 
