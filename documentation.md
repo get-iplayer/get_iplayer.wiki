@@ -105,6 +105,14 @@ List all programme metadata and available streaming modes for programme with ind
 
     get_iplayer --info 123
 
+Search strings are interpreted as [regular expressions](http://www.regular-expressions.info/quickstart.html).  For example, to search for programmes on Radio 4 but not on Radio 4 Extra, use a regular expression to anchor a match for the channel name to the end of the string: 
+
+    get_iplayer --type radio --channel "Radio 4$"
+
+To search for a programme whose complete name is a number, use a regular expression to anchor a match at the beginning of the string.  The regular expression differentiates the search string from an index number:
+
+    get_iplayer "^2012"
+
 <a name="recording"></a>
 ### Recording
 
