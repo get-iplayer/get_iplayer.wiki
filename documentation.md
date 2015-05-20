@@ -113,6 +113,8 @@ To search for a programme whose complete name is a number, use a regular express
 
     get_iplayer "^2012"
 
+On the command line, always quote search strings containing regular expressions, as shown above.
+
 <a name="recording"></a>
 ### Recording
 
