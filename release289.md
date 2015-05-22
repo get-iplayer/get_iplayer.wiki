@@ -73,7 +73,7 @@ You should expect this to happen, and sooner rather than later.  If the new prog
 
 and (hopefully) continue as normal.  This will switch get_iplayer to use different sources for programme data.  After the switch, searching will be even more limited:
 
-- Some programmes from the past 7 days will almost certainly be missing.  This alternate data source should be reliable, bit is limited compared the previous data feeds/
+- Some programmes from the past 7 days will almost certainly be missing.  This alternate data source should be reliable, but is limited compared the previous data feeds.
 - Cache refreshes will be a **LOT** slower.  You will want to acquaint yourself with the `--refresh-include` and `--refresh-exclude` options if you need to winnow your programme data cache.
 - Some cache information may be missing or incorrect.  Further changes to get_iplayer may be necessary, but it is not possible to guarantee that these alternate data sources will contain the same information as the previous data feeds.
 - Metadata fields such as episode and series numbers may be missing.  In the absence of the previous data feeds, this information may no longer be available.  Use caution if customising `--fileprefix` for your output files. In particular, make sure that unexpected values of `<senum>` don't cause problems. The default value of `--fileprefix` contains `<pid>` in avoid to avoid collisions.
