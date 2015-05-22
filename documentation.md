@@ -28,7 +28,7 @@
 
 ## Command Usage
 
-The full get_iplayer manual page listing all available options can be viewed **[here](manpage)**. 
+The full get_iplayer UNIX manual page listing all available options can be viewed **[here](manpage)**. 
 
 For basic help run:
 
