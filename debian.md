@@ -2,7 +2,7 @@
 
 ## Debian
 
-These instructions are for Debian 7 (stable, wheezy).  Information for Debian 6 (squeeze) can be found [here](debian6).  The instructions assume that you are logged in as root, but the installation commands may also be performed with `sudo`.
+These instructions are for Debian 7 (wheezy).  Information for Debian 6 (squeeze) can be found [here](debian6).  The instructions assume that you are logged in as root, but the installation commands may also be performed with `sudo`.
 
 ### Command-line Interface (CLI)
 
