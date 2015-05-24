@@ -54,11 +54,13 @@ After your local library is set up, you can install modules with `cpanm Module::
 <a name="manual-external-programs"></a>
 ### External Programs
 
-The external programs used by get_iplayer should be available in the package repositories for your system.  The package name will almost always be the same as the program itself.  For example, to install the utilities for get_iplayer in Debian: 
+The external programs used by get_iplayer should be available in the package repositories for your system.  The package name will almost always be the same as the program itself.  For example, to install the utilities for get_iplayer in Fedora: 
 
-	sudo apt-get install rtmpdump ffmpeg mplayer atomicparsley id3v2
+	sudo yum install rtmpdump ffmpeg mplayer atomicparsley id3v2
 
-Replace `sudo apt-get install` with `sudo yum install` (Fedora), `sudo zypper install` (openSUSE), `sudo pacman -S` (Arch Linux), `sudo pkg_add` (OpenBSD) or `sudo pkg install` (FreeBSD).
+Replace `sudo yum install` with `sudo apt-get install` (Debian), `sudo zypper install` (openSUSE), `sudo pacman -S` (Arch Linux), `sudo pkg_add` (OpenBSD) or `sudo pkg install` (FreeBSD).
+
+**NOTE:** For Debian and Debian-derived distros (Ubuntu, Mint, etc.), you may need to substitute *libav-tools* for *ffmpeg*.
 
 A few distros do not provide all the necessary external programs in their official repositories.  You may need to acquire external programs from other repositories or - in rare instances - be required to build your own.  Please check your distribution's repositories before installing.
 
