@@ -1,4 +1,8 @@
-## get_iplayer 2.93 Release Notes
+## get_iplayer 2.93-2.94  Release Notes
+
+## Read this first
+
+get_iplayer 2.94 was released shortly after 2.93 to fix a bug that broke live streaming for BBC News, BBC 6 Music and BBC 1Xtra. There were no other changes in 2.94. If you already installed 2.93 and do not require live streaming for the above stations, updating to 2.94 is not necessarily required.  However, all users are strongly advised to do so.
 
 ## New/Changed
 
@@ -41,6 +45,10 @@ On 02/06/2015 the BBC removed some metadata resources used by get_iplayer to loc
 [Issues closed in get_iplayer 2.93](https://github.com/get-iplayer/get_iplayer/issues?q=is%3Aclosed+milestone%3A2.93+sort%3Acreated-asc+)
 
 [Commit log for get_iplayer 2.93](https://github.com/get-iplayer/get_iplayer/compare/v2.92...v2.93)
+
+[Issues closed in get_iplayer 2.94](https://github.com/get-iplayer/get_iplayer/issues?q=is%3Aclosed+milestone%3A2.94+sort%3Acreated-asc+)
+
+[Commit log for get_iplayer 2.94](https://github.com/get-iplayer/get_iplayer/compare/v2.93...v2.94)
 
 ## Notes
 
@@ -86,7 +94,7 @@ The installer will update the following components to the indicated versions:
 
 |Component|Version|Notes|
 |---------|-------|-----|
-|get_iplayer main scripts|2.93|includes both CLI and Web PVR Manager|
+|get_iplayer main scripts|2.94|includes both CLI and Web PVR Manager|
 
 **After installing, you must immediately refresh all your cache data:**
 
