@@ -62,7 +62,9 @@ You may have read about Nitro, the BBC's newish all-singing, all-dancing program
 
 http://www.bbc.co.uk/blogs/internet/entries/bc82562e-ea9d-4655-982d-e6219b2c877b
 
-After nearly two years, Nitro has still not been opened to outside developers, though it may be opened up later this year.  Even so, Nitro is not an option for get_iplayer, at least not directly.  The terms and conditions (and the BBC) prevent direct access to Nitro services by get_iplayer. In its present form, get_iplayer must rely on the BBC schedule data or, if it should come to the worst, rely on scraping the iPlayer site.
+After nearly two years, Nitro has still not been opened to outside developers, though it may be opened up later this year.  Even so, Nitro is not an option for get_iplayer, at least not directly.  The terms and conditions (and the BBC) prevent direct access to Nitro services by get_iplayer. 
+
+In its present form, get_iplayer must rely on the BBC schedule data or, if it should come to the worst, rely on scraping the iPlayer site. Scraping is one possible way to return category information and signed/audiodescribed flags to the programme data caches, but there are no plans to implement it.
 
 ## Install/Upgrade
 
