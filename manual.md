@@ -51,6 +51,8 @@ After your local library is set up, you can install modules with `cpanm Module::
 
 	cpanm LWP MP3::Info MP3::Tag Authen::SASL Net::SMTP::SSL Net::SMTP::TLS::ButMaintained XML::Simple
 
+Users of Perl 5.22 and higher must also install the `CGI` module separately to use the Web PVR Manager
+
 <a name="manual-external-programs"></a>
 ### External Programs
 
