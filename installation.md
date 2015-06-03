@@ -46,7 +46,7 @@ One Perl module (with dependencies) is required for get_iplayer:
 
 Other Perl modules are recommended for added functionality:
 
-* CGI - Users of Perl 5.22 and higher must install CGI separately
+* CGI - Users of Perl 5.22 and higher must install CGI separately to use the Web PVR Manager
 * MP3::Info - Catalogue MP3 files in *localfiles* plugin
 * MP3::Tag - Full ID3 tagging of MP3 files
 * Net::SMTP::SSL and Authen::SASL - Send search results via SSL secure email (e.g. GMail, Yahoo Mail)
