@@ -27,10 +27,10 @@
 |Options file|Command line|Description|
 |------------|------------|-----------|
 |before|--before|Limit search to programmes added to the cache before N hours ago|
-|category|--category &lt;string&gt;|Narrow search to matched categories (regex or comma separated values)|
+|category|--category &lt;string&gt;|Narrow search to matched categories (regex or comma separated values). Supported only for podcasts (not tv or radio programmes).|
 |channel|--channel &lt;string&gt;|Narrow search to matched channel(s) (regex or comma separated values)|
 |exclude|--exclude &lt;string&gt;|Narrow search to exclude matched programme names (regex or comma separated values)|
-|excludecategory|--exclude-category &lt;string&gt;|Narrow search to exclude matched categories (regex or comma separated values)|
+|excludecategory|--exclude-category &lt;string&gt;|Narrow search to exclude matched categories (regex or comma separated values). Supported only for podcasts (not tv or radio programmes).|
 |excludechannel|--exclude-channel &lt;string&gt;|Narrow search to exclude matched channel(s) (regex or comma separated values)|
 |fields|--fields &lt;field1&gt;,&lt;field2&gt;,...|Searches only in the specified comma separated fields|
 |future|--future|Additionally search future programme schedule if it has been indexed (refresh cache with: --refresh --refresh-future).|
@@ -95,7 +95,6 @@
 |force|--force|Ignore programme history (unsets --hide option also). Forces a script update if used with -u|
 |get|--get, -g|Start recording matching programmes. Search terms required unless --pid specified. Use  --search=.* to force download of all available programmes.|
 |hash|--hash|Show recording progress as hashes|
-|hdslivetv|--hds-livetv (IGNORED)|Use Adobe HDS manifests to locate live tv streams (for live HD tv where available)|
 |hlsliveradioopts|--hls-liveradio-opts &lt;options&gt;|Add custom options to ffmpeg HLS download re-muxing for liveradio|
 |hlslivetvopts|--hls-livetv-opts &lt;options&gt;|Add custom options to ffmpeg HLS download encoding for livetv|
 |hlsradioopts|--hls-radio-opts &lt;options&gt;|Add custom options to ffmpeg HLS download re-muxing for radio|
@@ -112,10 +111,10 @@
 |multimode|--multimode|Allow the recording of more than one mode for the same programme - WARNING: will record all specified/default modes!!|
 |noproxy|--no-proxy|Ignore --proxy setting in preferences|
 |overwrite|--overwrite|Overwrite recordings if they already exist|
-|partialproxy|--partial-proxy|Only uses web proxy where absolutely required (try this extra option if your proxy fails)|
+|partialproxy|--partial-proxy|Only uses web proxy where absolutely required (try this extra option if your proxy fails). If specified, value of http_proxy environment variable (if any) in parent process is retained and passed to child processes.|
 |pid|--pid &lt;pid&gt;|Record an arbitrary pid that does not necessarily appear in the index.|
 |pidrecursive|--pid-recursive|When used with --pid record all the embedded pids if the pid is a series or brand pid.|
-|proxy|--proxy, -p &lt;url&gt;|Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;. Sets http_proxy environment variable for child processes, e.g., ffmpeg.|
+|proxy|--proxy, -p &lt;url&gt;|Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;. Sets http_proxy environment variable for child processes (e.g., ffmpeg) unless --partial-proxy is specified.|
 |radiomode|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes: flashaachigh,flashaacstd,flashaudio,flashaaclow,wma. Shortcuts: default,good,better(=default),best,rtmp,flash,flashaac. (&#39;default&#39;=flashaachigh,flashaacstd,flashaudio,flashaaclow)|
 |raw|--raw|Don&#39;t transcode or change the recording/stream in any way (i.e. radio/realaudio, rtmp/flv)|
 |rtmpliveradioopts|--rtmp-liveradio-opts &lt;options&gt;|Add custom options to rtmpdump for liveradio|
@@ -296,5 +295,5 @@
 |encodinglocale|--encoding-locale &lt;name&gt;|Character encoding used to decode command-line arguments. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252|
 |encodinglocalefs|--encoding-locale-fs &lt;name&gt;|Character encoding used to encode file and directory names. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252|
 |noscrapeversions|--no-scrape-versions|Do not scrape episode web pages as extra measure to find audiodescribed/signed versions (only applies with --playlist-metadata).|
-|playlistmetadata|--playlist-metadata|Force use of playlists (XML and JSON) for programme metadata instead of /programmes data endpoints.|
+|playlistmetadata|--playlist-metadata (IGNORED)|Force use of playlists (XML and JSON) for programme metadata instead of /programmes data endpoints.|
 |trimhistory|--trim-history &lt;# days to retain| Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history|

@@ -73,21 +73,13 @@ Search all tv programmes for the word 'hello' in the 'episode' and 'channel' fie
 
     get_iplayer --fields=episode,channel hello
 
-List all tv programmes with categories containing the word 'News' and on channel 'BBC One'
+List all tv programmes on channel 'BBC One'
 
-    get_iplayer --channel="BBC One" --category=News
-
-**NOTE: --category is not supported for radio programmes.**
+    get_iplayer --channel="BBC One"
 
 List all tv programmes added to the cache since 24 hours ago:
 
     get_iplayer --since=24
-
-List all available categories for BBC TV programmes:
-
-    get_iplayer --list=categories
-
-**NOTE: categories are not available for radio programmes.**
 
 List all available radio channels:
 
@@ -97,9 +89,11 @@ List all BBC TV programmes and BBC podcasts
 
     get_iplayer --type=podcast,tv
 
-List all programmes with categories not containing the string 'child' on BBC One:
+List all BBC podcasts with categories containing the string 'music':
 
-    get_iplayer --exclude-category=child --channel="bbc one"
+    get_iplayer --type podcast --category=music
+
+**NOTE: `--category` is not supported for TV and radio programmes.
 
 List all programme metadata and available streaming modes for programme with index number 123:
 
@@ -192,11 +186,6 @@ Record a video from the BBC embedded media player such as [Learning Zone](http:/
 Record all programmes with 'comedy' in the title, episode or long description:
 
     get_iplayer --long --get comedy
-
-Record all iPlayer TV programmes with categories containing 'music':
-
-    get_iplayer --get --category=music
-
 
 Record a TV programme trying flashhigh, flashstd and flashlow modes in order until one succeeds (`--rtmpdump` is not required if your options tell get_iplayer where rtmpdump is located). 
 
@@ -448,9 +437,9 @@ Use the preset named 'my\_preset' to search for items with names containing the 
 
     get_iplayer --preset=my_preset News
 
-Here is a more useful example. I would like to have a preset that shows me the BBC iPlayer TV programmes added to my cache in the last 24hrs, hide ones I've already downloaded, exclude some channels and exclude childrens' and wales programme categories. So to add the preset I type:
+Here is a more useful example. I would like to have a preset that shows me the BBC iPlayer TV programmes added to my cache in the last 24hrs, hide ones I've already downloaded, and exclude some channels. So to add the preset I type:
 
-    get_iplayer --prefs-add --preset=last24 --type=tv --since=24 --hide --versionlist=default --exclude-category=child,wales --exclude-channel=alba,cbbc,cbeebies,parliament
+    get_iplayer --prefs-add --preset=last24 --type=tv --since=24 --hide --versionlist=default --exclude-channel=alba,cbbc,cbeebies,parliament
 
 Now, to run the preset at any time I simply type:
 
@@ -575,7 +564,7 @@ Use a subdirectory format with [substitution parameters](#substitution-parameter
 
 Run a custom user command after a successful recording using [substitution parameters](#substitution-parameters):
 
-    get_iplayer --get 123 --command 'echo "<index>,<filename>,<name>,<episode>,<desc>,<available>,<longname>,<duration>,<versions>,<version>,<thumbnail>,<channel>,<categories>,<type>,<pid>"'
+    get_iplayer --get 123 --command 'echo "<index>,<filename>,<name>,<episode>,<desc>,<available>,<longname>,<duration>,<versions>,<version>,<thumbnail>,<channel>,<type>,<pid>"'
 
 Using the --command option to extract the audio from a TV programme and transcode to MP3 format:
 
@@ -597,10 +586,6 @@ You can add, delete and list the PVR searches. This feature allows you to run mu
 Add a new PVR search for a specific programme (i.e. 'series link'):
 
     get_iplayer --pvr-add=Top_Gear --type=tv "Top Gear"
-
-Add a new PVR search (using more search options):
-
-    get_iplayer --pvr-add=bbc1_comedy_tv_progs --category=comedy --type=tv --output=/path/to/my/pvr/recordings/ --channel="BBC One"
 
 Add a new one-off recording PVR search. This will effectively queue the programmes for recording and delete the PVR search after completion:
 
@@ -660,8 +645,6 @@ The following substitutions may be available to certain options such as --comman
 
     <available>      = date/time made available or remaining
     <brand>          = programme brand title
-    <categories>     = categories
-    <category>       = primary programme category (first item in <categories>)
     <channel>        = programme channel
     <desc>           = brief description from data feed
     <desclong>       = long description
