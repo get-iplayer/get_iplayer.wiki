@@ -28,7 +28,15 @@ On 02/06/2015 the BBC removed the listing feeds used by get_iplayer to populate 
 
 On 02/06/2015 the BBC removed some metadata resources used by get_iplayer to locate live streams.  get_iplayer has been repaired to work around this problem.  Live streaming should work as before, though not all streams have been tested.
 
-### 3. Other changes
+### 3. XML::Simple Perl module now required
+
+On 02/06/2015 the BBC removed some metadata resources (XML playlists) formerly used by get_iplayer to extract media stream identifiers for on-demand programmes.  From 2.91, those resources were only used as a backup in the event that you did not have the XML::Simple Perl module installed.  That backup mechanism no longer works, so you must have the XML::Simple module installed. Without the module you will see this error:
+
+    ERROR: Failed to get version pid metadata from iplayer site
+
+The XML::Simple module is provided by the Windows installer.  Users on other platforms should the consult the installation instructions(see below). 
+
+### 4. Other changes
 
 - Added support for BBC One/Two Northern Ireland/Scotland/Wales live streams.  HD streams are available for BBC One variants, but BBC Two variants are SD only. To access those streams with a search string, you must full spell out which region you want, e.g., `get_iplayer --get --type=livetv "BBC One Scotland"`.
 - Added support for HD TV programmes available via HLS (`--mode=hlshd`).
