@@ -32,6 +32,7 @@ On 02/06/2015 the BBC removed some metadata resources used by get_iplayer to loc
 
 On 02/06/2015 the BBC removed some metadata resources (XML playlists) formerly used by get_iplayer to extract media stream identifiers for on-demand programmes.  From 2.91, those resources were only used as a backup in the event that you did not have the XML::Simple Perl module installed.  That backup mechanism no longer works, so you must have the XML::Simple module installed. Without the module you will see this error:
 
+    WARNING: Please download and run latest installer or install the XML::Simple Perl module for more accurate programme metadata.
     ERROR: Failed to get version pid metadata from iplayer site
 
 The XML::Simple module is provided by the Windows installer.  Users on other platforms should the consult the installation instructions(see below). 
