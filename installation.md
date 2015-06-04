@@ -40,18 +40,19 @@ get_iplayer runs on Linux/Unix (numerous flavours supported), OS X (10.5+) or Wi
 
 * Perl 5.8.8+ is required
 
-One Perl module (with dependencies) is required for get_iplayer:
+Two Perl modules (with dependencies) are required for get_iplayer:
 
 * LWP - Required for HTTP access to BBC servers
+* XML::Simple - Required for extracting programme metadata
+
+Users of Perl 5.22 and higher must install the `CGI` module separately to use the Web PVR Manager
 
 Other Perl modules are recommended for added functionality:
 
-* CGI - Users of Perl 5.22 and higher must install CGI separately to use the Web PVR Manager
 * MP3::Info - Catalogue MP3 files in *localfiles* plugin
 * MP3::Tag - Full ID3 tagging of MP3 files
 * Net::SMTP::SSL and Authen::SASL - Send search results via SSL secure email (e.g. GMail, Yahoo Mail)
 * Net::SMTP::TLS::ButMaintained (preferred) or Net::SMTP::TLS - Send search results via TLS secure email (e.g., GMail, iCloud)
-* XML::Simple - Parse [BBC RDF metadata](http://www.bbc.co.uk/ontologies/programmes/2009-09-07.shtml) to extract media links from BBC brand pages and programme sites. Supports --pid-recursive option.
 
 <a name="requirements-programs"></a>
 ### External Programs
