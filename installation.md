@@ -45,7 +45,7 @@ Two Perl modules (with dependencies) are required for get_iplayer:
 * LWP - Required for HTTP access to BBC servers
 * XML::Simple - Required for extracting programme metadata
 
-Users of Perl 5.22 and higher must install the `CGI` module separately to use the Web PVR Manager
+Users of Perl 5.22 and higher must install the CGI module separately to use the Web PVR Manager
 
 Other Perl modules are recommended for added functionality:
 
