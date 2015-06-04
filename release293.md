@@ -35,7 +35,7 @@ On 02/06/2015 the BBC removed some metadata resources (XML playlists) formerly u
     WARNING: Please download and run latest installer or install the XML::Simple Perl module for more accurate programme metadata.
     ERROR: Failed to get version pid metadata from iplayer site
 
-The XML::Simple module is provided by the Windows installer.  Users on other platforms should the consult the installation instructions (see below). 
+The XML::Simple module is provided by the Windows installer and is part of the system Perl in OS X.  Linux/Unix users should consult the installation instructions (see below). 
 
 ### 4. Other changes
 
