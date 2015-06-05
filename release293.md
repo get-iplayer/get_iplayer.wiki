@@ -22,6 +22,7 @@ On 02/06/2015 the BBC removed the listing feeds used by get_iplayer to populate 
 - You can no longer search TV programmes for signed or audio described versions. That facility is unlikely ever to return. However, you should still be able to download those versions where available.
 - You can no longer search TV programmes by category. That facility is unlikely ever to return. Category information will not appear in search results (for the present a blank space will be displayed).
 - Programmes broadcast exclusively on red button streams that were formerly available to get_iplayer will no longer be available.
+
 **REMEMBER**: Any programme not in your data caches (and thus not found in your search results) should still be available with `--pid <PID>` or `--url <URL>`.
 
 ### 2. Live TV and radio streaming
