@@ -66,8 +66,8 @@ The WPM is installed along with the CLI.
 
 Although not officially connected to the get_iplayer project, there is a desktop graphical front end for get_iplayer called giPlayer.  It's a simple Python/GTK program that has a .deb for easy installation on Ubuntu.  It also comes with both Chrome and Firefox browser extensions to let you easily launch the program whilst browsing any TV or Radio entry on the iPlayer web site to let you download what you were viewing in your browser.
 
-See their web site...
+See their web site:
 
 <http://sourceforge.net/projects/giplayer/files>
 
-For more information.
+for more information.
