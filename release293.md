@@ -46,7 +46,7 @@ The XML::Simple module is provided by the Windows installer and is part of the s
 
 ## Fixed
 
-- Fixed "Not a SCALAR reference at get_iplayer.pl line 7099" errors. There should no longer be any need to use `–exclude-supplier=akamai` or `–exclude-supplier=limelight` to work around those errors.
+- Fixed "Not a SCALAR reference at get_iplayer.pl line 7099" errors. There should no longer be any need to use `--exclude-supplier=akamai` or `--exclude-supplier=limelight` to work around those errors.
 - Fixed problem with future repeat overwriting previous broadcast of same programme in cache data.
 - Fixed problem with downloading "open subtitles" programme versions with embedded subtitles (e.g., opera broadcasts).
 
