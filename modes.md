@@ -121,7 +121,7 @@ A few examples:
 Below are representative values for recordings made with each of the TV recording modes.
 
 |Recording Mode|Access Method|Video Codec|Video Resolution|Video Bitrate|Audio Codec|Audio Bitrate|Overall Bitrate|
-|----------------|-------------|-----------|----------------|-------------|-------------|-----------|-------------|---------------|  
+|--------------|-------------|-----------|----------------|-------------|-----------|-------------|---------------|
 |**flashhd**|RTMP streaming|H.264|1280 x 720|2301 kbps|AAC|96 kbps|2400 kbps|  
 |**flashvhigh**|RTMP streaming|H.264|832 x 468|1404 kbps|AAC|96 kbps|1505 kbps|  
 |**flashhigh**|RTMP streaming|H.264|640 x 360|700 kbps|AAC|96 kbps|801 kbps| 
@@ -154,8 +154,9 @@ Below are representative values for recordings made with each of the radio recor
 The tables below detail how recording mode shortcuts are expanded into lists of mode values.
 
 #### TV Shortcuts
-|Shortcut|Modes|Notes|  
-|--------|-----|-----|  
+
+|Shortcut|Modes|Notes|
+|--------|-----|-----|
 |**good**|flashhigh,flashstd,flashnormal,flashlow||
 |**better**|flashvhigh + 'good'||
 |**best**|flashhd + 'better'||
@@ -170,8 +171,8 @@ The tables below detail how recording mode shortcuts are expanded into lists of 
 
 #### Live TV Shortcuts
 
-|Shortcut|Modes|Notes|  
-|--------|-----|-----|  
+|Shortcut|Modes|Notes|
+|--------|-----|-----|
 |**good**|hlshigh,hlsstd,hlslow||
 |**better**|hlsvhigh + 'good'||
 |**vbetter**|hlssd + 'better'||
@@ -180,8 +181,8 @@ The tables below detail how recording mode shortcuts are expanded into lists of 
 
 #### Radio Shortcuts
 
-|Shortcut|Modes|Notes|  
-|--------|-----|-----|  
+|Shortcut|Modes|Notes|
+|--------|-----|-----|
 |**flashaac**|flashaachigh,flashaacstd,flashaaclow||
 |**flash**|synonym for 'flashaac'||
 |**rtmp**|same as 'flash'|for backwards compatibility|
