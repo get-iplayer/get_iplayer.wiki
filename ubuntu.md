@@ -25,7 +25,7 @@ The [get-iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer)
 
     	sudo apt-get update
 
-3. Install get_iplayer from PPA with dependencies and upgrade rtmpdump:
+3. Install get_iplayer from PPA with dependencies and install/upgrade rtmpdump:
 
     	sudo apt-get install get-iplayer rtmpdump
     
