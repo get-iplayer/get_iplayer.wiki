@@ -35,11 +35,7 @@ The [get-iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer)
 
         sudo apt-get install rtmpdump
 
-5. Optionally, install additional dependencies (only required for regional/local radio programmes)
-
-        sudo apt-get install mplayer
-    
-6. Run CLI with:
+5. Run CLI with:
 
     	get_iplayer [...]
 
