@@ -24,7 +24,7 @@ These instructions are for Mageia 4. These instructions assume you are logged in
 
 2. Install get_iplayer
 
-    The version of get_iplayer packaged for Mageia 4 is obsolete and broken. Use the [manual installation instructions](manual) to install the latest get_iplayer CLI.
+    The version of get_iplayer packaged for Mageia 4 is obsolete and broken. Use the [manual installation instructions](manual#manual-cli) to install the latest get_iplayer CLI.
 
 3. Install Perl modules
 
@@ -65,4 +65,4 @@ These instructions are for Mageia 4. These instructions assume you are logged in
 
 ### Web PVR Manager (WPM)
 
-The WPM is not installed with the get_iplayer package.  Use the [manual installation procedure](manual).
+The WPM is not installed with the get_iplayer package.  Use the [manual installation procedure](manual#manual-wpm).
