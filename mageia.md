@@ -36,4 +36,4 @@ These instructions are for Mageia 5. Information for Mageia 4 can be found [here
 
 ### Web PVR Manager (WPM)
 
-The WPM is not installed with the get_iplayer package.  Use the [manual installation procedure](manual).
+The WPM is not installed with the get_iplayer package.  Use the [manual installation procedure](manual#manual-wpm).
