@@ -129,7 +129,7 @@ Below are representative values for recordings made with each of the TV recordin
 |**flashnormal**|RTMP streaming|H.264|512 x 288|672 kbps|AAC|128 kbps|841 kbps|  
 |**flashlow**|RTMP streaming|H.264|512 x 288|304 kbps|AAC|96 kbps|404 kbps|  
 |**hlshd**|HLS streaming (live)|H.264|1280 x 720|3500 kbps|AAC|128 kbps|3643 kbps|  
-|**hlshd**|HLS streaming (on-demand)|H.264|1280 x 720|3500 kbps|AAC|128 kbps|2800 kbps|  
+|**hlshd**|HLS streaming|H.264|1280 x 720|2800 kbps|AAC|128 kbps|2128 kbps|  
 |**hlssd**|HLS streaming (live)|H.264|1024 x 756|2000 kbps|AAC|128 kbps|2081 kbps|  
 |**hlsvhigh**|HLS streaming|H.264|832 x 468|1404 kbps|AAC|96 kbps|1496 kbps|  
 |**hlshigh**|HLS streaming|H.264|640 x 360|700 kbps|AAC|96 kbps|801 kbps| 
