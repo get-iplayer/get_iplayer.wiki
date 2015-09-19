@@ -16,7 +16,7 @@ Windows users can go to **get_iplayer -> Help -> get_iplayer Example Commands** 
 
 ### User Forums and Beginner Guides
 
-User forums, along with guides for get_iplayer beginners, may be found at:
+User forums and guides for get_iplayer beginners may be found at:
 
 <https://squarepenguin.co.uk/forums/>
 
