@@ -26,7 +26,7 @@ For questions about get_iplayer or to suggest improvements, there is a mailing l
 
 <http://lists.infradead.org/mailman/listinfo/get_iplayer>  
 
-Before posting to the mailing list search the archive here:
+Before posting to the mailing list search the archive:
 
 <http://www.mail-archive.com/get_iplayer@lists.infradead.org/>
 
@@ -36,7 +36,7 @@ to see if your question has already been asked and answered.
 
 * **ALL** usage queries, feature requests or problem reports should go to the user forums or mailing list.  Only **verifiable** bug reports should be posted to the GitHub [issue tracker](issues).
 
-* Bug fixes will be tracked only on GitHub.  If you post what you think is a bug on the user forums or mailing list, check the [issue tracker](issues) to see if it has been accepted.
+* Bug fixes and enhancements will be tracked only on GitHub.  If you post what you think is a bug on the user forums or mailing list, check the [issue tracker](issues) to see if it has been accepted.
 
 * Do **NOT** contact the get_iplayer maintainer directly.  Your query will go unanswered.
 
