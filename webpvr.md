@@ -16,6 +16,12 @@ It is also recommended to install [VLC Media Player](http://www.videolan.org/vlc
 
 ## Usage
 
+### DO THIS EVERY TIME YOU RUN THE WEB PVR MANAGER
+
+1. Select the programme types you wish to search by ticking the appropriate **Programme type** boxes in the **Search** tab. Only BBC TV programmes are indexed and searched by default, so you MUST select additional types for them to be included in your search results.
+
+2. Click the **Refresh Cache** button to open a new browser window/tab where the programme data cache will be updated. You MUST do this in order to find the latest programmes in your search results. Leave that window open to automatically refresh the cache at periodic intervals. 
+
 ### Page Tabs
 
 There are several different tabs along the top of the page:
