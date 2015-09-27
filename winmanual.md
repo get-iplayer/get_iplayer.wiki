@@ -14,11 +14,11 @@ Use the CPAN client from your Perl distribution to install additional modules fo
 
 You will need to locate or build the external programs yourself.  You can see the versions used by the get_iplayer Windows installer if you download this file:
 
-<http://www.infradead.org/get_iplayer_win/get_iplayer_config_latest.ini>
+<https://raw.githubusercontent.com/get-iplayer/get_iplayer/master/windows/get_iplayer_config.ini>
 
 The file is in INI format.  The "url" value in each section contains the  download URL for that program.  Extract the downloaded archives and install the binaries to your location of choice.
 
-**NOTE:** LAME and VLC support obsolete functionality and thus are not generally required for manual installation.  They appear in the above .INI file for use by the Windows installer.  If you wish to use VLC as media viewer, perform a full VLC installation separately.
+**NOTE:** MPlayer, LAME and VLC support obsolete functionality and thus are not required for manual installation.  They appear in the above .INI file for use by the Windows installer.  If you wish to use VLC as media viewer, perform a full VLC installation separately.
 
 ### Command-line Interface (CLI)
 
