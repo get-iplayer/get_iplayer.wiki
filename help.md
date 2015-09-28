@@ -34,7 +34,7 @@ to see if your question has already been asked and answered.
 
 ### Support Requests
 
-* **ALL** usage queries, feature requests or problem reports should go to the user forums or mailing list.  Only **verifiable** bug reports should be posted to the GitHub [issue tracker](issues).
+* **ALL** usage queries, feature requests or problem reports should go to the user forums or mailing list.  Only **verifiable** bug reports should be posted to the GitHub [issue tracker](issues). **DO NOT USE THE ISSUE TRACKER FOR USER SUPPORT**.  If you do, you will referred to the user forums.
 
 * Bug fixes and enhancements will be tracked only on GitHub.  If you post what you think is a bug on the user forums or mailing list, check the [issue tracker](issues) to see if it has been accepted.
 
