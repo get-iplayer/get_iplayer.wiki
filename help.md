@@ -14,15 +14,15 @@ Linux/Unix/OS X users who installed a packaged version of get_iplayer may have a
 
 Windows users can go to **get_iplayer -> Help -> get_iplayer Example Commands** in the Start menu.  If you are using the Windows 8 Start screen you will need to show "All Apps" to see the **get_iplayer Example Commands** button.  The Windows shortcut will take you to the [Usage and Examples](documentation) page in this wiki.
 
-### User Forums and Beginner Guides
+### Support Forums and Beginner Guides
 
-User forums and guides for get_iplayer beginners may be found at:
+Support forums and guides for get_iplayer beginners may be found at:
 
 <https://squarepenguin.co.uk/forums/>
 
 ### Mailing List
 
-For questions about get_iplayer or to suggest improvements, there is a mailing list:
+There is a low-traffic mailing list for get_iplayer:
 
 <http://lists.infradead.org/mailman/listinfo/get_iplayer>  
 
