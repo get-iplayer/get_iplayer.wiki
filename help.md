@@ -14,9 +14,9 @@ Linux/Unix/OS X users who installed a packaged version of get_iplayer may have a
 
 Windows users can go to **get_iplayer -> Help -> get_iplayer Example Commands** in the Start menu.  If you are using the Windows 8 Start screen you will need to show "All Apps" to see the **get_iplayer Example Commands** button.  The Windows shortcut will take you to the [Usage and Examples](documentation) page in this wiki.
 
-### Support Forums and Beginner Guides
+### Support Forums and User Guides
 
-Support forums and guides for get_iplayer beginners may be found at:
+Support forums and guides for get_iplayer users may be found at:
 
 <https://squarepenguin.co.uk/forums/>
 
@@ -34,7 +34,7 @@ to see if your question has already been asked and answered.
 
 ### Support Requests
 
-* **ALL** usage queries, feature requests or problem reports should go to the user forums or mailing list.  Only **verifiable** bug reports should be posted to the GitHub [issue tracker](issues). **DO NOT USE THE ISSUE TRACKER FOR USER SUPPORT**.  If you do, you will referred to the support forums.
+* **ALL** usage queries, feature requests or problem reports should go to the user forums or mailing list.  Only **verifiable** bug reports should be posted to the GitHub [issue tracker](issues). **DO NOT USE THE ISSUE TRACKER FOR USER SUPPORT**. If you do, you will only be referred to the support forums.
 
 * Bug fixes and enhancements will be tracked only on GitHub.  If you post what you think is a bug on the user forums or mailing list, check the [issue tracker](issues) to see if it has been accepted.
 
