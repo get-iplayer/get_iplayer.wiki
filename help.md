@@ -36,7 +36,7 @@ to see if your question has already been asked and answered.
 
 * **ALL** usage queries, feature requests or problem reports should go to the user forums or mailing list.  Only **verifiable** bug reports should be posted to the GitHub [issue tracker](issues). **DO NOT USE THE ISSUE TRACKER FOR USER SUPPORT**. If you do, you will only be referred to the support forums.
 
-* Bug fixes and enhancements will be tracked only on GitHub.  If you post what you think is a bug on the user forums or mailing list, check the [issue tracker](issues) to see if it has been accepted.
+* Bug fixes and enhancements will be tracked only on GitHub.  If you post what you think is a bug on the support forums or mailing list, check the [issue tracker](issues) to see if it has been accepted.
 
 * Do **NOT** contact the get_iplayer maintainer directly.  Your query will go unanswered.
 
