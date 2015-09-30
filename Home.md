@@ -10,7 +10,7 @@
 
 [Getting Help](help)
 
-[Support Forums and Beginner Guides](http://squarepenguin.co.uk) (external link)
+[Support Forums and User Guides](http://squarepenguin.co.uk) (external link)
 
 [Unix Manual Page](manpage)
 
