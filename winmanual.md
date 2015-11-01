@@ -57,7 +57,7 @@ You will need to locate or build the external programs yourself.  You can see th
 7. Create the config directory and install plugins
 
     	mkdir "%USERPROFILE%\.get_iplayer\plugins"
-        copy plugins\*.plugin "%USERPROFILE%\.get_iplayer\plugins"
+        copy c:\tmp\get_iplayer\plugins\*.plugin "%USERPROFILE%\.get_iplayer\plugins"
 
 8. Configure external programs
 
