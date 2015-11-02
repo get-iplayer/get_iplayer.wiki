@@ -65,8 +65,6 @@ You will need to locate or build the external programs yourself.  You can see th
 
 		get_iplayer --prefs-add --rtmpdump="C:\path\to\rtmpdump.exe" --ffmpeg="C:\path\to\ffmpeg.exe" --atomicparsley="C:\path\to\atomicparsley.exe"
 
-*rtmpdump **will** require installing. See [rtmpdump home page](http://rtmpdump.mplayerhq.hu/), open the download page and choose the latest version suitable for your computer.
-
 9. Configure output directory
 
 	Programmes will be downloaded to the working directory by default, so you will probably want to configure a permanent output directory.  The example below is the configuration used by the Windows installer version, but you may configure any directory of your choice.
