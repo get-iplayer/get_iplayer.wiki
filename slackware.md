@@ -47,12 +47,10 @@ These instructions are for Slackware / Salix 14.1. Differences between the two a
 	The file contents should be **exactly** as shown below (the order is important):
 
 		rtmpdump
-		libmp4v2
-		faac 
-		xvidcore
 		lame
 		x264
-		ffmpeg | RTMP=yes FAAC=yes XVID=yes
+		xvidcore
+		ffmpeg | LAME=yes X264=yes XVID=yes
 		id3lib
 		id3v2
 		perl-http-date
