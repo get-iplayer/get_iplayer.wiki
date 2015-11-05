@@ -77,7 +77,7 @@ These instructions are for Slackware / Salix 14.1. Differences between the two a
 		perl-MP3-Info
 		get_iplayer
 
-	If you require additional options for ffmpeg, adjust the queuefile options accordingly.  See:
+	The above ffmpeg options are the minimum necessary for get_iplayer. If you require additional options for ffmpeg, adjust the queuefile options accordingly.  See:
 
 	<http://slackbuilds.org/repository/14.1/multimedia/ffmpeg/>
 
@@ -123,7 +123,7 @@ These instructions are for Slackware / Salix 14.1. Differences between the two a
 
         sbopkg -i get_iplayer-full
 
-	When prompted to confirm the queuefile options for ffmpeg (RTMP=yes FAAC=yes XVID=yes), enter **q** to accept.  All packages will then be downloaded, built and installed.
+	When prompted to confirm the queuefile options for ffmpeg (LAME=yes X264=yes XVID=yes), enter **q** to accept.  All packages will then be downloaded, built and installed.
 
 	#### Salix
 
@@ -131,7 +131,7 @@ These instructions are for Slackware / Salix 14.1. Differences between the two a
 
         sudo sbopkg -i get_iplayer-salix
 
-	The principal difference between the Slackware and Salix installations is that the Salix build of ffmpeg will be linked with  more external libraries but will not be linked with the FAAC codec library.  As mentioned above, you can change the options for building ffmpeg in Slackware  Either build will support all the formats necessary for get_iplayer.
+	The principal difference between the Slackware and Salix installations is that the Salix build of ffmpeg will be linked with more external libraries. As mentioned above, you can change the options for building ffmpeg in Slackware  Either build will support all the formats necessary for get_iplayer.
 
 4. Install AtomicParsley
 
@@ -148,6 +148,7 @@ These instructions are for Slackware / Salix 14.1. Differences between the two a
 5. Install additional Perl modules
 
     If you wish to use the MP3::Tag module for better MP3 tagging, or you require the Net::SMTP::TLS::ButMaintained module for TLS email, additional Perl modules may be installed using the [local::lib method](manual#manual-perl-locallib).	
+
 6. Run CLI with:
 
     	get_iplayer [...]
