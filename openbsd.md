@@ -2,7 +2,7 @@
 
 ## OpenBSD
 
-These instructions are for OpenBSD 5.8-release.  The instructions assume that you are logged in as root, but you may perform the installation commands with `sudo`.
+These instructions are for OpenBSD 5.8.  The instructions assume that you are logged in as root, but you may perform the installation commands with `sudo`.
 
 ### Command-line Interface (CLI)
 
