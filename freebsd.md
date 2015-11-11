@@ -16,15 +16,15 @@ These instructions are for FreeBSD / PC-BSD 10.2-RELEASE.  The instructions assu
 
         pkg install get_iplayer
 
-3. Install external programs
+3. Install additional external programs
 
         pkg install AtomicParsley id3v2 ffmpeg
 
     **FreeBSD Only:** The `--aactomp3` option for get_iplayer will not work with the packaged version of ffmpeg because it is not built with support for the LAME MP3 encoder.
 
-4. Install Perl modules
+4. Install additional Perl modules
 
-        pkg install p5-MP3-Tag p5-MP3-Info p5-XML-Simple p5-Net-SMTP-SSL p5-Net-SMTP-TLS-ButMaintained
+        pkg install p5-MP3-Tag p5-MP3-Info p5-Net-SMTP-SSL p5-Net-SMTP-TLS-ButMaintained
 
 5. Run CLI:
 
