@@ -8,7 +8,7 @@ These instructions are for FreeBSD / PC-BSD 10.2-RELEASE.  The instructions assu
 
 1. Install Perl
 
-        pkg install perl
+        pkg install perl5
 
     NOTE: Perl will likely already be installed if you installed a desktop environment.
 
