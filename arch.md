@@ -8,7 +8,7 @@ These instructions are for Arch Linux
 
 1. Install packages available in official repositories
 
-		sudo pacman -S rtmpdump ffmpeg id3v2 perl-xml-simple perl-mp3-info
+		sudo pacman -S rtmpdump ffmpeg id3v2 atomicparsley perl-xml-simple perl-mp3-info
 
 2. Prepare to build packages from Arch User Repository (AUR)
 
@@ -40,45 +40,7 @@ These instructions are for Arch Linux
 		makepkg -s
 		sudo pacman -U get_iplayer-git*.tar.xz
 
-4. Install AtomicParsley
-
-	There are 2 AUR packages for AtomicParsley.  The *atomicparsley* package is very old and not recommended for use with get_iplayer.  The *atomicparsley-largefiles-hg* package installs the latest development version of AtomicParsley.  However, it requires you to install Mercurial and its dependencies.
-
-		cd ~/abs
-		curl -kLO https://aur.archlinux.org/packages/at/atomicparsley/atomicparsley.tar.gz
-		tar xzf atomicparsley.tar.gz
-		cd atomicparsley
-		makepkg -s
-		sudo pacman -U atomicparsley*.tar.xz
-
-	OR
-
-		cd ~/abs
-		curl -kLO https://aur.archlinux.org/packages/at/atomicparsley-largefile-hg/atomicparsley-largefile-hg.tar.gz
-		tar xzf atomicparsley-largefile-hg.tar.gz
-		cd atomicparsley-largefile-hg
-		makepkg -s
-		sudo pacman -U atomicparsley-largefile-hg*.tar.xz
-
-	If you want to install a modern version of AtomicParsley without also installing Mercurial and its dependencies, you can build from source.  Use the following procedure to build the latest version:
-
-	If you haven't already done so, install required development tools:
-
-        sudo pacman -S --needed base-devel
-        
-    Now download and build AtomicParsley
-
-		cd ~/abs
-        curl -kLO https://bitbucket.org/wez/atomicparsley/get/tip.zip
-        unzip tip.zip
-        cd wez*
-        ./autogen.sh
-        ./configure
-        make
-        sudo make install
-
-
-5. Install Perl modules
+4. Install Perl modules
 
 	If you haven't already done so, install required development tools:
 
