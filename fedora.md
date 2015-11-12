@@ -22,10 +22,6 @@ These instructions are for Fedora 23.
 
 4. Post-install
 
-    You may notice that the get_iplayer package pulls in the vlc-core package.  If you wish to use the full VLC media player, you must install it separately:
-
-        sudo dnf install vlc
-
     If you need help adding support for the media formats produced by get_iplayer, start here:
 
     <https://ask.fedoraproject.org/en/question/9111/sticky-what-plugins-do-i-need-to-install-to-watch-movies-and-listen-to-music/>
