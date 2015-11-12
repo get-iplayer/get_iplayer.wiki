@@ -14,11 +14,15 @@ These instructions are for Arch Linux
 
 	Although not covered here, you may also be able to install the AUR packages with an AUR helper, for example, [Yaourt](https://wiki.archlinux.org/index.php/Yaourt).
 
-	First, make a base directory for the package builds:
+	Install required development tools:
+
+		sudo pacman -S --needed base-devel
+
+	Make a base directory for the package builds:
 
 		mkdir ~/abs
 
-	Then download, build and install each package in turn, as shown below.
+	Download, build and install each package in turn, as shown below.
 
 3. Install get_iplayer
 
@@ -42,11 +46,7 @@ These instructions are for Arch Linux
 
 4. Install Perl modules
 
-	If you haven't already done so, install required development tools:
-
-		sudo pacman -S --needed base-devel
-		
-	Then proceed to installing the remaining Perl modules:
+	Install the remaining Perl modules:
 
 		cd ~/abs
 		curl -kLO https://aur.archlinux.org/cgit/aur.git/snapshot/perl-mp3-tag.tar.gz
