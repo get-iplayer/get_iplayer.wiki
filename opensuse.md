@@ -2,7 +2,7 @@
 
 ## openSUSE
 
-These instructions are for openSUSE 13.1.
+These instructions are for openSUSE 13.2.
 
 ### Command-line Interface (CLI)
 
@@ -18,18 +18,17 @@ These instructions are for openSUSE 13.1.
 
 3. Install get_iplayer package and dependencies
 
-    The get_iplayer package in the [Packman](http://packman.links2linux.org/package/get_iplayer) repository has not been updated to 2.83+ and thus should not be used.  You can find an updated package supplied through the openSUSE Build Service: 
+    The get_iplayer package in the [Packman](http://packman.links2linux.org/package/get_iplayer) repository is no longer maintained and should not be used.  You can find a package supplied through the openSUSE Build Service: 
 
     <http://software.opensuse.org/package/get_iplayer>
 
     Although labelled as unstable, the package should be safe to install. You may opt for one-click installation, or you may download the RPM file and install it manually (use current version and rpm):
 
-    	sudo zypper install get_iplayer-2.85-5.1.noarch.rpm
+    	sudo zypper install get_iplayer-2.94-3.1.noarch.rpm
 
 4. Install components not installed with get_iplayer package
 
     	sudo zypper install perl-MP3-Tag perl-Net-SMTP-SSL perl-Authen-SASL id3v2
-
 
 5. Install additional Perl modules
 
@@ -49,24 +48,13 @@ These instructions are for openSUSE 13.1.
 
 6. Install AtomicParsley
 
-    You are encouraged to install a modern version of AtomicParsley from source.  Use the following procedure to build the latest version:
-
-        sudo zypper install automake autoconf make gcc gcc-c++ zlib-devel
-        curl -kLO https://bitbucket.org/wez/atomicparsley/get/tip.zip
-        unzip tip.zip
-        cd wez*
-        ./autogen.sh
-        ./configure
-        make
-        sudo make install
-
-    If you can't install from source, you can find an old version in third-party packages supplied through the openSUSE Build Service:
+    The official openSUSE repositories do not provide a package for AtomicParsley.  You can find a third-party package supplied through the openSUSE Build Service: 
 
     <http://software.opensuse.org/package/AtomicParsley>
 
-    Although labelled as unstable, these packages should be safe to install. You may opt for one-click installation, or you may download the RPM files and install them manually (amend file names as needed):
+    Although labelled as unstable, the package should be safe to install. You may opt for one-click installation, or you may download the RPM file and install it manually (amend file name as needed):
 
-    	sudo zypper install AtomicParsley-0.9.2+svn110-3.1.i586.rpm
+    	sudo zypper install AtomicParsley-0.9.6-2.1.x86_64.rpm
 
     NOTE: Download the correct AtomicParsley RPM for your system architecture.
 
