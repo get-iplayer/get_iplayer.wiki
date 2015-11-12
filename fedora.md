@@ -20,13 +20,7 @@ These instructions are for Fedora 23.
 
     If you wish to use the MP3::Tag module for better MP3 tagging, or you require support for TLS email, additional Perl modules may be installed using the [local::lib method](manual#manual-perl-locallib).	
 
-4. Post-install
-
-    If you need help adding support for the media formats produced by get_iplayer, start here:
-
-    <https://ask.fedoraproject.org/en/question/9111/sticky-what-plugins-do-i-need-to-install-to-watch-movies-and-listen-to-music/>
-
-5. Run CLI with:
+4. Run CLI with:
 
     	get_iplayer [...]
 
