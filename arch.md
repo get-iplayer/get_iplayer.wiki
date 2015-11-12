@@ -25,7 +25,7 @@ These instructions are for Arch Linux
 	There are 2 AUR packages for get_iplayer. The *get_iplayer* package installs a release version of get_iplayer. The *get_iplayer-git* package installs a later development snapshot of get_iplayer, so it may contain new features or changes not incorporated in the current release version.
 
 		cd ~/abs
-		curl -kLO https://aur.archlinux.org/packages/ge/get_iplayer/get_iplayer.tar.gz
+		curl -kLO https://aur.archlinux.org/cgit/aur.git/snapshot/get_iplayer.tar.gz
 		tar xzf get_iplayer.tar.gz
 		cd get_iplayer
 		makepkg -s
@@ -34,7 +34,7 @@ These instructions are for Arch Linux
 	OR
 
 		cd ~/abs
-		curl -kLO https://aur.archlinux.org/packages/ge/get_iplayer-git/get_iplayer-git.tar.gz
+		curl -kLO https://aur.archlinux.org/cgit/aur.git/snapshot/get_iplayer-git.tar.gz
 		tar xzf get_iplayer-git.tar.gz
 		cd get_iplayer-git
 		makepkg -s
@@ -49,14 +49,14 @@ These instructions are for Arch Linux
 	Then proceed to installing the remaining Perl modules:
 
 		cd ~/abs
-		curl -kLO https://aur.archlinux.org/packages/pe/perl-mp3-tag/perl-mp3-tag.tar.gz
+		curl -kLO https://aur.archlinux.org/cgit/aur.git/snapshot/perl-mp3-tag.tar.gz
 		tar xzf perl-mp3-tag.tar.gz
 		cd perl-mp3-tag
 		makepkg -s
 		sudo pacman -U perl-mp3-tag*.tar.xz
 	
 		cd ~/abs
-		curl -kLO https://aur.archlinux.org/packages/pe/perl-net-smtp-tls/perl-net-smtp-tls.tar.gz
+		curl -kLO https://aur.archlinux.org/cgit/aur.git/snapshot/perl-net-smtp-tls.tar.gz
 		tar xzf perl-net-smtp-tls.tar.gz
 		cd perl-net-smtp-tls
 		makepkg -s
