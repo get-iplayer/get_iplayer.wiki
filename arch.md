@@ -24,7 +24,25 @@ These instructions are for Arch Linux
 
 	Download, build and install each package in turn, as shown below.
 
-3. Install get_iplayer
+3. Install Perl modules
+
+	Install additional Perl modules:
+
+		cd ~/abs
+		curl -kLO https://aur.archlinux.org/cgit/aur.git/snapshot/perl-mp3-tag.tar.gz
+		tar xzf perl-mp3-tag.tar.gz
+		cd perl-mp3-tag
+		makepkg -s
+		sudo pacman -U perl-mp3-tag*.tar.xz
+	
+		cd ~/abs
+		curl -kLO https://aur.archlinux.org/cgit/aur.git/snapshot/perl-net-smtp-tls.tar.gz
+		tar xzf perl-net-smtp-tls.tar.gz
+		cd perl-net-smtp-tls
+		makepkg -s
+		sudo pacman -U perl-net-smtp-tls*.tar.xz
+
+4. Install get_iplayer
 
 	There are 2 AUR packages for get_iplayer. The *get_iplayer* package installs a release version of get_iplayer. The *get_iplayer-git* package may install a later development snapshot of get_iplayer, so it may contain new features or changes not incorporated in the current release version. If in doubt, install the *get_iplayer" package.
 
@@ -43,24 +61,6 @@ These instructions are for Arch Linux
 		cd get_iplayer-git
 		makepkg -s
 		sudo pacman -U get_iplayer-git*.tar.xz
-
-4. Install Perl modules
-
-	Install the remaining Perl modules:
-
-		cd ~/abs
-		curl -kLO https://aur.archlinux.org/cgit/aur.git/snapshot/perl-mp3-tag.tar.gz
-		tar xzf perl-mp3-tag.tar.gz
-		cd perl-mp3-tag
-		makepkg -s
-		sudo pacman -U perl-mp3-tag*.tar.xz
-	
-		cd ~/abs
-		curl -kLO https://aur.archlinux.org/cgit/aur.git/snapshot/perl-net-smtp-tls.tar.gz
-		tar xzf perl-net-smtp-tls.tar.gz
-		cd perl-net-smtp-tls
-		makepkg -s
-		sudo pacman -U perl-net-smtp-tls*.tar.xz
 
 ### Web PVR Manager (WPM)
 
