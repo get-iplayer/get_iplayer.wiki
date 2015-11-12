@@ -2,7 +2,7 @@
 
 ## Fedora
 
-These instructions are for Fedora 20.
+These instructions are for Fedora 23.
 
 ### Command-line Interface (CLI)
 
@@ -12,7 +12,7 @@ These instructions are for Fedora 20.
 
 2. Install get_iplayer and dependencies
 
-        sudo dbf install get_iplayer
+        sudo dnf install get_iplayer
 
 3. Install additional Perl modules
 
