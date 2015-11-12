@@ -44,7 +44,7 @@ These instructions are for Arch Linux
 
 4. Install get_iplayer
 
-	There are 2 AUR packages for get_iplayer. The *get_iplayer* package installs a release version of get_iplayer. The *get_iplayer-git* package may install a later development snapshot of get_iplayer, so it may contain new features or changes not incorporated in the current release version. However, the *get_iplayer-git* requires installation of the *git* revision control system in order to retrieve the get_iplayer code. If in doubt, install the *get_iplayer" package.
+	There are 2 AUR packages for get_iplayer. The *get_iplayer* package installs a release version of get_iplayer. The *get_iplayer-git* package may install a later development snapshot of get_iplayer, so it may contain new features or changes not incorporated in the current release version. However, the *get_iplayer-git* package requires installation of the *git* revision control system in order to retrieve the get_iplayer code. If in doubt, install the *get_iplayer" package.
 
 		cd ~/abs
 		curl -kLO https://aur.archlinux.org/cgit/aur.git/snapshot/get_iplayer.tar.gz
