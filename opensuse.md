@@ -75,7 +75,7 @@ These instructions are for openSUSE 13.2.
 
     Although labelled as unstable, the package should be safe to install. You may opt for one-click installation, or you may download the RPM file and install it manually  (use current version and rpm):
 
-    	sudo zypper install get_iplayer-pvr-2.85-1.1.noarch.rpm
+    	sudo zypper install get_iplayer-pvr-2.94-1.1.noarch.rpm
 
 3. Launch the WPM in a terminal window with this command:
 
