@@ -40,7 +40,7 @@ These instructions are for openSUSE 13.2.
 
     Although labelled as unstable, these packages should be safe to install. You may opt for one-click installation, or you may download the RPM files and install them manually (amend file names as needed):
 
-        sudo zypper install perl-MP3-Info-1.23-7.1.i586.rpm
+        sudo zypper install perl-MP3-Info-1.24-1.1.noarch.rpm
 
     NOTE: Download the correct MP3::Info RPM for your system architecture.
 
