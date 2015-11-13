@@ -2,7 +2,7 @@
 
 ## openSUSE
 
-These instructions are for openSUSE 13.2.
+These instructions are for openSUSE Leap 42.1.
 
 ### Command-line Interface (CLI)
 
@@ -28,21 +28,15 @@ These instructions are for openSUSE 13.2.
 
 4. Install components not installed with get_iplayer package
 
-    	sudo zypper install perl-MP3-Tag perl-Net-SMTP-SSL perl-Authen-SASL id3v2
+    	sudo zypper install perl-MP3-Info perl-MP3-Tag perl-Net-SMTP-SSL perl-Authen-SASL id3v2
 
 5. Install additional Perl modules
 
-    The official openSUSE repositories do not provide packages for MP3::Info or Perl support for TLS secure email.  You can find third-party packages supplied through the openSUSE Build Service: 
+    The official openSUSE repositories do not provide packages for Perl support for TLS secure email.  You can find a third-party package supplied through the openSUSE Build Service: 
 
-    <http://software.opensuse.org/package/perl-MP3-Info>
-    
     <http://software.opensuse.org/package/perl-Net-SMTP-TLS>
 
-    Although labelled as unstable, these packages should be safe to install. You may opt for one-click installation, or you may download the RPM files and install them manually (amend file names as needed):
-
-        sudo zypper install perl-MP3-Info-1.24-1.1.noarch.rpm
-
-    NOTE: Download the correct MP3::Info RPM for your system architecture.
+    Although labelled as unstable, this package should be safe to install. You may opt for one-click installation, or you may download the RPM file and install it manually (amend file name as needed):
 
     	sudo zypper install perl-Net-SMTP-TLS-0.12-6.1.noarch.rpm
 
