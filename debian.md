@@ -16,7 +16,13 @@ https://packages.debian.org/testing/get-iplayer
  
 2. Install ffmpeg from backports repository
 
-    Add this line to `/etc/apt/sources.list`:
+    If you previously installed the libav-tools package from the stable repository, you may wish to remove it first:
+
+        apt-get autoremove libav-tools
+
+    You can also remove it after installing ffmpeg. The libav-tools package is upgraded during ffmpeg installation so that its utilities are linked to the ffmpeg equivalents (e.g., avconv -> ffmpeg), so you do not need libav-tools for get_iplayer.
+
+    To access the backports repository, add this line to `/etc/apt/sources.list`:
 
         deb http://ftp.uk.debian.org/debian jessie-backports main
 
