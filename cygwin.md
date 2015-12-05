@@ -15,7 +15,7 @@ These instructions assume you are using the 32-bit version of Cygwin, but 64-bit
       
     Install only the base system initially (accept the default package list). You will run setup-x86_64.exe again to install get_iplayer dependencies
 
-3. Copy setup-x86_64.exe to `C:\cygwin`
+3. Copy setup-x86.exe to `C:\cygwin`
 
 4. Follow the instructions at http://cygwinports.org/ to use the Cygwin Ports repository to install get_iplayer dependencies. Since you copied setup-x86.exe to `C:\cygwin`, your command would be:
 
