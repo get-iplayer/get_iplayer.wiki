@@ -13,7 +13,7 @@ These instructions are for the 32-bit version of Cygwin, but 64-bit Cygwin shoul
 
     NOTE: These instructions assume you choose `C:\cygwin` as your installation directory, so adjust accordingly if you opt for a different location.
       
-    Install only the base system initially (accept the default package list). You will run setup-x86_64.exe again to install get_iplayer dependencies
+    Install only the base system initially (accept the default package list). You will run setup-x86.exe again to install get_iplayer dependencies
 
 3. Copy setup-x86.exe to `C:\cygwin`
 
