@@ -1,7 +1,7 @@
 
 ## Cygwin
 
-These instructions assume you are using the 32-bit version of Cygwin, but 64-bit Cygwin should work as well. See https://cygwin.com for more information:
+These instructions are for the 32-bit version of Cygwin, but 64-bit Cygwin should work as well. See https://cygwin.com for more information:
 
 ### Cygwin and get_iplayer dependencies
 
