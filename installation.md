@@ -27,6 +27,7 @@
 - Windows
     * [Installer](winsetup)
     * [Manual Installation](winmanual)
+    * [Cygwin](cygwin)
 - Other
     - [Development Version](gipdev)
     - [Perlbrew](perlbrew)
