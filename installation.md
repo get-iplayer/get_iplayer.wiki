@@ -14,6 +14,7 @@
         - [Fedora](fedora)
         - [FreeBSD / PC-BSD](freebsd)
         - [Mageia](mageia)
+        - [NetBSD](netbsd)
         - [OpenBSD](openbsd)
         - [openSUSE](opensuse)
         - [Raspbian / Raspberry Pi](raspbian)
