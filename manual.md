@@ -49,7 +49,7 @@ This example is for the bash shell and assumes that your profile is loaded from 
 
 After your local library is set up, you can install modules with `cpanm Module::Name [Module::Name ...]`. For example, to install the Perl modules for get_iplayer:
 
-	cpanm LWP MP3::Info MP3::Tag Authen::SASL Net::SMTP::SSL Net::SMTP::TLS::ButMaintained XML::Simple
+	cpanm LWP XML::Simple MP3::Tag MP3::Info Authen::SASL Net::SMTP::SSL Net::SMTP::TLS::ButMaintained
 
 Users of Perl 5.22 and higher must also install the `CGI` module separately to use the Web PVR Manager
 
