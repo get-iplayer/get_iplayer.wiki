@@ -58,7 +58,7 @@ Users of Perl 5.22 and higher must also install the `CGI` module separately to u
 
 The external programs used by get_iplayer should be available in the package repositories for your system.  The package name will almost always be the same as the program itself.  For example, to install the utilities for get_iplayer in Fedora: 
 
-	sudo yum install rtmpdump ffmpeg mplayer atomicparsley id3v2
+	sudo yum install rtmpdump ffmpeg atomicparsley id3v2
 
 Replace `sudo yum install` with `sudo apt-get install` (Debian), `sudo zypper install` (openSUSE), `sudo pacman -S` (Arch Linux), `sudo pkg_add` (OpenBSD) or `sudo pkg install` (FreeBSD).
 
