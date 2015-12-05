@@ -1,25 +1,25 @@
 
 ## Cygwin
 
-These instructions assume you are using the 64-bit version of Cygwin, but 32-bit Cygwin should work as well. See https://cygwin.com for more information:
+These instructions assume you are using the 32-bit version of Cygwin, but 64-bit Cygwin should work as well. See https://cygwin.com for more information:
 
 ### Cygwin and get_iplayer dependencies
 
 1. Download Cygwin installer
 
-    https://cygwin.com/setup-x86_64.exe
+    https://cygwin.com/setup-x86.exe
 
 2. Run installer
 
-    NOTE: These instructions assume you choose `C:\cygwin64` as your installation directory, so adjust accordingly if you opt for a different location.
+    NOTE: These instructions assume you choose `C:\cygwin` as your installation directory, so adjust accordingly if you opt for a different location.
       
     Install only the base system initially (accept the default package list). You will run setup-x86_64.exe again to install get_iplayer dependencies
 
-3. Copy setup-x86_64.exe to `C:\cygwin64`
+3. Copy setup-x86_64.exe to `C:\cygwin`
 
-4. Follow the instructions at http://cygwinports.org/ to use the Cygwin Ports repository to install get_iplayer dependencies. Since you copied setup-x86_64.exe to `C:\cygwin64`, your command would be:
+4. Follow the instructions at http://cygwinports.org/ to use the Cygwin Ports repository to install get_iplayer dependencies. Since you copied setup-x86.exe to `C:\cygwin`, your command would be:
 
-        cygstart -- /setup-x86_64.exe -K http://cygwinports.org/ports.gpg
+        cygstart -- /setup-x86.exe -K http://cygwinports.org/ports.gpg
 
     Select the following packages for installation:
 
