@@ -2,7 +2,7 @@
 
 ## Raspbian / Raspberry Pi
 
-These instructions are for Raspbian wheezy.
+These instructions are for both Raspbian wheezy and Raspbian jessie.
 
 ### Command-line Interface (CLI)
 
