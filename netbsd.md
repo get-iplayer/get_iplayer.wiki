@@ -14,7 +14,7 @@ These instructions are for NetBSD 7.0.  The installation instructions assume tha
 
 2. Install get_iplayer package and dependencies from release repository (assumes PKG_PATH configured)
 
-        pkg_add -v get_inlayer
+        pkg_add -v get_iplayer
 
 3. Install components not installed with get_iplayer package
 
