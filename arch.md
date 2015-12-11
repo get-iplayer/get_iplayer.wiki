@@ -62,6 +62,10 @@ These instructions are for Arch Linux
 		makepkg -s
 		sudo pacman -U get_iplayer-git*.tar.xz
 
+5. Run CLI with:
+
+		get_iplayer [...]
+
 ### Web PVR Manager (WPM)
 
 The WPM is installed along with the CLI.
