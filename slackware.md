@@ -14,15 +14,11 @@ These instructions are for Slackware / Salix 14.1. Differences between the two a
 
 	<http://docs.slackware.com/howtos:slackware_admin:building_packages_with_sbopkg>
 
-	Below are instructions for creating a custom sbopkg queuefile to install get_iplayer and dependencies in a single operation.  If you have used sbopkg before, do not be tempted to use any of the queuefiles from:
-
-	<https://gitorious.org/sbopkg-slackware-queues>
-
-	Some of the required queuefiles are broken and will cause the installation to fail.  Also, there are a few additional components not included in those queuefiles that are useful for full support of get_iplayer functionality.
+	Below are instructions for creating a custom sbopkg queuefile to install get_iplayer and dependencies in a single operation.
 
     #### Salix only
 
-    Do not be tempted to use the multimedia codecs installer provided with Salix. The included version of ffmpeg is too old for full support of get_iplayer.
+    Do not use the multimedia codecs installer provided with Salix. The included version of ffmpeg is too old for full support of get_iplayer.
 
 2. Create sbopkg queuefile
 
