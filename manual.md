@@ -18,7 +18,7 @@ Perl is part of the base system for most Linux/Unix distributions.  If not, it w
 
 Many Perl modules used by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distributions.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case.  Consider an example: 
 
-The package names for the **SML::Simple** Perl module in some different distributions are:
+The package names for the **XML::Simple** Perl module in some different distributions are:
 
 * DEB-based (Debian, Ubuntu): **libxml-simple-perl**
 * RPM-based (openSUSE, Fedora): **perl-XML-Simple**
