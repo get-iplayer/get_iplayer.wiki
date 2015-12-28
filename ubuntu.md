@@ -35,7 +35,11 @@ The [get-iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer)
 
         sudo apt-get install rtmpdump
 
-5. Run CLI with:
+5. **Ubuntu 12.04 only:** You will need an additional codec to convert radio programmes to MP3
+
+        sudo apt-get install libavcodec-extra-53
+
+6. Run CLI with:
 
     	get_iplayer [...]
 
