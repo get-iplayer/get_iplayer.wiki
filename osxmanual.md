@@ -21,7 +21,7 @@ Additional Perl modules may be installed using the [local::lib method](manual#ma
 
 2. Extract the zip file, open a command prompt and navigate to the directory containing the extracted files.  For example:
 
-        cd ~/Downloads/get_iplayer-osx-utils-x86_64-20141227
+        cd ~/Downloads/get_iplayer-osx-utils-x86_64-20151230
 
 3. Create the installation directory if it does not exist:
 
