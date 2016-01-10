@@ -33,7 +33,7 @@ https://packages.debian.org/testing/get-iplayer
 
     For further information see:
 
-    http://backports.debian.org/instructions/
+    http://backports.debian.org/Instructions/
 
     For a list of backports mirrors see:
 
