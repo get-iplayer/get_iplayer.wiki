@@ -11,7 +11,7 @@ Additional Perl modules may be installed using the [local::lib method](manual#ma
 
     OS X 10.6 (Snow Leopard) or higher, 64-bit Intel only:
 
-    <http://sourceforge.net/projects/get-iplayer/files/osx/utils/x86_64/20160130/get_iplayer-osx-utils-x86_64-20160130.zip>
+    <http://sourceforge.net/projects/get-iplayer/files/osx/utils/x86_64/20160402/get_iplayer-osx-utils-x86_64-20160402.zip>
 
     OS X 10.5 (Leopard), 32-bit Intel only [NO LONGER UPDATED]:
 
