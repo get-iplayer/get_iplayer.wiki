@@ -35,7 +35,7 @@ Note that it may take some time for get_iplayer 2.87 to be packaged for your sys
 
 #### Windows
 
-All Windows users **must** use the most recent get_iplayer installer to upgrade to get_iplayer 2.87:
+Windows users should use the most recent installer to update:
 
 <https://github.com/get-iplayer/get_iplayer_win32/releases/latest>
 
