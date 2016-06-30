@@ -1,16 +1,16 @@
 ## get_iplayer Documentation
 
-**[Known Issues](issues)**
-
 [Release Notes](releasenotes)
 
 [Installation](installation)
 
 [Usage and Examples](documentation)
 
+[FAQ](faq)
+
 [Getting Help](help)
 
-[Support Forums and User Guides](http://squarepenguin.co.uk) (external link)
+[Support Forums and User Guides](http://squarepenguin.co.uk/forums)
 
 [Unix Manual Page](manpage)
 
@@ -20,9 +20,7 @@
 
 [Metadata Tagging](tagging)
 
-[Output File Naming](fileprefix) (Kodi/Plex users - read this)
-
-[Character Encodings](encodings)
+[Output File Naming](fileprefix)
 
 [Using the PVR with cron](pvrcron)
 
@@ -30,6 +28,6 @@
 
 [Contribute to get_iplayer](contribute)
 
-[FAQ](faq)
+[Known Issues](https://github.com/get-iplayer/get_iplayer/issues)
 
 *Some material in this wiki was taken from the defunct get_iplayer site at linuxcentre.net*

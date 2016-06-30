@@ -1,4 +1,9 @@
 .rbenv*
 .ruby*
 _site
+archive
+css
+javascript
+_Layout.html
+GitHub2.css
 
