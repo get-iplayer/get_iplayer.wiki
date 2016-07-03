@@ -138,7 +138,7 @@ Experimental: If you use Unix/OS X, you can speed up the fallback TV indexing a 
 
 - Added `--pid-recursive-noclips` option to skip programme clips when downloading with `--pid-recursive`.
 - Added `--tag-format-show` and `--tag-format-title` options to enable custom formats (using [substitution parameters](documentation#substitution-parameters)) for programme name and episode title, respectively, in tag metadata.
-- Quality levels ("worst", "worse", "good", "better", "best") are now utilised in recording mode shortcuts for radio programmes as well as TV programmes. Previously, the highest-quality radio stream was downloaded regardless of level specified. This means you should specify `--tvmode` and `--radiomode` separately if you with to use different quality levels.
+- Quality levels ("worst", "worse", "good", "better", "best") are now utilised in recording mode shortcuts for radio programmes as well as TV programmes. Previously, the highest-quality radio stream was downloaded regardless of level specified. This means you should specify `--tvmode` and `--radiomode` separately if you wish to use different quality levels.
 - The `--update` option has been removed. Self-update is no longer supported.
 - Removed deprecated `--playlist-metadata` option
 - The now-unused options below have been removed. The presence of any of these options in settings files will trigger a warning.
