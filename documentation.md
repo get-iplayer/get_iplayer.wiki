@@ -42,7 +42,7 @@ For advanced and extended options run:
 
 **[Click Here for All Search Options](manpage#search-options)**
 
-get_iplayer performs searches against a local cache of the programme index it creates with data retrieved from BBC sites (see [below](#indexing-and-caching-features)). After your first installation of get_iplayer, you much refresh the programme index cache each calendar week for a month in order to build up 30 days of listings. Once that is done, the 30-day buffer will be maintained as long as you refresh once per calendar week.
+get_iplayer performs searches against a local cache of the programme index it creates with data retrieved from BBC sites (see [below](#indexing-and-caching-features)). After your first installation of get_iplayer, you must refresh the programme index cache each calendar week for a month in order to build up 30 days of listings. Once that is done, the 30-day buffer will be maintained as long as you refresh once per calendar week.
 
 Search output appears in this format:
 
