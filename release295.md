@@ -141,7 +141,7 @@ Experimental: If you use Unix/OS X, you can speed up the fallback TV indexing a 
 - Quality levels ("worst", "worse", "good", "better", "best") are now utilised in recording mode shortcuts for radio programmes as well as TV programmes. Previously, the highest-quality radio stream was downloaded regardless of level specified. This means you should specify `--tvmode` and `--radiomode` separately if you wish to use different quality levels.
 - The `--update` option has been removed. Self-update is no longer supported.
 - Removed deprecated `--playlist-metadata` option
-- The now-unused options below have been removed. The presence of any of these options in settings files will trigger a warning.
+- The now-unused options below have been removed. The presence of any of these options in options files will trigger a warning.
 
         bandwidth
         ddlradioopts
