@@ -91,7 +91,7 @@ get_iplayer can also be installed with [Homebrew](http://brew.sh). Tap the get_i
 
     brew install dinkypumpkin/get_iplayer/get_iplayer
 
-If you are using Homebrew Perl, you will need to install the LWP, XML::Simple, and XML::LibXML modules.
+If you do not use the OS X system Perl (e.g., you use Homebrew Perl or Perlbrew), you must install the LWP, XML::Simple and XML::LibXML modules.
 
 Upgrade to future releases with:
 
