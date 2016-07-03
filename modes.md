@@ -20,13 +20,13 @@ get_iplayer uses a system of recording mode shortcuts that should work for most 
 
 #### Quality levels
 
-Quality level can be one of five possible values (in order of increasing bitrate and resolution):
+Quality level can be one of five possible values (in order of decreasing bitrate and resolution):
 
-- worst
-- worse
-- good
-- better
 - best
+- better
+- good
+- worse
+- worst
 
 The stream type prefixes and quality levels can be combined, e.g. `hlsgood`, `hvfbest`, `dashworst`, but there is rarely any reason to do so. If you specify only a stream type prefix for one of the mode options (e.g., `--tvmode=hvf`), you will download the best available quality for that stream type.  If you specify only a quality level for the value of one of the mode options (e.g., `--tvmode=good`), you will download the best available quality - up to the level specified - in the default format for the given programme type.
 
