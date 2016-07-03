@@ -79,7 +79,7 @@ You are using the Web PVR Manager and you wish to record medium-quality TV progr
 
 The recording quality for programmes is set by one of the mode options shown in the following table.  Note that you can set separate modes for radio and TV. If no type-specific mode (`--tvmode`, `--radiomode`) is defined, the `--modes` option (if supplied) will be used.  If you use the `--modes` option, take care to supply recording modes appropriate to the  type(s) of programmes you are downloading.  For example, using `--modes=hlshd` in a command to download a radio programme will prevent the download from succeeding.
 
-Mode values are supplied as a comma-separated list of values which get_iplayer processes from left to right, e.g., `--tvmode=hlsgood,hlsstd,hlslow`. The first mode found that matches an available media stream will be used for the download. If the download for the first mode fails, subsequent modes will be tried.
+Mode values are supplied as a comma-separated list of values which get_iplayer processes from left to right, e.g., `--tvmode=hlshigh,hlsstd,hlslow`. The first mode found that matches an available media stream will be used for the download. If the download for the first mode fails, subsequent modes will be tried.
 
 #### Mode Options
 
