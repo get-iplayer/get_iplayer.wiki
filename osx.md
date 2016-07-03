@@ -98,10 +98,6 @@ Upgrade to future releases with:
     brew update
     brew upgrade get_iplayer
 
-After installation or upgrade, check package information with:
-
-    brew info get_iplayer
-
 #### Command-line Interface (CLI)
 
 1. Run CLI at a command prompt with:
