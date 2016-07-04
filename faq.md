@@ -147,15 +147,15 @@
     
 25. **How do I extract audio from a TV or radio programme into an MP3 file?**
 
-    Use the deprecated `--aactomp3` option (**radio programmes only** - not recommended) or see [custom command examples](documentation#custom-commands) in documentation.
+    The best solution is to use a separate media converter utility on your downloaded files. You can also use the deprecated `--aactomp3` option (**radio programmes only** - not recommended) or see [custom command examples](documentation#custom-commands) in documentation.
 
 26. **How do I repackage audio and video from a TV programme into a MKV file?**
 
-    Use the deprecated `--mkv` option (not recommended) option or see [custom command examples](documentation#custom-commands) in documentation.
+    The best solution is to use a separate media converter utility on your downloaded files. You can also use the deprecated `--mkv` option (not recommended) option or see [custom command examples](documentation#custom-commands) in documentation.
 
 26. **How do I repackage audio and video from a TV programme into an AVI file?**
 
-    Use the deprecated `--avi` option (not recommended) or see [custom command examples](documentation#custom-commands) in documentation.
+    The best solution is to use a separate media converter utility on your downloaded files. You can also use the deprecated `--avi` option (not recommended) or see [custom command examples](documentation#custom-commands) in documentation.
 
 28. **How do I create .nfo files for Kodi?**
 
