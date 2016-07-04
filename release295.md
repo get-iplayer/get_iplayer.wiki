@@ -83,10 +83,10 @@ The get_iplayer Windows installer has been rewritten and simplified:
 - The installer is now self-contained. It does not download additional components, nor does it access the network while running. This should hopefully avoid some problems with anti-virus and anti-spyware packages.
 - There are no user-selectable options for installation. The installer performs an "All Users" installation to `C:\Program Files\get_iplayer` [32-bit systems] or `C:\Program Files\get_iplayer (x86)` [64-bit systems]. This should hopefully help to avoid users creating permissions problems when installing under a different user account.
 - The installer will append the get_iplayer installation directory to the value of the system PATH environment variable (`%PATH%`). This will allow you to run get_iplayer from any location in a normal command prompt window.
-- The path for the embedded Perl distribution (`perl` subdirectory) and the path to the included atomicparsley, ffmpeg and rtmpdump utilities (`utils` subdirectory) are not permanently added to `%PATH%`. They are temporarily added to `%PATH5` only when get_iplayer batch scripts are running.
+- The path for the embedded Perl distribution (`perl` subdirectory) and the path to the included atomicparsley, ffmpeg and rtmpdump utilities (`utils` subdirectory) are not permanently added to `%PATH%`. They are temporarily added to `%PATH%` only when get_iplayer batch scripts are running.
 - The get_iplayer menu shortcut now opens a console window in your home directory (`%HOMEDRIVE%%HOMEPATH%`) rather than in the installation directory.
 - The major and minor version of the Windows installation (as shown in control panel) will now track the version of the embedded get_iplayer script.
-- The new installer attempts to clean up after flaws in the original installer that could lead to broken installations on multi-user systems. The cleanup process is described here:
+- The new installer attempts to clean up after flaws in the original installer that could lead to broken installations on multi-user systems, among other things. The cleanup process is described here:
 
     <https://github.com/get-iplayer/get_iplayer_win32/wiki/cleanup>
 
