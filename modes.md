@@ -12,9 +12,10 @@ get_iplayer uses a system of recording mode shortcuts that should work for most 
 
 |Prefix|Description|Availability
 |------|-----------|-----
-|**hls**|Apple HTTP Live Streaming (for mobile devices)|on-demand TV and radio, live radio
-|**hvf**|Apple HTTP Live Streaming (for connected TVs)|on-demand and live TV
+|**hls**|Apple HTTP Live Streaming (for mobile devices)|on-demand TV (default), on-demand radio, live radio (default)
+|**hvf**|Apple HTTP Live Streaming (for connected TVs)|on-demand TV, live TV (default)
 |**dash**|MPEG Dynamic Adaptive Streaming over HTTP|on-demand radio
+|**radio**|Combined HLS and DASH|on-demand radio (default)
 |**flash** **[DEPRECATED]**|RTMP (Real-Time Messaging Protocol)|on-demand TV and radio
 |**shoutcast**  **[DEPRECATED]**|Shoutcast MP3 streaming (cannot be combined with quality levels)|live radio
 
