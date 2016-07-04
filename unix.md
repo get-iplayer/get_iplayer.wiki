@@ -10,7 +10,7 @@
 <a name="perl"></a>
 ### Perl
 
-Perl is part of the base system for most Unix distributions.  If not, it will almost certainly be available in your system's package repositories.
+Perl is part of the base system for most Unix distros.  If not, it will almost certainly be available in your system's package repositories.
 
 <a name="perl-packaged"></a>
 #### Packaged Modules
@@ -27,12 +27,16 @@ Users of Perl 5.22 and higher may also need to install the `CGI` module to use t
 * RPM-based (e.g., Fedora): **perl-CGI**
 * Ports-based (e.g, OpenBSD): **p5-CGI**
 
-Package names may be lower-case variants of those listed above.
+For example, to install the Perl modules for get_iplayer in Arch Linux with Perl 5.24:
+
+    pacman -S perl-libwww perl-xml-simple perl-xml-libxml perl-cgi
+
+Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
 
 <a name="perl-locallib"></a>
 #### local::lib
 
-Optional Perl modules utilised by get_iplayer may not be available via the package manager for your system.  It is generally unwise to employ superuser access to force additional modules into your system's Perl installation. As an alternative, you can create a local module library with [cpanminus](http://search.cpan.org/~miyagawa/App-cpanminus/) and the Perl [local::lib](http://search.cpan.org/~ether/local-lib) module.  Your local library will contain just the additional Perl modules you need. The instructions below are taken from:
+If Perl modules utilised by get_iplayer are not available via the package manager for your system, it is generally unwise to employ superuser access to force additional modules into your system's Perl installation. As an alternative, you can create a local module library with [cpanminus](http://search.cpan.org/~miyagawa/App-cpanminus/) and the Perl [local::lib](http://search.cpan.org/~ether/local-lib) module.  Your local library will contain just the additional Perl modules you need. The instructions below are taken from:
 
 <http://stackoverflow.com/questions/2980297/how-can-i-use-cpan-as-a-non-root-user>
 
@@ -46,11 +50,9 @@ To install cpanminus and local::lib and set up your local library in ~/perl5:
 
 This example is for the bash shell and assumes that your profile is loaded from ~/.profile, but you may prefer to use ~/.bash_profile.  You may also prefer to initialise your environment in ~/.bashrc and load that file from ~/.profile or ~/.bash_profile. The equivalent locations are different for different shells, e.g., ~/.login and ~/.cshrc for csh or ~/.login and ~/.tcshrc for tcsh.  The "eval" statement initialises environment variables necessary for local::lib to function, so place it in whichever file you use to set up your shell environment.
 
-After your local library is set up, you can install modules with `cpanm Module::Name [Module::Name ...]`. For example, to install the Perl modules for get_iplayer:
+After your local library is set up, you can install modules with `cpanm Module::Name [Module::Name ...]`. For example, to install the Perl modules for get_iplayer on a platform with Perl 5.22:
 
-	cpanm LWP XML::Simple XML::LibXML
-
-Users of Perl 5.22 and higher must also install the `CGI` module separately to use the Web PVR Manager.
+    cpanm LWP XML::Simple XML::LibXML CGI
 
 <a name="external-programs"></a>
 ### External Programs
@@ -59,13 +61,13 @@ The external programs used by get_iplayer should be available in the package rep
 
 	pacman -S atomicparsley ffmpeg id3v2 rtmpdump
 
-Replace `pacman -S` with the appropriate installation command for your system (e.g., `apt-get install`, `pkg install`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
+Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
 
-NOTE: For older Debian and Debian-derived distros (Ubuntu, Mint, etc.), you may need to substitute *libav-tools* for *ffmpeg*.
+NOTE: For Debian and Debian-derived distros (Ubuntu, Mint, etc.), you may need to substitute *libav-tools* for *ffmpeg*.
 
-NOTE: Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg2"), use the `--ffmpeg` options configure get_iplayer to use the correct program executable.
+NOTE: Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg2"), use the `--ffmpeg` option to  configure get_iplayer to use the correct program executable.
 
-A few distros do not have packaged versions of all the necessary external programs in their repositories.  You may need to acquire external programs from unofficial repositories or - in rare instances - be required to build your own.  Check your distribution's repositories before installing.
+A few distros do not have packaged versions of all the necessary external programs in their repositories.  You may need to acquire external programs from unofficial repositories or - in rare instances - be required to build your own.  Check your distro's repositories before installing.
 
 <a name="cli"></a>
 ### Command-line Interface (CLI)
