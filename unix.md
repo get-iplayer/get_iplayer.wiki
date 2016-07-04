@@ -21,6 +21,14 @@ Perl modules required by get_iplayer should be available in the package reposito
 * RPM-based (e.g., Fedora): **perl-libwww-perl**, **perl-XML-Simple**, **perl-XML-LibXML**
 * Ports-based (e.g, OpenBSD): **p5-libwww**, **p5-XML-Simple**, **p5-XML-LibXML**
 
+Users of Perl 5.22 and higher may also need to install the `CGI` module to use the Web PVR Manager. 
+
+* DEB-based (e.g., Ubuntu): **libcgi-pm-perl**
+* RPM-based (e.g., Fedora): **perl-CGI**
+* Ports-based (e.g, OpenBSD): **p5-CGI**
+
+Package names may be lower-case variants of those listed above.
+
 <a name="perl-locallib"></a>
 #### local::lib
 
