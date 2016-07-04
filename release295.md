@@ -12,7 +12,7 @@
 - In general, you should no longer need to deploy a system options file unless you wish to configure AtomicParsley/ffmpeg/rtmpdump binaries that are not installed in $PATH.
 - get_iplayer no longer uses any plugin files. You should not install a system `plugins` directory or the `podcast` and `localfiles` plugin files (both now removed from source). You may remove those files from existing installations if you wish, though it is harmless to leave them in place.
 - Some obsolete documents have been removed from the get_iplayer source distribution. Please check your package specs and remove any files that are no longer distributed with get_iplayer.
-- get_iplayer 2.95 introduces a soft dependency on the XML::LibXML Perl module (for HTML parsing in the event the BBC remove the current XML data sources). Use of XML::LibXML will likely expand in future releases, so please add it to your package dependencies if it is not not already pulled in with other Perl XML modules.
+- get_iplayer 2.95 introduces a soft dependency on the XML::LibXML Perl module (for HTML parsing in the event the BBC remove the current XML data sources). Use of XML::LibXML will likely expand in future releases, so please add it to your package dependencies if it is not already pulled in with other Perl XML modules.
 
 ### Self-updaters
 
