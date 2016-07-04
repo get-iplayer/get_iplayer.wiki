@@ -149,7 +149,7 @@
 
     The best solution is to use a separate media converter utility on your downloaded files. You can also use the deprecated `--aactomp3` option (**radio programmes only** - not recommended) or see [custom command examples](documentation#custom-commands) in documentation.
 
-26. **How do I repackage audio and video from a TV programme into a MKV file?**
+26. **How do I repackage audio and video from a TV programme into an MKV file?**
 
     The best solution is to use a separate media converter utility on your downloaded files. You can also use the deprecated `--mkv` option (not recommended) or see [custom command examples](documentation#custom-commands) in documentation.
 
