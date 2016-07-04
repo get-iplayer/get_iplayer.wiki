@@ -17,9 +17,9 @@ Perl is part of the base system for most Unix distributions.  If not, it will al
 
 Perl modules required by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distros.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case. The package names for the **LWP**, **XML::Simple** and **XML::LibXML** modules in some different distros are:
 
-* DEB-based (e.g., Ubuntu): **libwww-perl**, **libxml-simple-perl**, **libxml-libxml-perl**
-* RPM-based (e.g., Fedora): **perl-libwww**, **perl-XML-Simple**, **perl-XML-LibXML**
-* Ports-based (e.g, OpenBSD): **p5-libwww**, **p5-XML-Simple**, **p5-XML-LibXML**
+* DEB-based (e.g., Ubuntu): **libwww-perl** **libxml-simple-perl** **libxml-libxml-perl**
+* RPM-based (e.g., Fedora): **perl-libwww** **perl-XML-Simple** **perl-XML-LibXML**
+* Ports-based (e.g, OpenBSD): **p5-libwww** **p5-XML-Simple** **p5-XML-LibXML**
 
 Users of Perl 5.22 and higher may also need to install the `CGI` module to use the Web PVR Manager. 
 
