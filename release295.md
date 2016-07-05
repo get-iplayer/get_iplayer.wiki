@@ -201,6 +201,10 @@ There is now a summary page listing the available Unix packages, with links to p
 
 <https://github.com/get-iplayer/get_iplayer/wiki/unixpkg>
 
+SquarePenguin has kindly resurrected the Unix distro pages removed from the GitHub wiki at:
+
+<https://squarepenguin.co.uk/downloads/>
+
 ## Deprecations
 
 The features below have been deprecated by the maintainer because they are obsolete, unreliable, impede future development or can no longer be supported. They will be removed in a future release of get_iplayer.
