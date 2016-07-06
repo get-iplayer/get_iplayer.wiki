@@ -67,7 +67,7 @@ You no longer need to use `--tvmode=best` or `--modes=best` to get HD video for 
 
 Since the release of get_iplayer 2.94, the BBC has completed the rollout of its Video Factory streams for on-demand TV programmes. These are HLS streams with slightly different bitrates and video resolutions from the default HLS streams (see [recording modes documentation](modes) for details). They are the same as the streams available for live TV. The Video Factory streams are available with the **hvf** prefix (e.g., `--tvmode=hvf`) - think "**H**LS **V**ideo **F**actory".
 
-There are two significant differences to be aware of:
+There are three significant differences to be aware of:
 
 - The Video Factory HD streams are 5Mbps 1280x720 50fps (frames per second), which means downloads are roughly double the size (2 GB per hour of video) of the default 2.5Mbps 1280x720 25fps HD streams. The 50fps streams appear to be frame-doubled deinterlaced 25fps, so you will have to judge for yourself if **hvf** HD streams are worth the doubled download size and bandwidth usage.
 - There is an additional 3Mbps 960x540 50fps stream available, designated as `hvfsd`.
