@@ -69,8 +69,9 @@ Since the release of get_iplayer 2.94, the BBC has completed the rollout of its 
 
 There are two significant differences to be aware of:
 
-- The Video Factory HD streams are 5Mbps 1280x720 50fps (frames per second), which means downloads are roughly double the size (2 GB per hour of video) of the default 2.5Mbps 1280x720 25fps HD streams. The 50fps streams appear to be frame-doubled 25fps, so you will have to judge for yourself if **hvf** HD streams are worth the doubled download size and bandwidth usage.
+- The Video Factory HD streams are 5Mbps 1280x720 50fps (frames per second), which means downloads are roughly double the size (2 GB per hour of video) of the default 2.5Mbps 1280x720 25fps HD streams. The 50fps streams appear to be frame-doubled deinterlaced 25fps, so you will have to judge for yourself if **hvf** HD streams are worth the doubled download size and bandwidth usage.
 - There is an additional 3Mbps 960x540 50fps stream available, designated as `hvfsd`.
+- The 50fps streams have 128kbps AAC audio, compared to 96kbps AAC audio in the default HD streams.
 
 There is one very important limitation: Downloads from Video Factory streams cannot be re-muxed to MP4 by avconv or ffmpeg <2.5. Only ffmpeg 2.5+ appears to work. This is of particular note to users still on old LTS versions of Ubuntu (12.04, 14.04) and Mint (13, 17), and Mageia 5. If you are unable or unwilling to upgrade your system, you will need to acquire a modern version of ffmpeg if you wish create MP4 files from Video Factory streams (you can still download with `--raw`). There may be several alternatives available, but one possible solution is to use a static build of ffmpeg from:
 
