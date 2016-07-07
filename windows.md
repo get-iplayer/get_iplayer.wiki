@@ -43,7 +43,7 @@ The WPM is installed along with the CLI.
 
 - When you launch get_iplayer or the Web PVR Manager, you are actually invoking a batch script (`.cmd` file) that wraps the Perl script that comprises the application. The batch script is required to set up the runtime environment for the associated Perl script. **Any other method of launching get_iplayer or the Web PVR Manager is NOT SUPPORTED**.
 
-- **Do not launch get_iplayer or the Web PVR Manager with 'Run as administrator'**. It will open the get_iplayer console window in `C:\WINDOWS\system32`, which is a system directory where you should not be working. It should never be necessary to run the CLI or WPM as Administrator.
+- **Do not launch get_iplayer or the Web PVR Manager with 'Run as administrator'**. It will open the get_iplayer console window in `C:\WINDOWS\system32`, which is a system directory where you should not be working. It should not be necessary to run the CLI or WPM as an administrator.
 
 <a name="custom"></a>
 ## Customising get_iplayer on Windows
