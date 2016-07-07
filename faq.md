@@ -167,4 +167,4 @@
 
 29. **What do I do if my anti-virus software identifies the get_iplayer Windows installer, or one of its components, as being infected?**
 
-    Some anti-virus software may flag the installer itself, the generated uninstaller (`uninstall.exe`) or other components as infected, and thus may quarantine or auto-delete those files. Historically, these have always been false positives, but you must check with your anti-virus vendor to be certain. **Do not install get_iplayer if you are at all unsure about the contents of get_iplayer Windows installer**.
+    Some anti-virus software may flag the installer itself, the generated uninstaller (`uninstall.exe`) or other components as infected, and thus may quarantine or auto-delete those files. Historically, these have always been false positives, but you must check with your anti-virus vendor to be certain. **Do not install get_iplayer if you are at all unsure about the contents of the get_iplayer Windows installer**.
