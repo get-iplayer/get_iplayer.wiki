@@ -9,7 +9,7 @@ The packages are maintained by volunteers and may not be updated for a short tim
 - Arch (from [ArchLinux User Repository](https://aur.archlinux.org), [multiple packages](https://aur.archlinux.org/packages/?K=get_iplayer))
 - CentOS/RHEL (from [Nux Dextop](http://li.nux.ro/repos.html))
 - Debian (from [Debian testing](https://wiki.debian.org/DebianTesting), [package info](https://packages.debian.org/testing/get-iplayer))
-- Fedora (from [RPMFusion](http://rpmfusion.org), [package info](http://download1.rpmfusion.org/free/fedora/releases/23/Everything/source/SRPMS/repoview/get_iplayer.html))
+- Fedora (from [RPMFusion](http://rpmfusion.org), [package search](https://www.rpmfind.net/linux/rpm2html/search.php?query=get_iplayer&system=rpmfusion))
 - FreeBSD/PC-BSD (in default repos, [package info](https://www.freshports.org/net/get_iplayer/))
 - Mageia (in default repos, [package info](https://madb.mageia.org/package/show/application/0/name/get_iplayer))
 - NetBSD (in default repos, [package info](http://pkgsrc.se/net/get_iplayer))
