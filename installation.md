@@ -17,7 +17,7 @@
 <a name="source-code"></a>
 ## Source Code
 
-The source code for the latest get_iplayer release can be download as a tarball or zip archive from:
+The source code for the latest get_iplayer release can be downloaded as a tarball or zip archive from:
 
 <https://github.com/get-iplayer/get_iplayer/releases/latest>
 
