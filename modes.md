@@ -202,6 +202,11 @@ The tables below detail how recording mode shortcuts are expanded into lists of 
 |**good**|hlsmed,dashmed,hlslow,dashlow
 |**better**|hlsstd,dashstd,hlsmed,dashmed,hlslow,dashlow
 |**best**|hlshigh,dashhigh,hlsstd,dashstd,hlsmed,dashmed,hlslow,dashlow
+|**radioworst**|synonym for **worst** applied only to radio
+|**radioworse**|synonym for **worse** applied only to radio
+|**radiogood**|synonym for **good** applied only to radio
+|**radiobetter**|synonym for **better** applied only to radio
+|**radiobest**|synonym for **best** applied only to radio
 |**dashworst**|dashlow
 |**dashworse**|dashlow
 |**dashgood**|dashmed,dashlow
