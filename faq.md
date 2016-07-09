@@ -173,7 +173,7 @@
 
     The file sizes provided in media stream metadata do not match the actual sizes of the downloaded files. Therefore, the calculated percentage complete will be >100% when the actual size is greater than the size in metadata. You should ignore this. If get_iplayer cannot download part of a programme, you will see an error message. Flash streams are not affected.
 
-31. **Should I be concerned when I see a message similar to `[h264 @ 0x7fb572007000] non-existing SPS 0 referenced in buffering period` in get_iplayer output?**
+31. **Should I be concerned when I see the message `non-existing SPS 0 referenced in buffering period` in get_iplayer output?**
 
     This message comes from the H.264 video decoder in ffmpeg and is printed when re-muxing MPEG-TS files to MP4. As far as is known, the condition flagged by ffmpeg does not have any effect on get_iplayer re-muxing, so you can ignore this message. It can be suppressed with `--quiet`, but you are strongly recommended not to do so because that may suppress other error messages from ffmpeg.
 
