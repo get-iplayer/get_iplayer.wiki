@@ -175,7 +175,7 @@
 
 31. **Should I be concerned when I see the message `[h264 @ 0x7fb572007000] non-existing SPS 0 referenced in buffering period` in get_iplayer output?**
 
-    This message comes from the H.264 video decoder in ffmpeg and is printed when re-muxing MPEG-TS files to MP4. As far as is known, the condition flagged by ffmpeg does not have any effect on get_iplayer re-muxing, so you can ignore this message. It can be suppressed with `--quiet`, but you are strongly recommended no to do so because that may suppress other error messages from ffmpeg.
+    This message comes from the H.264 video decoder in ffmpeg and is printed when re-muxing MPEG-TS files to MP4. As far as is known, the condition flagged by ffmpeg does not have any effect on get_iplayer re-muxing, so you can ignore this message. It can be suppressed with `--quiet`, but you are strongly recommended not to do so because that may suppress other error messages from ffmpeg.
 
 32. **Why does `sudo apt-get install get-iplayer` install an obsolete version of get_iplayer on Ubuntu/Mint?**
 
