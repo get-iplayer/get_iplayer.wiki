@@ -1,7 +1,8 @@
 ## OS X Installation
 
 - [Manual Installation](#manual)
-- [Homebrew Installation](#homebrew)
+- [Homebrew](#homebrew)
+- [MacPorts](#macports)
 
 <a name="manual"></a>
 ### Manual Installation
@@ -85,7 +86,7 @@ Perl is part of the OS X base system, so no installation is necessary. Note also
 8. Stop the WPM by typing Ctrl-C.
 
 <a name="homebrew"></a>
-### Homebrew Installation
+### Homebrew
 
 get_iplayer can also be installed with [Homebrew](http://brew.sh). Tap the get_iplayer repository and install with:
 
@@ -119,3 +120,8 @@ Upgrade to future releases with:
 3. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button. Leave that tab or window open to have the cache refreshed automatically every hour. You can also manually refresh the cache at any time. 
 
 4. Stop the WPM by typing Ctrl-C.
+
+<a name="macports"></a>
+### MacPorts
+
+A [MacPorts](https://www.macports.org) package is available. Package info can be found [here](https://www.macports.org/ports.php?by=name&substr=get_iplayer).
