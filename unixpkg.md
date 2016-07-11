@@ -24,7 +24,7 @@ The packages are maintained by volunteers and may not be updated for a short tim
 
 ### Old instructions
 
-Unix package installation instructions once maintained in this wiki have been copied to:
+Unix package installation instructions once maintained in this wiki have been moved to:
 
 https://squarepenguin.co.uk/downloads/
 
