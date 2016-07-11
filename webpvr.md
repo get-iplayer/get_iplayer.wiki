@@ -37,13 +37,13 @@ There are several different tabs along the top of the page:
 
 There are several different action buttons along the top and bottom of the search results:
 
-- **Search** - Enter your search term in the *Search* field and click this button to execute the search.  You and target your search at a field other than *Name* by changing the value of *Search in*.  Additional search options may found in the **Advanced Search** tab. You can search the PVR recordings history instead of the available programmes by selecting *Search History* in the search panel
+- **Search** - Enter your search term in the *Search* field and click this button to execute the search.  You can perform your search on a field other than *Name* by changing the value of *Search in*.  Additional search options may found in the **Advanced Search** tab. You can search the PVR recordings history instead of the available programmes by selecting *Search History* in the search panel
 
 > **HEY!** - With the default settings WPM will only search TV programmes.  Select the *BBC Radio* checkbox to add radio programmes to the search results.
 
 - **Record** - Select the checkbox next to the programme(s) you want to record and click this for immediate recording in a separate browser tab.
 
->**HEY!** - In Linux/Unix/OSX recordings are saved by default in the directory where you started the WPM service. With the Windows installer version of WPM recordings are saved by default in the `iPlayer Recordings` folder on your desktop. You can override this in your get_iplayer preferences, or you may enter a new location in the *Override Recordings Folder* field in the **Recording** settings tab.
+>**HEY!** - In Unix/OS X recordings are saved by default in the directory where you started the WPM service. With the Windows installer version of WPM recordings are saved by default in the `iPlayer Recordings` folder on your desktop. You can override this in your get_iplayer preferences, or you may enter a new location in the *Override Recordings Folder* field in the **Recording** settings tab.
 
 - **Play** - Select the checkbox next to the programme(s) you want to playback and click this to download an m3u playlist (you should associate m3u playlists with VLC in your browser for immediate playback).
 
