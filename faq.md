@@ -179,4 +179,4 @@
 
 32. **Why does `sudo apt-get install get-iplayer` install an obsolete version of get_iplayer on Ubuntu/Mint?**
 
-    The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete and partially broken versions of get_iplayer. You must use the [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) to install get_iplayer on Ubuntu/Mint. See: [Ubuntu installation guide](https://squarepenguin.co.uk/downloads/ubuntu/).
+    The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete and partially broken versions of get_iplayer. You must use the [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) to install get_iplayer on Ubuntu/Mint, or else perform a [manual installation](unix). See: [Ubuntu installation guide](https://squarepenguin.co.uk/downloads/ubuntu/).
