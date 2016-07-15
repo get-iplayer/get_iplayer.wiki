@@ -63,7 +63,7 @@ You no longer need to use `--tvmode=best` or `--modes=best` to get HD video for 
 - On-demand radio programmes in DASH format are not streamable (`--stream` or `--stdout` options) via ffmpeg. If either of those options is used, get_iplayer will fall back to HLS format. That means that only 128kbps (UK only) and 48kbps versions will be streamed.
 - RTMP (Flash) format is temporarily still available with `--radiomode=flash`.
 
-The `--start` and `--stop` options will be less accurate with HLS and DASH streams since programmes can only be trimmed at HLS/DASH chunk boundaries during download. Cuts may be off by several seconds from the positions you specify. If you need greater precision, use `--command` to trim output files with ffmpeg after download, or post-process files with a proper audio editor.
+The `--start` and `--stop` options will be less accurate with HLS and DASH streams since programmes can only be trimmed at HLS/DASH chunk boundaries during download. Cuts may be off by several seconds from the positions you specify. If you need greater precision, use `--command` to trim output files with ffmpeg after download, or post-process files with a proper audio/video editor.
 
 ### 4. Video Factory streams
 
