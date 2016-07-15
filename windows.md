@@ -37,7 +37,7 @@ The WPM is installed along with the CLI.
 
 ### Notes
 
-- The installer will append the installation directory to the value of your system PATH environment variable. You can thus invoke the CLI from any command prompt (e.g., from the taskbar) with any working directory by entering your get_iplayer command at the prompt and hitting `Return`. The Start Menu shortcut described above is installed for convenience.
+- The installer will append the installation directory to the value of your system PATH environment variable. You can thus invoke the CLI from any command prompt (e.g., one launched from the taskbar) with any working directory by entering your get_iplayer command at the prompt and hitting `Return`. The Start Menu shortcut described above is installed for convenience.
 
 - The path for the embedded Perl distribution (`perl` subdirectory) and the path to the included atomicparsley, ffmpeg and rtmpdump utilities (`utils` subdirectory) are not permanently added to `%PATH%`. They are temporarily prepended to `%PATH%` only when get_iplayer batch scripts are running. If `%PATH%` is already quite large, e.g. because of other software packages that did not properly update `%PATH%` on install or uninstall, you may experience problems launching perl or external programs. In that case, you will need to clean obsolete entries from your PATH environment variable settings. Run `echo %PATH%` from a command prompt to check the value. This should affect few users.
 
