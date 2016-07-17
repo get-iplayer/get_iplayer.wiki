@@ -57,7 +57,7 @@ If you wish to make a custom version of get_iplayer on Windows, don't make chang
 - Do a complete uninstall of get_iplayer and remove the default installation directory if necessary (you can always reinstall later).
 - Change the CLI (`get_iplayer.pl`) or WPM (`get_iplayer.cgi`) Perl scripts as desired
 
-You can run your customised copy of the CLI or WPM by invoking the appropriate batch script directly (e.g., `C:\gip\get_iplayer.cmd` or `C:\gip\pvr_manager.cmd`), or you can add the new directory `C:\gip` to `%PATH%` and run `get_iplayer` or `pvr_manager` at a command prompt as normal.
+You can run your customised copy of the CLI or WPM by invoking the appropriate batch script directly (e.g., `C:\gip\get_iplayer.cmd` or `start cmd /c C:\gip\pvr_manager.cmd`), or you can add the new directory `C:\gip` to `%PATH%` and run `get_iplayer` or `start cmd /c pvr_manager` at a command prompt.
 
 If you wish to use your own version of Perl, remove or rename the `perl` subdirectory and get_iplayer should pick it up (perl.exe should be in `%PATH%`). Remember that the LWP, XML::Simple and XML::LibXML modules must be installed in your version of Perl.
 
