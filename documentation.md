@@ -178,6 +178,8 @@ Record all programmes with 'hello' in the name, episode or description:
 <a name="recording-url"></a>
 #### Recording with episode URL
 
+If you cannot find a programme in get_iplayer search results, but it is available on the iPlayer site or iPlayer Radio site, you can download it directly using its episode URL (or episode PID - see below). The episode URL is the URL of the web page containing the media player for the specific episode of interest. In other words, it is the web page where you can actually play your programme.
+
 Record a radio programme using its episode URL on the iPlayer Radio site:
 
     get_iplayer "http://www.bbc.co.uk/programmes/b07hfwrr"
