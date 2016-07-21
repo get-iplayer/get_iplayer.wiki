@@ -20,7 +20,7 @@ Support forums and user tutorials for get_iplayer can be found at:
 
 <https://squarepenguin.co.uk/forums/>
 
-**ALL** usage queries, feature requests or problem reports should go to the support forums. Read the [forum rules](https://squarepenguin.co.uk/forums/thread-655.html) and [problem reporting guidelines](https://squarepenguin.co.uk/forums/thread-706.html) before posting to the forums.
+**ALL** usage queries, feature requests or problem reports should go to the support forums. Read the [forum rules](https://squarepenguin.co.uk/forums/thread-655.html) and [support request guidelines](https://squarepenguin.co.uk/forums/thread-706.html) before posting to the forums.
 
 ### Support Requests
 
