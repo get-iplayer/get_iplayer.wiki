@@ -11,7 +11,7 @@ The installer includes all necessary dependencies: AtomicParsley, ffmpeg, rtmpdu
 
 1. Start the installer and follow the wizard steps in the usual manner. There are no user-selectable options in the installer. Once you agree to the licence, an "All Users" installation will be performed, with get_iplayer installed into `C:\Program Files\get_iplayer` (`C:\Program Files (x86)\get_iplayer` on 64-bit Windows).
 
-2. To start the CLI go to `All Programs -> get_iplayer -> get_iplayer` on the Start menu (`All Apps -> get_iplayer -> get_iplayer` on Windows 10). In the Windows 8 Start screen, click the `get_iplayer` tile. The CLI will launch in a console window.  The working directory of the console window will be your home directory (`%HOMEDRIVE%%HOMEPATH%`).
+2. To start the CLI go to `get_iplayer -> get_iplayer` on the Start menu. In the Windows 8 Start screen, click the `get_iplayer` tile. The CLI will launch in a console window.  The working directory of the console window will be your home directory (`%HOMEDRIVE%%HOMEPATH%`).
 
 3. Upon launch, get_iplayer will update its programme index cache if necessary. When updating has completed, you will see a cursor waiting at a command prompt. The prompt will look something like `C:\Users\jbloggs>`. Type your get_iplayer commands at the prompt, then hit `Return` after each one to run it. See [Usage and Examples](documentation) for examples of get_iplayer commands.
 
@@ -23,7 +23,7 @@ The installer includes all necessary dependencies: AtomicParsley, ffmpeg, rtmpdu
 
 The WPM is installed along with the CLI.
 
-1. To start the WPM go to `All Programs -> get_iplayer -> Web PVR Manager` on the Start menu (`All Apps -> get_iplayer -> Web PVR Manager` on Windows 10).  In the Windows 8 Start screen, click the `Web PVR Manager` tile.
+1. To start the WPM go to `get_iplayer -> Web PVR Manager` on the Start menu.  In the Windows 8 Start screen, click the `Web PVR Manager` tile.
 
 2. The WPM server will launch in a console window and your default browser will be opened to this URL:
 
