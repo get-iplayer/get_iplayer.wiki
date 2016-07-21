@@ -28,6 +28,8 @@ Support forums and user tutorials for get_iplayer can be found at:
 * Bug fixes and enhancements will be tracked only on GitHub.  If you post what you think is a bug on the support forums or mailing list, check the [issue tracker](https://github.com/get-iplayer/get_iplayer/issues) to see if it has been accepted.
 * Do **NOT** contact the get_iplayer maintainer directly.  Your query will go unanswered.
 
+**NOTE: Only the most recent release version of get_iplayer is supported.**
+
 ### Use of get_iplayer outside the UK is not supported
 
 Use of get_iplayer outside the UK is not supported, with the exception of downloading lower-quality (96k and 48k) radio programmes that are available to international users. Do **NOT** ask for help downloading TV programmes or higher-quality (320k and 128k) radio programmes from outside the UK. Do not discuss methods to circumvent BBC geoblocking in get_iplayer forums. It doesn't matter what VPN, VPS, HTTP proxy or DNS proxy you use - you may find yourself blocked by the BBC, and get_iplayer can do nothing about it.
