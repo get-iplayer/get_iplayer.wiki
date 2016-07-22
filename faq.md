@@ -90,9 +90,13 @@ Also see: [PVR Guide](https://squarepenguin.co.uk/guides/get_iplayer-pvr-guide/)
 
 get_iplayer downloads HD video by default if it is available for a TV programme. See [get_iplayer Recording Modes](modes) for examples and more information on recording quality settings.
     
-**I have a poor internet connection and I can't download HD video. How can I download lower-quality video?**
+**I have a poor internet connection and I can't download HD video. How can I record lower-quality video?**
 
-Specify lower-quality recording mode(s). See [get_iplayer Recording Modes](modes) for examples and more information on recording quality settings.
+Specify lower-quality recording mode(s). See [get_iplayer Recording Modes](modes) for examples and more information on recording quality settings. For example, to limit TV programmes to the best available non-HD quality, use `--tvmode=better`.
+
+**I only listen to speech radio programmes and I don't like 320kbps audio. How can I record lower-quality audio?**
+
+Specify lower-quality recording mode(s). See [get_iplayer Recording Modes](modes) for examples and more information on recording quality settings. For example, to limit radio programmes to no more than 128kbps, use `--radiomode=better`.
 
 ### Troubleshooting - Searching
 
