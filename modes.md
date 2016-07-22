@@ -203,16 +203,16 @@ The tables below detail how recording mode shortcuts are expanded into lists of 
 
 |Shortcut|Modes
 |--------|-----
-|**worst**|hlslow,dashlow
-|**worse**|hlslow,dashlow
-|**good**|hlsmed,dashmed,hlslow,dashlow
-|**better**|hlsstd,dashstd,hlsmed,dashmed,hlslow,dashlow
-|**best**|hlshigh,dashhigh,hlsstd,dashstd,hlsmed,dashmed,hlslow,dashlow
-|**radioworst**|synonym for **worst** applied only to radio
-|**radioworse**|synonym for **worse** applied only to radio
-|**radiogood**|synonym for **good** applied only to radio
-|**radiobetter**|synonym for **better** applied only to radio
-|**radiobest**|synonym for **best** applied only to radio
+|**worst**|synonym for **radioworst**
+|**worse**|synonym for **radioworse**
+|**good**|synonym for **radiogood**
+|**better**|synonym for **radiobetter**
+|**best**|synonym for **radiobest**
+|**radioworst**|hlslow,dashlow
+|**radioworse**|hlslow,dashlow
+|**radiogood**|hlsmed,dashmed,hlslow,dashlow
+|**radiobetter**|hlsstd,dashstd,hlsmed,dashmed,hlslow,dashlow
+|**radiobest**|hlshigh,dashhigh,hlsstd,dashstd,hlsmed,dashmed,hlslow,dashlow
 |**dashworst**|dashlow
 |**dashworse**|dashlow
 |**dashgood**|dashmed,dashlow
