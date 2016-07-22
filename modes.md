@@ -269,6 +269,8 @@ There may be times when the #1 CDN is not responding properly or rejecting conne
 
 Be aware that the #2 CDN in your second attempt may correspond to the problematic #1 CDN from the previous download attempt, so a few retries may be required to get a connection to the working CDN.
 
+If one of the iPlayer CDNs is unavailable or performing poorly, you can exclude its streams using the `--exclude-supplier` option. This option currently supports two possible values: `akamai` and `limelight`.
+
 <a name="external-programs"></a>
 ## External Programs
 
