@@ -41,11 +41,7 @@ get_iplayer now retains programme data in its index cache for up to 30 days.
 
 One caveat: For some reason, the necessary schedule data for BBC Radio Solent is not available. This means that only the previous 7 days of Radio Solent programmes will be indexed, and all of those programmes will be assumed to expire in 30 days. If the schedule data for any other radio stations should disappear, get_iplayer will fall back to the same mechanism for indexing.
 
-### 2. HD now default for TV programmes
-
-You no longer need to use `--tvmode=best` or `--modes=best` to get HD video for TV programmes - it is now the default. If you normally use default options, this means that your TV downloads will roughly double in size, with approximately 1GB required for each hour of HD video. If you wish to return to the previous behaviour and download lower-quality video by default, use `--tvmode=better`.
-
-### 3. New default streaming formats
+### 2. New default streaming formats
 
 #### TV
 
@@ -65,7 +61,15 @@ You no longer need to use `--tvmode=best` or `--modes=best` to get HD video for 
 
 The `--start` and `--stop` options will be less accurate with HLS and DASH streams since programmes can only be trimmed at HLS/DASH chunk boundaries during download. Cuts may be off by several seconds from the positions you specify. If you need greater precision, use `--command` to trim output files with ffmpeg after download, or post-process files with a proper audio/video editor.
 
-### 4. Video Factory streams
+### 3. HD now default for TV programmes
+
+You no longer need to use `--tvmode=best` or `--modes=best` to get HD video for TV programmes - it is now the default. If you normally use default options, this means that your TV downloads will roughly double in size, with approximately 1GB required for each hour of HD video. If you wish to return to the previous behaviour and download lower-quality video by default, use `--tvmode=better`.
+
+### 4. 320kbps now default for radio programmes
+
+As before, the best available audio is used for radio programmes. However, that is now 320kbps for most programmes (except World Service). If you only listen to speech programmes and wish to revert to the former upper limit of 128kbps, use `--radiomode=better`.
+
+### 5. Video Factory streams
 
 Since the release of get_iplayer 2.94, the BBC has completed the rollout of its Video Factory streams for on-demand TV programmes. These are HLS streams with slightly different bitrates and video resolutions from the default HLS streams (see [recording modes documentation](modes) for details). They are the same as the streams available for live TV. The Video Factory streams are available with the **hvf** prefix (e.g., `--tvmode=hvf`) - think "**H**LS **V**ideo **F**actory".
 
@@ -79,7 +83,7 @@ There is one very important limitation: Downloads from Video Factory streams can
 
 <http://johnvansickle.com/ffmpeg/>
 
-### 5. New Windows installer
+### 6. New Windows installer
 
 The get_iplayer Windows installer has been rewritten and simplified:
 
@@ -97,7 +101,7 @@ The get_iplayer Windows installer has been rewritten and simplified:
 
 - The installer will attempt to preserve any custom output directory configured by a previous installer, but this may not always be possible. Be sure to check any custom output directory after installation with `get_iplayer --show-options` and re-configure if necessary.
 
-### 6. Fallback indexing: For when the BBC plays with matches
+### 7. Fallback indexing: For when the BBC plays with matches
 
 Several times in 2016, the BBC has removed the data sources used by get_iplayer. It must be assumed that those outages presage the eventual permanent removal of those data sources, as the BBC have been promising for some time. If/when the data sources disappear again:
 
@@ -124,7 +128,7 @@ The `--ybbcy` option triggers a fallback mode for indexing programme data and po
 
 Experimental: If you use Unix/OS X, you can speed up the fallback TV indexing a bit by installing the `Parallel::ForkManager` Perl module and using the `--index-concurrent` option in conjunction with `--ybbcy`. This implements a crude fork()-based method of indexing multiple channels at one time. Since the necessary Perl module is unlikely to be packaged for your system, concurrent indexing is only suitable for users who manage their own Perl installation and libraries. Even for those users, it is of dubious worth since it will only save you a few minutes once a week. This feature was implemented purely as an experiment and will be removed in a future release. To reiterate: **this is not supported on Windows**.
 
-### 7. Other changes
+### 8. Other changes
 
 - HLS and DASH on-demand programmes are now recorded with a built-in downloader rather than ffmpeg. If you encounter a problem with the built-in downloader with HLS streams, you can temporarily revert to using ffmpeg by employing the `--hls-ffmpeg` option (does not apply to DASH).
 - BBC Three programmes are now online-only and thus are not indexed by get_iplayer. You can still download BBC Three programmes with `--pid` or Quick URL in the web pvr manager.
