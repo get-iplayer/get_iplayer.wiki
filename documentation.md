@@ -687,9 +687,24 @@ Unix/OS X:
 
 Windows:
 
-	get_iplayer --get 123 --command="ffmpeg -i \""<filename>"\" -vn -c:a libmp3lame -ab 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
+    get_iplayer --get 123 --command="ffmpeg -i \""<filename>"\" -vn -c:a libmp3lame -ab 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
 
-To transcode at best variable bit rate (VBR), replace `-ab 320k` with `-aq 0`.
+Adjust the CBR value (`-ab` ffmpeg option) as desired. To transcode at best variable bit rate (VBR), replace `-ab 320k` with `-aq 0`. Lower-quality VBR output can be generated using values 1-9 for `-aq` ffmpeg option.
+
+**Create a preset named `aactomp3` that can be used to extract the audio from a TV or radio programme and transcode to MP3 format at 320kbps constant bit rate (CBR):**
+
+Unix/OS X:
+
+    get_iplayer --prefs-add --preset aactomp3 --command='ffmpeg -i "<filename>" -vn -c:a libmp3lame -ab 320k -y "<dir>/<fileprefix>.mp3"'
+
+Windows:
+
+    get_iplayer  --prefs-add --preset aactomp3 --command="ffmpeg -i \""<filename>"\" -vn -c:a libmp3lame -ab 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
+
+Use the preset with recording commands. Examples:
+
+    get_iplayer --get 12345 --preset=aactomp3
+    get_iplayer --pvr-add myshow --preset=aactomp3 "My Show"
 
 **Re-mux audio and video from a TV programme into a MKV file:**
 
