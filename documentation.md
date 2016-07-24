@@ -16,11 +16,11 @@
 * [Subtitles](#subtitles)
 * [More Programme Information](#more-programme-information)
 * [Filenames and Directories](#filenames-and-directories)
-* [Custom Commands](#custom-commands)
 * [PVR Usage](#pvr-usage)
 * [Scheduling the PVR](#scheduling-the-pvr)
 * [External Programs](#external-programs)
 * [Metadata Tagging](#metadata-tagging)
+* [Custom Commands](#custom-commands)
 * [Substitution Parameters](#substitution-parameters)
 
 ## Command Usage
@@ -672,88 +672,6 @@ Use a subdirectory format with [substitution parameters](#substitution-parameter
 
     --subdir-format="<nameshort>-<seriesnum>"
 
-<a name="custom-commands"></a>
-### Custom Commands
-
-**[Click Here for All Output Options](manpage#output-options)**
-
-Run a custom user command after a successful recording using [substitution parameters](#substitution-parameters). Custom commands may be added to presets and pvr jobs for ease of reuse. Examples:
-
-**Extract the audio from a TV or radio programme and transcode to MP3 format at 320kbps constant bit rate (CBR):**
-
-Unix/OS X:
-
-    get_iplayer --get 123 --command='ffmpeg -i "<filename>" -vn -c:a libmp3lame -ab 320k -y "<dir>/<fileprefix>.mp3"'
-
-Windows:
-
-    get_iplayer --get 123 --command="ffmpeg -i \""<filename>"\" -vn -c:a libmp3lame -ab 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
-
-Adjust the CBR value (`-ab` ffmpeg option) as desired. To transcode at best variable bit rate (VBR), replace `-ab 320k` with `-aq 0`. Lower-quality VBR output can be generated using values 1-9 for `-aq` ffmpeg option.
-
-**Create a preset named `aactomp3` that can be used to extract the audio from a TV or radio programme and transcode to MP3 format at 320kbps constant bit rate (CBR):**
-
-Unix/OS X:
-
-    get_iplayer --prefs-add --preset aactomp3 --command='ffmpeg -i "<filename>" -vn -c:a libmp3lame -ab 320k -y "<dir>/<fileprefix>.mp3"'
-
-Windows:
-
-    get_iplayer  --prefs-add --preset aactomp3 --command="ffmpeg -i \""<filename>"\" -vn -c:a libmp3lame -ab 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
-
-Use the preset with recording commands. Examples:
-
-    get_iplayer --get 12345 --preset=aactomp3
-    get_iplayer --pvr-add myshow --preset=aactomp3 "My Show"
-
-**Re-mux audio and video from a TV programme into a MKV file:**
-
-Unix/OS X:
-
-	get_iplayer --get 123 --command='ffmpeg -i "<filename>" -c:v copy -c:a copy  -y "<dir>/<fileprefix>.mkv"'
-
-Windows:
-
-	get_iplayer --get 123 --command="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy  -y \""<dir>/<fileprefix>.mkv"\""
-
-You can re-mux to an AVI file by changing `.mkv` to `.avi` in the commands above.
-
-**Create a Kodi .nfo file for a TV programme:**
-
-Unix/OS X (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
-
-    get_iplayer --get 123 --metadata=generic --command='xsltproc --output "<dir>/<fileprefix>.nfo" "/path/to/nfo.xsl" "<dir>/<fileprefix>.xml"'
-
-Windows (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
-
-    get_iplayer --get 123 --metadata=generic --command="xsltproc --output \""<dir>/<fileprefix>".nfo\" \"c:\path\to\nfo.xsl\" \""<dir>/<fileprefix>".xml\""
-
-Windows (with [xmlstarlet](http://xmlstar.sourceforge.net)):
-
-    get_iplayer --get 123 --metadata=generic --command="xml tr \"c:\path\to\nfo.xsl\" \""<dir>/<fileprefix>".xml\" > \""<dir>/<fileprefix>".nfo\""
-
-where `nfo.xsl` is:
-
-    <?xml version="1.0"?>
-    <xsl:stylesheet version="1.0"
-        xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
-        xmlns:gip="http://linuxcentre.net/xmlstuff/get_iplayer"
-        exclude-result-prefixes="gip">
-    <xsl:template match="gip:program_meta_data">
-    <episodedetails>
-        <aired><xsl:value-of select="gip:lastbcastdate"/></aired>
-        <episode><xsl:value-of select="gip:episodenum"/></episode>
-        <genre><xsl:value-of select="gip:category"/></genre>
-        <id><xsl:value-of select="gip:pid"/></id>
-        <plot><xsl:value-of select="gip:desclong"/></plot>
-        <season><xsl:value-of select="gip:seriesnum"/></season>
-        <studio><xsl:value-of select="gip:channel"/></studio>
-        <title><xsl:value-of select="gip:episodeshort"/></title>
-        <thumb><xsl:value-of select="gip:thumbnail"/></thumb>
-    </episodedetails>
-    </xsl:template>
-    </xsl:stylesheet>
-
 <a name="pvr-usage"></a>
 ### PVR Usage
 
@@ -844,6 +762,90 @@ To save the ffmpeg location to your default settings in Unix/OS X (you don't nee
 **[Click Here for All Metadata Tagging Options](manpage#tagging-options)**
 
 get_iplayer adds metadata tags to output files in MP4, M4A and MP3 **[DEPRECATED]** format.  Details on metadata tagging can be found **[here](tagging)**.
+
+<a name="custom-commands"></a>
+### Custom Commands
+
+**[Click Here for All Output Options](manpage#output-options)**
+
+Run a custom user command after a successful recording using [substitution parameters](#substitution-parameters). Custom commands may be added to presets and pvr jobs for ease of reuse. Examples:
+
+**Extract the audio from a TV or radio programme and transcode to MP3 format at 320kbps constant bit rate (CBR):**
+
+Unix/OS X:
+
+    get_iplayer --get 123 --command='ffmpeg -i "<filename>" -vn -c:a libmp3lame -ab 320k -y "<dir>/<fileprefix>.mp3"'
+
+Windows:
+
+    get_iplayer --get 123 --command="ffmpeg -i \""<filename>"\" -vn -c:a libmp3lame -ab 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
+
+Adjust the CBR value (`-ab` ffmpeg option) as desired. To transcode at best variable bit rate (VBR), replace `-ab 320k` with `-aq 0`. Lower-quality VBR output can be generated using values 1-9 for `-aq` ffmpeg option.
+
+**Create a preset named `aactomp3` that can be used to extract the audio from a TV or radio programme and transcode to MP3 format at 320kbps constant bit rate (CBR):**
+
+Unix/OS X:
+
+    get_iplayer --prefs-add --preset aactomp3 --command='ffmpeg -i "<filename>" -vn -c:a libmp3lame -ab 320k -y "<dir>/<fileprefix>.mp3"'
+
+Windows:
+
+    get_iplayer  --prefs-add --preset aactomp3 --command="ffmpeg -i \""<filename>"\" -vn -c:a libmp3lame -ab 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
+
+Use the preset with recording commands. Examples:
+
+    get_iplayer --get 12345 --preset=aactomp3
+    get_iplayer --pvr-add myshow --preset=aactomp3 "My Show"
+
+**Re-mux audio and video from a TV programme into a MKV file:**
+
+Unix/OS X:
+
+	get_iplayer --get 123 --command='ffmpeg -i "<filename>" -c:v copy -c:a copy  -y "<dir>/<fileprefix>.mkv"'
+
+Windows:
+
+	get_iplayer --get 123 --command="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy  -y \""<dir>/<fileprefix>.mkv"\""
+
+You can re-mux to an AVI file by changing `.mkv` to `.avi` in the commands above.
+
+**Create a Kodi `.nfo` file for a TV programme:**
+
+You can use [XSLT](https://en.wikipedia.org/wiki/XSLT) to transform the XML metadata file for a programme into a `.nfo` file.
+
+Unix/OS X (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
+
+    get_iplayer --get 123 --metadata=generic --command='xsltproc --output "<dir>/<fileprefix>.nfo" "/path/to/nfo.xsl" "<dir>/<fileprefix>.xml"'
+
+Windows (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
+
+    get_iplayer --get 123 --metadata=generic --command="xsltproc --output \""<dir>/<fileprefix>".nfo\" \"c:\path\to\nfo.xsl\" \""<dir>/<fileprefix>".xml\""
+
+Windows (with [xmlstarlet](http://xmlstar.sourceforge.net)):
+
+    get_iplayer --get 123 --metadata=generic --command="xml tr \"c:\path\to\nfo.xsl\" \""<dir>/<fileprefix>".xml\" > \""<dir>/<fileprefix>".nfo\""
+
+where `nfo.xsl` is:
+
+    <?xml version="1.0"?>
+    <xsl:stylesheet version="1.0"
+        xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+        xmlns:gip="http://linuxcentre.net/xmlstuff/get_iplayer"
+        exclude-result-prefixes="gip">
+    <xsl:template match="gip:program_meta_data">
+    <episodedetails>
+        <aired><xsl:value-of select="gip:lastbcastdate"/></aired>
+        <episode><xsl:value-of select="gip:episodenum"/></episode>
+        <genre><xsl:value-of select="gip:category"/></genre>
+        <id><xsl:value-of select="gip:pid"/></id>
+        <plot><xsl:value-of select="gip:desclong"/></plot>
+        <season><xsl:value-of select="gip:seriesnum"/></season>
+        <studio><xsl:value-of select="gip:channel"/></studio>
+        <title><xsl:value-of select="gip:episodeshort"/></title>
+        <thumb><xsl:value-of select="gip:thumbnail"/></thumb>
+    </episodedetails>
+    </xsl:template>
+    </xsl:stylesheet>
 
 <a name="substitution-parameters"></a>
 ### Substitution Parameters
