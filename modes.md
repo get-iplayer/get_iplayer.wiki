@@ -276,6 +276,8 @@ If one of the iPlayer CDNs is unavailable or performing poorly, you can exclude 
 
 The table below shows the external programmes required to download and - if applicable - convert and tag files produced from each combination of recording mode and output format used by get_iplayer.
 
+**NOTE:** ffmpeg 2.5 or higher is required to re-mux **hvf** downloads to MP4 files. avconv and earlier versions of ffmpeg will not work.
+
 |Type|Mode|Format|rtmpdump|ffmpeg|atomicparsley|id3v2/MP3::Tag
 |----|----|------|--------|------|-------------|--------------
 |TV|hlshd, hlsvhigh, hlshigh, hlsstd, hlslow|mp4 (h264/aac)|---|X|X|---
