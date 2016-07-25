@@ -54,7 +54,7 @@ One caveat: For some reason, the necessary schedule data for BBC Radio Solent is
 - A combination of HLS and MPEG-DASH (Dynamic Adaptive Streaming over HTTP) is now the default for on-demand radio. HLS is preferred, but the higher-quality streams for both UK and international users are currently only available in DASH format, so the DASH streams will generally be used.
 - 320kbps and 96kbps DASH versions of on-demand radio programmes are now available, in addition to the 128kbps and 48kbps DASH and HLS versions. Non-UK users only have access to 96kbps and 48kbps.
 - Some programmes created before the advent of DASH streaming will only be available in HLS format, but this should be transparent to users.
-- DASH radio downloads are M4A files, but they are still re-muxed with ffmpeg by default in order to make the files palatable to AtomicParsley for metadata tagging. Downloading with `--raw` will produce M4A files.
+- DASH radio downloads are M4A files, but they are still re-muxed with ffmpeg by default in order to make the files palatable to AtomicParsley for metadata tagging. Downloading with `--raw` will produce M4A files, though of a type that may be incompatible with some media players.
 - HLS radio downloads are MPEG-TS (transport stream) files, which are by default re-muxed to M4A for tagging. Downloading with `--raw` will produce MPEG-TS files.
 - On-demand radio programmes in DASH format are not streamable (`--stream` or `--stdout` options) via ffmpeg. If either of those options is used, get_iplayer will fall back to HLS format. That means that only 128kbps (UK only) and 48kbps versions will be streamed.
 - RTMP (Flash) format is temporarily still available with `--radiomode=flash`.
