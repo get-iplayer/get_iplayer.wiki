@@ -155,7 +155,7 @@ Use of get_iplayer with any VPN/VPS/proxy - even if you are in the UK - is not s
 
 - This message may appear if the requested programme has expired on the iPlayer site and thus is no longer available to get_iplayer.
     
-- In rare cases, this message may mean that the requested programme is listed on the iPlayer site, but the media streams used by get_iplayer have not been configured on the partner CDN sites.
+- In rare cases, this message may mean that the requested programme is listed on the iPlayer site, but the media streams used by get_iplayer are temporarily unavailable or have not been configured on the partner CDN sites.
 
 **Should I be concerned when I see a message similar to `non-existing SPS 0 referenced in buffering period` in get_iplayer output?**
 
