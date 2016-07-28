@@ -56,29 +56,23 @@ Installation as Apache CGI script
 
 * Run the commands below as root
 
-* Assume virtual host configured with `/var/www/get_iplayer/` as document root
+* Assume virtual host configured with `/var/www/webpvr` as document root
 
-* Assume Apache user/group is www-data/www-data
+* Create dirs in `/var/www/webpvr`:
 
-* Create dirs in `/var/www/get_iplayer/`:
+        mkdir -p /var/www/webpvr/output /var/www/webpvr/.get_iplayer
 
-        mkdir -p /var/www/get_iplayer/output /var/www/get_iplayer/.get_iplayer
+* Install get_iplayer.cgi and get_iplayer into `/var/www/webpvr`
 
-* Allow Apache user to write to these dirs:
+       install -m 755 get_iplayer.cgi get_iplayer /var/www/webpvr
 
-       chown www-data.www-data /var/www/get_iplayer/output /var/www/get_iplayer/.get_iplayer
+* Perform one-off output directory configuration:
 
-* Copy get_iplayer.cgi and get_iplayer into /var/www/get_iplayer/
+        /var/www/webpvr/get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --prefs-add --output=/var/www/webpvr/output
 
-       install -m 755 get_iplayer.cgi get_iplayer /var/www/get_iplayer/
+* Ensure that AtomicParsley ffmpeg, id3v2 and rtmpdump are in the default system PATH that Apache exports (i.e., `/usr/bin/`). If not, specify their locations in `/var/www/webpvr/.get_iplayer/options`, e.g.:
 
-* Perform one-off output directory setup:
-
-        /var/www/get_iplayer/get_iplayer --profile-dir=/var/www/get_iplayer/.get_iplayer --prefs-add --output=/var/www/get_iplayer/output
-
-* Ensure that AtomicParsley ffmpeg, id3v2 and rtmpdump are in the default system PATH that Apache exports (i.e., `/usr/bin/`). If not, specify their locations in `/var/www/get_iplayer/.get_iplayer/options`, e.g.:
-
-        output /var/www/get_iplayer/output
+        output /var/www/webpvr/output
         ffmpeg /usr/local/bin/ffmpeg
         rtmpdump /usr/local/bin/rtmpdump
         atomicparsley /usr/local/bin/atomicparsley
@@ -86,7 +80,7 @@ Installation as Apache CGI script
 
 * Access using `http://<virtualhost>/iplayer`
 
-* Recordings will be in `/var/www/get_iplayer/output`
+* Recordings will be in `/var/www/webpvr/output`
 
 Usage
 ------
@@ -205,9 +199,11 @@ In Squeezecenter, Add this URL to 'Favourites' and you will be able to navigate 
 Set up crontab for PVR to run
 -----------------------------
 
+* Assume Apache user/group is www-data/www-data
+
 * Add a line in /etc/crontab to run the pvr:
 
-        0 * * * * www-data /var/www/get_iplayer/get_iplayer --profile-dir=/var/www/get_iplayer/.get_iplayer --pvr 2>/dev/null
+        0 * * * * www-data /var/www/webpvr/get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --pvr 2>/dev/null
 
 Caveats
 --------
