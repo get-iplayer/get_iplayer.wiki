@@ -96,8 +96,8 @@
 |proxy|--proxy, -p &lt;url&gt;|Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;. Sets http_proxy environment variable for child processes (e.g., ffmpeg) unless --partial-proxy is specified.
 |radiomode|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dashhigh,dashstd,dashmed,dashlow,flashhigh,flashstd,flashlow,hlshigh,hlsstd,hlsmed,hlslow. Shortcuts: worst,worse,good,better,best,dash,flash,hls. (default=hlshigh,dashhigh,hlsstd,dashstd,hlsmed,dashmed,hlslow,dashlow)
 |raw|--raw|Don&#39;t transcode or change the recording/stream in any way (i.e. RTMP-&gt;FLV, HLS-&gt;MPEG-TS)
-|start|--start &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming start offset
-|stop|--stop &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming stop offset
+|start|--start &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming start offset (actual start may be several seconds earlier for HLS streams)
+|stop|--stop &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming stop offset (actual stop may be several seconds later for HLS streams)
 |suboffset|--suboffset &lt;offset&gt;|Offset the subtitle timestamps by the specified number of milliseconds
 |subsfmt|--subsfmt &lt;format&gt;|Subtitles format.  One of: default, compact.  Default: &#39;default&#39;
 |subsonly|--subtitles-only|Only download the subtitles, not the programme
