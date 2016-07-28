@@ -56,55 +56,44 @@ Installation as Apache CGI script
 
 * Run the commands below as root
 
+* Assume virtual host configured with `/var/www/get_iplayer/` as document root
+
+* Assume Apache user/group is www-data/www-data
+
 * Create dirs in `/var/www/get_iplayer/`:
 
         mkdir -p /var/www/get_iplayer/output /var/www/get_iplayer/.get_iplayer
 
-* Allow apache user to write to these dirs:
+* Allow Apache user to write to these dirs:
 
-        chown apache.apache /var/www/get_iplayer/output /var/www/get_iplayer/.get_iplayer
+       chown www-data.www-data /var/www/get_iplayer/output /var/www/get_iplayer/.get_iplayer
 
 * Copy get_iplayer.cgi and get_iplayer into /var/www/get_iplayer/
 
-        cp -p get_iplayer.cgi get_iplayer /var/www/get_iplayer/
+       install -m 755 get_iplayer.cgi get_iplayer /var/www/get_iplayer/
 
-* Ensure they are executable:
+* Perform one-off output directory setup:
 
-        chmod 755 /var/www/get_iplayer/get_iplayer.cgi /var/www/get_iplayer/get_iplayer
+        /var/www/get_iplayer/get_iplayer --profile-dir=/var/www/get_iplayer/.get_iplayer --prefs-add --output=/var/www/get_iplayer/output
 
-* Perform one-off plugins setup:
-
-        /var/www/get_iplayer/get_iplayer --profile-dir /var/www/get_iplayer/.get_iplayer --plugins-update
-
-* Ensure you have the following lines in Apache's httpd.conf:
-
-        ScriptAlias /iplayer "/var/www/get_iplayer/get_iplayer.cgi"
-        SetEnv HOME /var/www/get_iplayer/
-
-* This will run as apache's user/group and save all settings files in `/var/www/get_iplayer/.get_iplayer`
-
-* Ensure that ffmpeg is in the default system PATH that apache exports such as `/usr/bin/`
-
-* Ensure that rtmpdump (and other binaries) are in the default system PATH that apache exports such as `/usr/bin/` or specify their locations in `/var/www/get_iplayer/.get_iplayer/options`, and specify a default output directory in `/var/www/get_iplayer/.get_iplayer/options`, e.g.:
+* Ensure that AtomicParsley ffmpeg, id3v2 and rtmpdump are in the default system PATH that Apache exports (i.e., `/usr/bin/`). If not, specify their locations in `/var/www/get_iplayer/.get_iplayer/options`, e.g.:
 
         output /var/www/get_iplayer/output
-        ffmpeg /usr/bin/ffmpeg
-        rtmpdump /path/to/rtmpdump
-        atomicparsley /path/to/atomicparsley
-        id3v2 /path/to/id3v2
+        ffmpeg /usr/local/bin/ffmpeg
+        rtmpdump /usr/local/bin/rtmpdump
+        atomicparsley /usr/local/bin/atomicparsley
+        id3v2 /usr/local/bin/id3v2
 
-* Make sure that apache user can see and execute the binaries
+* Access using `http://<virtualhost>/iplayer`
 
-* Access using `http://<your web server>/iplayer`
-
-* Recordings will be in `/var/www/get_iplayer/output/`
+* Recordings will be in `/var/www/get_iplayer/output`
 
 Usage
 ------
 
-* Assumes web server is running with script at 'http://localhost/iplayer'
+* Assumes web server is running with CGI script at 'http://localhost/iplayer'
 
-* Embedded web server can be accessed (assuming port 1935) as `http://localhost:1935/` or `http://localhost:1935/iplayer`
+* Embedded web server can be accessed (assuming port 1935 used) at `http://localhost:1935/`
 
 * Valid OUTTYPE values are: wav,mp3,rm,flv,mov
 
@@ -218,7 +207,7 @@ Set up crontab for PVR to run
 
 * Add a line in /etc/crontab to run the pvr:
 
-        0 * * * * apache /usr/bin/get_iplayer --pvr 2>/dev/null
+        0 * * * * www-data /var/www/get_iplayer/get_iplayer --profile-dir=/var/www/get_iplayer/.get_iplayer --pvr 2>/dev/null
 
 Caveats
 --------
