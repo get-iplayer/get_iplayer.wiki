@@ -85,13 +85,13 @@ Installation as Apache CGI script
 Usage
 ------
 
-* Assumes web server is running with CGI script at 'http://localhost/iplayer'
+* Assumes web server is running with CGI script at `http://localhost/iplayer`
 
 * Embedded web server can be accessed (assuming port 1935 used) at `http://localhost:1935/`
 
 * Valid OUTTYPE values are: wav,mp3,rm,flv,mov
 
-* You can open most of these URLs as 'vlc <URL>' or 'mplayer -cache=<kb> <URL>'
+* You can open most of these URLs with `vlc <URL>` or `mplayer -cache=<kb> <URL>`
 
 * Note: Ensure you open the playlist window in VLC
 
@@ -121,18 +121,18 @@ Streaming URLs
 Direct Streaming of Recorded Content
 ------------------------------------
 
-* Stream pre-recorded <TYPE> programme with <PID> and <MODE>
+* Stream pre-recorded `<TYPE>` programme with `<PID>` and `<MODE>`
 
         http://localhost/?ACTION=direct&PROGTYPES=<TYPE>&PID=<PID>&MODES=<MODE>
 
 Playlists of Recorded Content
 -----------------------------
 
-* Create an M3U playlist with pre-recorded <TYPE> programmes with <SEARCH> in the PID (open this in vlc)
+* Create an M3U playlist with pre-recorded `<TYPE>` programmes with `<SEARCH>` in the PID (open this in `vlc`)
 
         http://localhost/?ACTION=playlistfiles&SEARCHFIELDS=pid&SEARCH=<SEARCH>&PROGTYPES=<TYPE>
 
-* Create an M3U playlist with pre-recorded 'tv' programmes with 'news' in the 'name' field (open this in vlc)
+* Create an M3U playlist with pre-recorded TV programmes with 'news' in the `name` field (open this in `vlc`)
 
         http://localhost/?ACTION=playlistfiles&SEARCHFIELDS=name&SEARCH=news&PROGTYPES=tv
 
