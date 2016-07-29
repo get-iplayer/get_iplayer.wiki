@@ -259,10 +259,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Don&#39;t transcode or change the recording/stream in any way (i.e. RTMP-&gt;FLV, HLS-&gt;MPEG-TS)
 
 **--start &lt;secs|hh:mm:ss&gt;**
-: Recording/streaming start offset
+: Recording/streaming start offset (actual start may be several seconds earlier for HLS streams)
 
 **--stop &lt;secs|hh:mm:ss&gt;**
-: Recording/streaming stop offset
+: Recording/streaming stop offset (actual stop may be several seconds later for HLS streams)
 
 **--suboffset &lt;offset&gt;**
 : Offset the subtitle timestamps by the specified number of milliseconds
