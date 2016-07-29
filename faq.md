@@ -126,6 +126,7 @@ Specify lower-quality recording mode(s). See [get_iplayer Recording Modes](modes
  
         get_iplayer --pid=<PID> [...]
         get_iplayer --url=<URL> [...]
+        get_iplayer <URL> [...]
 
 ### Troubleshooting - Recording
 
