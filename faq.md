@@ -192,7 +192,7 @@ This is due to a limitation of the Windows version of Perl that prevents the WPM
 
 **When I run my PVR list, the progress information for each programme isn't displayed until the entire programme has been downloaded. Why don't I see a progress bar for each download?**
 
-This is a known bug. A fix has been implemented for the next release. In the interim, if you are worried that get_iplayer isn't downloading your programme (though it almost certainly is), periodically check the the size of the corresponding file in your output directory to make sure it is increasing. All output from your PVR run will still be displayed upon completion.
+This is a known bug. A fix has been implemented for the next release. In the interim, if you are worried that get_iplayer isn't downloading your programme (though it almost certainly is), periodically check the the size of the corresponding file in your output directory to make sure it is increasing. All output from your PVR run will still be displayed upon completion. This only affects **hls** (the default) and **hvf** recording modes, so a temporary workaround is to use deprecated **flash** recording modes.
 
 ### Advanced Topics
 
