@@ -786,7 +786,7 @@ Adjust the CBR value (`-b:a` ffmpeg option) as desired. To transcode at best var
 
 Unix/OS X:
 
-    get_iplayer --prefs-add --preset aactomp3 --command='ffmpeg -i "<filename>" -vn -c:a libmp3lame -aq 0 -y "<dir>/<fileprefix>.mp3"'
+    get_iplayer --prefs-add --preset aactomp3 --command='ffmpeg -i "<filename>" -vn -c:a libmp3lame -q:a 0 -y "<dir>/<fileprefix>.mp3"'
 
 Windows:
 
