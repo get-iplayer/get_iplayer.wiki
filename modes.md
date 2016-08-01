@@ -53,7 +53,7 @@ You wish to record only the best available 50 fps video:
 
     get_iplayer --tvmode=hvfhd,hvfsd [...]
 
-You wish to record medium-quality TV, e.g., to save disk storage or if you have poor internet connection:
+You wish to record medium-quality TV, e.g., to save disk storage or if you have a poor internet connection:
 
     get_iplayer --tvmode=good [...]
 
