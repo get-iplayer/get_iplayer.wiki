@@ -24,7 +24,7 @@ See: [Getting Help for get_iplayer](help)
 
 See: [Guides](https://squarepenguin.co.uk/guides/)
 
-**How do I start get_iplayer on Windows?x**
+**How do I start get_iplayer on Windows?**
 
 See: [Windows instructions](windows)
 
