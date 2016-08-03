@@ -1,5 +1,15 @@
 ## get_iplayer FAQ
 
+## Table of Contents
+
+* [Basic Functions](#basic)
+* [Troubleshooting - Searching](#searching)
+* [Troubleshooting - Recording](#recording)
+* [Troubleshooting - Installation](#installation)
+* [Troubleshooting - Web PVR Manager](#wpm)
+* [Advanced Topics](#advanced)
+
+<a name="basic"/>
 ### Basic Functions
 
 **How do I install get_iplayer on Unix/OS X/Windows?**
@@ -98,6 +108,7 @@ Specify lower-quality recording mode(s). See [get_iplayer Recording Modes](modes
 
 Specify lower-quality recording mode(s). See [get_iplayer Recording Modes](modes) for examples and more information on recording quality settings. For example, to limit radio programmes to no more than 128kbps, use `--radiomode=better`.
 
+<a name="searching"/>
 ### Troubleshooting - Searching
 
 **I can't find a programme with a get_iplayer search.  What am I doing wrong?**
@@ -128,6 +139,7 @@ Specify lower-quality recording mode(s). See [get_iplayer Recording Modes](modes
         get_iplayer --url=<URL> [...]
         get_iplayer <URL> [...]
 
+<a name="recording"/>
 ### Troubleshooting - Recording
 
 **I can't record a programme with get_iplayer. What am I doing wrong?**
@@ -174,6 +186,7 @@ This means that the server was unable to locate a chunk of the requested program
 
 This means that get_iplayer, after several retries, was unable to download a chunk of the requested programme. You will see a similar message for each failed chunk. This may be due to server problems or upstream connectivity problems. These problems are usually transient, so delete any partial download and retry your download at a later time.
 
+<a name="installation"/>
 ### Troubleshooting - Installation
     
 **What do I do if my anti-virus software identifies the get_iplayer Windows installer, or one of its components, as being infected?**
@@ -184,6 +197,7 @@ Some anti-virus software may flag the installer itself, the generated uninstalle
 
 The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete and partially broken versions of get_iplayer. You must use the [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) to install get_iplayer on Ubuntu/Mint, or else perform a [manual installation](unix). See: [Ubuntu installation guide](https://squarepenguin.co.uk/downloads/ubuntu/).
 
+<a name="wpm"/>
 ### Troubleshooting - Web PVR Manager
 
 **On Windows, after I auto-run my PVR list (using the PVR Run tab) for an extended period, the WPM dies with the error `Cannot fork at line xxx`. What can I do to prevent that?**
@@ -194,6 +208,7 @@ This is due to a limitation of the Windows version of Perl that prevents the WPM
 
 This is a known bug. A fix has been implemented for the next release. In the interim, if you are worried that get_iplayer isn't downloading your programme (though it almost certainly is), periodically check the the size of the corresponding file in your output directory to make sure it is increasing. All output from your PVR run will still be displayed upon completion. This only affects **hls** (the default) and **hvf** recording modes, so a temporary workaround is to use deprecated **flash** recording modes.
 
+<a name="advanced"/>
 ### Advanced Topics
 
 **How do I extract audio from a TV or radio programme into an MP3 file?**
