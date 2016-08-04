@@ -5,7 +5,7 @@ Windows users should install get_iplayer with the provided installer.  Download 
 
 <https://github.com/get-iplayer/get_iplayer_win32/releases/latest>
 
-The installer includes all necessary dependencies: AtomicParsley, ffmpeg, rtmpdump and a customised version of [Strawberry Perl](http://strawberryperl.com/).
+The installer includes all necessary dependencies: AtomicParsley, ffmpeg, rtmpdump and a customised version of [Strawberry Perl](http://strawberryperl.com/). This is the only supported configuration of get_iplayer on Windows.
 
 ### Command-line Interface (CLI)
 
@@ -48,7 +48,7 @@ The WPM is installed along with the CLI.
 <a name="custom"></a>
 ## Customising get_iplayer on Windows
 
-**NOTE: These instructions are intentionally terse and assume certain knowledge on your part. If you do not understand them, do not attempt to  customise get_iplayer on Windows. Installation and usage of a customised version are NOT SUPPORTED.**
+**NOTE: These instructions are intentionally terse and assume certain knowledge on your part. If you do not understand them, do not attempt to customise get_iplayer on Windows. Installation and usage of a customised version are NOT SUPPORTED.**
 
 If you wish to make a custom version of get_iplayer on Windows, don't make changes to files created by the installer. Instead, do the following:
 
