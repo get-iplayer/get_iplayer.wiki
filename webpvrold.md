@@ -54,6 +54,8 @@ Run with embedded web server
 Installation as Apache CGI script
 ---------------------------------
 
+Using Ubuntu 16.04 as an example
+
 * Run the commands below as root
 
 * Assume virtual host configured with `/var/www/webpvr` as document root
@@ -62,21 +64,30 @@ Installation as Apache CGI script
 
         mkdir -p /var/www/webpvr/output /var/www/webpvr/.get_iplayer
 
+* Install get_iplayer from get_iplayer PPA
+
+        sudo apt-add-repository ppa:jon-hedgerows/get-iplayer
+        sudo apt-get update
+        sudo apt-get install get-iplayer
+
 * Install get_iplayer.cgi and get_iplayer into `/var/www/webpvr`
 
-       install -m 755 get_iplayer.cgi get_iplayer /var/www/webpvr
+       install -m 755 /usr/share/get_iplayer/get_iplayer.cgi /usr/bin/get_iplayer /var/www/webpvr
 
 * Perform one-off output directory configuration:
 
         /var/www/webpvr/get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --prefs-add --output=/var/www/webpvr/output
 
-* Ensure that AtomicParsley ffmpeg, id3v2 and rtmpdump are in the default system PATH that Apache exports (i.e., `/usr/bin/`). If not, specify their locations in `/var/www/webpvr/.get_iplayer/options`, e.g.:
+* Ensure you have the following lines in the relevant <VirtualHost> directive in Apache's configuration:
 
-        output /var/www/webpvr/output
-        ffmpeg /usr/local/bin/ffmpeg
-        rtmpdump /usr/local/bin/rtmpdump
-        atomicparsley /usr/local/bin/atomicparsley
-        id3v2 /usr/local/bin/id3v2
+        ScriptAlias /iplayer /var/www/webpvr/get_iplayer.cgi
+        SetEnv HOME /var/www/webpvr
+
+* Ensure Apache CGI module is installed
+
+        sudo a2enmod cgi
+
+* Restart Apache
 
 * Access using `http://<virtualhost>/iplayer`
 
