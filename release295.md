@@ -101,6 +101,8 @@ The get_iplayer Windows installer has been rewritten and simplified:
 
 - The installer will attempt to preserve any custom output directory configured by a previous installer, but this may not always be possible. Be sure to check any custom output directory after installation with `get_iplayer --show-options` and re-configure if necessary.
 
+The Windows installer provides the only supported configuration of get_iplayer for Windows. If you don't use the installer, or you don't use the scripts provided to launch get_iplayer and the Web PVR Manager, or you don't use the helper utilities provided, or you use your own Perl installation, then you are on your own.
+
 ### 7. Fallback indexing: For when the BBC plays with matches
 
 Several times in 2016, the BBC has removed the data sources used by get_iplayer. It must be assumed that those outages presage the eventual permanent removal of those data sources, as the BBC have been promising for some time. If/when the data sources disappear again:
