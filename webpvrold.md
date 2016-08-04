@@ -58,17 +58,17 @@ Using Ubuntu 16.04 as an example
 
 * Run the commands below as root
 
-* Assume virtual host configured with `/var/www/webpvr` as document root
-
-* Create dirs in `/var/www/webpvr`:
-
-        mkdir -p /var/www/webpvr/output /var/www/webpvr/.get_iplayer
-
 * Install get_iplayer from get_iplayer PPA
 
         sudo apt-add-repository ppa:jon-hedgerows/get-iplayer
         sudo apt-get update
         sudo apt-get install get-iplayer
+
+* Assume Apache virtual host configured with `/var/www/webpvr` as document root
+
+* Create dirs in `/var/www/webpvr`:
+
+        mkdir -p /var/www/webpvr/output /var/www/webpvr/.get_iplayer
 
 * Install get_iplayer.cgi and get_iplayer into `/var/www/webpvr`
 
