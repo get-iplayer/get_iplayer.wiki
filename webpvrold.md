@@ -72,7 +72,7 @@ Using Ubuntu 16.04 as an example
 
 * Install get_iplayer.cgi and get_iplayer into `/var/www/webpvr`
 
-       install -m 755 /usr/share/get_iplayer/get_iplayer.cgi /usr/bin/get_iplayer /var/www/webpvr
+        install -m 755 /usr/share/get_iplayer/get_iplayer.cgi /usr/bin/get_iplayer /var/www/webpvr
 
 * Perform one-off output directory configuration:
 
