@@ -59,7 +59,10 @@ One caveat: For some reason, the necessary schedule data for BBC Radio Solent is
 - On-demand radio programmes in DASH format are not streamable (`--stream` or `--stdout` options) via ffmpeg. If either of those options is used, get_iplayer will fall back to HLS format. That means that only 128kbps (UK only) and 48kbps versions will be streamed.
 - RTMP (Flash) format is temporarily still available with `--radiomode=flash`.
 
-The `--start` and `--stop` options will be less accurate with HLS and DASH streams since programmes can only be trimmed at HLS/DASH chunk boundaries during download. Cuts may be off by several seconds from the positions you specify. If you need greater precision, use `--command` to trim output files with ffmpeg after download, or post-process files with a proper audio/video editor.
+Notes:
+
+- The `--start` and `--stop` options will be less accurate with HLS and DASH streams since programmes can only be trimmed at HLS/DASH chunk boundaries during download. Cuts may be off by several seconds from the positions you specify. If you need greater precision, use `--command` to trim output files with ffmpeg after download, or post-process files with a proper audio/video editor.
+- Resuming downloads across separate runs of get_iplayer is not supported with HLS and DASH. Partial downloads will be overwritten. There is some support for resuming HLS and DASH downloads during a single get_iplayer run (e.g., if your connection times out), but it is simplistic and does not always work reliably.
 
 ### 3. HD now default for TV programmes
 
