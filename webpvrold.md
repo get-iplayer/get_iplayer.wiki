@@ -78,7 +78,7 @@ Using Ubuntu 16.04 as an example
 
         /var/www/webpvr/get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --prefs-add --output=/var/www/webpvr/output
 
-* Ensure you have the following lines in the relevant <VirtualHost> directive in Apache's configuration:
+* Ensure you have the following lines in the relevant `<VirtualHost>` directive in Apache's configuration:
 
         ScriptAlias /iplayer /var/www/webpvr/get_iplayer.cgi
         SetEnv HOME /var/www/webpvr
