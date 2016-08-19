@@ -86,7 +86,7 @@
 |hash|--hash|Show recording progress as hashes
 |includesupplier|--include-supplier &lt;suppliers&gt;|Comma-delimited list of media stream suppliers to use if not included by default.  Possible values: level3,akamai,limelight,bidi
 |metadataonly|--metadata-only|Create specified metadata info file without any recording or streaming (can also be used with thumbnail option).
-|modes|--modes &lt;mode&gt;,&lt;mode&gt;,...|Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults. Shortcuts: worst,worse,good,better,best
+|modes|--modes &lt;mode&gt;,&lt;mode&gt;,...|Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults. Shortcuts: tvworst,tvworse,tvgood,tvvgood,tvbetter,tvbest,radioworst,radioworse,radiogood,radiovgood,radiobetter,radiobest (default=default for programme type).
 |noproxy|--no-proxy|Ignore --proxy setting in preferences
 |overwrite|--overwrite|Overwrite recordings if they already exist
 |partialproxy|--partial-proxy|Only uses web proxy where absolutely required (try this extra option if your proxy fails). If specified, value of http_proxy environment variable (if any) in parent process is retained and passed to child processes.
@@ -94,7 +94,7 @@
 |pidrecursive|--pid-recursive|Record all related episodes if value of --pid is a series or brand PID. Requires --pid.
 |pidrecursivenoclips|--pid-recursive-noclips|When used with --pid and --pid-recursive, skip all associated programme clips if the value of --pid is a brand PID. Requires --pid and --pid-recursive.
 |proxy|--proxy, -p &lt;url&gt;|Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;. Sets http_proxy environment variable for child processes (e.g., ffmpeg) unless --partial-proxy is specified.
-|radiomode|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dashhigh,dashstd,dashmed,dashlow,flashhigh,flashstd,flashlow,hlshigh,hlsstd,hlsmed,hlslow. Shortcuts: worst,worse,good,better,best,dash,flash,hls. (default=hlshigh,dashhigh,hlsstd,dashstd,hlsmed,dashmed,hlslow,dashlow)
+|radiomode|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dashhigh,dashstd,dashmed,dashlow,flashaachigh,flashaacstd,flashaaclow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,dash,flashaac,haf,hlsaac (default=dashhigh,hafhigh,dashstd,hafstd,hlsaacstd,dashmed,hafmed,dashlow,haflow,hlsaaclow).
 |raw|--raw|Don&#39;t transcode or change the recording/stream in any way (i.e. RTMP-&gt;FLV, HLS-&gt;MPEG-TS)
 |start|--start &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
 |stop|--stop &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming stop offset (actual stop may be several seconds later for HLS and DASH streams)
@@ -109,7 +109,7 @@
 |test|--test, -t|Test only - no recording (will show programme type)
 |thumb|--thumb|Download Thumbnail image if available
 |thumbonly|--thumbnail-only|Only Download Thumbnail image if available, not the programme
-|tvmode|--tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): flashhd,flashvhigh,flashhigh,flashstd,flashnormal,flashlow,hlshd,hlsvhigh,hlshigh,hlsstd,hlslow,flashlow,hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow. Shortcuts: worst,worse,good,better,best,flash,hls,hvf. (default=hlshd,hlsvhigh,hlshigh,hlsstd,hlslow)
+|tvmode|--tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): flashhd,flashvhigh,flashhigh,flashstd,flashnormal,flashlow,hlshd,hlsvhigh,hlshigh,hlsstd,hlslow,hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow. Shortcuts: worst,worse,vgood,better,best,flash,hls,hvf (default=hvfhd,hlshd,hvfsd,hvfvhigh,hlsvhigh,hvfhigh,hlshigh,hvfstd,hlsstd,hvflow,hlslow).
 |url|--url &quot;&lt;url&gt;&quot;|Record the embedded media player in the specified URL. Use with --type=&lt;type&gt;.
 |versionlist|--versions &lt;versions&gt;|Version of programme to record. List is processed from left to right and first version found is downloaded. Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
 
@@ -186,8 +186,8 @@
 |Options file|Command line|Description|
 |------------|------------|-----------|
 |atomicparsley|--atomicparsley &lt;path&gt;|Location of AtomicParsley binary
-|ffmpeg|--ffmpeg &lt;path&gt;|Location of ffmpeg or avconv binary. Synonyms: --avconv
-|ffmpegobsolete|--ffmpeg-obsolete|Indicates you are using an obsolete version of ffmpeg (&lt;0.7) that does not support the -loglevel option, so  --quiet, --verbose and --debug will not be applied to ffmpeg. Synonym: --avconv-obsolete
+|ffmpeg|--ffmpeg &lt;path&gt;|Location of ffmpeg binary.
+|ffmpegobsolete|--ffmpeg-obsolete|Indicates you are using an obsolete version of ffmpeg (&lt;0.7) that does not support the -loglevel or -stats options, so  --quiet, --verbose and --debug will not be applied to ffmpeg.
 
 <a id="tagging-options"></a>
 
@@ -227,7 +227,7 @@
 
 |Options file|Command line|Description|
 |------------|------------|-----------|
-|aactomp3|--aactomp3|Transcode AAC audio to MP3 with ffmpeg/avconv (CBR 128k unless --mp3vbr is specified).  Applied only to radio programmes. (Synonyms: --mp3)
+|aactomp3|--aactomp3|Transcode AAC audio to MP3 with ffmpeg (CBR appropriate for mode unless --mp3vbr is specified).  Applied only to radio programmes. (Synonyms: --mp3)
 |avi|--avi|Output video in AVI container instead of MP4. There is no metadata tagging support for AVI output.
 |category|--category &lt;string&gt;|Narrow search to matched categories (regex or comma separated values). Supported only for podcasts (not tv or radio programmes).
 |checkduration|--check-duration|Print message showing recorded duration, expected duration and difference between them. Ignored when recording live streams.
@@ -246,8 +246,8 @@
 |ffmpegtvopts|--ffmpeg-tv-opts &lt;options&gt;|Add custom options to ffmpeg re-muxing for tv
 |fxd|--fxd &lt;file&gt;|Create Freevo FXD XML of matching programmes in specified file
 |hfsfilename|--hfsfilename|Remove colons in file and directory names. Prevents OS X Finder displaying colon as forward slash. Always applied on OS X. Overrides --punctuation.
-|hlsffmpeg|--hls-ffmpeg|Use ffmpeg/avconv instead of built-in HLS downloader. Ignored for downloading on-demand radio programmes, which use DASH downloader. 320k on-demand radio programmes cannot be streamed with --hls-ffmpeg.
-|hlsffmpegencode|--hls-ffmpeg-encode|Make ffmpeg HLS downloader re-encode streams. For avconv and old versions of ffmpeg (&lt;2.5). May record slower than real time and may not be able to stream higher-quality media.
+|hlsffmpeg|--hls-ffmpeg|Use ffmpeg instead of built-in HLS downloader. Ignored for downloading on-demand radio programmes, which use DASH downloader. 320k on-demand radio programmes cannot be streamed with --hls-ffmpeg.
+|hlsffmpegencode|--hls-ffmpeg-encode|Make ffmpeg HLS downloader re-encode streams. For old versions of ffmpeg (&lt;2.5). May record slower than real time and may not be able to stream higher-quality media.
 |hlsliveradioopts|--hls-liveradio-opts &lt;options&gt;|Add custom options to ffmpeg HLS download re-muxing for liveradio
 |hlslivetvopts|--hls-livetv-opts &lt;options&gt;|Add custom options to ffmpeg HLS download encoding for livetv
 |hlsradioopts|--hls-radio-opts &lt;options&gt;|Add custom options to ffmpeg HLS download re-muxing for radio
@@ -259,9 +259,9 @@
 |list|--list &lt;categories&#124;channel&gt;|Show a list of available categories/channels for the selected type and exit
 |listplugins|--listplugins|Display a list of currently available plugins or programme types
 |liveradiointl|--liveradio-intl|Force use of hard-coded international streams for HLS live radio.  Ignored for World Service
-|liveradiomode|--liveradiomode &lt;mode&gt;,&lt;mode&gt;,...|Live Radio recording modes (overrides --modes): hlshigh,hlsstd,hlsmed,hlslow,shoutcastmp3std,shoutcastaachigh (R3 only, UK only). Shortcuts: worst,worse,good,better,best,hls,shoutcast. (default=hlshigh,hlsstd,hlsmed,hlslow)
+|liveradiomode|--liveradiomode &lt;mode&gt;,&lt;mode&gt;,...|Live Radio recording modes (overrides --modes): hafhigh,hafstd,hafmed,haflow,shoutcastmp3std,shoutcastaachigh (R3 only, UK only). Shortcuts: worst,worse,good,vgood,better,best,haf,shoutcast. (default=hafhigh,hafstd,hafmed,haflow)
 |liveradiouk|--liveradio-uk|Force use of hard-coded UK streams for HLS live radio (overrides --liveradio-intl). Ignored for World Service
-|livetvmode|--livetvmode &lt;mode&gt;,&lt;mode&gt;,...|Live TV recording modes (overrides --modes): hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow. Shortcuts: worst,worse,good,better,best,hvf. (default=hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow)
+|livetvmode|--livetvmode &lt;mode&gt;,&lt;mode&gt;,...|Live TV recording modes (overrides --modes): hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow. Shortcuts: worst,worse,good,vgood,better,best,hvf. (default=hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow)
 |localfilesdirs|--localfilesdirs &lt;dir&gt;[,dir,]|Directories/Folders to scan for new files
 |mediaselector|--mediaselector &lt;identifier&gt;|Identifier of mediaselector API to use when searching for media streams. One of: 4,5 Default: 5
 |mkv|--mkv|Output video in MKV container instead of MP4. There is no metadata tagging support for MKV output.

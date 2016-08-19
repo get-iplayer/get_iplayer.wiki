@@ -290,25 +290,11 @@ Type Ctrl+C to stop get_iplayer after the list of series and episodes has been p
 **NOTE**: Recursive recording is crude and often unreliable. The metadata that get_iplayer relies upon for recursive recording may be incomplete or incorrect or absent, so not all brands/series can be recorded with `--pid-recursive`. You may also find many episodes listed in a brand/series are no longer available, but get_iplayer will attempt to process them anyway.
 
 <a name="recording-modes"></a>
-#### Recording specific media streams
+#### Recording specific media streams or configuring maximum recording quality
 
-iPlayer programmes are streamed in several formats and quality levels. In general, you should stick to the default settings, which will download the best quality stream for your programme. However, you can also pick specific media streams or maximum quality levels for recording. See [Recording Modes](modes) for details.
+iPlayer programmes are streamed in several formats and quality levels.  However, you can also pick specific media streams or maximum quality levels for recording. See [Recording Modes](modes) for details.
 
-Record only a specific HD stream for a TV programme, with no fallback to lower-quality streams:
-
-    get_iplayer --get 123 --tvmodes=hlshd
-
-Record only a specific HD stream for a TV programme, with fallback to specific lower-quality stream (mode values processed from left to right):
-
-    get_iplayer --get 123 --tvmodes=hvfhd,hvfsd
-
-Record the medium-quality stream for a TV programme, with fallback to next-lower-quality streams:
-
-    get_iplayer --get 123 --tvmode=good
-
-Record the lowest-quality stream for a radio programme:
-
-    get_iplayer --get 12345 --radiomode=worst
+With default settings, get_iplayer will download the best quality stream for your programme. However, you may prefer to use lower quality streams to save bandwidth and disk space. For example, HD TV downloaded with default settings requires 2GB+ per hour of video, so if that is too much for your needs you may wish to configure get_iplayer to restrict the maximum quality of downloads. See [Configuring maximum recording quality](modes#config-quality) in [Recording Modes](modes) for information. 
 
 <a name="live-recording"></a>
 ### Live Recording [DEPRECATED]

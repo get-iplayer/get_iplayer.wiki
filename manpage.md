@@ -229,7 +229,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Create specified metadata info file without any recording or streaming (can also be used with thumbnail option).
 
 **--modes &lt;mode&gt;,&lt;mode&gt;,...**
-: Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults. Shortcuts: worst,worse,good,better,best
+: Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults. Shortcuts: tvworst,tvworse,tvgood,tvvgood,tvbetter,tvbest,radioworst,radioworse,radiogood,radiovgood,radiobetter,radiobest (default=default for programme type).
 
 **--no-proxy**
 : Ignore --proxy setting in preferences
@@ -253,16 +253,16 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;. Sets http_proxy environment variable for child processes (e.g., ffmpeg) unless --partial-proxy is specified.
 
 **--radiomode &lt;mode&gt;,&lt;mode&gt;,...**
-: Radio recording modes (overrides --modes): dashhigh,dashstd,dashmed,dashlow,flashhigh,flashstd,flashlow,hlshigh,hlsstd,hlsmed,hlslow. Shortcuts: worst,worse,good,better,best,dash,flash,hls. (default=hlshigh,dashhigh,hlsstd,dashstd,hlsmed,dashmed,hlslow,dashlow)
+: Radio recording modes (overrides --modes): dashhigh,dashstd,dashmed,dashlow,flashaachigh,flashaacstd,flashaaclow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,dash,flashaac,haf,hlsaac (default=dashhigh,hafhigh,dashstd,hafstd,hlsaacstd,dashmed,hafmed,dashlow,haflow,hlsaaclow).
 
 **--raw**
 : Don&#39;t transcode or change the recording/stream in any way (i.e. RTMP-&gt;FLV, HLS-&gt;MPEG-TS)
 
 **--start &lt;secs|hh:mm:ss&gt;**
-: Recording/streaming start offset (actual start may be several seconds earlier for HLS streams)
+: Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
 
 **--stop &lt;secs|hh:mm:ss&gt;**
-: Recording/streaming stop offset (actual stop may be several seconds later for HLS streams)
+: Recording/streaming stop offset (actual stop may be several seconds later for HLS and DASH streams)
 
 **--suboffset &lt;offset&gt;**
 : Offset the subtitle timestamps by the specified number of milliseconds
@@ -298,7 +298,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Only Download Thumbnail image if available, not the programme
 
 **--tvmode &lt;mode&gt;,&lt;mode&gt;,...**
-: TV recording modes (overrides --modes): flashhd,flashvhigh,flashhigh,flashstd,flashnormal,flashlow,hlshd,hlsvhigh,hlshigh,hlsstd,hlslow,flashlow,hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow. Shortcuts: worst,worse,good,better,best,flash,hls,hvf. (default=hlshd,hlsvhigh,hlshigh,hlsstd,hlslow)
+: TV recording modes (overrides --modes): flashhd,flashvhigh,flashhigh,flashstd,flashnormal,flashlow,hlshd,hlsvhigh,hlshigh,hlsstd,hlslow,hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow. Shortcuts: worst,worse,vgood,better,best,flash,hls,hvf (default=hvfhd,hlshd,hvfsd,hvfvhigh,hlsvhigh,hvfhigh,hlshigh,hvfstd,hlsstd,hvflow,hlslow).
 
 **--url &quot;&lt;url&gt;&quot;**
 : Record the embedded media player in the specified URL. Use with --type=&lt;type&gt;.
@@ -465,10 +465,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Location of AtomicParsley binary
 
 **--ffmpeg &lt;path&gt;**
-: Location of ffmpeg or avconv binary. Synonyms: --avconv
+: Location of ffmpeg binary.
 
 **--ffmpeg-obsolete**
-: Indicates you are using an obsolete version of ffmpeg (&lt;0.7) that does not support the -loglevel option, so  --quiet, --verbose and --debug will not be applied to ffmpeg. Synonym: --avconv-obsolete
+: Indicates you are using an obsolete version of ffmpeg (&lt;0.7) that does not support the -loglevel or -stats options, so  --quiet, --verbose and --debug will not be applied to ffmpeg.
 
 <a id="tagging-options"></a>
 
@@ -540,7 +540,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 
 
 **--aactomp3**
-: Transcode AAC audio to MP3 with ffmpeg/avconv (CBR 128k unless --mp3vbr is specified).  Applied only to radio programmes. (Synonyms: --mp3)
+: Transcode AAC audio to MP3 with ffmpeg (CBR appropriate for mode unless --mp3vbr is specified).  Applied only to radio programmes. (Synonyms: --mp3)
 
 **--avi**
 : Output video in AVI container instead of MP4. There is no metadata tagging support for AVI output.
@@ -597,10 +597,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Remove colons in file and directory names. Prevents OS X Finder displaying colon as forward slash. Always applied on OS X. Overrides --punctuation.
 
 **--hls-ffmpeg**
-: Use ffmpeg/avconv instead of built-in HLS downloader. Ignored for downloading on-demand radio programmes, which use DASH downloader. 320k on-demand radio programmes cannot be streamed with --hls-ffmpeg.
+: Use ffmpeg instead of built-in HLS downloader. Ignored for downloading on-demand radio programmes, which use DASH downloader. 320k on-demand radio programmes cannot be streamed with --hls-ffmpeg.
 
 **--hls-ffmpeg-encode**
-: Make ffmpeg HLS downloader re-encode streams. For avconv and old versions of ffmpeg (&lt;2.5). May record slower than real time and may not be able to stream higher-quality media.
+: Make ffmpeg HLS downloader re-encode streams. For old versions of ffmpeg (&lt;2.5). May record slower than real time and may not be able to stream higher-quality media.
 
 **--hls-liveradio-opts &lt;options&gt;**
 : Add custom options to ffmpeg HLS download re-muxing for liveradio
@@ -639,10 +639,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Force use of hard-coded UK streams for HLS live radio (overrides --liveradio-intl). Ignored for World Service
 
 **--liveradiomode &lt;mode&gt;,&lt;mode&gt;,..**
-: Live Radio recording modes (overrides --modes): hlshigh,hlsstd,hlsmed,hlslow,shoutcastmp3std,shoutcastaachigh (R3 only, UK only). Shortcuts: worst,worse,good,better,best,hls,shoutcast. (default=hlshigh,hlsstd,hlsmed,hlslow)
+: Live Radio recording modes (overrides --modes): hafhigh,hafstd,hafmed,haflow,shoutcastmp3std,shoutcastaachigh (R3 only, UK only). Shortcuts: worst,worse,good,vgood,better,best,haf,shoutcast. (default=hafhigh,hafstd,hafmed,haflow)
 
 **--livetvmode &lt;mode&gt;,&lt;mode&gt;,...**
-: Live TV recording modes (overrides --modes): hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow. Shortcuts: worst,worse,good,better,best,hvf. (default=hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow)
+: Live TV recording modes (overrides --modes): hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow. Shortcuts: worst,worse,good,vgood,better,best,hvf. (default=hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow)
 
 **--localfilesdirs &lt;dir&gt;[,dir,]**
 : Directories/Folders to scan for new files
@@ -785,7 +785,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 # COPYRIGHT NOTICE
 
-get_iplayer v2.95, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v2.96, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

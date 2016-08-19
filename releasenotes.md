@@ -1,3 +1,5 @@
+[get_iplayer 2.96](release296) - 2016-08-19
+
 [get_iplayer 2.95](release295) - 2016-07-03
 
 [get_iplayer 2.93-2.94](release293) - 2015-06-03
