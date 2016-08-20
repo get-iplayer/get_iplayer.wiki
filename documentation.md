@@ -418,8 +418,6 @@ Stream a programme in mplayer/vlc/ffplay while not recording it to disk:
 
 **[Click Here for All Output Options](manpage#output-options)**
 
-*Note: Please upgrade to rtmpdump 2.3 or later for reliable live streaming.*
-
 Stream a live BBC iPlayer TV programme to mplayer while not recording it to disk (e.g. BBC Two):
 
     get_iplayer --stream --type=livetv "BBC Two" --player="mplayer -cache 512 -"
