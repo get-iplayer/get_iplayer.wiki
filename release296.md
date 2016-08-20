@@ -47,7 +47,7 @@ From 2.95, get_iplayer downloads the best available quality by default. With the
 
 See [Configuring maximum recording quality](modes#config-quality) in [Recording Modes](modes) for more information.
 
-**Scream if you want to go slower:** Note the addition of the tv25fps mode for TV programmes. This is a shorthand for "hlshd,tvbetter" that enables you to limit recording to only streams with a frame rate of 25fps and avoid the higher-bitrate 50fps streams. Because hlshd is at the head of that modes list, there is a greater chance that the initial download attempt will hit a stream with segments missing, but get_iplayer will now abort those downloads and move on to lower-quality streams.
+**Scream if you want to go slower:** Note the addition of the tv25fps mode for TV programmes. This is a shorthand for "hlshd,tvvgood" that enables you to limit recording to only streams with a frame rate of 25fps and avoid the higher-bitrate 50fps streams. Because hlshd is at the head of that modes list, there is a greater chance that the initial download attempt will hit a stream with segments missing, but get_iplayer will now abort those downloads and move on to lower-quality streams.
 
 ### 6. avconv and ffmpeg <2.5 not compatible with hvf modes
 
