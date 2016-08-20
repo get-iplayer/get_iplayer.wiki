@@ -708,7 +708,7 @@ Run the PVR (this really should be added to your scheduler such as cron):
 
 Add this line to add to user's crontab (use `crontab -e` to edit) - this will run all of the PVR jobs every hour:
 
-    0 * * * * /path/to/get_iplayer --pvr 2>> /tmp/get_iplayer.log
+    0 * * * * /path/to/get_iplayer --pvr --quiet 2>> /tmp/get_iplayer.log
 
 Optionally, to notify by email when programmes have been recorded, add this to the top of your crontab (this will take the stdout from the cron job and send it to the specified email address):
 
