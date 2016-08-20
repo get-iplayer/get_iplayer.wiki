@@ -178,13 +178,13 @@ This message comes from the H.264 video decoder in ffmpeg and is printed when re
 
 The file sizes provided in media stream metadata do not match the actual sizes of the downloaded files. Therefore, the calculated percentage complete will be >100% when the actual size is greater than the size in metadata. You should ignore this.
 
-**What does it mean when I see a message similar to `WARNING: Segment not found (99) http://...`?**
+**What does it mean when I see a message similar to `WARNING: Segment not available from server (99) http://...`?**
 
-This means that the server was unable to locate a chunk of the requested programme. You will see a similar message for each missing chunk. It does not mean get_iplayer failed to download that chunk - it is a server error. Chunks are typically missing from only one particular stream, so downloading with different recording modes may provide a workaround. You can also wait a few days to see if the missing chunks are restored.
+This means that the server was unable to locate a chunk of the requested programme. It does not mean get_iplayer failed to download that chunk - it is a server error. Chunks are typically missing from only one particular stream, so downloading with different recording modes may provide a workaround. You can also wait a few days to see if the missing chunks are restored.
 
 **What does it mean when I see a message similar to `ERROR: Failed to download segment (99) http://...`?**
 
-This means that get_iplayer, after several retries, was unable to download a chunk of the requested programme. You will see a similar message for each failed chunk. This may be due to server problems or upstream connectivity problems. These problems are usually transient, so delete any partial download and retry your download at a later time.
+This means that get_iplayer, after several retries, was unable to download a chunk of the requested programme. This may be due to server problems or upstream connectivity problems. These problems are usually transient, so delete any partial download and retry your download at a later time.
 
 <a name="installation"/>
 ### Troubleshooting - Installation
