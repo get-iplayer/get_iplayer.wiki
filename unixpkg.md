@@ -9,6 +9,7 @@ The packages are maintained by volunteers and may not be updated for a short tim
 - Arch (from [ArchLinux User Repository](https://aur.archlinux.org), [multiple packages](https://aur.archlinux.org/packages/?K=get_iplayer))
 - CentOS/RHEL (from [Nux Dextop](http://li.nux.ro/repos.html))
 - Debian (from [Debian testing](https://wiki.debian.org/DebianTesting), [package info](https://packages.debian.org/testing/get-iplayer))
+    - Users of Debian 8 (and below) must install a modern version of ffmpeg, which is not available from default repositories. See Ubuntu instructions below.
 - Fedora (from [RPMFusion](http://rpmfusion.org), [package info](http://rpm.pbone.net/index.php3?search=get_iplayer&stat=3))
 - FreeBSD/PC-BSD (in default repos, [package info](https://www.freshports.org/net/get_iplayer/))
 - Mageia (in default repos, [package info](https://madb.mageia.org/package/show/application/0/name/get_iplayer))
@@ -21,7 +22,7 @@ The packages are maintained by volunteers and may not be updated for a short tim
 - Slackware (from [SlackBuilds](https://slackbuilds.org), [package info](https://slackbuilds.org/result/?search=get_iplayer&sv=))
 - Ubuntu/Mint (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
     - Ubuntu/Mint users should **NOT** install the get-iplayer package in the default Ubuntu/Mint repos. It will likely be obsolete and at least partially broken. It is particularly likely to be broken in long-term support releases. Use the get-iplayer PPA.
-    - Users of Ubuntu 14.04/12.04 and Mint 17/13 must install a modern version of ffmpeg. Use the commands below as a guide to install and configure a static build of ffmpeg. Change "64bit" to "32bit" for 32-bit systems.
+    - Users of Ubuntu 14.04/12.04 and Mint 17/13 must install a modern version of ffmpeg, which is not available from default repositories. Use the commands below as a guide to install and configure a suitable static build of ffmpeg. Change "64bit" to "32bit" for 32-bit systems. This does NOT apply to Ubuntu 16.04+ and Mint 18+.
 
             wget http://johnvansickle.com/ffmpeg/releases/ffmpeg-release-64bit-static.tar.xz
             tar -xf ffmpeg-release-64bit-static.tar.xz
