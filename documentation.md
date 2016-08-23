@@ -44,6 +44,11 @@ For advanced and extended options run:
 
 get_iplayer performs searches against a local cache of the programme index it creates with data retrieved from BBC sites (see [below](#indexing-and-caching-features)). After your first installation of get_iplayer, you must refresh the programme index cache each calendar week for a month in order to build up 30 days of listings. Once that is done, the 30-day buffer will be maintained as long as you refresh once per calendar week.
 
+BBC schedule data is used for indexing TV programmes, which means:
+- You cannot search for programmes by category
+- You cannot search for audio described or signed programmes
+- You cannot search for web-only (e.g., BBC Three) and red button programmes
+
 Search output appears in this format:
 
 	...
@@ -377,10 +382,7 @@ Key points to remember:
 - No programme is retained in the cache for longer than 30 days, regardless of how long it is available from the iPlayer site.
 - Some programmes will expire from the cache in less than 30 days. For example, TV news bulletins generally expire after 1 day and week-ahead weather forecasts expire after 7 days. Films also generally expire in less than 30 days.
 - Whenever a cache file is updated, the previous version is now saved in your profile directory with `.old` appended to the file name. If you encounter any problems, you can restore the previous cache file by copying the `.old` backup over the current version.
-- BBC schedule data is used for indexing TV programmes, which means:
-    - You cannot search for programmes by category
-    - You cannot search for audio described or signed programmes
-    - Indexing still only covers programmes scheduled for broadcast on BBC linear services. BBC Three, iPlayer exclusives and red button programmes are not indexed.
+- Indexing only covers programmes scheduled for broadcast on BBC linear services. BBC Three, iPlayer exclusives and red button programmes are not indexed.
 
 Refresh the TV programme cache (this happens after 4 hrs automatically - see `--expiry` option):
 
