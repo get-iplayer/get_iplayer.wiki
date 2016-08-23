@@ -21,11 +21,9 @@ The packages are maintained by volunteers and may not be updated for a short tim
 - Slackware (from [SlackBuilds](https://slackbuilds.org), [package info](https://slackbuilds.org/result/?search=get_iplayer&sv=))
 - Ubuntu/Mint (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
     - Ubuntu/Mint users should **NOT** install the get-iplayer package in the default Ubuntu/Mint repos. It will likely be obsolete and at least partially broken. It is particularly likely to be broken in long-term support releases. Use the get-iplayer PPA.
+    - Users of Ubuntu 14.04/12.04 and Mint 17/13 must install a modern version of ffmpeg. Use the commands below as a guide to install and configure a static build of ffmpeg. Change "64bit" to "32bit" for 32-bit systems.
 
-### Old instructions
-
-Unix package installation instructions once maintained in this wiki have been moved to:
-
-https://squarepenguin.co.uk/downloads/
-
-These instructions are not supported by the get_iplayer maintainer and may be obsolete. 
+            wget http://johnvansickle.com/ffmpeg/releases/ffmpeg-release-64bit-static.tar.xz
+            tar -xf ffmpeg-release-64bit-static.tar.xz
+            sudo install -m 755 ffmpeg-*-static/ffmpeg /usr/local/bin
+            get_iplayer --prefs-add --ffmpeg=/usr/local/bin/ffmpeg
