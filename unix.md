@@ -63,7 +63,12 @@ The external programs used by get_iplayer should be available in the package rep
 
 Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
 
-NOTE: For Debian and Debian-derived distros (Ubuntu, Mint, etc.), you may need to substitute *libav-tools* for *ffmpeg*.
+NOTE: Users of Debian 8 (and below), Ubuntu 14.04/12.04 and Mint 17/13 must install a modern version of ffmpeg, which is not available from default repositories. Use the commands below as a guide to install and configure a suitable static build of ffmpeg. Change "64bit" to "32bit" for 32-bit systems. This does NOT apply to Ubuntu 16.04+ and Mint 18+.
+
+    wget http://johnvansickle.com/ffmpeg/releases/ffmpeg-release-64bit-static.tar.xz
+    tar -xf ffmpeg-release-64bit-static.tar.xz
+    sudo install -m 755 ffmpeg-*-static/ffmpeg /usr/local/bin
+    get_iplayer --prefs-add --ffmpeg=/usr/local/bin/ffmpeg
 
 NOTE: Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg2"), use the `--ffmpeg` option to  configure get_iplayer to use the correct program executable.
 
