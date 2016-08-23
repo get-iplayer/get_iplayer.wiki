@@ -372,6 +372,16 @@ Download thumbnails for all recorded programmes matching “Doctor Who” in the
 
 **[Click Here for All Config Options](manpage#config-options)**
 
+Key points to remember:
+- **get_iplayer does NOT index 30 days of programme listings every time the cache is updated** - it indexes no further back than the beginning of the previous calendar week. This means that you must update your cache each calendar week for a month after installation in order to build up a full 30 days of programme data. From then on, the 30-day buffer should be maintained as long as you update the cache at least once per calendar week.
+- No programme is retained in the cache for longer than 30 days, regardless of how long it is available from the iPlayer site.
+- Some programmes will expire from the cache in less than 30 days. For example, TV news bulletins generally expire after 1 day and week-ahead weather forecasts expire after 7 days. Films also generally expire in less than 30 days.
+- Whenever a cache file is updated, the previous version is now saved in your profile directory with `.old` appended to the file name. If you encounter any problems, you can restore the previous cache file by copying the `.old` backup over the current version.
+- BBC schedule data is used for indexing TV programmes, which means:
+    - You cannot search for programmes by category
+    - You cannot search for audio described or signed programmes
+    - Indexing still only covers programmes scheduled for broadcast on BBC linear services. BBC Three, iPlayer exclusives and red button programmes are not indexed.
+
 Refresh the TV programme cache (this happens after 4 hrs automatically - see `--expiry` option):
 
     get_iplayer --refresh
