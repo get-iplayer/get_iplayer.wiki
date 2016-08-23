@@ -49,7 +49,7 @@ There is one more thing you need to do to get the downloads to happen automatica
 
     /path/to/get_iplayer --pvr
 
-In Unix/Linux/OSX systems this can simply be achieved by adding the following lines to your crontab (run 'crontab -e'). Also, if you have local email delivery capability then you will also receive an email when a programme is downloaded (set MAILTO below accordingly):
+In Unix/Linux/OSX systems this can simply be achieved by adding the following lines to your crontab (run 'crontab -e'). Also, if you have local email delivery capability then you will also receive an email when new programmes are downloaded (set MAILTO below accordingly):
 
     MAILTO="myemail@mydomain.com"
     0 * * * * /path/to/get_iplayer --pvr --quiet 2>> /tmp/get_iplayer.log
@@ -58,13 +58,13 @@ This will ensure that the PVR checks for new matching programmes every hour, on 
 
 It might also be prudent to add these options as defaults on your system so that you don't get the Audio Described or Sign Language versions by mistake and also so that you know where the downloaded files will be saved:
 
-    get_iplayer --output='/home/jbloggs/videos/' --version-list=default --prefs-add
+    get_iplayer  --prefs-add --output='/home/jbloggs/videos/' --version-list=default
 
 ### Logging new downloads
 
-If you would prefer not to receive an email for every download, you can add an option to the cron command to keep track of new downloads in a log file.
+If you would prefer not to receive an email for new download, you can add an option to the cron command to keep track of new downloads in a log file.
 
-    0 * * * * /path/to/get_iplayer --pvr --quiet -c 'echo "$(date)    <name> <episode>" >>/home/jbloggs/log/iplayer' 2>> /tmp/get_iplayer.log
+    0 * * * * /path/to/get_iplayer --pvr --quiet -c 'echo "$(date)    <name> <episode>" >> /home/jbloggs/log/iplayer' 2>> /tmp/get_iplayer.log
 
 You can then check the most recent downloads with `tail ~/log/iplayer` (or add this command to .bash_profile if you want to receive this update on login).
 
