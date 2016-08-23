@@ -56,9 +56,9 @@ In Unix/Linux/OSX systems this can simply be achieved by adding the following li
 
 This will ensure that the PVR checks for new matching programmes every hour, on the hour.
 
-It might also be prudent to add these options as defaults on your system so that you don't get the Audio Described or Sign Language versions by mistake and also so that you know where the downloaded files will be saved:
+You should also set preferences on your system so that you know where the downloaded files will be saved:
 
-    get_iplayer  --prefs-add --output='/home/jbloggs/videos/' --version-list=default
+    get_iplayer --prefs-add --output='/home/jbloggs/videos/'
 
 ### Logging new downloads
 
