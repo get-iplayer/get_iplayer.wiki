@@ -770,7 +770,7 @@ Run a custom user command after a successful recording using [substitution param
 
 Unix/OS X:
 
-    get_iplayer --get 123 --command='ffmpeg -i "<filename>" -vn -c:a libmp3lame -b:a 320k -y "<dir>/<fileprefix>.mp3"'
+    get_iplayer --get 123 --command='ffmpeg -i "<filename>" -c:v copy -c:a libmp3lame -b:a 320k -y "<dir>/<fileprefix>.mp3"'
 
 Windows:
 
