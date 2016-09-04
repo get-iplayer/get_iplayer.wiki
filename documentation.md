@@ -774,7 +774,7 @@ Unix/OS X:
 
 Windows:
 
-    get_iplayer --get 123 --command="ffmpeg -i \""<filename>"\" -vn -c:a libmp3lame -b:a 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
+    get_iplayer --get 123 --command="ffmpeg -i \""<filename>"\" -c:v copy -c:a libmp3lame -b:a 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
 
 Adjust the CBR value (`-b:a` ffmpeg option) as desired. To transcode at best variable bit rate (VBR), replace `-b:a 320k` with `-q:a 0`. Lower-quality VBR output can be generated using values 1-9 for `-q:a` ffmpeg option.
 
@@ -782,11 +782,11 @@ Adjust the CBR value (`-b:a` ffmpeg option) as desired. To transcode at best var
 
 Unix/OS X:
 
-    get_iplayer --prefs-add --preset aactomp3 --command='ffmpeg -i "<filename>" -vn -c:a libmp3lame -q:a 0 -y "<dir>/<fileprefix>.mp3"'
+    get_iplayer --prefs-add --preset aactomp3 --command='ffmpeg -i "<filename>" -c:v copy -c:a libmp3lame -q:a 0 -y "<dir>/<fileprefix>.mp3"'
 
 Windows:
 
-    get_iplayer  --prefs-add --preset aactomp3 --command="ffmpeg -i \""<filename>"\" -vn -c:a libmp3lame -q:a 0 -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
+    get_iplayer  --prefs-add --preset aactomp3 --command="ffmpeg -i \""<filename>"\" -c:v copy -c:a libmp3lame -q:a 0 -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
 
 Use the preset with recording commands. Examples:
 
