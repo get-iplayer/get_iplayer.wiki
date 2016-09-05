@@ -10,7 +10,7 @@ The packages are maintained by volunteers and may not be updated for a short tim
 - CentOS/RHEL (from [Nux Dextop](http://li.nux.ro/repos.html))
 - Debian (from [Debian testing](https://wiki.debian.org/DebianTesting), [package info](https://packages.debian.org/testing/get-iplayer))
     - Users of Debian 8 (and below) must install a modern version of ffmpeg, which is not available from default repositories. See Ubuntu/Mint instructions below.
-- Fedora (from [RPMFusion](http://rpmfusion.org), [package info](http://rpm.pbone.net/index.php3?search=get_iplayer&stat=3))
+- Fedora (from [RPMFusion](http://rpmfusion.org), [package info](http://rpm.pbone.net/index.php3?search=get_iplayer&stat=3&srodzaj=3))
 - FreeBSD/PC-BSD (in default repos, [package info](https://www.freshports.org/net/get_iplayer/))
 - Mageia (in default repos, [package info](https://madb.mageia.org/package/show/application/0/name/get_iplayer))
 - NetBSD (in default repos, [package info](http://pkgsrc.se/net/get_iplayer))
