@@ -2,7 +2,7 @@
 
 ### Modes
 
-BBC iPlayer makes programmes available in different streaming formats at multiple levels of video and audio quality. get_iplayer represents each combination of format and quality with an alphanumeric code, referred to as a "mode".  The mode value is a combination of a stream type prefix and bitrate/resolution suffix. You may have seen references to these: "hvf" + "hd" = "hvfhd", "dash" + "high" = "dashhigh", etc. You can find details of available recording modes [below](#mode-details), though in general you will not need to use them directly. Use shortcuts instead.
+BBC iPlayer makes programmes available in different streaming formats at multiple levels of video and audio quality. get_iplayer represents each combination of format and quality with an alphanumeric code, referred to as a "mode". The mode value is a combination of a stream type prefix and bitrate/resolution suffix. You may have seen references to these: "hvf" + "hd" = "hvfhd", "dash" + "high" = "dashhigh", etc. You can find details of available recording modes [below](#mode-details), though in general you will not need to use them directly. Use shortcuts instead.
 
 ### Shortcuts
 
@@ -46,6 +46,11 @@ The mode shortcuts are used for the `--modes`, `--tvmode` and `--radiomode` opti
 The recording quality for programmes is set by one of the mode options shown in the following table.  It is recommended that you set separate modes for radio and TV if you do not use the default values. If no type-specific mode (`--tvmode`, `--radiomode`) is defined, the `--modes` option (if supplied) will be used.  If you use the `--modes` option, take care to supply recording modes appropriate to the  type(s) of programmes you are downloading.  For example, using `--modes=hvfhd` in a command to download a radio programme will prevent the download from succeeding.
 
 Mode values are supplied as a comma-separated list of values which get_iplayer processes from left to right, e.g., `--tvmode=hvfvhigh,hvfhigh,hvfstd,hvflow` will first try hvfvhigh, then hvfhigh, and so on. The first mode found that matches an available media stream will be used for the download. If the download for the first mode fails, subsequent modes will be tried.
+
+You can determine the recording modes available for a programme with `get_iplayer --info <index>|<pid>`. The listing of available modes will look like:
+
+    modes:          original: flashhd1,flashvhigh1,flashvhigh2,flashhigh1,flashhigh2,flashstd1,flashstd2,hlshd1,hlsvhigh1,hlshigh1,hlsstd1,hvfhd1,hvfhd2,hvfsd1,hvfsd2,hvfvhigh1,hvfvhigh2,hvfhigh1,hvfhigh2,hvfstd1,hvfstd2,hvflow1,hvflow2,subtitles1
+    modesizes:      original: flashhd1=59MB,flashvhigh1=38MB,flashvhigh2=38MB,flashhigh1=20MB,flashhigh2=20MB,flashstd1=13MB,flashstd2=13MB,hlshd1=84MB,hlsvhigh1=54MB,hlshigh1=29MB,hlsstd1=18MB,hvfhd1=197MB,hvfhd2=197MB,hvfsd1=111MB,hvfsd2=111MB,hvfvhigh1=64MB,hvfvhigh2=64MB,hvfhigh1=35MB,hvfhigh2=35MB,hvfstd1=20MB,hvfstd2=20MB,hvflow1=12MB,hvflow2=12MB,subtitles1=9KB
 
 #### Mode Options
 
