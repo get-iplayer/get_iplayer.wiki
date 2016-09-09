@@ -202,11 +202,11 @@ The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete an
 
 **On Windows, after I auto-run my PVR list (using the PVR Run tab) for an extended period, the WPM dies with the error `Cannot fork at line xxx`. What can I do to prevent that?**
 
-This is due to a limitation of the Windows version of Perl that prevents the WPM from handling an indefinite number of requests for get_iplayer functions such as running the PVR list. A fix has been implemented for the next release. Until then, use get_iplayer itself - which is not affected by this problem - to auto-run your PVR list. Select `get_iplayer -> Run PVR Scheduler` from the Start Menu and a console window will open with get_iplayer automatically running your PVR list every 4 hours. Close the console window to stop.
+Upgrade to get_iplayer 2.96 or higher.
 
 **When I run my PVR list, the progress information for each programme isn't displayed until the entire programme has been downloaded. Why don't I see a progress bar for each download?**
 
-This is a known bug. A fix has been implemented for the next release. In the interim, if you are worried that get_iplayer isn't downloading your programme (though it almost certainly is), periodically check the the size of the corresponding file in your output directory to make sure it is increasing. All output from your PVR run will still be displayed upon completion. This only affects **hls** (the default) and **hvf** recording modes, so a temporary workaround is to use deprecated **flash** recording modes.
+Upgrade to get_iplayer 2.96 or higher.
 
 <a name="advanced"/>
 ### Advanced Topics
