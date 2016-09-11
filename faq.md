@@ -174,9 +174,9 @@ Use of get_iplayer with any VPN/VPS/proxy - even if you are in the UK - is not s
 
 This message comes from the H.264 video decoder in ffmpeg and is printed when re-muxing MPEG-TS files to MP4. As far as is known, the condition flagged by ffmpeg does not have any effect on get_iplayer re-muxing, so you can ignore this message.
 
-**Why does the download progress display sometimes show a percentage complete >100%?**
+**Why does the download progress display show a percentage complete <100% or >100% when downloading is complete?**
 
-The file sizes provided in media stream metadata do not match the actual sizes of the downloaded files. Therefore, the calculated percentage complete will be >100% when the actual size is greater than the size in metadata. You should ignore this.
+The file sizes and bit rates provided in media stream metadata do not match the actual sizes and bit rates of the downloaded files. Therefore, the calculated percentage complete will be >100% when the actual size is greater than the size estimate from metadata or <100% when the actual size is less than the size estimated from metadata. As long as the duration of the file is correct you can ignore this.
 
 **What does it mean when I see a message similar to `WARNING: Segment not available from server (99) http://...`?**
 
