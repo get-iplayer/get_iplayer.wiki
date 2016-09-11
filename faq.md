@@ -176,7 +176,7 @@ This message comes from the H.264 video decoder in ffmpeg and is printed when re
 
 **Why does the download progress display show a percentage complete <100% or >100% when downloading is complete?**
 
-The file sizes and bit rates provided in media stream metadata do not match the actual sizes and bit rates of the downloaded files. Therefore, the calculated percentage complete will be >100% when the actual size is greater than the size estimate from metadata or <100% when the actual size is less than the size estimated from metadata. As long as the duration of the file is correct you can ignore this.
+The file sizes and bit rates provided in media stream metadata may not match the actual sizes and bit rates of the media streams themselves. Therefore, the calculated percentage complete will be >100% when the actual size is greater than the size estimate from metadata or <100% when the actual size is less than the size estimated from metadata. As long as the duration of the file is correct you can ignore this.
 
 **What does it mean when I see a message similar to `WARNING: Segment not available from server (99) http://...`?**
 
