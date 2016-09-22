@@ -200,9 +200,9 @@ The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete an
 <a name="wpm"/>
 ### Troubleshooting - Web PVR Manager
 
-**Why don't any of the links in the Web PVR Manager work in Google Chrome?**
+**Why don't any of the links in the Web PVR Manager work in Google Chrome or Opera?**
 
-Google Chrome 53.0.2785.101 (and possibly later versions) contains a bug that breaks most of the links in the Web PVR Manager interface. There is no workaround. Until this issue is resolved in Chrome, use a different browser for the Web PVR Manager.
+Google Chrome 53.0.2785.101 and Opera 40.0.2308.62 (and possibly later versions) contain a bug that breaks most of the links in the Web PVR Manager interface. There is no workaround. Until this issue is resolved in Chrome and Opera, use a different browser for the Web PVR Manager.
 
 **On Windows, after I auto-run my PVR list (using the PVR Run tab) for an extended period, the WPM dies with the error `Cannot fork at line xxx`. What can I do to prevent that?**
 
