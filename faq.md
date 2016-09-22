@@ -206,7 +206,7 @@ Google Chrome 53.0.2785.101 and Opera 40.0.2308.62 (and possibly later versions)
 
 **Why do I get an "Unknown File Type" warning dialog when launching Web PVR Manager on Windows?**
 
-Windows update KB3185319 (2016-09-13) broke the handling of internet shortcut (.url) files. There is no workaround. However, you can simply click "Open" in the warning dialog to launch the Web PVR Manager as normal.
+Windows update KB3185319 (2016-09-13) broke the handling of internet shortcut (.url) files in certain locations. The get_iplayer installation directory is one such location, so the internet shortcut used to launch the Web PVR Manager in your browser generates a warning dialog. There is no workaround. However, you can simply click "Open" in the warning dialog to launch the Web PVR Manager as normal.
 
 **On Windows, after I auto-run my PVR list (using the PVR Run tab) for an extended period, the WPM dies with the error `Cannot fork at line xxx`. What can I do to prevent that?**
 
