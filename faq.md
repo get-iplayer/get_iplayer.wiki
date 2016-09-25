@@ -200,13 +200,13 @@ The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete an
 <a name="wpm"/>
 ### Troubleshooting - Web PVR Manager
 
-**Why don't any of the links in the Web PVR Manager work in Google Chrome or Opera?**
+**Why don't any of the links in the Web PVR Manager work in Google Chrome, Opera or Firefos?**
 
-Google Chrome 53.0.2785.101 and Opera 40.0.2308.62 (and possibly later versions) contain a bug that breaks most of the links in the Web PVR Manager interface. There is no workaround. Until this issue is resolved in Chrome and Opera, use a different browser for the Web PVR Manager.
+Google Chrome 53, Opera 40 and Firefox 49 implement a change in the WHATWG HTML specification that breaks most of the links in the Web PVR Manager interface. Upgrade to get_iplayer 2.97 or higher to restore functionality.
 
 **Why do I get an "Unknown File Type" warning dialog when launching Web PVR Manager on Windows?**
 
-Windows update KB3185319 (2016-09-13) broke the handling of internet shortcut (.url) files in certain locations. The get_iplayer installation directory is one such location, so the internet shortcut used to launch the Web PVR Manager in your browser generates a warning dialog. There is no workaround. However, you can simply click "Open" in the warning dialog to launch the Web PVR Manager as normal.
+Windows update KB3185319 (2016-09-13) changes the handling of internet shortcut (.url) files in certain locations. The get_iplayer installation directory is one such location, so the internet shortcut used to launch the Web PVR Manager in your browser generates an "Unknown File Type". warning dialog. You can simply click "Open" in the warning dialog to launch the Web PVR Manager as normal. Upgrade to get_iplayer 2.97 or higher to avoid the warning dialog altogether.
 
 **On Windows, after I auto-run my PVR list (using the PVR Run tab) for an extended period, the WPM dies with the error `Cannot fork at line xxx`. What can I do to prevent that?**
 
