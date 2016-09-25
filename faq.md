@@ -200,9 +200,9 @@ The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete an
 <a name="wpm"/>
 ### Troubleshooting - Web PVR Manager
 
-**Why don't any of the links in the Web PVR Manager work in Google Chrome, Opera or Firefos?**
+**Why don't any of the links in the Web PVR Manager work in Google Chrome, Opera or Firefox?**
 
-Google Chrome 53, Opera 40 and Firefox 49 implement a change in the WHATWG HTML specification that breaks most of the links in the Web PVR Manager interface. Upgrade to get_iplayer 2.97 or higher to restore functionality.
+Google Chrome 53, Opera 40 and Firefox 49 implemented a change in the WHATWG HTML specification that breaks most of the links in the Web PVR Manager interface. Upgrade to get_iplayer 2.97 or higher to restore functionality in those browser versions (or higher).
 
 **Why do I get an "Unknown File Type" warning dialog when launching Web PVR Manager on Windows?**
 
