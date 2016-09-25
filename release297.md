@@ -2,7 +2,7 @@
 
 ## Read First
 
-- get_iplayer 2.97 is a bug fix release.  No deprecated features have been removed. The primary purpose of this release is to restore functionality in the Web PVR Manager that was broken by recent browser releases and Windows updates.
+- get_iplayer 2.97 is a bug fix release.  No deprecated features have been removed. The purpose of this release is to restore functionality in the Web PVR Manager that was broken by recent browser upgrades and Windows updates.
 
 - If you haven't already read the release notes for get_iplayer 2.96, [read them now](release296).
 
