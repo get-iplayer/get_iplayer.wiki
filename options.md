@@ -285,7 +285,7 @@
 |rtmpradioopts|--rtmp-radio-opts &lt;options&gt;|Add custom options to rtmpdump for radio
 |rtmptvopts|--rtmp-tv-opts &lt;options&gt;|Add custom options to rtmpdump for tv
 |series|--series|Display programme series names only with number of episodes
-|shoutcastliveradioopts|--shoutcast-liveradio-opts &lt;options&gt; Add custom options to ffmpeg Shoutcast download re-muxing for liveradio
+|shoutcastliveradioopts|--shoutcast-liveradio-opts &lt;options&gt;|Add custom options to ffmpeg Shoutcast download re-muxing for liveradio
 |stdout|--stdout, -x|Additionally stream to STDOUT (so you can pipe output to a player)
 |stream|--stream|Stream to STDOUT (so you can pipe output to a player)
 |swfurl|--swfurl &lt;URL&gt;|URL of Flash player used by rtmpdump for verification.  Only use if default Flash player URL is not working.
