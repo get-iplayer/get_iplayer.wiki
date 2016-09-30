@@ -16,6 +16,7 @@ The packages are maintained by volunteers and may not be updated for a short tim
 - NetBSD (in default repos, [package info](http://pkgsrc.se/net/get_iplayer))
 - OpenBSD (in default repos, [package info](http://openports.se/multimedia/get_iplayer))
 - openSUSE (from [openSUSE Build Service](http://software.opensuse.org), [multiple packages](https://software.opensuse.org/search?q=get_iplayer))
+- PCLinuxOS (in default repos, [package info](http://rpm.pbone.net/index.php3?stat=3&search=get_iplayer&dist%5B%5D=50&srodzaj=3))
 - Raspbian/Raspberry Pi (from [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk))
     - Raspbian users should **NOT** install the get_iplayer package in the default Raspbian repositories. It will likely be obsolete and at least partially broken. Use the get_iplayer Raspbian repo.
     - Raspbian users should **NOT** install the AtomicParsley package in the default Raspbian repositories. It will fail on some files downloaded by get_iplayer. Use the get_iplayer Raspbian repo.
