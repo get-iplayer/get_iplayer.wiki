@@ -240,7 +240,7 @@
 |emailuser|--email-user &lt;username&gt;|Email username
 |excludecategory|--exclude-category &lt;string&gt;|Narrow search to exclude matched categories (regex or comma separated values). Supported only for podcasts (not tv or radio programmes).
 |fatfilename|--fatfilename|Remove FAT forbidden characters in file and directory names.  Always applied on Windows. Overrides --punctuation.
-|ffmpegliveradioopts|--ffmpeg-liveradio-opts &lt;options| Add custom options to ffmpeg re-muxing for liveradio
+|ffmpegliveradioopts|--ffmpeg-liveradio-opts &lt;options&gt;|Add custom options to ffmpeg re-muxing for liveradio
 |ffmpeglivetvopts|--ffmpeg-livetv-opts &lt;options&gt;|Add custom options to ffmpeg re-muxing for livetv
 |ffmpegradioopts|--ffmpeg-radio-opts &lt;options&gt;|Add custom options to ffmpeg re-muxing for radio
 |ffmpegtvopts|--ffmpeg-tv-opts &lt;options&gt;|Add custom options to ffmpeg re-muxing for tv
