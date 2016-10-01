@@ -16,7 +16,7 @@
 
 [Complete Options List](options)
 
-[Recording Modes](modes)
+[Recording Quality](modes)
 
 [Metadata Tagging](tagging)
 
