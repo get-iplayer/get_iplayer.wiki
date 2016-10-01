@@ -87,7 +87,7 @@ List all TV programmes with names containing 'bad news':
 
 Search terms containing white space must be enclosed in quotes.
 
-List all TV programmes showing only `pid`, `name` and `episode` fields:
+List all TV programmes showing only `pid`, `name` and `episode` fields and using a custom format:
 
     get_iplayer --listformat="<pid>: <name>-<episode>"
 
@@ -101,7 +101,7 @@ Search all TV programmes for the word 'hello' in the `name`, `episode` or `desc`
 
     get_iplayer --long hello
 
-The `--long` option implicit sets `--fields=name,episode,desc`.
+The `--long` option implicitly sets `--fields=name,episode,desc`.
 
 List all TV programmes from channel 'BBC One':
 
