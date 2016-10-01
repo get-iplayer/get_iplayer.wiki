@@ -259,7 +259,7 @@ Download a TV programme without audio description if a version *with* audio desc
 
     get_iplayer --get 123 --versions=audiodescribed,default
 
-where "default" is used to indicate that the first available version without audio description.
+where "default" is used to indicate the first available version without audio description.
 
 Download the "original" version of a radio programme, but use the "editorial" version if the "original" version is not available:
 
