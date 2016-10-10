@@ -38,7 +38,7 @@ The stream type prefixes and quality levels can be combined, e.g. `hvfbest`, `da
 
 The quality level is treated as a maximum. If a stream at the specified level is not available, the best available lower-quality version is used. If you wish to target a specific media stream, use the desired mode directly rather than a shortcut value
 
-The mode shortcuts are used for the `--modes`, `--tvmode` and `--radiomode` options of the get_iplayer CLI (command-line interface), the **modes**, **tvmode** and **radiomode** options in your preferences or the **Recording Modes** field in the get_iplayer WPM (Web PVR Manager). Multiple shortcuts can be specified as a comma-delimited list, with multiple values being processed from left to right.
+The mode shortcuts are used for the `--modes`, `--tvmode` and `--radiomode` options of the get_iplayer CLI (command-line interface), the **modes**, **tvmode** and **radiomode** options in your preferences or the **Recording Modes** field in the get_iplayer WPM (Web PVR Manager). Multiple shortcuts can be specified as a comma-delimited list, with multiple values being processed from left to right. NOTE: Do not insert spaces between mode values.
 
 <a name="mode-options"></a>
 ## Recording Mode Options
