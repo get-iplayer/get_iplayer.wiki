@@ -63,13 +63,13 @@ You can use the `--modes` option to configure the maximum quality level for both
 
 |Max Resolution|Max Frame Rate|Max Bit Rate|Max Quality Configuration|Notes
 |---|---|---|---|---|---|
-|1280x720|50fps|5Mbps|`get_iplayer --prefs-add --modes=tvbest,radiobest`|**default**
-|960x540|50fps|3Mbps|`get_iplayer --prefs-add --modes=tvbetter,radiobest`|
-|1280x720|25fps|2.5Mbps|`get_iplayer --prefs-add --modes=tv25fps,radiobest`|
-|960x540|25fps|1.7Mbps|`get_iplayer --prefs-add --modes=tvvgood,radiobest`|
-|704x396|25fps|950kbps|`get_iplayer --prefs-add --modes=tvgood,radiobest`|
-|512x288|25fps|550kbps|`get_iplayer --prefs-add --modes=tvworse,radiobest`|
-|384x216|25fps|340kbps|`get_iplayer --prefs-add --modes=tvworst,radiobest`|
+|1280x720|50fps|5Mbps|`get_iplayer --prefs-add --modes="tvbest,radiobest"`|**default**
+|960x540|50fps|3Mbps|`get_iplayer --prefs-add --modes="tvbetter,radiobest"`|
+|1280x720|25fps|2.5Mbps|`get_iplayer --prefs-add --modes="tv25fps,radiobest"`|
+|960x540|25fps|1.7Mbps|`get_iplayer --prefs-add --modes="tvvgood,radiobest"`|
+|704x396|25fps|950kbps|`get_iplayer --prefs-add --modes="tvgood,radiobest"`|
+|512x288|25fps|550kbps|`get_iplayer --prefs-add --modes="tvworse,radiobest"`|
+|384x216|25fps|340kbps|`get_iplayer --prefs-add --modes="tvworst,radiobest"`|
 
 #### Web PVR Manager
 
@@ -84,6 +84,8 @@ For the Web PVR Manager, use the **Recording Modes** field. The Web PVR Manager 
 |704x396|25fps|950kbps|`tvgood,radiobest`|
 |512x288|25fps|550kbps|`tvworse,radiobest`|
 |384x216|25fps|340kbps|`tvworst,radiobest`|
+
+NOTE: Do not insert spaces between mode values
 
 ### Overriding configured maximum quality
 
