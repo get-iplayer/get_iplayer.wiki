@@ -71,6 +71,8 @@ You can use the `--modes` option to configure the maximum quality level for both
 |512x288|25fps|550kbps|`get_iplayer --prefs-add --modes="tvworse,radiobest"`|
 |384x216|25fps|340kbps|`get_iplayer --prefs-add --modes="tvworst,radiobest"`|
 
+NOTE: Do not insert spaces between mode values
+
 #### Web PVR Manager
 
 For the Web PVR Manager, use the **Recording Modes** field. The Web PVR Manager uses `--modes` behind the scenes, so configuration is much the same as the combined TV and radio settings. After entering the desired values in the **Recording Modes** field, click **Save As Default** to apply the new settings to all recordings. The table below assumes you wish to always download the best available radio streams while adjusting the maximum quality for TV, but the maximum quality for radio can be adjusted independently. 
