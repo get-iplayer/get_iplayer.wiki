@@ -14,6 +14,7 @@ The packages are maintained by volunteers and may not be updated for a short tim
 - FreeBSD/PC-BSD (in default repos, [package info](https://www.freshports.org/net/get_iplayer/))
 - Mageia (in default repos, [package info](https://madb.mageia.org/package/show/application/0/name/get_iplayer))
 - NetBSD (in default repos, [package info](http://pkgsrc.se/net/get_iplayer))
+- NixOS (in default repos, [package info](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/misc/get_iplayer))
 - OpenBSD (in default repos, [package info](http://openports.se/multimedia/get_iplayer))
 - OpenMandriva (in default repos)
 - openSUSE (from [openSUSE Build Service](http://software.opensuse.org), [multiple packages](https://software.opensuse.org/search?q=get_iplayer))
