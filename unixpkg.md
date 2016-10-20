@@ -2,7 +2,7 @@
 
 get_iplayer has been packaged for several distros (list below). **These packages are NOT part of get_iplayer itself and are not supported by the get_iplayer maintainer.** If you have any problems installing a packaged version of get_iplayer, or you are left with an incomplete or broken installation, contact the packager via whatever channel is appropriate for your distro.
 
-The packages are maintained by volunteers and may not be updated for a short time after a new release of get_iplayer, thus the version of get_iplayer packaged for your system may be obsolete. You can find the version number of the latest get_iplayer release [here](https://github.com/get-iplayer/get_iplayer/releases). If the version packaged for your system is older than the latest release, you may either wait for the new release to be packaged or else remove the obsolete package and perform a [manual installation](unix).
+The packages are maintained by volunteers and may not be updated for a while after a new release of get_iplayer, thus the version of get_iplayer packaged for your system may be obsolete. You can find the version number of the latest get_iplayer release [here](https://github.com/get-iplayer/get_iplayer/releases). If the version packaged for your system is older than the latest release, you may either wait for the new release to be packaged or else remove the obsolete package and perform a [manual installation](unix).
 
 ### Available Packages
 
@@ -11,7 +11,7 @@ The packages are maintained by volunteers and may not be updated for a short tim
 - Debian (from [Debian testing](https://wiki.debian.org/DebianTesting), [package info](https://packages.debian.org/testing/get-iplayer))
     - Users of Debian 8 (and below) must install a modern version of ffmpeg, which is not available from default repositories. See Ubuntu/Mint instructions below.
 - Fedora (from [RPMFusion](http://rpmfusion.org), [package info](http://rpm.pbone.net/index.php3?search=get_iplayer&stat=3&srodzaj=3))
-- FreeBSD/PC-BSD (in default repos, [package info](https://www.freshports.org/net/get_iplayer/))
+- FreeBSD/TrueOS (in default repos, [package info](https://www.freshports.org/net/get_iplayer/))
 - Mageia (in default repos, [package info](https://madb.mageia.org/package/show/application/0/name/get_iplayer))
 - NetBSD (in default repos, [package info](http://pkgsrc.se/net/get_iplayer))
 - NixOS (in default repos, [package info](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/misc/get_iplayer))
