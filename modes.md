@@ -57,6 +57,8 @@ You can enforce maximum quality levels by adding the necessary settings to your 
 |48kbps|`get_iplayer --prefs-add --radiomode=worse`|
 |48kbps|`get_iplayer --prefs-add --radiomode=worst`|same as `worse`
 
+**NOTE**: 96kbps is the highest bit rate available to international users.
+
 #### Combined TV and radio
 
 You can use the `--modes` option to configure the maximum quality level for both TV and radio. If you do so, you should employ separate quality levels for TV and radio, using a "tv" or "radio" prefix as appropriate. The table below assumes you wish to always download the best available radio streams while adjusting the maximum quality for TV, but the maximum quality for radio can be adjusted independently.
