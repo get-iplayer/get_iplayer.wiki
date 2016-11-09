@@ -265,6 +265,10 @@ Download the "original" version of a radio programme, but use the "editorial" ve
 
     get_iplayer --get 12345 --versions=original,editorial
 
+Download the "podcast" version of a radio programme, but use the "original" version if the "podcast" version is not available:
+
+    get_iplayer --get 12345 --versions=podcast,original
+
 Unless you require TV programmes with audio description or signing, you are unlikely to need `--versions`. The default version determined by get_iplayer is nearly always what you want.
 
 You can discover what versions of a programme are available by using the `--info` option:
