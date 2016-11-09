@@ -488,7 +488,7 @@ System-wide defaults can be added to `/etc/get_iplayer/options` on Unix/OS X and
 
     <option key> <option value>
 
-The option key is the option name with hyphens removed (except for `--tag-xxx` options, where first hyphen is replace by underscore).  For example, `--file-prefix` becomes `fileprefix` and `--tag-utf8` becomes `tag_utf8`.  Boolean options (those that do not take an argument) have a value in the options file of 0 (off) or 1 (on). Example entries:
+The key and value are separated by a space. The option key is the option name with hyphens removed (except for `--tag-xxx` options, where first hyphen is replace by underscore).  For example, `--file-prefix` becomes `fileprefix` and `--tag-utf8` becomes `tag_utf8`.  Boolean options (those that do not take an argument) have a value in the options file of 0 (off) or 1 (on). Example entries:
 
     output /path/for/output
     fileprefix <name>-<episode>
