@@ -507,7 +507,7 @@ Save or update several options in the preset named 'my\_preset' (saved in `~/.ge
 
 Additionally save programme type for preset named 'my\_preset' (this will only update the specified preset - existing preset options will be retained):
 
-    get_iplayer --preset=my_preset --prefs-add --type=radio,TV
+    get_iplayer --preset=my_preset --prefs-add --type=radio,tv
 
 [Custom commands](#custom-commands) can be saved in presets:
 
