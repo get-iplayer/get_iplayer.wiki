@@ -2,7 +2,7 @@
 
 ### Substitution Parameters
 
-get_iplayer 2.83 introduced a slightly extended syntax for [substitution parameters](documentation#substitution-parameters) used with the `--fileprefix` option.  It is now possible to define separators in `--fileprefix` that are omitted when the associated parameter is empty.  This should be of use to all get_iplayer users, but will be of particular value to XBMC/Plex users since scrapers expect particular formats for names of files to be automatically imported.
+get_iplayer 2.83 introduced a slightly extended syntax for [substitution parameters](documentation#substitution-parameters) used with the `--fileprefix` option.  It is now possible to define separators in `--fileprefix` that are omitted when the associated parameter is empty.  This should be of use to all get_iplayer users, but will be of particular value to Kodi/Plex users since scrapers expect particular formats for names of files to be automatically imported.
 
 Consider this example setting in the user options file:
 
@@ -14,7 +14,7 @@ Each substitution parameter can now have the separator defined as a prefix insid
 
 This signifies that the prefix will be omitted if the associated parameter value is empty.
 
-**NOTE:** This new separator syntax is only useful with `<senum>` and `<episodeshort>` since all other metadata fields will almost always be populated.  The new syntax was implemented primarily to make it easier to create - along with the `--whitespace` option - output file names compatible with Kodi scrapers.
+**NOTE:** This new separator syntax is only useful with `<senum>` and `<episodeshort>` since all other metadata fields will almost always be populated.  The new syntax was implemented primarily to make it easier (along with the `--whitespace` option) to create output file names compatible with Kodi scrapers.
 
 Below are some examples showing how the output file prefix is altered by the changes in get_iplayer 2.83+.  OLD and NEW refer to pre- and post-2.83 behaviour, respectively.
 
@@ -37,7 +37,7 @@ Below are some examples showing how the output file prefix is altered by the cha
 		OLD: Dancing_on_the_Edge.s00e01.Episode_1
 		NEW: Dancing_on_the_Edge.s01e01.Episode_1
 
-	TV series that are one-offs or have yet to be recommissioned don't have a series number, so it is forced to 1. This should prevent XBMC from identifying them as one-off specials.
+	TV series that are one-offs or have yet to be recommissioned don't have a series number, so it is forced to 1. This should prevent Kodi from identifying them as one-off specials.
 
 4. Silent Witness (non-film, episode number undefined)
 
@@ -48,7 +48,7 @@ Below are some examples showing how the output file prefix is altered by the cha
 
 ### Dates in Episode Names
 
-Some programmes (EastEnders, for example) have episode names that contain only the date of broadcast in UK short format: dd/mm/yyyy.  By default, the date will be interpolated into the name of the output file as yyyy-mm-dd.  XBMC/Plex scrapers may only be able to recognise a date in that format. If you do not wish to convert dates for some reason, use the `--no-isodate` option **[DEPRECATED]**.
+Some programmes (EastEnders, for example) have episode names that contain only the date of broadcast in UK short format: dd/mm/yyyy.  By default, the date will be interpolated into the name of the output file as yyyy-mm-dd. Kodi/Plex scrapers may only be able to recognise a date in that format. If you do not wish to convert dates for some reason, use the `--no-isodate` option **[DEPRECATED]**.
 
 ### Zero-padding in `<episodenum>` and `<seriesnum>`
 
