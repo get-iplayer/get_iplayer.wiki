@@ -587,7 +587,7 @@ Display the programme metadata for PID b012hbg5:
 
 #### Metadata Files
 
-The programme metadata can be additionally downloaded using the `--metadata=[TYPE]` option. Where [TYPE] is one of xbmc, xbmc\_movie, freevo, generic (The xbmc, xbmc\_movie, freevo metadata types are deprecated).
+The programme metadata can be additionally downloaded using the `--metadata=[TYPE]` option. Where [TYPE] is one of koi, kodi\_movie, freevo, generic (The kodi, kodi\_movie, freevo metadata types are deprecated).
 
 Save the metadata after a successful download into an xml file:
 
@@ -634,6 +634,10 @@ Use a filename prefix format with [substitution parameters](#substitution-parame
     --file-prefix="<name>-<episode>-<longname>-<version>-<pid>"
 
 Use a filename format that is friendly to Kodi scrapers:
+
+    --fileprefix="<nameshort><.senum><.episodeshort>"
+
+Use whitespace in Kodi-friendly filename:
 
     --fileprefix="<nameshort><.senum><.episodeshort>" --whitespace
 
