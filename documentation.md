@@ -633,9 +633,9 @@ Use a filename prefix format with [substitution parameters](#substitution-parame
 
     --file-prefix="<name>-<episode>-<longname>-<version>-<pid>"
 
-Use a filename prefix format that is friendly to Kodi scrapers:
+Use a filename format that is friendly to Kodi scrapers:
 
-    --fileprefix="<nameshort><.senum><.episodeshort>"
+    --fileprefix="<nameshort><.senum><.episodeshort>" --whitespace
 
 Details on filename prefixes can be found **[here](fileprefix)**.
 
