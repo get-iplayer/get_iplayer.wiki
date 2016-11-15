@@ -113,7 +113,7 @@ Also see: [PVR Guide](https://squarepenguin.co.uk/guides/get_iplayer-pvr-guide/)
     
 - Was the programme broadcast within the past 30 days? get_iplayer only caches programme index entries for a maximum of 30 days.
     
-- Have you just installed get_iplayer for the first time? After your first installation of get_iplayer, you much refresh the programme index cache each calendar week for a month in order to build up 30 days of listings. Once that is done, the 30-day buffer will be maintained as long as you refresh once per calendar week.
+- Have you just installed get_iplayer for the first time? After your first installation of get_iplayer, you much refresh the programme index cache each calendar week for a month in order to build up 30 days of listings. Once that is done, the 30-day buffer will be maintained as long as you refresh once per calendar week. You can use `--refresh` if you need to force indexing back to the beginning of the previous calendar week.
     
 - Is the programme a film, newscast or weather forecast? Such programmes, among others, expire in less than 30 days. Films may expire after 1 week and newscasts may expire after 1 day.
     
