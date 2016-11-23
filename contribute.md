@@ -20,6 +20,8 @@ If you would like to contribute to get_iplayer development, fork the repository 
 
 <https://github.com/get-iplayer/get_iplayer>
 
+**PLEASE NOTE:** The Web PVR Manager is in maintenance mode, so pull requests that add new features to it will not be accepted. If you wish to add new features to the Web PVR Manager, you must take over as its maintainer.
+
 Follow a few basic guidelines for pull requests:
 
 - Each pull request should be submitted from its own feature branch in your fork of the repository.  This will make it easier to manage further changes after the pull request is submitted.
