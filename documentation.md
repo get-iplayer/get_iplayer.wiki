@@ -772,7 +772,13 @@ get_iplayer adds metadata tags to output files in MP4, M4A and MP3 **[DEPRECATED
 
 **[Click Here for All Output Options](manpage#output-options)**
 
-Use `--command` to run a custom user command using [substitution parameters](#substitution-parameters) after a successful recording. Only one `--command` option may be specified, but it can execute multiple commands though the use of command separators and conditional operators appropriate to your command shell. Custom commands may be added to presets and pvr jobs for ease of reuse. Examples:
+Use `--command` to run a custom user command using [substitution parameters](#substitution-parameters) after a successful recording. 
+
+* Only one `--command` option may be specified, but it can execute multiple commands though the use of command separators and conditional operators appropriate to your command shell. 
+* Custom commands may be added to presets and pvr jobs for ease of reuse. 
+* You will find it helpful to first work out the syntax of your custom commands at a command prompt before using `--command`. 
+
+Examples:
 
 **Extract the audio from a TV or radio programme and transcode to MP3 format at 320kbps constant bit rate (CBR):**
 
