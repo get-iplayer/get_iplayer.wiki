@@ -67,11 +67,11 @@ List all TV programmes (`--type=tv` is default):
 
     get_iplayer
 
-List all TV programmes with names containing 'news':
+By default, searching uses substring matches. For example, to list all TV programmes with names containing 'news':
 
     get_iplayer --type=tv news
 
-The `--type=tv` option may be used explicitly as well
+The `--type=tv` option may be used explicitly as well.
 
 List all radio programmes with names containing 'news':
 
@@ -103,9 +103,17 @@ Search all TV programmes for the word 'hello' in the `name`, `episode` or `desc`
 
 The `--long` option implicitly sets `--fields=name,episode,desc`.
 
-List all TV programmes from channel 'BBC One':
+Results can be filtered by channel/station. To list all TV programmes from channel 'BBC One':
 
     get_iplayer --channel="BBC One"
+
+Channel filters also employ substring matching by default. For example:
+
+    get_iplayer --type=radio --channel="6 Music"
+
+can be used in lieu of:
+
+    get_iplayer --type=radio --channel="BBC Radio 6 Music"
 
 List all TV programmes added to the cache since 24 hours ago:
 
