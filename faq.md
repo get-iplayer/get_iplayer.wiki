@@ -242,3 +242,7 @@ Use the deprecated `--metadata=kodi` option (not recommended) or see [custom com
 **How do I record an entire series?**
 
 If the series is still ongoing and episodes are available in get_iplayer search results, then catch up by downloading episodes normally. You can also use the PVR functionality to record an ongoing series. You can download episodes individually via PID or URL if they do not appear in search results. If the series is still available on iPlayer but the episodes have expired from the get_iplayer index cache, see [recursive recording examples](documentation#recording-recursive) for information on using `--pid-recursive` to download all episodes in a series.
+
+**Where is the download history stored?**
+
+The download history is stored in a file named `download_history` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\<username>\.get_iplayer` for Windows.
