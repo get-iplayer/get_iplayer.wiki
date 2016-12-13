@@ -19,7 +19,7 @@ The packages are maintained by volunteers and may not be updated for a while aft
 - OpenMandriva (in default repos)
 - openSUSE (from [openSUSE Build Service](http://software.opensuse.org), [multiple packages](https://software.opensuse.org/search?q=get_iplayer))
 - PCLinuxOS (in default repos, [package info](http://rpm.pbone.net/index.php3?stat=3&search=get_iplayer&dist%5B%5D=50&srodzaj=3))
-- Raspbian Wheezy/Raspberry Pi (from [get_iplayer Raspbian Wheezy repo](http://packages.hedgerows.org.uk))
+- Raspbian Wheezy (from [get_iplayer Raspbian Wheezy repo](http://packages.hedgerows.org.uk))
     - Do **NOT** install the get_iplayer package in the default repositories. It will likely be obsolete and at least partially broken. Use the get_iplayer Raspbian Wheezy repo.
     - Do **NOT** install the AtomicParsley package in the default repositories. It will fail on some files downloaded by get_iplayer. Use the get_iplayer Raspbian Wheezy repo.
     - A modern version of ffmpeg is required to re-mux downloaded files to MP4/M4A, but no such version is available for Raspbian Wheezy. Use `--ffmpeg=/usr/bin/avconv` to avoid the antiquated ffmpeg version supplied with Wheezy in the libav-tools package. You will also need to use `--tvmode=hls` to avoid problems re-muxing **hvf** TV streams with `avconv`, though it should still work for radio programmes. You can also use the `--raw` option to skip re-muxing altogether. The resulting .ts and .m4a files should still be playable.
