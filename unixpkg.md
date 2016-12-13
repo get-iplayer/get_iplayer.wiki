@@ -27,7 +27,7 @@ The packages are maintained by volunteers and may not be updated for a while aft
     - Perform a [manual installation](unix) of get_iplayer and dependencies.
     - It is unknown if the version of AtomicParsley supplied in the default repositories is usable with get_iplayer. If it causes problems, remove it.
     - A modern version of ffmpeg is required to re-mux downloaded MPEG-TS files to MP4/M4A, but no such version is available from the default repositories. Read this forum thread for information on how to install ffmpeg on Raspbian Jessie: <https://squarepenguin.co.uk/forums/thread-964.html>
-    - The ffmpeg build referenced above requires libx264-142 (for iPlayer video), which must be installed separately.
+    - The ffmpeg build referenced in the forum post requires libx264-142 (for iPlayer video), which must be installed separately.
 - Slackware (from [SlackBuilds](https://slackbuilds.org), [package info](https://slackbuilds.org/result/?search=get_iplayer&sv=))
 - Ubuntu/Mint (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
     - Ubuntu/Mint users should **NOT** install the get-iplayer package in the default Ubuntu/Mint repos. It will likely be obsolete and at least partially broken. It is particularly likely to be broken in long-term support releases. Use the get-iplayer PPA.
