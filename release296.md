@@ -75,7 +75,7 @@ Debian 8 (jessie) users have the option of installing ffmpeg from the *jessie-ba
 
 #### Raspbian
 
-Raspbian users should read this forum thread for information on how to obtain ffmpeg:
+Raspbian Jessie users should read this forum thread for information on how to obtain ffmpeg:
 
 <https://squarepenguin.co.uk/forums/thread-964.html>
 
