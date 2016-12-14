@@ -22,8 +22,12 @@ The packages are maintained by volunteers and may not be updated for a while aft
 - Raspbian/Raspberry Pi (from [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk))
     - Raspbian users should **NOT** install the get_iplayer package in the default Raspbian repositories. It will likely be obsolete and at least partially broken. Use the get_iplayer Raspbian repo.
     - Raspbian users should **NOT** install the AtomicParsley package in the default Raspbian repositories. It will fail on some files downloaded by get_iplayer. Use the get_iplayer Raspbian repo.
-    - Raspbian users must install a modern version of ffmpeg, which is not available from default repositories for Wheezy and Jessie. Read this forum thread for information on how to install ffmpeg: <https://squarepenguin.co.uk/forums/thread-964.html>
-    - The ffmpeg build referenced above requires libx264-142 (for iPlayer video), which is only supplied with Raspbian Jessie.
+    - Raspbian Jessie users must install a modern version of ffmpeg, which is not available from default repositories. Read this forum thread for information on how to install a suitable version of ffmpeg <https://squarepenguin.co.uk/forums/thread-964.html>. This ffmpeg build requires the libx264-142 package (for iPlayer video), which must be installed separately.
+    - Raspbian Wheezy users should configure get_iplayer to use avconv (instead of ffmpeg) and the **hls** TV modes. The default **hvf** TV modes will not work with avconv. This approach may work for Raspbian Jessie as well.
+
+            # adjust path to avconv as necessary
+            get_iplayer --prefs-add --ffmpeg=/usr/bin/avconv --tvmode=hls
+
 - Slackware (from [SlackBuilds](https://slackbuilds.org), [package info](https://slackbuilds.org/result/?search=get_iplayer&sv=))
 - Ubuntu/Mint (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
     - Ubuntu/Mint users should **NOT** install the get-iplayer package in the default Ubuntu/Mint repos. It will likely be obsolete and at least partially broken. It is particularly likely to be broken in long-term support releases. Use the get-iplayer PPA.
