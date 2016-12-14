@@ -9,7 +9,7 @@ The packages are maintained by volunteers and may not be updated for a while aft
 - Arch (from [ArchLinux User Repository](https://aur.archlinux.org), [multiple packages](https://aur.archlinux.org/packages/?K=get_iplayer))
 - CentOS/RHEL (from [Nux Dextop](http://li.nux.ro/repos.html))
 - Debian (from [Debian testing](https://wiki.debian.org/DebianTesting), [package info](https://packages.debian.org/testing/get-iplayer))
-    - Users of Debian 8 Jessie (and below) must install a modern version of ffmpeg, which is not available from default repositories. See Ubuntu/Mint instructions below.
+    - Users of Debian 8 (and below) must install a modern version of ffmpeg, which is not available from default repositories. See Ubuntu/Mint instructions below.
 - Fedora (from [RPMFusion](http://rpmfusion.org), [package info](http://rpm.pbone.net/index.php3?search=get_iplayer&stat=3&srodzaj=3))
 - FreeBSD/TrueOS (in default repos, [package info](https://www.freshports.org/net/get_iplayer/))
 - Mageia (in default repos, [package info](https://madb.mageia.org/package/show/application/0/name/get_iplayer))
@@ -19,15 +19,11 @@ The packages are maintained by volunteers and may not be updated for a while aft
 - OpenMandriva (in default repos)
 - openSUSE (from [openSUSE Build Service](http://software.opensuse.org), [multiple packages](https://software.opensuse.org/search?q=get_iplayer))
 - PCLinuxOS (in default repos, [package info](http://rpm.pbone.net/index.php3?stat=3&search=get_iplayer&dist%5B%5D=50&srodzaj=3))
-- Raspbian Wheezy (from [get_iplayer Raspbian Wheezy repo](http://packages.hedgerows.org.uk))
-    - Do **NOT** install the get_iplayer package in the default repositories. It will likely be obsolete and at least partially broken. Use the get_iplayer Raspbian Wheezy repo.
-    - Do **NOT** install the AtomicParsley package in the default repositories. It will fail on some files downloaded by get_iplayer. Use the get_iplayer Raspbian Wheezy repo.
-    - A modern version of ffmpeg is required to re-mux downloaded files to MP4/M4A format, but no such version is packaged for Raspbian Wheezy. Use `--ffmpeg=/usr/bin/avconv` to avoid the antiquated ffmpeg version supplied with Wheezy in the libav-tools package. You will also need to use `--tvmode=hls` to avoid problems re-muxing **hvf** TV streams with `avconv`, though it should still work for radio programmes. You can also use the `--raw` option to skip re-muxing altogether. The resulting .ts and .m4a files should still be playable.
-- Raspbian Jessie
-    - Perform a [manual installation](unix) of get_iplayer and dependencies.
-    - It is unknown if the version of AtomicParsley supplied in the default repositories is usable with get_iplayer. If it doesn't work properly, remove it from your system.
-    - A modern version of ffmpeg is required to re-mux downloaded files to MP4/M4A format, but no such version is packaged in the default repositories. Read this forum thread for information on how to install ffmpeg on Raspbian Jessie: <https://squarepenguin.co.uk/forums/thread-964.html>
-    - The ffmpeg build referenced in the forum post requires libx264-142 (for iPlayer video), which must be installed separately.
+- Raspbian/Raspberry Pi (from [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk))
+    - Raspbian users should **NOT** install the get_iplayer package in the default Raspbian repositories. It will likely be obsolete and at least partially broken. Use the get_iplayer Raspbian repo.
+    - Raspbian users should **NOT** install the AtomicParsley package in the default Raspbian repositories. It will fail on some files downloaded by get_iplayer. Use the get_iplayer Raspbian repo.
+    - Raspbian users must install a modern version of ffmpeg, which is not available from default repositories for Wheezy and Jessie. Read this forum thread for information on how to install ffmpeg: <https://squarepenguin.co.uk/forums/thread-964.html>
+    - The ffmpeg build referenced above requires libx264-142 (for iPlayer video), which is only supplied with Raspbian Jessie.
 - Slackware (from [SlackBuilds](https://slackbuilds.org), [package info](https://slackbuilds.org/result/?search=get_iplayer&sv=))
 - Ubuntu/Mint (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
     - Ubuntu/Mint users should **NOT** install the get-iplayer package in the default Ubuntu/Mint repos. It will likely be obsolete and at least partially broken. It is particularly likely to be broken in long-term support releases. Use the get-iplayer PPA.
