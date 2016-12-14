@@ -87,15 +87,15 @@ Old versions of other Linux distros may supply obsolete versions of ffmpeg that 
 
 #### For those who hate change
 
-If you only download radio programes, you may continue to use avconv. If you choose that route, explicitly configure get_iplayer to use avconv.
+If you only download radio programmes, you can continue to use avconv. You can also use avconv with the **hls** TV modes. If you choose that route, configure the necessary get_iplayer preferences. For Debian/Ubuntu/Mint:
 
-	# adjust path to avconv as necessary
-    get_iplayer --prefs-add --ffmpeg=/usr/bin/avconv
+    # adjust path to avconv as necessary
+    get_iplayer --prefs-add --ffmpeg=/usr/bin/avconv --tvmode=hls
 
-You can also temporarily use `--tvmode=flash` to download from the deprecated RTMP streams, which will still work with avconv. If you choose that route, explicitly configure get_iplayer to use avconv and ensure that rtmpdump is installed.  For Debian/Ubuntu/Mint:
+You can also temporarily use the **flash** TV modes to download from the deprecated RTMP streams, which will still work with avconv. If you choose that route, configure the necessary get_iplayer preferences and ensure that rtmpdump is installed.  For Debian/Ubuntu/Mint:
 
-	# adjust path to avconv as necessary
-    get_iplayer --prefs-add --ffmpeg=/usr/bin/avconv
+    # adjust path to avconv as necessary
+    get_iplayer --prefs-add --ffmpeg=/usr/bin/avconv --tvmode=flash
     sudo apt-get install rtmpdump
 
 If you can't figure out how to update your system with a suitable version of ffmpeg, or don't wish to do so, remember that you can download using `--raw` to produce MPEG-TS (.ts) files and avoid MP4 conversion altogether. MPEG-TS files should be compatible with a number of media players. You can also convert MPEG-TS files to MP4 with the MP4Box utility from the GPAC suite.
