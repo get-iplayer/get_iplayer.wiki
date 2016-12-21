@@ -37,3 +37,6 @@ The packages are maintained by volunteers and may not be updated for a while aft
             tar -xf ffmpeg-release-64bit-static.tar.xz
             sudo install -m 755 ffmpeg-*-static/ffmpeg /usr/local/bin
             get_iplayer --prefs-add --ffmpeg=/usr/local/bin/ffmpeg
+            # remove old version if possible
+            sudo apt-get remove ffmpeg  
+            sudo apt-get purge libav-tools  
