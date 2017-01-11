@@ -109,6 +109,10 @@ Results can be filtered by channel/station. To list all TV programmes from chann
 
     get_iplayer --channel="BBC One"
 
+To exclude all TV programmes from CBBC and CBeebies:
+
+    get_iplayer --exclude-channel="CBBC,CBeebies"
+
 Channel filters also employ substring matching by default. For example:
 
     get_iplayer --type=radio --channel="6 Music"
