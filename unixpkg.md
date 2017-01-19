@@ -27,12 +27,13 @@ The packages are maintained by volunteers and may not be updated for a while aft
 
             # adjust path to avconv as necessary
             get_iplayer --prefs-add --ffmpeg=/usr/bin/avconv --tvmode=hls
-    - Ubuntu on Raspberry Pi users should refer to Ubuntu below
+
+    - Ubuntu on Raspberry Pi users should refer to Ubuntu/Mint instructions below
 - Slackware (from [SlackBuilds](https://slackbuilds.org), [package info](https://slackbuilds.org/result/?search=get_iplayer&sv=))
 - Ubuntu/Mint (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
     - Ubuntu/Mint users should **NOT** install the get-iplayer package in the default Ubuntu/Mint repos. It will likely be obsolete and at least partially broken. It is particularly likely to be broken in long-term support releases. Use the get-iplayer PPA.
     - Ubuntu/Mint users should **NOT** install the AtomicParsley package in the default Ubuntu/Mint repositories. It will fail on some files downloaded by get_iplayer. Use the get_iplayer PPA.
-    - Users of Ubuntu 14.04/12.04 and Mint 17/13 must install a modern version of ffmpeg, which is not available from default repositories. Use the commands below as a guide to install and configure a suitable static build of ffmpeg. Change "64bit" to "32bit" for 32-bit systems. This does NOT apply to Ubuntu 16.04+ and Mint 18+.
+    - Ubuntu/Mint users must install a modern version of ffmpeg 3.0+, which is not available from default repositories. However, this is not necessary for Ubuntu 16.10+. Use the commands below as a guide to install and configure a suitable static build of ffmpeg. Change "64bit" to "32bit" for 32-bit systems. Users of Ubuntu on Raspberry Pi should install an ARM build from the same source.
 
             wget http://johnvansickle.com/ffmpeg/releases/ffmpeg-release-64bit-static.tar.xz
             tar -xf ffmpeg-release-64bit-static.tar.xz
