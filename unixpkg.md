@@ -33,7 +33,7 @@ The packages are maintained by volunteers and may not be updated for a while aft
 - Ubuntu/Mint (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
     - Ubuntu/Mint users should **NOT** install the get-iplayer package in the default Ubuntu/Mint repos. It will likely be obsolete and at least partially broken. It is particularly likely to be broken in long-term support releases. Use the get-iplayer PPA.
     - Ubuntu/Mint users should **NOT** install the AtomicParsley package in the default Ubuntu/Mint repositories. It will fail on some files downloaded by get_iplayer. Use the get_iplayer PPA.
-    - Ubuntu/Mint users must install a modern version of ffmpeg 3.0+, which is not available from default repositories. However, this is not necessary for Ubuntu 16.10+. Use the commands below as a guide to install and configure a suitable static build of ffmpeg. Change "64bit" to "32bit" for 32-bit systems. Users of Ubuntu on Raspberry Pi should install an ARM release build from the same source.
+    - Ubuntu/Mint users must install a modern version of ffmpeg 3.0+ (not necessary for Ubuntu 16.10+), which is not available from default repositories. Static builds of ffmpeg are available from https://johnvansickle.com/ffmpeg/. Use the commands below as a guide to install and configure a suitable version of ffmpeg. Change "64bit" to "32bit" for 32-bit systems. Users of Ubuntu on Raspberry Pi should install an ARM release build from the same source.
 
             wget http://johnvansickle.com/ffmpeg/releases/ffmpeg-release-64bit-static.tar.xz
             tar -xf ffmpeg-release-64bit-static.tar.xz
