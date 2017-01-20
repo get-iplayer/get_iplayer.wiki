@@ -167,6 +167,7 @@
 |--preset-list||Show all valid presets
 |--profile-dir &lt;dir&gt;||Override the user profile directory/folder
 |--refresh, --flush, -f|refresh 1|Refresh cache
+|--refresh-abortonerror|refreshabortonerror 1|Abort cache refresh for programme type if data for any channel fails to download. Use --refresh-exclude to temporarily skip failing channels.
 |--refresh-exclude &lt;channel&gt;,&lt;channel&gt;,...|refreshexclude &lt;channel&gt;,&lt;channel&gt;,...|Exclude matched channel(s) when refreshing cache (regex or comma separated values). Overrides --refresh-include-groups[-{tv,radio}] status for specified channel(s)
 |--refresh-exclude-groups &lt;group&gt;,&lt;group&gt;,...|refreshexcludegroups &lt;group&gt;,&lt;group&gt;,...|Exclude channel groups when refreshing radio or tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 |--refresh-exclude-groups-radio &lt;group&gt;,&lt;group&gt;,...|refreshexcludegroupsradio &lt;group&gt;,&lt;group&gt;,...|Exclude channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
@@ -176,6 +177,9 @@
 |--refresh-include-groups &lt;group&gt;,&lt;group&gt;,...|refreshincludegroups &lt;group&gt;,&lt;group&gt;,...|Include channel groups when refreshing radio or tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 |--refresh-include-groups-radio &lt;group&gt;,&lt;group&gt;,...|refreshincludegroupsradio &lt;group&gt;,&lt;group&gt;,...|Include channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 |--refresh-include-groups-tv &lt;group&gt;,&lt;group&gt;,...|refreshincludegroupstv &lt;group&gt;,&lt;group&gt;,...|Include channel groups when refreshing tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
+|--refresh-limit &lt;days&gt;|refreshlimit &lt;days&gt;|Number of days of programmes to cache (max: 30)
+|--refresh-limit-radio &lt;integer&gt;|refreshlimitradio &lt;integer&gt;|Number of days of radio programmes to cache. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30
+|--refresh-limit-tv &lt;days&gt;|refreshlimittv &lt;days&gt;|Number of days of TV programmes to cache. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30
 |--skipdeleted|skipdeleted 1|Skip the download of metadata/thumbs/subs if the media file no longer exists. Use with --history &amp; --metadataonly/subsonly/thumbonly.
 |--webrequest &lt;urlencoded string&gt;|webrequest &lt;urlencoded string&gt;|Specify all options as a urlencoded string of &quot;name=val&amp;name=val&amp;...&quot;
 
@@ -276,10 +280,6 @@
 |--outputpodcast &lt;dir&gt;|outputpodcast &lt;dir&gt;|Output directory for podcast recordings (overrides --output)
 |--player &#39;&lt;command&gt; &lt;options&gt;&#39;|player &lt;options&gt;&#39;|Use specified command to directly play the stream
 |--punctuation, --pu|punctuation 1|Keep punctuation characters and symbols in file and directory names, with ellipsis always replaced by underscore. Default behaviour is to remove all punctuation and symbols except underscore, hyphen and full stop. Overridden by --fatfilename and --hfsfilename.
-|--refresh-abortonerror|refreshabortonerror 1|Abort cache refresh for programme type if data for any channel fails to download. Use --refresh-exclude to temporarily skip failing channels.
-|--refresh-limit &lt;days&gt;|refreshlimit &lt;days&gt;|Minimum number of days of programmes to cache (max: 30)
-|--refresh-limit-radio &lt;integer&gt;|refreshlimitradio &lt;integer&gt;|Number of days of radio programmes to cache. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30
-|--refresh-limit-tv &lt;days&gt;|refreshlimittv &lt;days&gt;|Number of days of TV programmes to cache. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30
 |--rtmp-radio-opts &lt;options&gt;|rtmpradioopts &lt;options&gt;|Add custom options to rtmpdump for radio
 |--rtmp-tv-opts &lt;options&gt;|rtmptvopts &lt;options&gt;|Add custom options to rtmpdump for tv
 |--rtmpdump &lt;path&gt;|rtmpdump &lt;path&gt;|Location of rtmpdump binary. Synonyms: --flvstreamer
