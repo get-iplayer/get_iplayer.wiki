@@ -709,7 +709,7 @@ Add a new one-off recording PVR search. This will effectively queue the programm
 
 Add a new one-off recording PVR search for a specific PID:
 
-    get_iplayer --pvr-queue --pid=tv:b01a2b3c
+    get_iplayer --pvr-queue --pid=b01a2b3c --type=tv
 
 List the PVR searches already added:
 
