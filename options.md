@@ -63,15 +63,12 @@
 |--page &lt;number&gt;|page &lt;number&gt;|Page number to display for multipage output
 |--pagesize &lt;number&gt;|pagesize &lt;number&gt;|Number of matches displayed on a page for multipage output
 |--quiet, -q|quiet 1|Reduce logging output
-|--series|series 1|Display programme series names only with number of episodes
 |--show-cache-age|showcacheage 1|Displays the age of the selected programme caches then exit
 |--show-options|showoptions 1|Shows options which are set and where they are defined
 |--silent||No logging output except PVR download report.  Cannot be saved in preferences or PVR searches.
 |--sort &lt;fieldname&gt;|sortmatches &lt;fieldname&gt;|Field to use to sort displayed matches
 |--sortreverse|sortreverse 1|Reverse order of sorted matches
 |--streaminfo|streaminfo 1|Returns all of the media stream urls of the programme(s)
-|--terse|terse 1|Only show terse programme info (does not affect searching)
-|--tree|tree 1|Display Programme listings in a tree view
 |--verbose, -v|verbose 1|Verbose
 |--warranty||Displays warranty section of GPLv3
 |-V|showver 1|Show get_iplayer version and exit.
@@ -130,7 +127,6 @@
 |--outputtv &lt;dir&gt;|outputtv &lt;dir&gt;|Output directory for tv recordings (overrides --output)
 |--subdir, -s|subdir 1|Put Recorded files into Programme name subdirectory
 |--subdir-format &lt;format&gt;|subdirformat &lt;format&gt;|The format to be used for the subdirectory naming using formatting fields. e.g. &#39;&lt;nameshort&gt;-&lt;seriesnum&gt;&#39;
-|--thumb-ext &lt;ext&gt;|thumbext &lt;ext&gt;|Thumbnail filename extension to use
 |--thumbsize &lt;index&#124;width&gt;|thumbsize &lt;index&#124;width&gt;|Default thumbnail size/index to use for the current recording and metadata. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
 |--thumbsizecache &lt;index&#124;width&gt;|thumbsizecache &lt;index&#124;width&gt;|Default thumbnail size/index to use when building cache. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
 |--whitespace, -w|whitespace 1|Keep whitespace in file and directory names. Default behaviour is to replace whitespace with underscores.
@@ -171,7 +167,6 @@
 |--preset-list||Show all valid presets
 |--profile-dir &lt;dir&gt;||Override the user profile directory/folder
 |--refresh, --flush, -f|refresh 1|Refresh cache
-|--refresh-abortonerror|refreshabortonerror 1|Abort cache refresh for programme type if data for any channel fails to download. Use --refresh-exclude to temporarily skip failing channels.
 |--refresh-exclude &lt;channel&gt;,&lt;channel&gt;,...|refreshexclude &lt;channel&gt;,&lt;channel&gt;,...|Exclude matched channel(s) when refreshing cache (regex or comma separated values). Overrides --refresh-include-groups[-{tv,radio}] status for specified channel(s)
 |--refresh-exclude-groups &lt;group&gt;,&lt;group&gt;,...|refreshexcludegroups &lt;group&gt;,&lt;group&gt;,...|Exclude channel groups when refreshing radio or tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 |--refresh-exclude-groups-radio &lt;group&gt;,&lt;group&gt;,...|refreshexcludegroupsradio &lt;group&gt;,&lt;group&gt;,...|Exclude channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
@@ -181,9 +176,6 @@
 |--refresh-include-groups &lt;group&gt;,&lt;group&gt;,...|refreshincludegroups &lt;group&gt;,&lt;group&gt;,...|Include channel groups when refreshing radio or tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 |--refresh-include-groups-radio &lt;group&gt;,&lt;group&gt;,...|refreshincludegroupsradio &lt;group&gt;,&lt;group&gt;,...|Include channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 |--refresh-include-groups-tv &lt;group&gt;,&lt;group&gt;,...|refreshincludegroupstv &lt;group&gt;,&lt;group&gt;,...|Include channel groups when refreshing tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
-|--refresh-limit &lt;days&gt;|refreshlimit &lt;days&gt;|Number of days of programmes to cache (max: 30)
-|--refresh-limit-radio &lt;days&gt;|refreshlimitradio &lt;days&gt;|Number of days of radio programmes to cache. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30
-|--refresh-limit-tv &lt;days&gt;|refreshlimittv &lt;days&gt;|Number of days of TV programmes to cache. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30
 |--skipdeleted|skipdeleted 1|Skip the download of metadata/thumbs/subs if the media file no longer exists. Use with --history &amp; --metadataonly/subsonly/thumbonly.
 |--webrequest &lt;urlencoded string&gt;|webrequest &lt;urlencoded string&gt;|Specify all options as a urlencoded string of &quot;name=val&amp;name=val&amp;...&quot;
 
@@ -284,10 +276,15 @@
 |--outputpodcast &lt;dir&gt;|outputpodcast &lt;dir&gt;|Output directory for podcast recordings (overrides --output)
 |--player &#39;&lt;command&gt; &lt;options&gt;&#39;|player &lt;options&gt;&#39;|Use specified command to directly play the stream
 |--punctuation, --pu|punctuation 1|Keep punctuation characters and symbols in file and directory names, with ellipsis always replaced by underscore. Default behaviour is to remove all punctuation and symbols except underscore, hyphen and full stop. Overridden by --fatfilename and --hfsfilename.
+|--refresh-abortonerror|refreshabortonerror 1|Abort cache refresh for programme type if data for any channel fails to download. Use --refresh-exclude to temporarily skip failing channels.
+|--refresh-limit &lt;days&gt;|refreshlimit &lt;days&gt;|Minimum number of days of programmes to cache (max: 30)
+|--refresh-limit-radio &lt;integer&gt;|refreshlimitradio &lt;integer&gt;|Number of days of radio programmes to cache. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30
+|--refresh-limit-tv &lt;days&gt;|refreshlimittv &lt;days&gt;|Number of days of TV programmes to cache. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30
 |--rtmp-radio-opts &lt;options&gt;|rtmpradioopts &lt;options&gt;|Add custom options to rtmpdump for radio
 |--rtmp-tv-opts &lt;options&gt;|rtmptvopts &lt;options&gt;|Add custom options to rtmpdump for tv
 |--rtmpdump &lt;path&gt;|rtmpdump &lt;path&gt;|Location of rtmpdump binary. Synonyms: --flvstreamer
 |--rtmpport &lt;port&gt;|rtmpport &lt;port&gt;|Override the RTMP port (e.g. 443)
+|--series|series 1|Display programme series names only with number of episodes
 |--shoutcast-liveradio-opts &lt;options&gt;|shoutcastliveradioopts &lt;options&gt;|Add custom options to ffmpeg Shoutcast download re-muxing for liveradio
 |--stdout, -x|stdout 1|Additionally stream to STDOUT (so you can pipe output to a player)
 |--stream|stream 1|Stream to STDOUT (so you can pipe output to a player)
@@ -302,6 +299,9 @@
 |--tag-longepisode|tag_longepisode 1|Use &lt;episode&gt; (incl. episode number) instead of &lt;episodeshort&gt; for track title
 |--tag-longtitle|tag_longtitle 1|Prepend &lt;series&gt; (if available) to track title. Ignored with --tag-fulltitle.
 |--tag-shortname|tag_shortname 1|Use &lt;nameshort&gt; instead of &lt;name&gt; for album/show title
+|--terse|terse 1|Only show terse programme info (does not affect searching)
+|--thumb-ext &lt;ext&gt;|thumbext &lt;ext&gt;|Thumbnail filename extension to use
+|--tree|tree 1|Display Programme listings in a tree view
 |--xml-alpha|xmlalpha 1|Create freevo/Mythtv menu sorted alphabetically by programme name
 |--xml-channels|xmlchannels 1|Create freevo/Mythtv menu of channels -&gt; programme names -&gt; episodes
 |--xml-names|xmlnames 1|Create freevo/Mythtv menu of programme names -&gt; episodes
