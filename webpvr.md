@@ -42,7 +42,7 @@ There are several different action buttons along the top and bottom of the searc
 
 - **Record** - Select the checkbox next to the programme(s) you want to record and click this for immediate recording in a separate browser tab.
 
->**HEY!** - In Unix/OS X recordings are saved by default in the directory where you started the WPM service. With the Windows installer version of WPM recordings are saved by default in the `iPlayer Recordings` folder on your desktop. You can override this in your get_iplayer preferences, or you may enter a new location in the *Override Recordings Folder* field in the **Recording** settings tab.
+>**HEY!** - In Linux/BSD/macOS recordings are saved by default in the directory where you started the WPM service. With the Windows installer version of WPM recordings are saved by default in the `iPlayer Recordings` folder on your desktop. You can override this in your get_iplayer preferences, or you may enter a new location in the *Override Recordings Folder* field in the **Recording** settings tab.
 
 - **Play** - Select the checkbox next to the programme(s) you want to playback and click this to download an m3u playlist (you should associate m3u playlists with VLC in your browser for immediate playback).
 

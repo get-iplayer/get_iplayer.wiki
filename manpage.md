@@ -38,7 +38,7 @@
 
 # NAME
 
-get_iplayer - Stream Recording tool and PVR for BBC iPlayer, BBC Podcasts and more
+get_iplayer - Stream Recording tool and PVR for BBC iPlayer
 
 <a id="synopsis"></a>
 
@@ -48,33 +48,25 @@ get_iplayer [&lt;options&gt;] [&lt;regex|index&gt; ...]
 
 get_iplayer --get [&lt;options&gt;] &lt;regex|index&gt; ...
 
-get_iplayer &lt;url&gt; --type=&lt;type&gt; [&lt;options&gt;]
+get_iplayer &lt;url&gt; [--type=&lt;type&gt; &lt;options&gt;]
 
-get_iplayer &lt;pid|url&gt; [--type=&lt;type&gt; &lt;options&gt;]
+get_iplayer &lt;pid&gt; [--type=&lt;type&gt; &lt;options&gt;]
 
-get_iplayer --stream [&lt;options&gt;] &lt;regex|index&gt; | mplayer -cache 3072 -
-
-get_iplayer --stream [&lt;options&gt;] --type=&lt;type&gt; &lt;pid|url&gt; | mplayer -cache 3072 -
-
-get_iplayer --stream [&lt;options&gt;] --type=livetv,liveradio &lt;regex|index&gt; --player=&quot;mplayer -cache 128 -&quot;
-
-get_iplayer --refresh
+get_iplayer --refresh [--type=&lt;type&gt; &lt;options&gt;]
 
 <a id="description"></a>
 
 # DESCRIPTION
 
-get_iplayer lists, searches and records BBC iPlayer TV/Radio, BBC Podcast programmes. Other 3rd-Party plugins may be available.
+get_iplayer lists, searches and records BBC iPlayer TV and radio programmes.
 
-get_iplayer has three modes: recording a complete programme for later playback, streaming a programme
-directly to a playback application, such as mplayer; and as a Personal Video Recorder (PVR), subscribing to
-search terms and recording programmes automatically. It can also stream or record live BBC iPlayer output
+get_iplayer has two modes: recording a complete programme for later playback, and as a Personal Video Recorder (PVR), subscribing to
+search terms and recording programmes automatically.
 
-If given no arguments, get_iplayer updates and displays the list of currently available programmes.
-Each available programme has a numerical identifier, pid.
-get_iplayer utilises the rtmpdump tool to record BBC iPlayer programmes from RTMP flash streams at various qualities.
+If given no arguments, get_iplayer updates and displays the list of currently available TV programmes.
+Use --type=radio for radio programmes Each available programme has an alphanumeric identifier (PID).
 
-In PVR mode, get_iplayer can be called from cron to record programmes to a schedule.
+In PVR mode, get_iplayer can be called from cron to record programmes on a schedule.
 
 <a id="options"></a>
 
@@ -87,24 +79,30 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 
 
 **--available-since &lt;hours&gt;**
-: Limit search to programmes that have become available in the last N hours
+: Limit search to programmes that have become available in the last &lt;hours&gt; hours
 
 **--before &lt;hours&gt;**
-: Limit search to programmes added to the cache before N hours ago
+: Limit search to programmes added to the cache before &lt;hours&gt; hours ago
+
+**--category &lt;string&gt;**
+: Narrow search to matched categories (comma-separated regex list). Defaults to substring match. Only works with --history.
 
 **--channel &lt;string&gt;**
-: Narrow search to matched channel(s) (regex or comma separated values)
+: Narrow search to matched channel(s) (comma-separated regex list). Defaults to substring match.
 
 **--exclude &lt;string&gt;**
-: Narrow search to exclude matched programme names (regex or comma separated values)
+: Narrow search to exclude matched programme names (comma-separated regex list). Defaults to substring match.
+
+**--exclude-category &lt;string&gt;**
+: Narrow search to exclude matched categories (comma-separated regex list). Defaults to substring match. Only works with --history.
 
 **--exclude-channel &lt;string&gt;**
-: Narrow search to exclude matched channel(s) (regex or comma separated values)
+: Narrow search to exclude matched channel(s) (comma-separated regex list). Defaults to substring match.
 
 **--expires-before &lt;hours&gt;**
-: Limit search to programmes that will expire in the next N hours
+: Limit search to programmes that will expire in the next &lt;hours&gt; hours
 
-**--fields &lt;field1&gt;,&lt;field2&gt;,..**
+**--fields &lt;field1&gt;,&lt;field2&gt;,...**
 : Searches only in the specified comma separated fields
 
 **--future**
@@ -120,10 +118,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : GetOpt compliant way of specifying search args
 
 **--since &lt;hours&gt;**
-: Limit search to programmes added to the cache in the last N hours
+: Limit search to programmes added to the cache in the last &lt;hours&gt; hours
 
-**--type &lt;type&gt;**
-: Only search in these types of programmes: liveradio,livetv,localfiles,podcast,radio,tv,all (tv is default)
+**--type &lt;type&gt;,&lt;type&gt;,...**
+: Only search in these types of programmes: radio,tv,all (tv is default)
 
 <a id="display-options"></a>
 
@@ -154,11 +152,14 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--info, -i**
 : Show full programme metadata and availability of modes and subtitles (max 40 matches)
 
+**--list &lt;element&gt;**
+: Show a list of distinct element values (with counts) for the selected programme type(s) and exit. Valid elements are: &#39;channel&#39;
+
 **--listformat &lt;format&gt;**
-: Display programme data based on a user-defined format string (such as &lt;pid&gt;, &lt;name&gt; etc)
+: Display programme data based on a user-defined format string containing substitution parameters (such as &lt;pid&gt;, &lt;name&gt;, &lt;episode&gt;, etc.)
 
 **--long, -l**
-: Show long programme info
+: Show extended programme info
 
 **--manpage &lt;file&gt;**
 : Create man page based on current help text
@@ -174,6 +175,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 
 **--quiet, -q**
 : Reduce logging output
+
+**--series**
+: Display programme series names only with number of episodes
 
 **--show-cache-age**
 : Displays the age of the selected programme caches then exit
@@ -193,8 +197,14 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--streaminfo**
 : Returns all of the media stream urls of the programme(s)
 
+**--terse**
+: Only show terse programme info (does not affect searching)
+
+**--tree**
+: Display programme listings in a tree view
+
 **--verbose, -v**
-: Verbose
+: Show additional output (useful for diagnosing problems)
 
 **--warranty**
 : Displays warranty section of GPLv3
@@ -208,13 +218,16 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 
 
 **--attempts &lt;number&gt;**
-: Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  TV modes typically have two streams available.
+: Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  Many modes have two or more streams available.
 
-**--exclude-supplier &lt;suppliers&gt;**
-: Comma-delimited list of media stream suppliers to skip.  Possible values: level3,akamai,limelight,bidi
+**--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
+: Comma-delimited list of media stream suppliers to skip.  Possible values: akamai,limelight
 
 **--force**
 : Ignore programme history (unsets --hide option also). Forces a script update if used with -u
+
+**--fps50**
+: Prefer 50 fps streams for TV programmes (not available for all video sizes).
 
 **--get, -g**
 : Start recording matching programmes. Search terms required unless --pid specified. Use  --search=.* to force download of all available programmes.
@@ -222,8 +235,11 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--hash**
 : Show recording progress as hashes
 
-**--include-supplier &lt;suppliers&gt;**
+**--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
 : Comma-delimited list of media stream suppliers to use if not included by default.  Possible values: level3,akamai,limelight,bidi
+
+**--log-progress**
+: Force HLS/DASH download progress display to be captured when screen output is redirected to file. Progress display is normally omitted unless writing to terminal.
 
 **--metadata-only**
 : Create specified metadata info file without any recording or streaming (can also be used with thumbnail option).
@@ -234,29 +250,32 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--no-proxy**
 : Ignore --proxy setting in preferences
 
+**--no-resume**
+: Do not resume partial HLS/DASH downloads.
+
+**--no-verify**
+: Do not verify size of downloaded HLS/DASH segments or file resize upon resume.
+
 **--overwrite**
 : Overwrite recordings if they already exist
 
 **--partial-proxy**
 : Only uses web proxy where absolutely required (try this extra option if your proxy fails). If specified, value of http_proxy environment variable (if any) in parent process is retained and passed to child processes.
 
-**--pid &lt;pid&gt;**
-: Record an arbitrary PID that does not necessarily appear in the index.
+**--pid &lt;pid&gt;,&lt;pid&gt;,...**
+: Record arbitrary PIDs that do not necessarily appear in the index.
 
 **--pid-recursive**
 : Record all related episodes if value of --pid is a series or brand PID. Requires --pid.
-
-**--pid-recursive-noclips**
-: When used with --pid and --pid-recursive, skip all associated programme clips if the value of --pid is a brand PID. Requires --pid and --pid-recursive.
 
 **--proxy, -p &lt;url&gt;**
 : Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;. Sets http_proxy environment variable for child processes (e.g., ffmpeg) unless --partial-proxy is specified.
 
 **--radiomode &lt;mode&gt;,&lt;mode&gt;,...**
-: Radio recording modes (overrides --modes): dashhigh,dashstd,dashmed,dashlow,flashaachigh,flashaacstd,flashaaclow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,dash,flashaac,haf,hlsaac (default=dashhigh,hafhigh,dashstd,hafstd,hlsaacstd,dashmed,hafmed,dashlow,haflow,hlsaaclow).
+: Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,flashaachigh,flashaacstd,flashaaclow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,flashaac,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
 
 **--raw**
-: Don&#39;t transcode or change the recording/stream in any way (i.e. RTMP-&gt;FLV, HLS-&gt;MPEG-TS)
+: Don&#39;t remux or change the recording in any way. Saves output file in native container format (RTMP-&gt;FLV, HLS-&gt;MPEG-TS, DASH-&gt;MP4)
 
 **--start &lt;secs|hh:mm:ss&gt;**
 : Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
@@ -298,10 +317,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Only Download Thumbnail image if available, not the programme
 
 **--tvmode &lt;mode&gt;,&lt;mode&gt;,...**
-: TV recording modes (overrides --modes): flashhd,flashvhigh,flashhigh,flashstd,flashnormal,flashlow,hlshd,hlsvhigh,hlshigh,hlsstd,hlslow,hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow. Shortcuts: worst,worse,vgood,better,best,flash,hls,hvf (default=hvfhd,hlshd,hvfsd,hvfvhigh,hlsvhigh,hvfhigh,hlshigh,hvfstd,hlsstd,hvflow,hlslow).
+: TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,flashhd,flashvhigh,flashstd,flashxstd,hlshd,hlsvhigh,hlsstd,hlsxstd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: worst,worse,vgood,better,best,dvf,flash,hls,hvf (default=hlshd,hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow).
 
-**--url &quot;&lt;url&gt;&quot;**
-: Record the embedded media player in the specified URL. Use with --type=&lt;type&gt;.
+**--url &lt;url&gt;,&lt;url&gt;,...**
+: Record the embedded media in the specified iPlayer episode URLs. Use with --type.
 
 **--versions &lt;versions&gt;**
 : Version of programme to record. List is processed from left to right and first version found is downloaded. Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
@@ -312,13 +331,19 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 
 
 **--command, -c &lt;command&gt;**
-: Run user command after successful recording using args such as &lt;pid&gt;, &lt;name&gt; etc
+: Run user command after successful recording of programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc.
+
+**--command-radio &lt;command&gt;**
+: Run user command after successful recording of radio programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc. Overrides --command.
+
+**--command-tv &lt;command&gt;**
+: Run user command after successful recording of tv programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc. Overrides --command.
 
 **--file-prefix &lt;format&gt;**
 : The filename prefix (excluding dir and extension) using formatting fields. e.g. &#39;&lt;name&gt;-&lt;episode&gt;-&lt;pid&gt;&#39;
 
-**--metadata &lt;type&gt;**
-: Create metadata info file after recording. Valid types are: xbmc (or kodi), xbmc_movie (or kodi_movie), freevo, generic
+**--metadata &lt;format&gt;**
+: Create metadata info file after recording. Valid formats are: &#39;generic&#39;
 
 **--output, -o &lt;dir&gt;**
 : Recording output directory
@@ -330,10 +355,13 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Output directory for tv recordings (overrides --output)
 
 **--subdir, -s**
-: Put Recorded files into Programme name subdirectory
+: Save recorded files into subdirectory. Default: same name as programme.
 
 **--subdir-format &lt;format&gt;**
-: The format to be used for the subdirectory naming using formatting fields. e.g. &#39;&lt;nameshort&gt;-&lt;seriesnum&gt;&#39;
+: The format to be used for subdirectory naming. Use substitution parameters, e.g., &#39;&lt;nameshort&gt;-&lt;seriesnum&gt;&#39;
+
+**--thumb-ext &lt;ext&gt;**
+: Thumbnail filename extension to use
 
 **--thumbsize &lt;index|width&gt;**
 : Default thumbnail size/index to use for the current recording and metadata. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
@@ -342,7 +370,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Default thumbnail size/index to use when building cache. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
 
 **--whitespace, -w**
-: Keep whitespace in file and directory names. Default behaviour is to replace whitespace with underscores.
+: Keep whitespace in file and directory names. Default behaviour is to replace whitespace with underscores unless --no-sanitise specified.
 
 <a id="pvr-options"></a>
 
@@ -356,7 +384,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Runs the PVR using all saved PVR searches (intended to be run every hour from cron etc). The list can be limited by adding a regex to the command. Synonyms: --pvrrun, --pvr-run
 
 **--pvr-add &lt;search name&gt;**
-: Save the named PVR search with the specified search terms.  Search terms required. Use --search=.* to force download of all available programmes. Synonyms: --pvradd
+: Save the named PVR search with the specified search terms. Search terms required unless --pid specified. Synonyms: --pvradd
 
 **--pvr-del &lt;search name&gt;**
 : Remove the named search from the PVR searches. Synonyms: --pvrdel
@@ -368,7 +396,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Enable a previously disabled named PVR search. Synonyms: --pvrenable
 
 **--pvr-exclude &lt;string&gt;**
-: Exclude the PVR searches to run by search name (regex or comma separated values). Synonyms: --pvrexclude
+: Exclude the PVR searches to run by search name (comma-separated regex list). Defaults to substring match. Synonyms: --pvrexclude
 
 **--pvr-list**
 : Show the PVR search list. Synonyms: --pvrlist
@@ -418,37 +446,49 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Show all valid presets
 
 **--profile-dir &lt;dir&gt;**
-: Override the user profile directory/folder
+: Override the user profile directory
 
 **--refresh, --flush, -f**
 : Refresh cache
 
-**--refresh-exclude &lt;string&gt;**
-: Exclude matched channel(s) when refreshing cache (regex or comma separated values). Overrides --refresh-include-groups[-{tv,radio}] status for specified channel(s)
+**--refresh-abortonerror**
+: Abort cache refresh for programme type if data for any channel fails to download. Use --refresh-exclude to temporarily skip failing channels.
 
-**--refresh-exclude-groups**
+**--refresh-exclude &lt;channel&gt;,&lt;channel&gt;,...**
+: Exclude matched channel(s) when refreshing cache (comma-separated regex list). Defaults to substring match. Overrides --refresh-include-groups[-{tv,radio}] status for specified channel(s)
+
+**--refresh-exclude-groups &lt;group&gt;,&lt;group&gt;,...**
 : Exclude channel groups when refreshing radio or tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 
-**--refresh-exclude-groups-radio**
+**--refresh-exclude-groups-radio &lt;group&gt;,&lt;group&gt;,...**
 : Exclude channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 
-**--refresh-exclude-groups-tv**
+**--refresh-exclude-groups-tv &lt;group&gt;,&lt;group&gt;,...**
 : Exclude channel groups when refreshing tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 
 **--refresh-future**
 : Obtain future programme schedule when refreshing cache
 
-**--refresh-include &lt;string&gt;**
-: Include matched channel(s) when refreshing cache (regex or comma separated values). Overrides --refresh-exclude-groups[-{tv,radio}] status for specified channel(s)
+**--refresh-include &lt;channel&gt;,&lt;channel&gt;,...**
+: Include matched channel(s) when refreshing cache (comma-separated regex list). Defaults to substring match. Overrides --refresh-exclude-groups[-{tv,radio}] status for specified channel(s)
 
-**--refresh-include-groups**
+**--refresh-include-groups &lt;group&gt;,&lt;group&gt;,...**
 : Include channel groups when refreshing radio or tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 
-**--refresh-include-groups-radio**
+**--refresh-include-groups-radio &lt;group&gt;,&lt;group&gt;,...**
 : Include channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 
-**--refresh-include-groups-tv**
+**--refresh-include-groups-tv &lt;group&gt;,&lt;group&gt;,...**
 : Include channel groups when refreshing tv cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
+
+**--refresh-limit &lt;days&gt;**
+: Minimum number of days of programmes to cache. Makes cache updates slow. Default: 7 Min: 1 Max: 30
+
+**--refresh-limit-radio &lt;days&gt;**
+: Number of days of radio programmes to cache. Makes cache updates slow. Default: 7 Min: 1 Max: 30
+
+**--refresh-limit-tv &lt;days&gt;**
+: Number of days of TV programmes to cache. Makes cache updates slow. Default: 7 Min: 1 Max: 30
 
 **--skipdeleted**
 : Skip the download of metadata/thumbs/subs if the media file no longer exists. Use with --history &amp; --metadataonly/subsonly/thumbonly.
@@ -465,10 +505,13 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Location of AtomicParsley binary
 
 **--ffmpeg &lt;path&gt;**
-: Location of ffmpeg binary.
+: Location of ffmpeg binary. Assumed to be ffmpeg 3.0 or higher unless --ffmpeg-obsolete is specified.
+
+**--ffmpeg-force**
+: Bypass version checks and assume ffmpeg is version 3.0 or higher
 
 **--ffmpeg-obsolete**
-: Indicates you are using an obsolete version of ffmpeg (&lt;0.7) that does not support the -loglevel or -stats options, so  --quiet, --verbose and --debug will not be applied to ffmpeg.
+: Indicates you are using an obsolete version of ffmpeg (&lt;1.0) that may not support certain options. Without this option, MP4 conversion may fail with obsolete versions of ffmpeg.
 
 <a id="tagging-options"></a>
 
@@ -479,28 +522,28 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 : Do not embed thumbnail image in output file. Also removes existing artwork. All other metadata values will be written.
 
 **--no-tag**
-: Do not tag downloaded programmes
+: Do not tag downloaded programmes. Note that moov atom will be at end of output file if --no-tag used. Remuxing would be necessary to stream file.
 
 **--tag-format-show**
-: Format template for programme name in metadata (use substitution parameters). Default: none
+: Format template for programme name in tag metadata (use substitution parameters). Default: &lt;name&gt;
 
 **--tag-format-title**
-: Format template for episode title in metadata (use substitution parameters). Default: none
+: Format template for episode title in tag metadata (use substitution parameters). Default: &lt;episodeshort&gt;
 
 **--tag-isodate**
 : Use ISO8601 dates (YYYY-MM-DD) in album/show names and track titles
 
 **--tag-podcast**
-: Tag downloaded radio and tv programmes as iTunes podcasts (requires MP3::Tag module for AAC/MP3 files)
+: Tag downloaded radio and tv programmes as iTunes podcasts
 
 **--tag-podcast-radio**
-: Tag only downloaded radio programmes as iTunes podcasts (requires MP3::Tag module for AAC/MP3 files)
+: Tag only downloaded radio programmes as iTunes podcasts
 
 **--tag-podcast-tv**
 : Tag only downloaded tv programmes as iTunes podcasts
 
 **--tag-utf8**
-: Use UTF-8 encoding for non-ASCII characters in AtomicParsley parameter values (Linux/Unix/OS X only). Use only if auto-detect fails.
+: Use UTF-8 encoding for non-ASCII characters in AtomicParsley parameter values (Linux/Unix/macOS only). Use only if auto-detect fails.
 
 <a id="misc-options"></a>
 
@@ -539,164 +582,8 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 ## Deprecated Options
 
 
-**--aactomp3**
-: Transcode AAC audio to MP3 with ffmpeg (CBR appropriate for mode unless --mp3vbr is specified).  Applied only to radio programmes. (Synonyms: --mp3)
-
-**--avi**
-: Output video in AVI container instead of MP4. There is no metadata tagging support for AVI output.
-
-**--category &lt;string&gt;**
-: Narrow search to matched categories (regex or comma separated values). Supported only for podcasts (not tv or radio programmes).
-
 **--check-duration**
-: Print message showing recorded duration, expected duration and difference between them. Ignored when recording live streams.
-
-**--email &lt;address&gt;**
-: Email HTML index of matching programmes to specified address
-
-**--email-password &lt;password&gt;**
-: Email password
-
-**--email-port &lt;port number&gt;**
-: Email port number (default: appropriate port for --email-security)
-
-**--email-security &lt;TLS|SSL&gt;**
-: Email security TLS, SSL (default: none)
-
-**--email-sender &lt;address&gt;**
-: Optional email sender address
-
-**--email-smtp &lt;hostname&gt;**
-: SMTP server IP address to use to send email (default: localhost)
-
-**--email-user &lt;username&gt;**
-: Email username
-
-**--exclude-category &lt;string&gt;**
-: Narrow search to exclude matched categories (regex or comma separated values). Supported only for podcasts (not tv or radio programmes).
-
-**--fatfilename**
-: Remove FAT forbidden characters in file and directory names.  Always applied on Windows. Overrides --punctuation.
-
-**--ffmpeg-liveradio-opts &lt;options&gt;**
-: Add custom options to ffmpeg re-muxing for liveradio
-
-**--ffmpeg-livetv-opts &lt;options&gt;**
-: Add custom options to ffmpeg re-muxing for livetv
-
-**--ffmpeg-radio-opts &lt;options&gt;**
-: Add custom options to ffmpeg re-muxing for radio
-
-**--ffmpeg-tv-opts &lt;options&gt;**
-: Add custom options to ffmpeg re-muxing for tv
-
-**--fxd &lt;file&gt;**
-: Create Freevo FXD XML of matching programmes in specified file
-
-**--hfsfilename**
-: Remove colons in file and directory names. Prevents OS X Finder displaying colon as forward slash. Always applied on OS X. Overrides --punctuation.
-
-**--hls-ffmpeg**
-: Use ffmpeg instead of built-in HLS downloader. Ignored for downloading on-demand radio programmes, which use DASH downloader. 320k on-demand radio programmes cannot be streamed with --hls-ffmpeg.
-
-**--hls-ffmpeg-encode**
-: Make ffmpeg HLS downloader re-encode streams. For old versions of ffmpeg (&lt;2.5). May record slower than real time and may not be able to stream higher-quality media.
-
-**--hls-liveradio-opts &lt;options&gt;**
-: Add custom options to ffmpeg HLS download re-muxing for liveradio
-
-**--hls-livetv-opts &lt;options&gt;**
-: Add custom options to ffmpeg HLS download encoding for livetv
-
-**--hls-radio-opts &lt;options&gt;**
-: Add custom options to ffmpeg HLS download re-muxing for radio
-
-**--hls-tv-opts &lt;options&gt;**
-: Add custom options to ffmpeg HLS download re-muxing for tv
-
-**--html &lt;file&gt;**
-: Create basic HTML index of matching programmes in specified file
-
-**--id3v2 &lt;path&gt;**
-: Location of id3v2 or id3tag binary
-
-**--isodate**
-: Use ISO8601 dates (YYYY-MM-DD) in filenames and subdirectory paths. Default: true
-
-**--keep-all**
-: Keep whitespace, all possible punctuation and non-ASCII characters in file and directory names. Shortcut for: --whitespace --non-ascii --punctuation.
-
-**--list &lt;categories|channel&gt;**
-: Show a list of available categories/channels for the selected type and exit
-
-**--listplugins**
-: Display a list of currently available plugins or programme types
-
-**--liveradio-intl**
-: Force use of hard-coded international streams for HLS live radio.  Ignored for World Service
-
-**--liveradio-uk**
-: Force use of hard-coded UK streams for HLS live radio (overrides --liveradio-intl). Ignored for World Service
-
-**--liveradiomode &lt;mode&gt;,&lt;mode&gt;,..**
-: Live Radio recording modes (overrides --modes): hafhigh,hafstd,hafmed,haflow,shoutcastmp3std,shoutcastaachigh (R3 only, UK only). Shortcuts: worst,worse,good,vgood,better,best,haf,shoutcast. (default=hafhigh,hafstd,hafmed,haflow)
-
-**--livetvmode &lt;mode&gt;,&lt;mode&gt;,...**
-: Live TV recording modes (overrides --modes): hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow. Shortcuts: worst,worse,good,vgood,better,best,hvf. (default=hvfhd,hvfsd,hvfvhigh,hvfhigh,hvfstd,hvflow)
-
-**--localfilesdirs &lt;dir&gt;[,dir,]**
-: Directories/Folders to scan for new files
-
-**--mediaselector &lt;identifier&gt;**
-: Identifier of mediaselector API to use when searching for media streams. One of: 4,5 Default: 5
-
-**--mkv**
-: Output video in MKV container instead of MP4. There is no metadata tagging support for MKV output.
-
-**--mp3vbr**
-: Set LAME VBR mode to N (0 to 9) for AAC transcoding. 0 = target bitrate 245 Kbit/s, 9 = target bitrate 65 Kbit/s (requires --aactomp3). Applied only to radio programmes.
-
-**--multimode**
-: Allow the recording of more than one mode for the same programme - WARNING: will record all specified/default modes!!
-
-**--mythtv &lt;file&gt;**
-: Create Mythtv streams XML of matching programmes in specified file
-
-**--non-ascii, --na**
-: Keep non-ASCII characters in file and directory names. Default behaviour is to remove all non-ASCII characters.
-
-**--nowrite, -n**
-: No writing of file to disk (use with -x to prevent a copy being stored on disk)
-
-**--outputliveradio &lt;dir&gt;**
-: Output directory for live radio recordings (overrides --output)
-
-**--outputlivetv &lt;dir&gt;**
-: Output directory for live tv recordings (overrides --output)
-
-**--outputlocalfiles &lt;dir&gt;**
-: Output directory for localfiles recordings (overrides --output)
-
-**--outputpodcast &lt;dir&gt;**
-: Output directory for podcast recordings (overrides --output)
-
-**--player &#39;&lt;command&gt; &lt;options&gt;&#39;**
-: Use specified command to directly play the stream
-
-**--punctuation, --pu**
-: Keep punctuation characters and symbols in file and directory names, with ellipsis always replaced by underscore. Default behaviour is to remove all punctuation and symbols except underscore, hyphen and full stop. Overridden by --fatfilename and --hfsfilename.
-
-**--refresh-abortonerror**
-: Abort cache refresh for programme type if data for any channel fails to download. Use --refresh-exclude to temporarily skip failing channels.
-
-**--refresh-limit &lt;days&gt;**
-: Minimum number of days of programmes to cache (max: 30)
-
-**--refresh-limit-radio &lt;integer&gt;**
-: Number of days of radio programmes to cache. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30
-
-**--refresh-limit-tv &lt;days&gt;**
-: Number of days of TV programmes to cache. Makes cache updates VERY slow. Default: 7 Min: 1 Max: 30
+: Print message showing recorded duration, expected duration and difference between them.
 
 **--rtmp-radio-opts &lt;options&gt;**
 : Add custom options to rtmpdump for radio
@@ -710,68 +597,8 @@ In PVR mode, get_iplayer can be called from cron to record programmes to a sched
 **--rtmpport &lt;port&gt;**
 : Override the RTMP port (e.g. 443)
 
-**--series**
-: Display programme series names only with number of episodes
-
-**--shoutcast-liveradio-opts &lt;options&gt;**
-: Add custom options to ffmpeg Shoutcast download re-muxing for liveradio
-
-**--stdout, -x**
-: Additionally stream to STDOUT (so you can pipe output to a player)
-
-**--stream**
-: Stream to STDOUT (so you can pipe output to a player)
-
 **--swfurl &lt;URL&gt;**
 : URL of Flash player used by rtmpdump for verification.  Only use if default Flash player URL is not working.
-
-**--symlink &lt;file&gt;**
-: Create symlink to &lt;file&gt; once we have the header of the recording
-
-**--tag-cnid**
-: Use AtomicParsley --cnID argument (if supported) to add catalog ID used for combining HD and SD versions in iTunes
-
-**--tag-fulltitle**
-: Prepend album/show title to track title
-
-**--tag-hdvideo**
-: AtomicParsley accepts --hdvideo argument for HD video flag
-
-**--tag-id3sync**
-: Save ID3 tags for MP3 files in synchronised form. Provides workaround for corruption of thumbnail images in Windows. Has no effect unless using MP3::Tag Perl module.
-
-**--tag-longdesc**
-: AtomicParsley accepts --longdesc argument for long description text
-
-**--tag-longdescription**
-: AtomicParsley accepts --longDescription argument for long description text
-
-**--tag-longepisode**
-: Use &lt;episode&gt; (incl. episode number) instead of &lt;episodeshort&gt; for track title
-
-**--tag-longtitle**
-: Prepend &lt;series&gt; (if available) to track title. Ignored with --tag-fulltitle.
-
-**--tag-shortname**
-: Use &lt;nameshort&gt; instead of &lt;name&gt; for album/show title
-
-**--terse**
-: Only show terse programme info (does not affect searching)
-
-**--thumb-ext &lt;ext&gt;**
-: Thumbnail filename extension to use
-
-**--tree**
-: Display Programme listings in a tree view
-
-**--xml-alpha**
-: Create freevo/Mythtv menu sorted alphabetically by programme name
-
-**--xml-channels**
-: Create freevo/Mythtv menu of channels -&gt; programme names -&gt; episodes
-
-**--xml-names**
-: Create freevo/Mythtv menu of programme names -&gt; episodes
 
 <a id="author"></a>
 
@@ -785,7 +612,8 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 # COPYRIGHT NOTICE
 
-get_iplayer v2.97, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v2.98, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.
+  NOTE: A UK TV licence is required to legally access BBC iPlayer TV content

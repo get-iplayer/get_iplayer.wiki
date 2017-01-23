@@ -12,7 +12,7 @@
 <a name="basic"/>
 ### Basic Functions
 
-**How do I install get_iplayer on Unix/OS X/Windows?**
+**How do I install get_iplayer on Linux/BSD/macOS/Windows?**
 
 See: [get_iplayer Installation](installation)
 
@@ -140,19 +140,19 @@ Also see: [PVR Guide](https://squarepenguin.co.uk/guides/get_iplayer-pvr-guide/)
     
 - Are you outside the UK? Only lower-quality radio programmes are available to international users. Even if you have a VPS, VPN, HTTP proxy or DNS proxy, you may still be blocked by the BBC.
     
-- Are you downloading an RTMP (Flash) stream with rtmpdump?. This method can be unreliable and has been deprecated. Use the default settings (which utilise HLS streams) instead. See [get_iplayer Recording Modes](modes) for information on stream types.
+- Are you downloading an RTMP (Flash) stream with rtmpdump?. This method can be unreliable and has been deprecated. Use the default settings (which utilise HLS streams) instead. See [Recording Modes Reference](modesref) for information on stream types.
 
 **How do I record HD video for TV programmes?**
 
-get_iplayer records HD video by default if it is available for a TV programme. See [get_iplayer Recording Modes](modes) for examples and more information on recording quality settings.
+get_iplayer records HD video by default if it is available for a TV programme. See [Recording Quality](modes) for examples and more information on recording quality settings.
     
 **I have a poor internet connection and I can't record HD video. How can I record lower-quality video?**
 
-Specify lower-quality recording mode(s). See [get_iplayer Recording Modes](modes) for examples and more information on recording quality settings. For example, to limit TV programmes to the best available non-HD quality, use `--tvmode=better`.
+Specify lower-quality recording mode(s). See [Recording Quality](modes) for examples and more information on recording quality settings. For example, to limit TV programmes to the best available non-HD quality, use `--tvmode=better`.
 
 **I only listen to speech radio programmes and I don't like 320kbps audio. How can I record lower-quality audio?**
 
-Specify lower-quality recording mode(s). See [get_iplayer Recording Modes](modes) for examples and more information on recording quality settings. For example, to limit radio programmes to no more than 128kbps, use `--radiomode=better`.
+Specify lower-quality recording mode(s). See [Recording Quality](modes) for examples and more information on recording quality settings. For example, to limit radio programmes to no more than 128kbps, use `--radiomode=better`.
 
 **I am outside the UK and I can't record a programme. What can I do?**
 
@@ -174,9 +174,9 @@ Use of get_iplayer with any VPN/VPS/proxy - even if you are in the UK - is not s
 
 This message comes from the H.264 video decoder in ffmpeg and is printed when re-muxing MPEG-TS files to MP4. As far as is known, the condition flagged by ffmpeg does not have any effect on get_iplayer re-muxing, so you can ignore this message.
 
-**Why does the download progress display show a percentage complete <100% or >100% just before a download finishes?**
+**Why does the download progress display show a percentage complete noticeably less than 100% just before a download finishes?**
 
-The file sizes and bit rates provided in media stream metadata may not match the actual sizes and bit rates of the media streams themselves. Therefore, the calculated percentage complete will be >100% when the actual size is greater than the size estimated from metadata or <100% when the actual size is less than the size estimated from metadata. As long as the duration of the downloaded file is correct you can ignore this.
+The file sizes and bit rates provided in media stream metadata may not match the actual sizes and bit rates of the media streams themselves. Therefore, the calculated percentage complete will be <100% when the actual size is less than the size estimated from metadata. As long as the downloaded file is complete you can ignore this.
 
 **What does it mean when I see a message similar to `WARNING: Segment not available from server (99) http://...`?**
 
@@ -195,7 +195,7 @@ Some anti-virus software may flag the installer itself, the generated uninstalle
 
 **Why does `sudo apt-get install get-iplayer` install an obsolete version of get_iplayer on Ubuntu/Mint?**
 
-The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete and partially broken versions of get_iplayer. You must use the [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) to install get_iplayer on Ubuntu/Mint, or else perform a [manual installation](unix). See: [Ubuntu installation guide](https://squarepenguin.co.uk/downloads/ubuntu/).
+The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete and partially broken versions of get_iplayer. You must use the [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) to install get_iplayer on Ubuntu/Mint, or else perform a [manual installation](unix). Also see Ubuntu section in <https://github.com/get-iplayer/get_iplayer/wiki/unixpkg>.
 
 <a name="wpm"/>
 ### Troubleshooting - Web PVR Manager
@@ -218,26 +218,26 @@ Upgrade to get_iplayer 2.96 or higher.
 
 **How do I delete entries from the Recordings tab?**
 
-The Recordings contains your download history. When you select entries in the Recordings tab and click "Delete", the associated media files are deleted from disk and the entries are greyed out. However, the entries are not removed from your download history. This prevents you from re-downloading a programme you already downloaded. There is generally no need to remove entries from your download history. If you wish to force a deleted programme to be re-downloaded, use the "Force Recording" option. If you really can't stand the presence of old entries in the Recordings tab, you must edit the download history file directly to remove them. The file is typically located at `$HOME/.get_iplayer/download_history` (Unix/macOS) or `C:\Users\<username>\.get_iplayer\download_history` (Windows).
+The Recordings contains your download history. When you select entries in the Recordings tab and click "Delete", the associated media files are deleted from disk and the entries are greyed out. However, the entries are not removed from your download history. This prevents you from re-downloading a programme you already downloaded. There is generally no need to remove entries from your download history. If you wish to force a deleted programme to be re-downloaded, use the "Force Recording" option. If you really can't abide the presence of old entries in the Recordings tab, you must edit the download history file directly to remove them. The file is typically located at `$HOME/.get_iplayer/download_history` (Unix/macOS) or `C:\Users\<username>\.get_iplayer\download_history` (Windows).
 
 <a name="advanced"/>
 ### Advanced Topics
 
-**How do I extract audio from a TV or radio programme into an MP3 file?**
+**How do I convert a radio programme into an MP3 file?**
 
-The best solution is to use a separate media converter utility on your downloaded files. You can also use the deprecated `--aactomp3` option (**radio programmes only** - not recommended) or see [custom command examples](documentation#custom-commands) in documentation.
+The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](documentation#custom-commands) in documentation.
 
 **How do I repackage audio and video from a TV programme into an MKV file?**
 
-The best solution is to use a separate media converter utility on your downloaded files. You can also use the deprecated `--mkv` option (not recommended) or see [custom command examples](documentation#custom-commands) in documentation.
+The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](documentation#custom-commands) in documentation.
 
 **How do I repackage audio and video from a TV programme into an AVI file?**
 
-The best solution is to use a separate media converter utility on your downloaded files. You can also use the deprecated `--avi` option (not recommended) or see [custom command examples](documentation#custom-commands) in documentation.
+The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](documentation#custom-commands) in documentation.
 
 **How do I create .nfo files for Kodi?**
 
-Use the deprecated `--metadata=kodi` option (not recommended) or see [custom command examples](documentation#custom-commands) in documentation.
+See [custom command examples](documentation#custom-commands) in documentation.
     
 **How do I record an entire series?**
 

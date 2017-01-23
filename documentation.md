@@ -4,12 +4,9 @@
 
 * [Searching](#searching)
 * [Recording](#recording)
-* [Live Recording](#live-recording)
 * [Searching the Future Programme Schedule](#searching-the-future-programme-schedule)
 * [Searching the Recording History](#searching-the-recording-history)
 * [Indexing and Caching Features](#indexing-and-caching-features)
-* [Streaming](#streaming)
-* [Live Streaming](#live-streaming)
 * [Saving Settings](#saving-settings)
 * [Using a Web Proxy](#using-a-web-proxy)
 * [Option Presets and Shortcuts](#option-presets-and-shortcuts)
@@ -42,9 +39,12 @@ For advanced and extended options run:
 
 **[Click Here for All Search Options](manpage#search-options)**
 
+**NOTE: get_iplayer can only search for programmes that were broadcast on BBC linear services within the previous 30 days, even if some are available for more than 30 days on the iPlayer site. BBC Three programmes are not searchable. Old programmes that are still available after 30 days must be located on the iPlayer site and downloaded directly via PID or URL (see below).**
+ 
 get_iplayer performs searches against a local cache of the programme index it creates with data retrieved from BBC sites (see [below](#indexing-and-caching-features)). After your first installation of get_iplayer, you must refresh the programme index cache each calendar week for a month in order to build up 30 days of listings. Once that is done, the 30-day buffer will be maintained as long as you refresh once per calendar week.
 
 BBC schedule data is used for indexing TV programmes, which means:
+
 - You cannot search for programmes by category
 - You cannot search for audio described or signed programmes
 - You cannot search for web-only (e.g., BBC Three) and red button programmes
@@ -160,6 +160,8 @@ On the command line, always quote search strings containing regular expressions.
 
 **[Click Here for All Recording Options](manage#recording-options)**
 
+**NOTE: get_iplayer does not support downloading news/sport videos, other embedded media, archive sites, special collections, educational material, programme clips or any content other than whole episodes of programmes broadcast on BBC linear services within the previous 30 days, plus episodes of BBC Three programmes posted within the same period. It may be possible to download other content directly via PID or URL (see below), but such use is not supported.**
+
 In its simplest form, recording only requires you to add `--get` to your search command searches to record the matching programmes. You can also record single programs by PID or URL (see below).
 
 Record TV programme number 123 (index number from search results):
@@ -210,6 +212,10 @@ Record a TV programme using its episode URL on the iPlayer site:
 get_iplayer detects that you have provided a URL, but you may also use the more explicit form with `--url`:
 
     get_iplayer --url="http://www.bbc.co.uk/programmes/b07hfwrr"
+
+You can record multiple URLs:
+
+    get_iplayer --url="http://www.bbc.co.uk/programmes/b07hfwrr" --url="http://www.bbc.co.uk/programmes/b07hfwxx"
 
 <a name="recording-pid"></a>
 #### Recording with episode PID
@@ -315,41 +321,16 @@ Type Ctrl+C to stop get_iplayer after the list of series and episodes has been p
 <a name="recording-modes"></a>
 #### Recording specific media streams or configuring maximum recording quality
 
-iPlayer programmes are streamed in several formats and quality levels.  However, you can also pick specific media streams or maximum quality levels for recording. See [Recording Modes](modes) for details.
+iPlayer programmes are streamed in several formats and quality levels.  However, you can also pick specific media streams or maximum quality levels for recording. See [Recording Quality](modes) for details.
 
-With default settings, get_iplayer will download the best quality stream for your programme. However, you may prefer to use lower quality streams to save bandwidth and disk space. For example, HD TV downloaded with default settings requires 2GB+ per hour of video, so if that is too much for your needs you may wish to configure get_iplayer to restrict the maximum quality of downloads. See [Configuring maximum recording quality](modes#config-quality) in [Recording Modes](modes) for information. 
-
-<a name="live-recording"></a>
-### Live Recording [DEPRECATED]
-
-**[Click Here for All Recording Options](manpage#recording-options)**
-
-List live TV:
-
-    get_iplayer --type=livetv
-
-List live TV and live radio:
-
-    get_iplayer --type=livetv,liveradio
-
-Record a live BBC iPlayer TV programme (e.g. BBC Two):
-
-    get_iplayer --type=livetv --get "BBC Two"
-    get_iplayer --type=livetv "http://www.bbc.co.uk/iplayer/live/bbctwo"
-    get_iplayer --type=tlivev --pid="bbc_two"
-
-Record a high quality live BBC iPlayer radio programme (e.g. BBC Radio 1):
-
-    get_iplayer --type=liveradio --get "Radio 1"
-    get_iplayer --type=liveradio "http://www.bbc.co.uk/radio/player/bbc_radio_one"
-    get_iplayer --type=liveradio --pid=bbc_radio_one
+With default settings, get_iplayer will download the best quality stream for your programme. "Best" means "largest video size" for TV programmes and "highest audio bit rate" for radio programmes. However, you may prefer to use lower quality streams to save bandwidth and disk space. For example, HD TV downloaded with default settings requires 1GB+ per hour of video, so if that is too much for your needs you may wish to configure get_iplayer to restrict the maximum quality of downloads. See [Configuring maximum recording quality](modes#config-quality) in [Recording Quality](modes) for information. 
 
 <a name="searching-the-future-programme-schedule"></a>
 ### Searching the Future Programme Schedule
 
 **[Click Here for All Search Options](manpage#search-options)**
 
-It is possible to index, search and queue recordings for specific programmes that have not yet been made available. This is currently only available for BBC TV and radio programmes and only searches for up to 14 days in advance. Note that some of the programmes in the BBC schedules are never released on iPlayer and therefore will never get recorded even if you can find them in the search results. Note that indexing can take quite a bit longer with `--refresh-future` specified.
+It is possible to index, search and queue recordings for specific programmes that have not yet been made available. This is currently only available for BBC TV and radio programmes up to 14 days in advance. Note that some of the programmes in the BBC schedules are never released on iPlayer and therefore will never get recorded even if you can find them in the search results. Note that indexing can take quite a bit longer with `--refresh-future` specified.
 
 Refresh the cache with future schedules (e.g. for TV). You must do this otherwise you will not be able to search for future programmes:
 
@@ -396,9 +377,11 @@ Download thumbnails for all recorded programmes matching “Doctor Who” in the
 **[Click Here for All Config Options](manpage#config-options)**
 
 Key points to remember:
+
 - **get_iplayer does NOT index 30 days of programme listings every time the cache is updated** - it indexes no further back than the beginning of the previous calendar week. This means that you must update your cache each calendar week for a month after installation in order to build up a full 30 days of programme data. From then on, the 30-day buffer should be maintained as long as you update the cache at least once per calendar week.
 - No programme is retained in the cache for longer than 30 days, regardless of how long it is available from the iPlayer site.
 - Some programmes will expire from the cache in less than 30 days. For example, TV news bulletins generally expire after 1 day and week-ahead weather forecasts expire after 7 days. Films also generally expire in less than 30 days.
+- Some files will remain in the cache after they have expired on the iPlayer site. This typically happens with news and weather programmes.
 - Whenever a cache file is updated, the previous version is now saved in your profile directory with `.old` appended to the file name. If you encounter any problems, you can restore the previous cache file by copying the `.old` backup over the current version.
 - Indexing only covers programmes scheduled for broadcast on BBC linear services. BBC Three, iPlayer exclusives and red button programmes are not indexed.
 
@@ -406,13 +389,13 @@ Refresh the TV programme cache (this happens after 4 hrs automatically - see `--
 
     get_iplayer --refresh
 
-Refresh the programme cache for all types:
-
-    get_iplayer --refresh --type=all
-
 Refresh the TV and radio programme caches:
 
     get_iplayer --refresh --type=tv,radio
+
+Alternative syntax to refresh the TV and radio caches:
+
+    get_iplayer --refresh --type=all
 
 Set the expiry of the caches (in seconds):
 
@@ -425,42 +408,6 @@ Exclude specific channels (e.g., CBBC and CBeebies) from indexing:
 Index only specific channels (e.g., CBBC and CBeebies):
 
     get_iplayer --refresh-include="cbbc,cbeebies" --refresh
-
-<a name="streaming"></a>
-### Streaming [DEPRECATED]
-
-**[Click Here for All Output Options](manpage#output-options)**
-
-Stream a programme in mplayer or xine while recording it to disk (does not yet work in win32):
-
-    get_iplayer --stdout --get 123 | mplayer -cache 3072 -
-    get_iplayer --stdout --get 123 | xine stdin:/
-
-Stream a programme in mplayer/vlc/ffplay while not recording it to disk:
-
-    get_iplayer --stream 123 --player="mplayer -cache 3072 -"
-    get_iplayer --stream 123 | mplayer -cache 3072 -
-    get_iplayer --stream 123 --player="vlc -"
-    get_iplayer --stream 123 --player="ffplay -"
-
-<a name="live-streaming"></a>
-### Live Streaming [DEPRECATED]
-
-**[Click Here for All Output Options](manpage#output-options)**
-
-Stream a live BBC iPlayer TV programme to mplayer while not recording it to disk (e.g. BBC Two):
-
-    get_iplayer --stream --type=livetv "BBC Two" --player="mplayer -cache 512 -"
-    get_iplayer --stream --type=livetv --pid="bbc_two" | mplayer -cache 512 -
-    get_iplayer --stream --type=livetv "http://www.bbc.co.uk/iplayer/live/bbctwo" --player="mplayer -cache 512 -"
-    get_iplayer --stream --type=livetv "http://www.bbc.co.uk/iplayer/live/bbctwo" | mplayer -cache 512 -
-
-Stream a live BBC iPlayer radio programme to mplayer while not recording it to disk (e.g. BBC Radio 1):
-
-    get_iplayer --stream --type=liveradio "Radio 1" --player="mplayer -cache 64 -"
-    get_iplayer --stream --type=liveradio --pid='bbc_radio_one' | mplayer -cache 64 -
-    get_iplayer --stream --type=liveradio "http://www.bbc.co.uk/radio/player/bbc_radio_one" --player="mplayer -cache 64 -"
-    get_iplayer --stream --type=liveradio "http://www.bbc.co.uk/radio/player/bbc_radio_one" | mplayer -cache 64 -
 
 <a name="using-a-web-proxy"></a>
 ### Using a Web Proxy
@@ -502,7 +449,7 @@ Completely clear all saved default options:
 
     get_iplayer --prefs-clear
 
-System-wide defaults can be added to `/etc/get_iplayer/options` on Unix/OS X and `%ALLUSERSPROFILE%\get_iplayer\options` in Windows. The format is as follows:
+System-wide defaults can be added to `/etc/get_iplayer/options` on Unix/macOS and `%ALLUSERSPROFILE%\get_iplayer\options` in Windows. The format is as follows:
 
     <option key> <option value>
 
@@ -517,7 +464,7 @@ The key and value are separated by a space. The option key is the option name wi
 
 **[Click Here for All Config Options](manpage#config-options)**
 
-User defined groups of options can be added, removed or changed as presets.
+User-defined groups of options can be added, removed or changed as presets. Preset files have the same format as the user settings files (see above).
 
 Save or update several options in the preset named 'my\_preset' (saved in `~/.get_iplayer/presets/my_preset` or `%USERPROFILE%\.get_iplayer\presets\my_preset` in Windows):
 
@@ -529,13 +476,13 @@ Additionally save programme type for preset named 'my\_preset' (this will only u
 
 [Custom commands](#custom-commands) can be saved in presets:
 
-Unix/OS X
+Unix/macOS
 
-    get_iplayer --preset=mp3_320k --prefs-add --command='ffmpeg -i "<filename>" -vn -c:a libmp3lame -ab 320k -y "<dir>/<fileprefix>.mp3"'
+    get_iplayer --preset=mp3_320k --prefs-add --command-radio='ffmpeg -i "<filename>" -vn -c:a libmp3lame -ab 320k -y "<dir>/<fileprefix>.mp3"'
 
 Windows
 
-    get_iplayer --preset=mp3_320k --prefs-add --command="ffmpeg -i \""<filename>"\" -vn -c:a libmp3lame -ab 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
+    get_iplayer --preset=mp3_320k --prefs-add --command-radio="ffmpeg -i \""<filename>"\" -vn -c:a libmp3lame -ab 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
 
 Remove a specific option from those saved in the preset named 'my\_preset' (e.g. `--since=24`):
 
@@ -601,7 +548,7 @@ Display the programme metadata for PID b012hbg5:
 
 #### Metadata Files
 
-The programme metadata can be additionally downloaded using the `--metadata=[TYPE]` option. Where [TYPE] is one of koi, kodi\_movie, freevo, generic (The kodi, kodi\_movie, freevo metadata types are deprecated).
+The programme metadata can be additionally downloaded using the `--metadata=generic` option..
 
 Save the metadata after a successful download into an xml file:
 
@@ -641,6 +588,17 @@ Get all subtitles for files that still exist (Note that you can only get subs if
 ### Filenames and Directories
 **[Click Here for All Output Options](manpage#output-options)**
 
+#### Recording to Specific Directories
+
+Use a specific directory for all programmes recorded:
+
+    --output="/home/user/recordings/"
+
+Override the above for all radio (or TV) programmes recorded:
+
+    --outputradio="/home/user/recordings-radio/"
+    --outputtv="/home/user/recordings-tv/"
+
 #### Filenames
 
 Use a filename prefix format with [substitution parameters](#substitution-parameters):
@@ -657,29 +615,6 @@ Use whitespace in Kodi-friendly filename:
 
 Details on filename prefixes can be found **[here](fileprefix)**.
 
-#### Valid Characters
-
-Several options exist for controlling what characters are allowed in filenames.
-
-Allow use of spaces in filenames (by default these are converted to '\_').
-
-    --whitespace
-
-Use only filenames valid for DOS/Windows FAT filesystem.
-
-    --fatfilename
-
-#### Recording to Specific Directories
-
-Use a specific directory for all programmes recorded:
-
-    --output="/home/user/recordings/"
-
-Override the above for all radio (or TV) programmes recorded:
-
-    --outputradio="/home/user/recordings-radio/"
-    --outputtv="/home/user/recordings-tv/"
-
 #### Subdirectories
 
 Use a subdirectory for each programme name:
@@ -689,6 +624,12 @@ Use a subdirectory for each programme name:
 Use a subdirectory format with [substitution parameters](#substitution-parameters):
 
     --subdir-format="<nameshort>-<seriesnum>"
+
+#### Valid Characters
+
+All filenames and subdirectories are converted to ASCII-only with most punctuation removed. However, you can specify that whitespace be allowed (by default it is converted to '\_'):
+
+    --whitespace
 
 <a name="pvr-usage"></a>
 ### PVR Usage
@@ -703,13 +644,21 @@ Add a new PVR search for a specific programme (i.e. 'series link'):
 
     get_iplayer --pvr-add=Top_Gear "Top Gear"
 
+Add a new PVR search for a specific programme with lower recording quality:
+
+    get_iplayer --pvr-add=Top_Gear "Top Gear" --tvmode=good
+
+Add a new PVR search for a specific radio programme with lower recording quality:
+
+    get_iplayer --pvr-add=Doctor_Who_Radio "Doctor Who" --type=radio --radiomode=good
+
 Add a new one-off recording PVR search. This will effectively queue the programmes for recording and delete the PVR search after completion:
 
     get_iplayer --pvr-queue 123 231 32 "Blue Peter"
 
 Add a new one-off recording PVR search for a specific PID:
 
-    get_iplayer --pvr-queue --pid=b01a2b3c --type=tv
+    get_iplayer --pvr-queue --pid=b01a2b3c
 
 List the PVR searches already added:
 
@@ -727,7 +676,7 @@ Re-enable a PVR search:
 
     get_iplayer --pvr-enable=Top_Gear
 
-Run the PVR (this really should be added to your scheduler such as cron):
+Run the PVR (this really should be added to a scheduler such as cron):
 
     get_iplayer --pvr
 
@@ -736,7 +685,7 @@ Run the PVR (this really should be added to your scheduler such as cron):
 
 **[Click Here for All PVR Options](manpage#pvr-options)**
 
-#### Unix/OS X
+#### Unix/macOS
 
 Add this line to add to user's crontab (use `crontab -e` to edit) - this will run all of the PVR jobs every hour:
 
@@ -763,81 +712,92 @@ Several external programs can be used by get_iplayer. The required programs for 
 
     --atomicparsley
     --ffmpeg
-    --id3v2 [DEPRECATED]
     --rtmpdump [DEPRECATED]
 
 For example, to save the ffmpeg location to your default settings in Windows (you don't need to do this if you use the get_iplayer installer):
 
-    get_iplayer --prefs-add --ffmpeg="C:\Program Files\utils\ffmpeg.exe"
+    get_iplayer --prefs-add --ffmpeg="C:\Program Files\ffmpeg\ffmpeg.exe"
 
-To save the ffmpeg location to your default settings in Unix/OS X (you don't need to do this if ffmpeg is in $PATH):
+To save the ffmpeg location to your default settings in Unix/macOS (you don't need to do this if ffmpeg is in $PATH):
 
-    get_iplayer --prefs-add --ffmpeg="/usr/bin/ffmpeg"
+    get_iplayer --prefs-add --ffmpeg="/usr/local/bin/ffmpeg"
 
 <a name="metadata-tagging"></a>
 ### Metadata Tagging
 
 **[Click Here for All Metadata Tagging Options](manpage#tagging-options)**
 
-get_iplayer adds metadata tags to output files in MP4, M4A and MP3 **[DEPRECATED]** format.  Details on metadata tagging can be found **[here](tagging)**.
+get_iplayer adds metadata tags to output files in MP4 and M4A format.  Details on metadata tagging can be found **[here](tagging)**.
 
 <a name="custom-commands"></a>
 ### Custom Commands
 
 **[Click Here for All Output Options](manpage#output-options)**
 
-Use `--command` to run a custom user command using [substitution parameters](#substitution-parameters) after a successful recording. 
+Use `--command` to run a custom user command using [substitution parameters](#substitution-parameters) after a successful recording of a TV or radio programme. Use  `--command-tv` or  `--command-radio` (which override `--command`) for TV or radio programmes, respectively
 
-* Only one `--command` option may be specified, but it can execute multiple commands though the use of command separators and conditional operators appropriate to your command shell. 
+* Only one `--command-{tv,radio}` option may be specified, but it can execute multiple commands though the use of command separators and conditional operators appropriate to your command shell. 
 * Custom commands may be added to presets and pvr jobs for ease of reuse. 
-* You will find it helpful to first work out the syntax of your custom commands at a command prompt before using `--command`. 
+* You will find it helpful to first work out the syntax of your custom commands at a command prompt before using `--command-{tv,radio}`. 
 
 Examples:
 
-**Extract the audio from a TV or radio programme and transcode to MP3 format at 320kbps constant bit rate (CBR):**
+**Extract the audio from a radio programme and convert to MP3 format at 320kbps constant bit rate (CBR):**
 
-Unix/OS X:
+Unix/macOS:
 
-    get_iplayer --get 123 --command='ffmpeg -i "<filename>" -c:v copy -c:a libmp3lame -b:a 320k -y "<dir>/<fileprefix>.mp3"'
+    get_iplayer --get 123 --command-radio='ffmpeg -i "<filename>" -c:v copy -c:a libmp3lame -b:a 320k -y "<dir>/<fileprefix>.mp3"'
 
 Windows:
 
-    get_iplayer --get 123 --command="ffmpeg -i \""<filename>"\" -c:v copy -c:a libmp3lame -b:a 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
+    get_iplayer --get 123 --command-radio="ffmpeg -i \""<filename>"\" -c:v copy -c:a libmp3lame -b:a 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
 
 Adjust the CBR value (`-b:a` ffmpeg option) as desired. To transcode at best variable bit rate (VBR), replace `-b:a 320k` with `-q:a 0`. Lower-quality VBR output can be generated using values 1-9 for `-q:a` ffmpeg option.
 
-**Create a preset named `aactomp3` that can be used to extract the audio from a TV or radio programme and transcode to MP3 format at best variable bit rate (VBR):**
+**Create a preset named `aactomp3` that can be used to extract the audio from a radio programme and transcode to MP3 format at best variable bit rate (VBR):**
 
-Unix/OS X:
+Unix/macOS:
 
-    get_iplayer --prefs-add --preset aactomp3 --command='ffmpeg -i "<filename>" -c:v copy -c:a libmp3lame -q:a 0 -y "<dir>/<fileprefix>.mp3"'
+    get_iplayer --prefs-add --preset aactomp3 --command-radio='ffmpeg -i "<filename>" -c:v copy -c:a libmp3lame -q:a 0 -y "<dir>/<fileprefix>.mp3"'
 
 Windows:
 
-    get_iplayer  --prefs-add --preset aactomp3 --command="ffmpeg -i \""<filename>"\" -c:v copy -c:a libmp3lame -q:a 0 -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
+    get_iplayer  --prefs-add --preset aactomp3 --command-radio="ffmpeg -i \""<filename>"\" -c:v copy -c:a libmp3lame -q:a 0 -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
 
 Use the preset with recording commands. Examples:
 
     get_iplayer --get 12345 --preset=aactomp3
     get_iplayer --pvr-add myshow --preset=aactomp3 "My Show"
 
-**Re-mux audio and video from a TV programme into a MKV file:**
+**Remux audio and video from a TV programme into a MKV file:**
 
-Unix/OS X:
+Unix/macOS:
 
-	get_iplayer --get 123 --command='ffmpeg -i "<filename>" -c:v copy -c:a copy  -y "<dir>/<fileprefix>.mkv"'
+	get_iplayer --get 123 --command-tv='ffmpeg -i "<filename>" -c:v copy -c:a copy  -y "<dir>/<fileprefix>.mkv"'
 
 Windows:
 
-	get_iplayer --get 123 --command="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy  -y \""<dir>/<fileprefix>.mkv"\""
+	get_iplayer --get 123 --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy  -y \""<dir>/<fileprefix>.mkv"\""
 
-You can re-mux to an AVI file by changing `.mkv` to `.avi` in the commands above.
+You can remux to an AVI file by changing `.mkv` to `.avi` in the commands above.
 
-**Create a Kodi `.nfo` file for a TV programme:**
+**Remux audio and video from a raw MPEG-DASH TV download into a MKV file:**
+
+Unix/macOS:
+
+	get_iplayer --get 123 --tvmode=dvf --raw --command-tv='ffmpeg -i "<rawvideo>" -i "<rawaudio>" -c:v copy -c:a copy  -y "<dir>/<fileprefix>.mkv"'
+
+Windows:
+
+	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy  -y \""<dir>/<fileprefix>.mkv"\""
+
+You can remux to an AVI file by changing `.mkv` to `.avi` in the commands above.
+
+**Create a Kodi `.nfo` file for a TV or radio programme:**
 
 You can use [XSLT](https://en.wikipedia.org/wiki/XSLT) to transform the XML metadata file for a programme into a `.nfo` file.
 
-Unix/OS X (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
+Unix/macOS (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
 
     get_iplayer --get 123 --metadata=generic --command='xsltproc --output "<dir>/<fileprefix>.nfo" "/path/to/nfo.xsl" "<dir>/<fileprefix>.xml"'
 
@@ -874,7 +834,7 @@ where `nfo.xsl` is:
 <a name="substitution-parameters"></a>
 ### Substitution Parameters
 
-The following substitutions are available to certain options such as `--command` and `--fileprefix`. To see a list of all available parameters for a specific programme use the `--info` option.
+The following substitution parameters are available to certain options such as `--command` and `--fileprefix`. They are expanded into the corresponding values for the current programme begin recorded.
 
     <available>      = date/time made available (ISO8601 format)
     <brand>          = programme brand title
@@ -909,6 +869,8 @@ The following substitutions are available to certain options such as `--command`
     <nameshort>      = programme name with series number stripped
     <pid>            = programme ID
     <player>         = programme URL
+    <rawaudio>       = audio file produced with --raw from DASH TV streams
+    <rawvideo>       = video file produced with --raw from DASH TV streams
     <runtime>        = programme runtime in minutes
     <senum>          = series and episode numbers in s##e## format (may be absent)
     <series>         = series title (may be absent)
@@ -921,5 +883,3 @@ The following substitutions are available to certain options such as `--command`
     <version>        = selected version e.g 'signed'
     <versions>       = comma separated list of versions
     <web>            = series URL
-
-*Source: linuxcentre.net*

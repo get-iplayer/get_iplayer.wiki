@@ -49,7 +49,7 @@ There is one more thing you need to do to get the downloads to happen automatica
 
     /path/to/get_iplayer --pvr
 
-In Unix/Linux/OSX systems this can simply be achieved by adding the following lines to your crontab (run 'crontab -e'). Also, if you have local email delivery capability then you will also receive an email when new programmes are downloaded (set MAILTO below accordingly):
+In Linux/BSD/macOS systems this can simply be achieved by adding the following lines to your crontab (run 'crontab -e'). Also, if you have local email delivery capability then you will also receive an email when new programmes are downloaded (set MAILTO below accordingly):
 
     MAILTO="myemail@mydomain.com"
     0 * * * * /path/to/get_iplayer --pvr --quiet 2>> /tmp/get_iplayer.log

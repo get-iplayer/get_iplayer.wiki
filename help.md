@@ -8,7 +8,7 @@ get_iplayer itself can provide brief usage examples and descriptions of availabl
 
 Web PVR Manager users should click the **Help** button at the top right of the page.
 
-Unix/OS X users who installed a packaged version of get_iplayer may have access to a manual page:
+Linux/BSD/macOS users who installed a packaged version of get_iplayer may have access to a manual page:
 
 	man get_iplayer
 

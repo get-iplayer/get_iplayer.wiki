@@ -35,5 +35,5 @@ Follow a few basic guidelines for pull requests:
 - get_iplayer uses tabs for indentation - **not** spaces - and so must the changes in your pull request.
 - Run `git diff --check` on your code before committing to ensure you don't have whitespace errors.  If you do, fix them before submitting your pull request.
 - Make sure your patches apply cleanly to the current **develop** branch in the get_iplayer repo, otherwise they may be rejected. Don't expect committers to fix your code.
-- If you are not able to test your code on at least one version each of Linux/Unix, OS X and Windows, say so in your pull request description. If that is the case, your pull request is less likely to be accepted, but it is necessary for committers to know what testing may be required.
+- If you are not able to test your code on at least one version each of Linux/BSD, macOS and Windows, say so in your pull request description. If that is the case, your pull request is less likely to be accepted, but it is necessary for committers to know what testing may be required.
 

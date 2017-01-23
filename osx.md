@@ -1,4 +1,4 @@
-## OS X Installation
+## macOS Installation
 
 - [Manual Installation](#manual)
 - [Homebrew](#homebrew)
@@ -10,18 +10,18 @@
 <a name="perl"></a>
 #### Perl
 
-Perl is part of the OS X base system, so no installation is necessary. Note also that the LWP, XML::Simple, and XML::LibXML modules are already installed with the system Perl on OS X. If you do not use the system Perl (e.g., you use Perlbrew), you will need to install those modules for your Perl version.
+Perl is part of the macOS base system, so no installation is necessary. Note also that the LWP, XML::Simple, and XML::LibXML modules are already installed with the system Perl on macOS. If you do not use the system Perl (e.g., you use Perlbrew), you will need to install those modules for your Perl version.
 
 <a name="external-programs"></a>
 #### External Programs
 
-1. Download a bundle containing the external programs from one of the links below (select the link appropriate for your version of OS X):
+1. Download a bundle containing the external programs from one of the links below (select the link appropriate for your version of macOS):
 
-    OS X 10.6 (Snow Leopard) or higher, 64-bit Intel only:
+    macOS 10.6 (Snow Leopard) or higher, 64-bit Intel only:
 
     <http://sourceforge.net/projects/get-iplayer/files/osx/utils/x86_64/20160402/get_iplayer-osx-utils-x86_64-20160402.zip>
 
-    OS X 10.5 (Leopard), 32-bit Intel only **[DEPRECATED, NOT SUPPORTED]**:
+    macOS 10.5 (Leopard), 32-bit Intel only **[DEPRECATED, NOT SUPPORTED]**:
 
     <http://sourceforge.net/projects/get-iplayer/files/osx/utils/i386/20141227/get_iplayer-osx-utils-i386-20141227.zip>
 
@@ -92,7 +92,7 @@ get_iplayer can also be installed with [Homebrew](http://brew.sh). Tap the get_i
 
     brew install dinkypumpkin/get_iplayer/get_iplayer
 
-If you do not use the OS X system Perl (e.g., you use Homebrew Perl or Perlbrew), you must install the LWP, XML::Simple and XML::LibXML modules.
+If you do not use the macOS system Perl (e.g., you use Homebrew Perl or Perlbrew), you must install the LWP, XML::Simple and XML::LibXML modules.
 
 Upgrade to future releases with:
 

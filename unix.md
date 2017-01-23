@@ -1,4 +1,4 @@
-## Unix Installation
+## Linux/BSD Installation
 
 - [Perl](#perl)
 	- [Packaged Modules](#perl-packaged)
@@ -10,7 +10,7 @@
 <a name="perl"></a>
 ### Perl
 
-Perl is part of the base system for most Unix distros.  If not, it will almost certainly be available in your system's package repositories.
+Perl is part of the base system for most Linux/BSD distros.  If not, it will almost certainly be available in your system's package repositories.
 
 <a name="perl-packaged"></a>
 #### Packaged Modules
@@ -31,7 +31,7 @@ For example, to install the Perl modules for get_iplayer in Arch Linux with Perl
 
     pacman -S perl-libwww perl-xml-simple perl-xml-libxml perl-cgi
 
-Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
+Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to run your installation commands with `sudo`.
 
 <a name="perl-locallib"></a>
 #### local::lib
@@ -50,7 +50,7 @@ To install cpanminus and local::lib and set up your local library in ~/perl5:
 
 This example is for the bash shell and assumes that your profile is loaded from ~/.profile, but you may prefer to use ~/.bash_profile.  You may also prefer to initialise your environment in ~/.bashrc and load that file from ~/.profile or ~/.bash_profile. The equivalent locations are different for different shells, e.g., ~/.login and ~/.cshrc for csh or ~/.login and ~/.tcshrc for tcsh.  The "eval" statement initialises environment variables necessary for local::lib to function, so place it in whichever file you use to set up your shell environment.
 
-After your local library is set up, you can install modules with `cpanm Module::Name [Module::Name ...]`. For example, to install the Perl modules for get_iplayer on a platform with Perl 5.22:
+After your local library is set up, you can install modules with `cpanm Module::Name [Module::Name ...]`. For example, to install the Perl modules for get_iplayer on a platform with Perl 5.24:
 
     cpanm LWP XML::Simple XML::LibXML CGI
 
@@ -59,18 +59,20 @@ After your local library is set up, you can install modules with `cpanm Module::
 
 The external programs used by get_iplayer should be available in the package repositories for your system. The package name will usually be the same as the program itself, though not always.  For example, to install the utilities for get_iplayer in Arch Linux:
 
-	pacman -S atomicparsley ffmpeg id3v2 rtmpdump
+	pacman -S atomicparsley ffmpeg rtmpdump
 
 Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
 
-NOTE: Users of Debian 8 (and below), Ubuntu 14.04/12.04 and Mint 17/13 must install a modern version of ffmpeg, which is not available from default repositories. Use the commands below as a guide to install and configure a suitable static build of ffmpeg. Change "64bit" to "32bit" for 32-bit systems. This does NOT apply to Ubuntu 16.04+ and Mint 18+.
+**NOTE**: Users of Debian 8 (jessie) and below, Ubuntu 16.04 and below, and all versions of Mint must install a modern version of ffmpeg (3.0+), which is not available from default repositories. Use the commands below as a guide to install and configure a suitable static build of ffmpeg. Change "64bit" to "32bit" for 32-bit systems.
 
     wget http://johnvansickle.com/ffmpeg/releases/ffmpeg-release-64bit-static.tar.xz
     tar -xf ffmpeg-release-64bit-static.tar.xz
     sudo install -m 755 ffmpeg-*-static/ffmpeg /usr/local/bin
     get_iplayer --prefs-add --ffmpeg=/usr/local/bin/ffmpeg
 
-NOTE: Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg2"), use the `--ffmpeg` option to  configure get_iplayer to use the correct program executable.
+These instructions should work for any Linux distro lacking ffmpeg 3.0+.
+
+NOTE: Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg3"), use the `--ffmpeg` option to  configure get_iplayer to use the correct program executable.
 
 A few distros do not have packaged versions of all the necessary external programs in their repositories.  You may need to acquire external programs from unofficial repositories or - in rare instances - be required to build your own.  Check your distro's repositories before installing.
 
