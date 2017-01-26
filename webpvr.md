@@ -28,7 +28,7 @@ There are several different tabs along the top of the page:
 
 - **Search** - Shows you a list of all **available** programmes that match your default options. Use any of the search criteria presented, enter a search term then click the **Search** button below (select the **Advanced Search** tab to get more search options).
 - **Recordings** - Shows you a list of all **recorded** programmes that match your default options. Use any of the search criteria presented, enter a search term then click the **Search** button below (select the **Advanced Search** tab to get more search options). You can delete downloaded files by selecting the desired entries and clicking the **Delete** button. The files will be deleted, but the entries will remain visible in your recording history. If the **Actions** column is empty, it means the file has been deleted (or relocated).
-- **PVR List** - Shows you a list of currently saved PVR searches or queued recordings. You can delete PVR searches by selecting the desired entries and clicking the ** Delete** button.
+- **PVR List** - Shows you a list of currently saved PVR searches or queued recordings. You can delete PVR searches by selecting the desired entries and clicking the **Delete** button.
 - **Run PVR** - Runs the PVR immediately in a new tab - make sure you wait for it to fully complete before closing the browser screen. If you do not close the tab it will automatically run the PVR every 4 hours.
 - **Help** - Sends you here.
 
@@ -104,11 +104,7 @@ When you change settings, use the buttons beneath the settings tabs to apply the
 
 ### Direct Streaming URLs
 
-Web PVR Manager allows you to stream audio and video to media player
-
-software such as VLC, mplayer, ffplay and hardware streamers such as the
-
-Logitech Squeezebox by creating URLs for the following:
+Web PVR Manager allows you to stream audio and video to media player software such as VLC, mplayer, ffplay and hardware streamers such as the Logitech Squeezebox by creating URLs for the following:
 
 - Stream BBC iPlayer programmes directly from the Internet as FLV streams
 
