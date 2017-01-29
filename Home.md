@@ -28,6 +28,6 @@
 
 [Contribute to get_iplayer](contribute)
 
-[Known Issues](issues)
+[Known Issues](https://github.com/get-iplayer/get_iplayer/issues)
 
 *Some material in this wiki was taken from the defunct get_iplayer site at linuxcentre.net*
