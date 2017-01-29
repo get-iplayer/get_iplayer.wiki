@@ -8,4 +8,4 @@ The BBC has changed the content of podcast feeds and thus broken get_iplayer, wi
 
 There is no workaround. Setting your own file prefix with get_iplayer CLI won't help because the parsing of the file extension is also broken, leading to the same error. **Remove all podcasts from your PVR list to avoid problems downloading other programmes**.
 
-A fix for this problem will not be released since podcast support has already been removed in the next release. Use a podcast application or download podcasts directly from the BBC
+A fix for this problem will not be released since podcast support has already been removed in the next release. Use a podcatcher application or download podcasts directly from the BBC.
