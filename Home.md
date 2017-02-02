@@ -18,8 +18,6 @@
 
 [Recording Quality](modes)
 
-[Recording Modes Reference](modesref)
-
 [Metadata Tagging](tagging)
 
 [Output File Naming](fileprefix)
