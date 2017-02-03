@@ -6,7 +6,7 @@
 
 [Usage and Examples](documentation)
 
-[FAQ](faq)
+[FAQ List](faq)
 
 [Getting Help](help)
 
