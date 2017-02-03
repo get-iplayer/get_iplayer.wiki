@@ -88,7 +88,7 @@ The HLS/DASH downloader can now resume downloads interrupted by dropped connecti
 	- If the version cannot be determined (e.g., from a snapshot build), a warning is issued but MP4 conversion is still attempted. 
 	- You can override the ffmpeg checks with the `--ffmpeg-force` option, which forces get_iplayer to attempt MP4 conversion for any downloaded file with whatever version of ffmpeg you are using.
 	- This will only be a potential issue for users of some older Linux distros, who will be required to install a third-party build of ffmpeg. Windows and macOS users are already supplied with ffmpeg 3.0, and most recent Linux and BSD releases also provide ffmpeg 3.0 or higher.
-- The various download progress displays are now suppressed when capturing get_iplayer output to a file. The progress displays can be forced into the file with the new `--log-progress` option.
+- The various download progress displays are now suppressed in the Web PVR Manager and when capturing get_iplayer output to a file. The progress displays can be forced into a file with the new `--log-progress` option.
 - HLS/DASH download progress values are now expressed in binary units to conform with the underlying arithmetic.
 - If you use `--raw` with radio programmes, the output files from the default **daf** streams are now saved with a `.raw.m4a` extension rather than just `.m4a`. This distinguishes them from the normal remuxed and tagged output files.
 - You can now use `--pid <series-pid> --pid-recursive` with `--pvr-add`. This has one very limited purpose: using the pvr functionality to download timed-release BBC Three series. Don't use it for any other programmes.
