@@ -6,14 +6,14 @@ BBC iPlayer makes programmes available in different streaming formats at multipl
 
 #### Quality levels
 
-Quality level can be one of six possible values, in order of increasing bitrate (radio) or video size (TV):
+Quality level can be one of six possible values, in decreasing order bit rate (radio) or video size (TV):
 
-- **worst**
-- **worse**
-- **good**
-- **vgood**
-- **better**
 - **best**
+- **better**
+- **vgood**
+- **good**
+- **worse**
+- **worst**
 
 The quality is treated as a maximum. If a stream at the specified quality is not available, the best available lower-quality version is used. If you wish to target a specific media stream, use the desired [mode](modesref) directly rather than a quality level.
 
