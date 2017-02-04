@@ -25,7 +25,7 @@ get_iplayer uses a system of recording mode shortcuts that should work for most 
 
 #### Quality levels
 
-Quality level can be one of six possible values, in order of increasing bit rate (radio) or video size (TV):
+Quality level can be one of six possible values, in decreasing order of bit rate (radio) or video size (TV):
 
 - **best**
 - **better**
