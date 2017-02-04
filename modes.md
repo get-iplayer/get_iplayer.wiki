@@ -6,7 +6,7 @@ BBC iPlayer makes programmes available in different streaming formats at multipl
 
 #### Quality levels
 
-Quality level can be one of six possible values, in decreasing order bit rate (radio) or video size (TV):
+Quality level can be one of six possible values, in decreasing order of bit rate (radio) or video size (TV):
 
 - **best**
 - **better**
