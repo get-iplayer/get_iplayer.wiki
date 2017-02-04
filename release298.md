@@ -35,7 +35,7 @@
 
 ### 1. Restored 25fps as default for TV programmes
 
-There haven't been any more reports of the corrupted **hls** streams that were causing problems in July-August, so get_iplayer has reverted to using 25fps TV streams by default. This is the equivalent of the the `--tvmode=tv25fps` shortcut introduced with get_iplayer 2.96. You can still use that shortcut, but it is now redundant since it is the default setting. Be aware that some corrupted **hls** streams from July-August (and perhaps earlier) my still exist on the iPlayer service.
+There haven't been any more reports of the corrupted **hls** streams that were causing problems in July-August, so get_iplayer has reverted to using 25fps TV streams by default. This is the equivalent of the the `--tvmode=tv25fps` shortcut introduced with get_iplayer 2.96. You can still use that shortcut, but it is now redundant since it is the default setting. Be aware that some corrupted **hls** streams from July-August (and perhaps earlier) may still exist on the iPlayer service.
 
 ### 2. Use new --fps50 option to access 50fps streams
 
@@ -46,7 +46,7 @@ Access to 50fps TV streams is now configured with a new `--fps50` option. If you
 
 ### 3. TV recording modes reorganised (a bit)
 
-get_iplayer now uses a stream hierarchy organised by video size rather than bit rate. See [Recording Quality](modes) and [Recording Modes Reference](modesref). Some recording modes have been renamed to accomodate the new hierarchy. If you are still using individual modes (not recommended), you can still use the old names, but they will automatically be remapped to the new values and a warning will be printed.
+get_iplayer now uses a stream hierarchy organised by video size rather than bit rate. See [Recording Quality](modes) and [Recording Modes Reference](modesref). Some recording modes have been renamed to accomodate the new hierarchy. If you are using individual modes (not recommended), you can still use the old names, but they will automatically be remapped to the new values and a warning will be printed.
 
 TV modes remapped:
 
@@ -61,7 +61,7 @@ The smallest video size now available is 512x288.
 
 ### 4. DASH TV support
 
-get_iplayer now supports downloading DASH streams for on-demand TV programmes, to go with existing DASH support for radio. These streams are available using the **dvf** mode prefix (think **D**ASH **V**ideo **F**actory). The stream characteristics are the same as **hvf** streams. For each video size, **hvf** streams are used in preference to **dvf** streams for the present, but **dvf** will likely become the preferred format in a future release, so it is in your interest to test it out (use `--tvmode=dvf`). There are a couple of things to keep in mind:
+get_iplayer now supports downloading DASH streams for on-demand TV programmes, to go with existing DASH support for radio. These streams are available using the **dvf** mode prefix (think **D**ASH **V**ideo **F**actory). The stream characteristics are the same as **hvf** streams. For each video size, **hvf** streams are used in preference to **dvf** streams for the present, but **dvf** will likely become the preferred format in a future release, so it is in your interest to test it (use `--tvmode=dvf`). There are a couple of things to keep in mind:
 
 - ffmpeg 3.0 or higher is required to remux **dvf** downloads to MP4. avconv will not work, nor will earlier releases of ffmpeg.
 - The audio and video for **dvf** streams must be downloaded separately (files have `.raw.m4a` and `.raw.m4v` extensions). That means if you use `--raw` with `--command` for **dvf** streams (not recommended), you will need to account for having two files to process. These are referenced with the new `<rawaudio>` and `<rawvideo>` substitution parameters, which only work with **dvf** downloads. You should use `--tvmode=dvf` to explicitly screen out **hvf** and **hls** streams, which will not work with `<rawaudio>` and `<rawvideo>`.
@@ -75,7 +75,7 @@ With the addition of DASH TV support, DASH radio streams are now designated with
 The HLS/DASH downloader can now resume downloads interrupted by dropped connections or other problems. You only need to re-run the exact same get_iplayer command and it will attempt to pick up where the previous download left off. This is accomplished through the use of a temporary file that stores download parameters and a log of already-downloaded segments. 
 
 - The temporary file is created in the programme's output directory and has the same file prefix with a .txt extension. 
-- The temporary .txt file is retained in the event of a complete download failure, but it can safely be deleted. The download will restart from the beginning
+- The temporary .txt file is retained in the event of a complete download failure, but it can safely be deleted. The download will restart from the beginning in that case.
 - The requested PID, version, mode and start/stop times must be the same for a partial download to be resumed
 - If any problems are encountered in attempting to resume a download, get_iplayer will automatically restart the download from the beginning.
 - The resume functionality can be suppressed with the `--no-resume` option.
