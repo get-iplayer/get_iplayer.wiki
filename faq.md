@@ -121,14 +121,14 @@ Also see: [PVR Guide](https://squarepenguin.co.uk/guides/get_iplayer-pvr-guide/)
 
 - Some programmes lack the metadata get_iplayer needs for indexing. These programmes cannot be searched.
     
-- When in doubt, use the programme PID or URL to download a programme directly.  All available programmes can be downloaded via PID or URL regardless of whether or not they are in the get_iplayer index cache.
- 
-        get_iplayer --pid=<PID> [...]
-        get_iplayer --url=<URL> [...]
-        get_iplayer <URL> [...]
+- When in doubt, use the programme PID or URL to download a programme directly (see above).  All available programmes can be downloaded via PID or URL regardless of whether or not they are in the get_iplayer index cache.
 
 <a name="recording"/>
 ### Troubleshooting - Recording
+
+**What content can be recorded by get_iplayer?**
+
+get_iplayer supports downloading whole episodes of TV and radio programmes broadcast on BBC linear services within the previous 30 days and made available on the iPlayer site, plus episodes of BBC Three programmes posted within the same period. get_iplayer does not support downloading news/sport videos, other embedded media, archive sites, special collections, educational material, programme clips or any other such content. It may be possible to download excluded content directly via PID or URL (see above), but such use is not supported.
 
 **I can't record a programme with get_iplayer. What am I doing wrong?**
 
