@@ -28,7 +28,7 @@ The only decision most users will need to make is whether or not to configure a 
 
 - HD TV will require 1GB+ (2GB+ at 50fps) storage per hour of video, which may be too much for your needs 
 - You may feel that 320kbps is unnecessary if you only record speech radio programmes
-- You only record audiodescribed programmes and do not need a large vide size
+- You only record audiodescribed programmes and do not need a large video size
 
 You can enforce maximum quality levels by adding the necessary settings to your preferences. Use the tables below as a guide to configure get_iplayer.
 
