@@ -84,6 +84,12 @@ Below are representative values for recordings made with each of the TV recordin
 |**hlsvhigh**|HLS|H.264|832 x 468|25|1404 kbps|AAC|96 kbps|1496 kbps
 |**hlsstd**|HLS|H.264|640 x 360|25|700 kbps|AAC|96 kbps|801 kbps
 |**hlsxstd**|HLS|H.264|640 x 360|25|416 kbps|AAC|96 kbps|516 kbps
+|**dvfhd**|HLS|H.264|1280 x 720|**50**|4852 kbps|AAC|128 kbps|4991 kbps
+|**dvfsd**|HLS|H.264|960 x 540|**50**|2648 kbps|AAC|128 kbps|2787 kbps
+|**dvfxsd**|HLS|H.264|960 x 540|25|1542 kbps|AAC|96 kbps|1646 kbps
+|**dvfhigh**|HLS|H.264|704 x 396|**50**|1481 kbps|AAC|128 kbps|1604 kbps
+|**dvfxhigh**|HLS|H.264|704 x 396|25|810 kbps|AAC|96 kbps|914 kbps
+|**dvflow**|HLS|H.264|512 x 288|25|413 kbps|AAC|96 kbps|518 kbps
 |**flashhd** **[DEPRECATED]**|RTMP|H.264|1280 x 720|25|2301 kbps|AAC|96 kbps|2400 kbps
 |**flashvhigh** **[DEPRECATED]**|RTMP|H.264|832 x 468|25|1404 kbps|AAC|96 kbps|1505 kbps
 |**flashstd** **[DEPRECATED]**|RTMP|H.264|640 x 360|25|700 kbps|AAC|96 kbps|801 kbps
