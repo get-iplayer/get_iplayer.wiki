@@ -52,6 +52,7 @@ You can determine the recording modes available for a programme with `get_iplaye
     modes:          original: dvfhd1,dvfhd2,dvfhd3,dvfhd4,dvfsd1,dvfsd2,dvfsd3,dvfsd4,dvfxsd1,dvfxsd2,dvfxsd3,dvfxsd4,dvfhigh1,dvfhigh2,dvfxhigh1,dvfxhigh2,dvfxhigh3,dvfxhigh4,dvflow1,dvflow2,dvflow3,dvflow4,flashhd1,flashvhigh1,flashvhigh2,flashstd1,flashstd2,flashxstd1,flashxstd2,hlshd1,hlsvhigh1,hlsstd1,hlsxstd1,hvfhd1,hvfhd2,hvfsd1,hvfsd2,hvfxsd1,hvfxsd2,hvfhigh1,hvfhigh2,hvfxhigh1,hvfxhigh2,hvflow1,hvflow2,subtitles1,subtitles2
     modesizes:      original: dvfhd1=126MB,dvfhd2=126MB,dvfhd3=126MB,dvfhd4=126MB,dvfsd1=70MB,dvfsd2=70MB,dvfsd3=70MB,dvfsd4=70MB,dvfxsd1=40MB,dvfxsd2=40MB,dvfxsd3=40MB,dvfxsd4=40MB,dvfhigh1=39MB,dvfhigh2=39MB,dvfxhigh1=21MB,dvfxhigh2=21MB,dvfxhigh3=21MB,dvfxhigh4=21MB,dvflow1=11MB,dvflow2=11MB,dvflow3=11MB,dvflow4=11MB,flashhd1=59MB,flashvhigh1=38MB,flashvhigh2=38MB,flashstd1=20MB,flashstd2=20MB,flashxstd1=13MB,flashxstd2=13MB,hlshd1=84MB,hlsvhigh1=54MB,hlsstd1=29MB,hlsxstd1=18MB,hvfhd1=197MB,hvfhd2=197MB,hvfsd1=111MB,hvfsd2=111MB,hvfxsd1=64MB,hvfxsd2=64MB,hvfhigh1=64MB,hvfhigh2=64MB,hvfxhigh1=35MB,hvfxhigh2=35MB,hvflow1=20MB,hvflow2=20MB,subtitles1=12KB,subtitles2=12KB
 
+NOTE: The `modesizes` values are only estimates generated from programme metadata and may be quite inaccurate. The actual file sizes cannot be discovered before download.
 #### Mode Options
 
 Recording modes are configured using the options below.
