@@ -771,7 +771,7 @@ Use the preset with recording commands. Examples:
     get_iplayer --get 12345 --preset=aactomp3
     get_iplayer --pvr-add myshow --preset=aactomp3 "My Show"
 
-**Transcode every radio programme, every time, no matter what, to MP3 format at best variable bit rate (VBR) by setting `--command-radio` in your default preferences:**
+#### Transcode every radio programme, every time, no matter what, to MP3 format at best variable bit rate (VBR) by setting `--command-radio` in your default preferences:
 
 Unix/macOS:
 
