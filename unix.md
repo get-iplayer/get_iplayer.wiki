@@ -52,7 +52,7 @@ This example is for the bash shell and assumes that your profile is loaded from 
 
 After your local library is set up, you can install modules with `cpanm Module::Name [Module::Name ...]`. For example, to install the Perl modules for get_iplayer on a platform with Perl 5.24:
 
-    cpanm LWP XML::Simple XML::LibXML CGI
+    cpanm LWP LWP::Protocol::https XML::Simple XML::LibXML CGI
 
 <a name="external-programs"></a>
 ### External Programs
@@ -70,7 +70,7 @@ Replace the command above with the appropriate package names and installation co
     sudo install -m 755 ffmpeg-*-static/ffmpeg /usr/local/bin
     get_iplayer --prefs-add --ffmpeg=/usr/local/bin/ffmpeg
 
-These instructions should work for any Linux distro lacking ffmpeg 3.0+.
+These instructions should work for any Linux distro lacking ffmpeg 3.0+. ffmpeg 3.0+ is required to handle the conversion of all available streaming formats to MP4.
 
 NOTE: Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg3"), use the `--ffmpeg` option to  configure get_iplayer to use the correct program executable.
 
