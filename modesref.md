@@ -18,9 +18,9 @@ get_iplayer uses a system of recording mode shortcuts that should work for most 
 |**tv**|Combined **hvf**, **dvf** and **hls**|TV and video clips (default)
 |**daf**|MPEG-DASH (Dynamic Adaptive Streaming over HTTP)|radio
 |**haf**|HLS (Apple HTTP Live Streaming)|radio
-|**hlsaac**|HLS (Apple HTTP Live Streaming)|audio clips
+|**hlsaac**|HLS (Apple HTTP Live Streaming)|audio clips and podcast edits
 |**radio**|Combined **daf**, **haf** and **hlsaac**|radio and audio clips (default)
-|**flash** **[DEPRECATED]**|RTMP (Real-Time Messaging Protocol)|TV
+|**flash** **[DEPRECATED]**|RTMP (Real-Time Messaging Protocol)|TV and video clips
 |**flashaac** **[DEPRECATED]**|RTMP (Real-Time Messaging Protocol)|radio and audio clips
 
 #### Quality levels
@@ -75,6 +75,12 @@ Below are representative values for recordings made with each of the TV recordin
 
 |Recording Mode|Stream Format|Video Codec|Video Size|Video FPS|Video Bit Rate|Audio Codec|Audio Bit Rate|Overall Bit Rate
 |--------------|-------------|-----------|----------------|----------------|-------------|-----------|-------------|---------------
+|**dvfhd**|MPEG-DASH|H.264|1280 x 720|**50**|4852 kbps|AAC|128 kbps|4991 kbps
+|**dvfsd**|MPEG-DASH|H.264|960 x 540|**50**|2648 kbps|AAC|128 kbps|2787 kbps
+|**dvfxsd**|MPEG-DASH|H.264|960 x 540|25|1542 kbps|AAC|96 kbps|1646 kbps
+|**dvfhigh**|MPEG-DASH|H.264|704 x 396|**50**|1481 kbps|AAC|128 kbps|1604 kbps
+|**dvfxhigh**|MPEG-DASH|H.264|704 x 396|25|810 kbps|AAC|96 kbps|914 kbps
+|**dvflow**|MPEG-DASH|H.264|512 x 288|25|413 kbps|AAC|96 kbps|518 kbps
 |**hvfhd**|HLS|H.264|1280 x 720|**50**|4852 kbps|AAC|128 kbps|4991 kbps
 |**hvfsd**|HLS|H.264|960 x 540|**50**|2648 kbps|AAC|128 kbps|2787 kbps
 |**hvfxsd**|HLS|H.264|960 x 540|25|1542 kbps|AAC|96 kbps|1646 kbps
@@ -85,12 +91,6 @@ Below are representative values for recordings made with each of the TV recordin
 |**hlsvhigh**|HLS|H.264|832 x 468|25|1404 kbps|AAC|96 kbps|1496 kbps
 |**hlsstd**|HLS|H.264|640 x 360|25|700 kbps|AAC|96 kbps|801 kbps
 |**hlsxstd**|HLS|H.264|640 x 360|25|416 kbps|AAC|96 kbps|516 kbps
-|**dvfhd**|MPEG-DASH|H.264|1280 x 720|**50**|4852 kbps|AAC|128 kbps|4991 kbps
-|**dvfsd**|MPEG-DASH|H.264|960 x 540|**50**|2648 kbps|AAC|128 kbps|2787 kbps
-|**dvfxsd**|MPEG-DASH|H.264|960 x 540|25|1542 kbps|AAC|96 kbps|1646 kbps
-|**dvfhigh**|MPEG-DASH|H.264|704 x 396|**50**|1481 kbps|AAC|128 kbps|1604 kbps
-|**dvfxhigh**|MPEG-DASH|H.264|704 x 396|25|810 kbps|AAC|96 kbps|914 kbps
-|**dvflow**|MPEG-DASH|H.264|512 x 288|25|413 kbps|AAC|96 kbps|518 kbps
 |**flashhd** **[DEPRECATED]**|RTMP|H.264|1280 x 720|25|2301 kbps|AAC|96 kbps|2400 kbps
 |**flashvhigh** **[DEPRECATED]**|RTMP|H.264|832 x 468|25|1404 kbps|AAC|96 kbps|1505 kbps
 |**flashstd** **[DEPRECATED]**|RTMP|H.264|640 x 360|25|700 kbps|AAC|96 kbps|801 kbps
@@ -128,100 +128,114 @@ TV shortcut expansions depend on whether or not you use the `--fps50` option, wh
 
 |Shortcut|Modes
 |--------|-----
-|**worst**|synonym for **tvworst**
-|**worse**|synonym for **tvworse**
-|**good**|synonym for **tvgood**
-|**vgood**|synonym for **tvvgood**
-|**better**|synonym for **tvbetter**
 |**best**|synonym for **tvbest**
-|*Without --fps50* (default)||
-|**tvworst**|hvflow
-|**tvworse**|hlsstd,hlsxstd,hvflow
-|**tvgood**|hvfxhigh,hlsstd,hlsxstd,hvflow
-|**tvvgood**|hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow
-|**tvbetter**|hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow
-|**tvbest**|hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow
-|**hvfworst**|hvflow
-|**hvfworse**|hvflow
-|**hvfgood**|hvfxhigh,hvflow
-|**hvfvgood**|hvfxhigh,hvflow
-|**hvfbetter**|hvfxsd,hvfxhigh,hvflow
+|**better**|synonym for **tvbetter**
+|**vgood**|synonym for **tvvgood**
+|**good**|synonym for **tvgood**
+|**worse**|synonym for **tvworse**
+|**worst**|synonym for **tvworst**
+|***Without --fps50*** (default)||
+|**tvbest**|hvfxsd,dvfxsd,hlsvhigh,hvfxhigh,dvfxhigh,hlsstd,hlsxstd,hvflow,dvflow
+|**tvbetter**|hvfxsd,dvfxsd,hlsvhigh,hvfxhigh,dvfxhigh,hlsstd,hlsxstd,hvflow,dvflow
+|**tvvgood**|hlsvhigh,hvfxhigh,dvfxhigh,hlsstd,hlsxstd,hvflow,hvflow
+|**tvgood**|hvfxhigh,dvfxhigh,hlsstd,hlsxstd,hvflow,dvflow
+|**tvworse**|hlsstd,hlsxstd,hvflow,dvflow
+|**tvworst**|hvflow,dvflow
+|**hvf**|synonym for **hvfbest**
 |**hvfbest**|hvfxsd,hvfxhigh,hvflow
-|**hvf**|synonym for **hvfbest**
-|*With --fps50*||
-|**tvworst**|hvflow
-|**tvworse**|hlsstd,hlsxstd,hvflow
-|**tvgood**|hvfhigh,hvfxhigh,hlsstd,hlsxstd,hvflow
-|**tvvgood**|hlsvhigh,hvfhigh,hvfxhigh,hlsstd,hlsxstd,hvflow
-|**tvbetter**|hvfsd,hvfxsd,hlsvhigh,hvfhigh,hvfxhigh,hlsstd,hlsxstd,hvflow
-|**tvbest**|hvfhd,hvfsd,hvfxsd,hlsvhigh,hvfhigh,hvfxhigh,hlsstd,hlsxstd,hvflow
-|**hvfworst**|hvflow
+|**hvfbetter**|hvfxsd,hvfxhigh,hvflow
+|**hvfvgood**|hvfxhigh,hvflow
+|**hvfgood**|hvfxhigh,hvflow
 |**hvfworse**|hvflow
-|**hvfgood**|hvfhigh,hvfxhigh,hvflow
-|**hvfvgood**|hvfhigh,hvfxhigh,hvflow
-|**hvfbetter**|hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow
-|**hvfbest**|hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow
+|**hvfworst**|hvflow
+|**dvf**|synonym for **dvfbest**
+|**dvfbest**|dvfxsd,dvfxhigh,dvflow
+|**dvfbetter**|dvfxsd,dvfxhigh,dvflow
+|**dvfvgood**|dvfxhigh,dvflow
+|**dvfgood**|dvfxhigh,dvflow
+|**dvfworse**|dvflow
+|**dvfworst**|dvflow
+|***With --fps50***||
+|**tvbest**|hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hlsvhigh,hvfxhigh,dvfxhigh,hlsstd,hlsxstd,hvflow,dvflow
+|**tvbetter**|hvfsd,dvfsd,hvfxsd,dvfxsd,hlsvhigh,hvfxhigh,dvfxhigh,hlsstd,hlsxstd,hvflow,dvflow
+|**tvvgood**|hlsvhigh,hvfxhigh,dvfxhigh,hlsstd,hlsxstd,hvflow,hvflow
+|**tvgood**|hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hlsstd,hlsxstd,hvflow,dvflow
+|**tvworse**|hlsstd,hlsxstd,hvflow,dvflow
+|**tvworst**|hvflow,dvflow
 |**hvf**|synonym for **hvfbest**
-|*Ignores --fps50*||
-|**hlsworst**|hlsxstd
-|**hlsworse**|hlsstd,hlsxstd
-|**hlsgood**|hlsstd,hlsxstd
-|**hlsvgood**|hlsvhigh,hlsstd,hlsxstd
-|**hlsbetter**|hlsvhigh,hlsstd,hlsxstd
-|**hlsbest**|hlshd,hlsvhigh,hlsstd,hlsxstd
+|**hvfbest**|hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow
+|**hvfbetter**|hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow
+|**hvfvgood**|hvfhigh,hvfxhigh,hvflow
+|**hvfgood**|hvfhigh,hvfxhigh,hvflow
+|**hvfworse**|hvflow
+|**hvfworst**|hvflow
+|**dvf**|synonym for **dvfbest**
+|**dvfbest**|dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow
+|**dvfbetter**|dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow
+|**dvfvgood**|dvfhigh,dvfxhigh,dvflow
+|**dvfgood**|dvfhigh,dvfxhigh,dvflow
+|**dvfworse**|dvflow
+|**dvfworst**|dvflow
+|***Ignores --fps50***||
 |**hls**|synonym for **hlsbest**
-|**flashworst** **[DEPRECATED]**|flashxstd
-|**flashworse** **[DEPRECATED]**|flashstd,flashxstd
-|**flashgood** **[DEPRECATED]**|flashstd,flashxstd
-|**flashvgood** **[DEPRECATED]**|flashvhigh,flashstd,flashxstd
-|**flashbetter** **[DEPRECATED]**|flashvhigh,flashstd,flashxstd
-|**flashbest** **[DEPRECATED]**|flashhd,flashvhigh,flashstd,flashxstd
+|**hlsbest**|hlshd,hlsvhigh,hlsstd,hlsxstd
+|**hlsbetter**|hlsvhigh,hlsstd,hlsxstd
+|**hlsvgood**|hlsvhigh,hlsstd,hlsxstd
+|**hlsgood**|hlsstd,hlsxstd
+|**hlsworse**|hlsstd,hlsxstd
+|**hlsworst**|hlsxstd
 |**flash** **[DEPRECATED]**|synonym for **flashbest**
+|**flashbest** **[DEPRECATED]**|flashhd,flashvhigh,flashstd,flashxstd
+|**flashbetter** **[DEPRECATED]**|flashvhigh,flashstd,flashxstd
+|**flashvgood** **[DEPRECATED]**|flashvhigh,flashstd,flashxstd
+|**flashgood** **[DEPRECATED]**|flashstd,flashxstd
+|**flashworse** **[DEPRECATED]**|flashstd,flashxstd
+|**flashworst** **[DEPRECATED]**|flashxstd
 
 ### Radio Shortcuts
 
 |Shortcut|Modes
 |--------|-----
-|**worst**|synonym for **radioworst**
-|**worse**|synonym for **radioworse**
-|**good**|synonym for **radiogood**
-|**good**|synonym for **radiovgood**
-|**better**|synonym for **radiobetter**
 |**best**|synonym for **radiobest**
-|**radioworst**|daflow,haflow
-|**radioworse**|daflow,haflow
-|**radiogood**|dafmed,hafmed,daflow,haflow
-|**radiovgood**|dafstd,hafstd,dafmed,hafmed,daflow,haflow
-|**radiobetter**|dafstd,hafstd,dafmed,hafmed,daflow,haflow
+|**better**|synonym for **radiobetter**
+|**vgood**|synonym for **radiovgood**
+|**good**|synonym for **radiogood**
+|**worse**|synonym for **radioworse**
+|**worst**|synonym for **radioworst**
 |**radiobest**|dafhigh,hafhigh,dafstd,hafstd,dafmed,hafmed,daflow,haflow
-|**dafworst**|daflow
-|**dafworse**|daflow
-|**dafgood**|dafmed,daflow
-|**dafvgood**|dafstd,dafmed,daflow
-|**dafbetter**|dafstd,dafmed,daflow
-|**dafbest**|dafhigh,dafstd,dafmed,daflow
+|**radiobetter**|dafstd,hafstd,dafmed,hafmed,daflow,haflow
+|**radiovgood**|dafstd,hafstd,dafmed,hafmed,daflow,haflow
+|**radiogood**|dafmed,hafmed,daflow,haflow
+|**radioworse**|daflow,haflow
+|**radioworst**|daflow,haflow
 |**daf**|synonym for **dafbest**
-|**hafworst**|haflow
-|**hafworse**|haflow
-|**hafgood**|hafmed,haflow
-|**hafvgood**|hafstd,hafmed,haflow
-|**hafbetter**|hafstd,hafmed,haflow
-|**hafbest**|hafhigh,hafstd,hafmed,haflow
+|**dafbest**|dafhigh,dafstd,dafmed,daflow
+|**dafbetter**|dafstd,dafmed,daflow
+|**dafvgood**|dafstd,dafmed,daflow
+|**dafgood**|dafmed,daflow
+|**dafworse**|daflow
+|**dafworst**|daflow
 |**haf**|synonym for **hafbest**
-|**hlsaacworst**|hlsaaclow
-|**hlsaacworse**|hlsaaclow
-|**hlsaacgood**|hlsaaclow
-|**hlsaacvgood**|hlsaacstd,hlsaaclow
-|**hlsaacbetter**|hlsaacstd,hlsaaclow
-|**hlsaacbest**|hlsaacstd,hlsaaclow
+|**hafbest**|hafhigh,hafstd,hafmed,haflow
+|**hafbetter**|hafstd,hafmed,haflow
+|**hafvgood**|hafstd,hafmed,haflow
+|**hafgood**|hafmed,haflow
+|**hafworse**|haflow
+|**hafworst**|haflow
 |**hlsaac**|synonym for **hlsaacbest**
-|**flashaacworst** **[DEPRECATED]**|flashaaclow
-|**flashaacworse** **[DEPRECATED]**|flashaaclow
-|**flashaacgood** **[DEPRECATED]**|flashaaclow
-|**flashaacvgood** **[DEPRECATED]**|flashaacstd,flashaaclow
-|**flashaacbetter** **[DEPRECATED]**|flashaacstd,flashaaclow
-|**flashaacbest** **[DEPRECATED]**|flashaachigh,flashaacstd,flashaaclow
+|**hlsaacbest**|hlsaacstd,hlsaaclow
+|**hlsaacbetter**|hlsaacstd,hlsaaclow
+|**hlsaacvgood**|hlsaacstd,hlsaaclow
+|**hlsaacgood**|hlsaaclow
+|**hlsaacworse**|hlsaaclow
+|**hlsaacworst**|hlsaaclow
 |**flashaac** **[DEPRECATED]**|synonym for **flashaacbest**
+|**flashaacbest** **[DEPRECATED]**|flashaachigh,flashaacstd,flashaaclow
+|**flashaacbetter** **[DEPRECATED]**|flashaacstd,flashaaclow
+|**flashaacvgood** **[DEPRECATED]**|flashaacstd,flashaaclow
+|**flashaacgood** **[DEPRECATED]**|flashaaclow
+|**flashaacworse** **[DEPRECATED]**|flashaaclow
+|**flashaacworst** **[DEPRECATED]**|flashaaclow
 
 ## Modes and CDNs
 
@@ -250,18 +264,22 @@ If one of the iPlayer CDNs is unavailable or performing poorly, you can exclude 
 
 The table below shows the external programmes required to download and - if applicable - convert and tag files produced from each combination of recording mode and output format used by get_iplayer.
 
-**NOTE:** ffmpeg 2.5 or higher is required to re-mux **hvf** downloads. avconv and earlier versions of ffmpeg will not work.
+**NOTE:** ffmpeg 3.0 or higher is required to remux **dvf** downloads. avconv and earlier versions of ffmpeg will not work.
+
+**NOTE:** ffmpeg 2.5 or higher is required to remux **hvf** downloads. avconv and earlier versions of ffmpeg will not work.
 
 |Type|Modes|Format|rtmpdump|ffmpeg|atomicparsley
 |----|----|------|--------|------|-------------
+|TV|dvfhd, dvfsd, dvfxsd, dvfhigh, dvfxhigh, dvflow|mp4 (h264/aac)|---|X|X
+|TV|dvfhd, dvfsd, dvfxsd, dvfhigh, dvfxhigh, dvflow (with --raw)|fragmented m4v/m4a (separate h264/aac files)|---|---|---
 |TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow|mp4 (h264/aac)|---|X|X
-|TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow (with --raw)|mpegts (h264/aac)|--|---|---
+|TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow (with --raw)|mpegts (h264/aac)|---|---|---
 |TV|hlshd, hlsvhigh, hlsstd, hlsxstd|mp4 (h264/aac)|---|X|X|---
-|TV|hlshd, hlsvhigh, hlsstd, hlsxstd (with --raw)|mpegts (h264/aac)|--|---|---
+|TV|hlshd, hlsvhigh, hlsstd, hlsxstd (with --raw)|mpegts (h264/aac)|---|---|---
 |TV|flashhd, flashvhigh, flashstd, flashxstd|mp4 (h264/aac)|X|X|X|---
 |TV|flashhd, flashvhigh, flashstd, flashxstd (with --raw)|flv (h264/aac)|X|---|---
 |Radio|dafhigh, dafstd, dafmed, daflow|m4a (aac)|---|X|X
-|Radio|dafhigh, dafstd, dafmed, daflow (with --raw)|mpegts (aac)|---|X|---
+|Radio|dafhigh, dafstd, dafmed, daflow (with --raw)|fragmented m4a (aac)|---|X|---
 |Radio|hafhigh, hafstd, hafmed, haflow|m4a (aac)|---|X|X
 |Radio|hafhigh, hafstd, hafmed, haflow (with --raw)|mpegts (aac)|---|X|---
 |Radio|hlsaacstd, hlsaaclow|m4a (aac)|---|X|X
