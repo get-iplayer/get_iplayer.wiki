@@ -134,7 +134,7 @@ TV shortcut expansions depend on whether or not you use the `--fps50` option, wh
 |**good**|synonym for **tvgood**
 |**worse**|synonym for **tvworse**
 |**worst**|synonym for **tvworst**
-|***Without --fps50*** (default)||
+|**_Without --fps50_** (default)||
 |**tvbest**|hvfxsd,dvfxsd,hlsvhigh,hvfxhigh,dvfxhigh,hlsstd,hlsxstd,hvflow,dvflow
 |**tvbetter**|hvfxsd,dvfxsd,hlsvhigh,hvfxhigh,dvfxhigh,hlsstd,hlsxstd,hvflow,dvflow
 |**tvvgood**|hlsvhigh,hvfxhigh,dvfxhigh,hlsstd,hlsxstd,hvflow,hvflow
@@ -155,7 +155,7 @@ TV shortcut expansions depend on whether or not you use the `--fps50` option, wh
 |**dvfgood**|dvfxhigh,dvflow
 |**dvfworse**|dvflow
 |**dvfworst**|dvflow
-|***With --fps50***||
+|**_With --fps50_**||
 |**tvbest**|hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hlsvhigh,hvfxhigh,dvfxhigh,hlsstd,hlsxstd,hvflow,dvflow
 |**tvbetter**|hvfsd,dvfsd,hvfxsd,dvfxsd,hlsvhigh,hvfxhigh,dvfxhigh,hlsstd,hlsxstd,hvflow,dvflow
 |**tvvgood**|hlsvhigh,hvfxhigh,dvfxhigh,hlsstd,hlsxstd,hvflow,hvflow
@@ -176,7 +176,7 @@ TV shortcut expansions depend on whether or not you use the `--fps50` option, wh
 |**dvfgood**|dvfhigh,dvfxhigh,dvflow
 |**dvfworse**|dvflow
 |**dvfworst**|dvflow
-|***Ignores --fps50***||
+|**_Ignores --fps50_**||
 |**hls**|synonym for **hlsbest**
 |**hlsbest**|hlshd,hlsvhigh,hlsstd,hlsxstd
 |**hlsbetter**|hlsvhigh,hlsstd,hlsxstd
