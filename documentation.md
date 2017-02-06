@@ -742,7 +742,7 @@ Use `--command` to run a custom user command using [substitution parameters](#su
 
 **Examples**:
 
-Ignore the "--get 123" in the following examples. There are merely a placeholder for whatever options you may be using to download programmes.
+Ignore the "--get 123" in the following examples. It is merely a placeholder for whatever options you may be using to download programmes.
 
 **Extract the audio from a radio programme and convert to MP3 format at 320kbps constant bit rate (CBR):**
 
