@@ -249,15 +249,15 @@ This indicates that the dash* streams are available from two CDNs. Some programm
 
 The CDNs that correspond to the "1" and "2" may be different for each invocation of get_iplayer.  It is not possible to predict which CDN will be be used for a given recording.  In general it is not necessary to specifically designate a CDN when recording a programme.  If, for example, get_iplayer cannot download the dafhigh1 stream, it will roll over to the dafhigh2 stream and retry the download.
 
-**NOTE:** get_iplayer does not roll over to another CDN when recording live streams.
-
-There may be times when the #1 CDN is not responding properly or rejecting connections.  You can force the use of the #2 CDN by explicitly setting your recording modes with the "2" appended.  An example:
+There may be times when the #1 CDN is not responding properly or rejecting connections.  You can force the use of the #2 (higher) CDN by explicitly setting your recording modes with the number appended.  An example:
 
 	get_iplayer --get 123 --tvmode=hvfhd2,hvfhigh2
 
 Be aware that the #2 CDN in your second attempt may correspond to the problematic #1 CDN from the previous download attempt, so a few retries may be required to get a connection to the working CDN.
 
 If one of the iPlayer CDNs is unavailable or performing poorly, you can exclude its streams using the `--exclude-supplier` option. This option currently supports two possible values: `akamai` and `limelight`.
+
+**NOTE:** If a CDN serves both HTTPS and HTTP stream URLs, each will receive a different number appended to the mode. For example, dvfhd1 would refer to an HTTPS URL and dvfhd2 may refer to an HTTP URL, but both point to the same media stream from the same CDN. Similar streams from an additional CDN would dvfhd3 and dvfhd4, etc. In general, you do not need to worry about this since get_iplaye will try all available CDNs in turn.
 
 <a name="external-programs"></a>
 ## External Programs
