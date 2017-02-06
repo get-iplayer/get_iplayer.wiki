@@ -740,7 +740,7 @@ Use `--command` to run a custom user command using [substitution parameters](#su
 * Custom commands may be added to presets and pvr jobs for ease of reuse. 
 * You will find it helpful to first work out the syntax of your custom commands at a command prompt before using `--command-{tv,radio}`. 
 
-Examples:
+**Examples**:
 
 **Extract the audio from a radio programme and convert to MP3 format at 320kbps constant bit rate (CBR):**
 
@@ -768,6 +768,18 @@ Use the preset with recording commands. Examples:
 
     get_iplayer --get 12345 --preset=aactomp3
     get_iplayer --pvr-add myshow --preset=aactomp3 "My Show"
+
+**Transcode every radio programme, every time, no matter what, to MP3 format at best variable bit rate (VBR) by setting `--command-radio` in your default preferences:**
+
+Unix/macOS:
+
+    get_iplayer --prefs-add --command-radio='ffmpeg -i "<filename>" -c:v copy -c:a libmp3lame -q:a 0 -y "<dir>/<fileprefix>.mp3"'
+
+Windows:
+
+    get_iplayer  --prefs-add --command-radio="ffmpeg -i \""<filename>"\" -c:v copy -c:a libmp3lame -q:a 0 -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
+
+Just remember to override `--command-radio` manually if you want to do something different with your radio programmes
 
 **Remux audio and video from a TV programme into a MKV file:**
 
