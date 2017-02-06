@@ -133,8 +133,8 @@ The features below were deprecated in get_iplayer 2.95 and have now been removed
 - Some obsolete tagging options (replaced by auto-configuration) - see `--tag-*` options in list below
 	- Use the `--tag-format-show` and `--tag-format-title` options to customise programme/episode names in tags.
 - File name sanitisation options (replaced by uniform naming scheme)
-	- All file names are now ASCII-only, with most punctuation removed.
-	- All dates in episode titles are now converted to YYYY-MM-DD format for use in file names
+	- All file names are now always ASCII-only, with most punctuation removed.
+	- All dates in episode titles are now always converted to YYYY-MM-DD format for use in file names
 
 #### Options removed
 
