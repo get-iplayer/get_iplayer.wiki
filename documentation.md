@@ -63,7 +63,7 @@ Format = index: name - episode, channel, pid
 
 The index number is intended as an easy-to-type way to indicate a programme to download (see [recording](#recording)). However, index numbers are not persistent. They are regenerated every time the cache is updated. You can also use `<pid>` for recording. The `<pid>` value is persistent across cache refreshes.
 
-**Search examples**
+#### Search examples
 
 List all TV programmes (`--type=tv` is default):
 
@@ -133,7 +133,7 @@ List all programme metadata and available recording modes for programme with ind
 
     get_iplayer --info 123
 
-**Search strings as regular expressions**
+#### Search strings as regular expressions
 
 Search strings are interpreted as [regular expressions](http://www.regular-expressions.info/quickstart.html). If you don't use any regular expression metacharacters in your search string, get_iplayer looks for a substring match. get_iplayer searches are case-insensitive.
 
