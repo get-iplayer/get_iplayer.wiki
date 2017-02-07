@@ -30,7 +30,7 @@ Features
 
 * List/Add/Remove PVR entries
 
-* Acts as a proxy to stream any programme over HTTP
+* Stream any recorded programme over HTTP
 
 * Automatically generates playlists for any programme type
 
@@ -106,46 +106,23 @@ Usage
 
 * Note: Ensure you open the playlist window in VLC
 
-Streaming URLs
---------------
-
-* Stream flash AAC liveradio as 320k mp3 stream:
-
-        mplayer -cache 1024 "http://localhost/iplayer?ACTION=stream&PROGTYPES=liveradio&PID=<PID>&BITRATE=320&MODES=flashaac&OUTTYPE=nnn.mp3"
-
-* Stream flash livetv as flv stream:
-
-        mplayer -cache 1024 "http://localhost/iplayer?ACTION=stream&PROGTYPES=livetv&PID=<PID>&MODES=flashnormal&OUTTYPE=nnn.flv"
-
-* Stream flash AAC liveradio as an uncompressed wav stream:
-
-        mplayer -cache 1024 "http://localhost/iplayer?ACTION=stream&PROGTYPES=liveradio&PID=<PID>&MODES=flashaac&OUTTYPE=nnn.wav"
-
-* Stream flash mp3 radio as http mp3 stream:
-
-        mplayer -cache 1024 "http://localhost/iplayer?ACTION=stream&PROGTYPES=radio&PID=<PID>&MODES=flashaudio&OUTTYPE=nnn.mp3"
-
-* Stream flash mp3 radio as http flac stream:
-
-        mplayer -cache 1024 "http://localhost/iplayer?ACTION=stream&PROGTYPES=radio&PID=<PID>&MODES=flashaudio&OUTTYPE=nnn.flac"
-
 Direct Streaming of Recorded Content
 ------------------------------------
 
 * Stream pre-recorded `<TYPE>` programme with `<PID>` and `<MODE>`
 
-        http://localhost/?ACTION=direct&PROGTYPES=<TYPE>&PID=<PID>&MODES=<MODE>
+        http://localhost/iplayer?ACTION=direct&PROGTYPES=<TYPE>&PID=<PID>&MODES=<MODE>
 
 Playlists of Recorded Content
 -----------------------------
 
 * Create an M3U playlist with pre-recorded `<TYPE>` programmes with `<SEARCH>` in the PID (open this in `vlc`)
 
-        http://localhost/?ACTION=playlistfiles&SEARCHFIELDS=pid&SEARCH=<SEARCH>&PROGTYPES=<TYPE>
+        http://localhost/iplayer?ACTION=playlistfiles&SEARCHFIELDS=pid&SEARCH=<SEARCH>&PROGTYPES=<TYPE>
 
 * Create an M3U playlist with pre-recorded TV programmes with 'news' in the `name` field (open this in `vlc`)
 
-        http://localhost/?ACTION=playlistfiles&SEARCHFIELDS=name&SEARCH=news&PROGTYPES=tv
+        http://localhost/iplayer?ACTION=playlistfiles&SEARCHFIELDS=name&SEARCH=news&PROGTYPES=tv
 
 Automatic Playlists
 -------------------
@@ -158,31 +135,11 @@ Automatic Playlists
 
         http://127.0.0.1/iplayer?ACTION=playlist&PROGTYPES=tv
 
-* All livetv channels:
-
-        http://127.0.0.1/iplayer?ACTION=playlist&PROGTYPES=livetv
-
-* All liveradio channels:
-
-        http://127.0.0.1/iplayer?ACTION=playlist&PROGTYPES=liveradio
-
 More specific examples:
-
-* All live radio channels (e.g. flashaac as flv):
-
-        http://127.0.0.1/iplayer?ACTION=playlist&PROGTYPES=liveradio&MODES=flashaac&OUTTYPE=flv
-
-* All live radio channels (e.g. flashaac as wav):
-
-        http://127.0.0.1/iplayer?ACTION=playlist&PROGTYPES=liveradio&MODES=flashaac&OUTTYPE=wav
 
 * All radio programmes (e.g. flash):
 
         http://127.0.0.1/iplayer?ACTION=playlist&PROGTYPES=radio&MODES=flash&OUTTYPE=flv
-
-* All live radio channels with a single digit in their name
-
-        http://127.0.0.1/iplayer?ACTION=playlist&PROGTYPES=liveradio&SEARCH=\d
 
 * All TV programmes with the word 'news' in their name:
 
@@ -198,14 +155,6 @@ In Squeezecenter, Add this URL to 'Favourites' and you will be able to navigate 
 * BBC iPlayer Listen Again:
 
         http://<SERVER IP>/iplayer?ACTION=opml&PROGTYPES=radio&LIST=channel
-
-* BBC iPlayer Live Flash AAC:
-
-        http://<SERVER IP>/iplayer?ACTION=opml&PROGTYPES=liveradio&OUTTYPE=wav
-
-* BBC iPlayer Live Flash AAC (Numbered Channels only)
-
-        http://<SERVER IP>/iplayer?ACTION=opml&PROGTYPES=liveradio&MODES=flash&SEARCH=%20\d&OUTTYPE=wav
 
 Set up crontab for PVR to run
 -----------------------------
