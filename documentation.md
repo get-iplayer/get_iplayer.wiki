@@ -736,15 +736,15 @@ get_iplayer adds metadata tags to output files in MP4 and M4A format.  Details o
 
 Use `--command` to run a custom user command using [substitution parameters](#substitution-parameters) after a successful recording of a TV or radio programme. Use  `--command-tv` or  `--command-radio` (which override `--command`) for TV or radio programmes, respectively
 
-* Only one `--command-{tv,radio}` option may be specified, but it can execute multiple commands though the use of command separators and conditional operators appropriate to your command shell. 
+* Only one `--command{-tv,-radio}` option may be specified, but it can execute multiple commands though the use of command separators and conditional operators appropriate to your command shell. 
 * Custom commands may be added to presets and pvr jobs for ease of reuse. 
-* You will find it helpful to first work out the syntax of your custom commands at a command prompt before using `--command-{tv,radio}`. 
+* You will find it helpful to first work out the syntax of your custom commands at a command prompt before using `--command{-tv,-radio}`. 
 
-**Examples**:
+#### Examples:
 
 Ignore the "--get 123" in the following examples. It is merely a placeholder for whatever options you may be using to download programmes.
 
-**Extract the audio from a radio programme and convert to MP3 format at 320kbps constant bit rate (CBR):**
+#### Extract the audio from a radio programme and convert to MP3 format at 320kbps constant bit rate (CBR):
 
 Unix/macOS:
 
@@ -756,7 +756,7 @@ Windows:
 
 Adjust the CBR value (`-b:a` ffmpeg option) as desired. To transcode at best variable bit rate (VBR), replace `-b:a 320k` with `-q:a 0`. Lower-quality VBR output can be generated using values 1-9 for `-q:a` ffmpeg option.
 
-**Create a preset named `aactomp3` that can be used to extract the audio from a radio programme and transcode to MP3 format at best variable bit rate (VBR):**
+#### Create a preset named `aactomp3` that can be used to extract the audio from a radio programme and transcode to MP3 format at best variable bit rate (VBR):
 
 Unix/macOS:
 
@@ -783,7 +783,7 @@ Windows:
 
 Just remember to override `--command-radio` manually if you want to do something different with your radio programmes
 
-**Remux audio and video from a TV programme into a MKV file:**
+#### Remux audio and video from a TV programme into a MKV file:
 
 Unix/macOS:
 
@@ -795,7 +795,7 @@ Windows:
 
 You can remux to an AVI file by changing `.mkv` to `.avi` in the commands above.
 
-**Remux audio and video from a raw MPEG-DASH TV download into a MKV file:**
+#### Remux audio and video from a raw MPEG-DASH TV download into a MKV file:
 
 Unix/macOS:
 
@@ -807,7 +807,7 @@ Windows:
 
 You can remux to an AVI file by changing `.mkv` to `.avi` in the commands above.
 
-**Create a Kodi `.nfo` file for a TV or radio programme:**
+#### Create a Kodi `.nfo` file for a TV or radio programme:
 
 You can use [XSLT](https://en.wikipedia.org/wiki/XSLT) to transform the XML metadata file for a programme into a `.nfo` file.
 
