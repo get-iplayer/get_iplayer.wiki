@@ -1,5 +1,4 @@
-get_iplayer Web PVR Manager
----------------------------
+## get_iplayer Web PVR Manager
 
 **(document from original developer - some or all content may be obsolete)**
 
@@ -23,24 +22,17 @@ Author: Phil Lewis
 Email: iplayer2 (at sign) linuxcentre.net
 License: GPLv3 (see LICENSE.txt)
 
-Features
---------
+### Features
 
 * Search for programmes
-
 * List/Add/Remove PVR entries
-
-* Stream any recorded programme over HTTP
-
-* Automatically generates playlists for any programme type
-
+* Stream any recorded programme over HTTP or from local disk
+* Construct playlists of recorded programmes
 * See web site: https://github.com/get-iplayer/get_iplayer/wiki
 
-Run with embedded web server
-----------------------------
+### Run with embedded web server
 
 * By default this will run as the user you start the script with
-
 * Start with:
 
         ./get_iplayer.cgi -p 1935 [-g /path/to/get_iplayer] [-l 127.0.0.1] [--ffmpeg /path/to/ffmpeg]
@@ -51,13 +43,11 @@ Run with embedded web server
 
 * Access using: `http://localhost:1935/`
 
-Installation as Apache CGI script
----------------------------------
+### Installation as Apache CGI script
 
-Using Ubuntu 16.04 as an example
+Using Ubuntu 16.04 as an example:
 
 * Run the commands below as root
-
 * Install get_iplayer from get_iplayer PPA
 
         sudo apt-add-repository ppa:jon-hedgerows/get-iplayer
@@ -65,7 +55,6 @@ Using Ubuntu 16.04 as an example
         sudo apt-get install get-iplayer
 
 * Assume Apache virtual host configured with `/var/www/webpvr` as document root
-
 * Create dirs in `/var/www/webpvr`:
 
         mkdir -p /var/www/webpvr/output /var/www/webpvr/.get_iplayer
@@ -88,97 +77,60 @@ Using Ubuntu 16.04 as an example
         sudo a2enmod cgi
 
 * Restart Apache
-
 * Access using `http://<virtualhost>/iplayer`
-
 * Recordings will be in `/var/www/webpvr/output`
 
-Usage
-------
+### Usage
 
-* Assumes web server is running with CGI script at `http://localhost/iplayer`
-
-* Embedded web server can be accessed (assuming port 1935 used) at `http://localhost:1935/`
-
-* Valid OUTTYPE values are: wav,mp3,rm,flv,mov
-
+* Examples below assume web server is running with CGI script at `http://localhost/iplayer`
+* Alternatively, embedded web server can be used (assuming port 1935) at `http://localhost:1935/`
 * You can open most of these URLs with `vlc <URL>` or `mplayer -cache=<kb> <URL>`
-
 * Note: Ensure you open the playlist window in VLC
 
-Direct Streaming of Recorded Content
-------------------------------------
+### Direct Streaming of Recorded Content
 
 * Stream pre-recorded `<TYPE>` programme with `<PID>` and `<MODE>`
 
         http://localhost/iplayer?ACTION=direct&PROGTYPES=<TYPE>&PID=<PID>&MODES=<MODE>
 
-Playlists of Recorded Content
------------------------------
+* Example: Radio programme with PID=b00ctl6w and MODE=dashhigh1
 
-* Create an M3U playlist with pre-recorded `<TYPE>` programmes with `<SEARCH>` in the PID (open this in `vlc`)
+        http://localhost/iplayer?ACTION=direct&PROGTYPES=radio&PID=b00ctl6w&MODES=dashhigh1
 
-        http://localhost/iplayer?ACTION=playlistfiles&SEARCHFIELDS=pid&SEARCH=<SEARCH>&PROGTYPES=<TYPE>
+### Playlists of Recorded Content
 
-* Create an M3U playlist with pre-recorded TV programmes with 'news' in the `name` field (open this in `vlc`)
+Playlists can be manually constructed in the **Recordings** tab.
 
-        http://localhost/iplayer?ACTION=playlistfiles&SEARCHFIELDS=name&SEARCH=news&PROGTYPES=tv
+#### Streaming from local disk:
 
-Automatic Playlists
--------------------
+* Open an M3U playlist with pre-recorded `<TYPE>` programmes with `<SEARCH>` in the name (open this with `vlc`)
 
-* All radio programmes - all modes:
+        http://localhost/iplayer?ACTION=playlistfiles&SEARCHFIELDS=name&SEARCH=<SEARCH>&PROGTYPES=<TYPE>
 
-        http://127.0.0.1/iplayer?ACTION=playlist&PROGTYPES=radio
+* Example: Pre-recorded TV programmes with 'weather' in the `name` field:
 
-* All TV programmes - all modes:
+        http://localhost/iplayer?ACTION=playlistfiles&SEARCHFIELDS=name&SEARCH=weather&PROGTYPES=tv
 
-        http://127.0.0.1/iplayer?ACTION=playlist&PROGTYPES=tv
+#### Remote streaming:
 
-More specific examples:
+* Open an M3U playlist with pre-recorded `<TYPE>` programmes with `<SEARCH>` in the name (open this with `vlc`)
 
-* All radio programmes (e.g. flash):
+        http://localhost/iplayer?ACTION=playlistdirect&SEARCHFIELDS=name&SEARCH=<SEARCH>&PROGTYPES=<TYPE>
 
-        http://127.0.0.1/iplayer?ACTION=playlist&PROGTYPES=radio&MODES=flash&OUTTYPE=flv
+* Example: Pre-recorded radio programmes with 'quiz' in the `name` field:
 
-* All TV programmes with the word 'news' in their name:
+        http://localhost/iplayer?ACTION=playlistdirect&SEARCHFIELDS=name&SEARCH=quiz&PROGTYPES=radio
 
-        http://127.0.0.1/iplayer?ACTION=playlist&PROGTYPES=tv&SEARCH=news
+### Set up crontab for PVR to run
 
-Automatic OPML Playlists (works with Squeezebox)
-------------------------------------------------
-
-See: http://wiki.slimdevices.com/index.php/OPMLSupport for details on syntax
-
-In Squeezecenter, Add this URL to 'Favourites' and you will be able to navigate the programmes:
-
-* BBC iPlayer Listen Again:
-
-        http://<SERVER IP>/iplayer?ACTION=opml&PROGTYPES=radio&LIST=channel
-
-Set up crontab for PVR to run
------------------------------
-
-* Assume Apache user/group is www-data/www-data
-
+* Example assumes Apache user/group is www-data/www-data
 * Add a line in /etc/crontab to run the pvr:
 
         0 * * * * www-data /var/www/webpvr/get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --pvr 2>/dev/null
 
-Caveats
---------
+### Caveats
 
 * Sometimes takes a while to load page while refreshing caches
-
 * If a boolean param is in the cookies then it overrides the unchecked status on the form regardless
+* When using the playlist or play links directly, cookies are not sent and the settings are not applied
 
-* When using the stream, playlist or play links directly, cookies are not sent and the settings are not applied
-
-Todo
------
-
-* Manual flush of indices (maybe normally set --expiry to 99999999 and warn that indices are out of date)
-
-* in general, take presentation data out of the html and into css, take scripting out of the html and into the js
-
-* Add a button to save the playlist in M3U or OPML (playlist of selected progs?)
