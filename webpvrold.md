@@ -4,22 +4,6 @@ The world's most insecure web-based PVR manager for get_iplayer
 
 **WARNING:** Never run this in an untrusted environment or facing the internet
 
-Copyright (C) 2009-2010 Phil Lewis
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-You should have received a copy of the GNU General Public License
-along with this program.  If not, see <http://www.gnu.org/licenses/>.
-
-Author: Phil Lewis
-Email: iplayer2 (at sign) linuxcentre.net
-License: GPLv3 (see LICENSE.txt)
-
 ### Features
 
 * Search for programmes
@@ -43,14 +27,14 @@ License: GPLv3 (see LICENSE.txt)
 
 ### Installation as Apache CGI script
 
-Using Ubuntu 16.04 as an example:
+Example uses Ubuntu 16.04. Adjust to suit your system.
 
 * Run the commands below as root
 * Install get_iplayer from get_iplayer PPA
 
-        sudo apt-add-repository ppa:jon-hedgerows/get-iplayer
-        sudo apt-get update
-        sudo apt-get install get-iplayer
+        apt-add-repository ppa:jon-hedgerows/get-iplayer
+        apt-get update
+        apt-get install get-iplayer
 
 * Assume Apache virtual host configured with `/var/www/webpvr` as document root
 * Create dirs in `/var/www/webpvr`:
@@ -95,19 +79,28 @@ Using Ubuntu 16.04 as an example:
 
 * Stream pre-recorded `<TYPE>` programme with `<PID>` and `<MODE>` (and optional `OUTTYPE` format)
 
-        http://localhost/iplayer?ACTION=direct&PROGTYPES=<TYPE>&PID=<PID>&MODES=<MODE>
+        http://localhost/iplayer?ACTION=direct&PROGTYPES=<TYPE>&PID=<PID>&MODES=<MODE>[&OUTTYPE=<OUTTYPE>]
 
-* Example: Radio programme with PID=b00ctl6w and MODE=dashhigh1 (default OUTTYPE=flv)
+    OUTTYPE can be one of: aac, asf, avi, flac, flv, m4a, mov, mp3, mp4, rm, wav, none
 
-        http://localhost/iplayer?ACTION=direct&PROGTYPES=radio&PID=b00ctl6w&MODES=dashhigh1
+    OUTTYPE=none means use native format for streaming (no transcoding). Default OUTTYPE=flv.
 
-* Example: TV programme with PID=b08cw16x and MODE=hlshd1 and OUTTYPE=none (native format - mp4)
+* Example: TV programme with PID=b08c3kjz and MODE=hlshd1 (default OUTTYPE=flv)
 
-        http:////localhost/iplayer?ACTION=direct&PROGTYPES=tv&PID=b08cw16x&MODES=hlshd1&OUTTYPE=none
+        http://localhost/iplayer?ACTION=direct&PROGTYPES=tv&PID=b08c3kjz&MODES=hlshd1
+
+* Example: TV programme with PID= b08c3kjz and MODE=hlshd1 and OUTTYPE=none (use native format: mp4)
+
+        http://localhost/iplayer?ACTION=direct&PROGTYPES=tv&PID=b08c3kjz&MODES=hlshd1&OUTTYPE=none
+
+* Example: Radio programme with PID=b00cb5k4 and MODE=dashhigh1 and transcoded to OUTTYPE=mp3
+
+        http://localhost/iplayer?ACTION=direct&PROGTYPES=radio&PID=b00cb5k4&MODES=dashhigh1&OUTTYPE=mp3
+
 
 ### Playlists of Recorded Content
 
-Playlists can be manually constructed in the **Recordings** tab.
+Playlists can also be manually constructed in the **Recordings** tab.
 
 #### Streaming from local disk:
 
@@ -128,10 +121,3 @@ Playlists can be manually constructed in the **Recordings** tab.
 * Example: Pre-recorded radio programmes with 'quiz' in the `name` field:
 
         http://remotehost/iplayer?ACTION=playlistdirect&SEARCHFIELDS=name&SEARCH=quiz&PROGTYPES=radio
-
-### Caveats
-
-* Sometimes takes a while to load page while refreshing caches
-* If a boolean param is in the cookies then it overrides the unchecked status on the form regardless
-* When using the playlist or play links directly, cookies are not sent and the settings are not applied
-

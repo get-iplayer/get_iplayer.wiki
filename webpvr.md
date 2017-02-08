@@ -12,89 +12,117 @@ See the [get_iplayer installation page](installation) for instructions on how to
 
 Windows users should download and run the latest [get_iplayer installer](https://github.com/get-iplayer/get_iplayer_win32/releases/latest), which will set up everything you need.  You can launch the WPM from `All Programs -> get_iplayer -> Web PVR Manager` on the Start Menu (`All Apps -> get_iplayer -> Web PVR Manager` on Windows 10) or the `Web PVR Manager` tile in the Windows 8 Start screen.
 
-It is also recommended to install [VLC Media Player](http://www.videolan.org/vlc/) to use with the **Play** and **Play File** links in the **Recordings** tab.
+It is also recommended to install [VLC Media Player](http://www.videolan.org/vlc/) to use with the **Play** and **Play File** links in the **Recordings** page.
 
 ## Usage
 
 ### DO THIS EVERY TIME YOU RUN THE WEB PVR MANAGER
 
-1. Select the programme types you wish to search by ticking the appropriate **Programme type** boxes in the **Search** tab. Only BBC TV programmes are indexed and searched by default, so you MUST select additional types for them to be included in your search results.
+1. Select the programme types you wish to search by ticking the appropriate **Programme type** boxes in the **Search** page. Only BBC TV programmes are indexed and searched by default, so you MUST select additional types for them to be included in your search results.
 
 2. Click the **Refresh Cache** button to open a new browser window/tab where the programme data cache will be updated. You MUST do this in order to find the latest programmes in your search results. Leave that window open to automatically refresh the cache at periodic intervals.
 
 ### Page Tabs
 
-There are several different tabs along the top of the page:
+There are several different tabs along the top of the page to navigate the different WPM pages:
 
 - **Search** - Shows you a list of all **available** programmes that match your default options. Use any of the search criteria presented, enter a search term then click the **Search** button below (select the **Advanced Search** tab to get more search options).
-- **Recordings** - Shows you a list of all **recorded** programmes that match your default options. Use any of the search criteria presented, enter a search term then click the **Search** button below (select the **Advanced Search** tab to get more search options). You can delete downloaded files by selecting the desired entries and clicking the **Delete** button. The files will be deleted, but the entries will remain visible in your recording history. If the **Actions** column is empty, it means the file has been deleted (or relocated).
+- **Recordings** - Shows you a list of all **recorded** programmes (this view is generated from your get_iplayer download history). Use any of the search criteria presented, enter a search term then click the **Search** button (select the **Advanced Search** tab to get more search options). You can delete downloaded files by selecting the desired entries and clicking the **Delete** button. The files will be deleted, but the entries will remain visible (greyed out) in your recording history. If the **Actions** column is empty, it means the file has been deleted (or relocated). The **Recordings** page is where you play your recorded programmes. See "Recordings Page" below.
 - **PVR List** - Shows you a list of currently saved PVR searches or queued recordings. You can delete PVR searches by selecting the desired entries and clicking the **Delete** button.
 - **Run PVR** - Runs the PVR immediately in a new tab - make sure you wait for it to fully complete before closing the browser screen. If you do not close the tab it will automatically run the PVR every 4 hours.
 - **Help** - Sends you here.
+
+## Search Page
 
 ### Action Buttons
 
 There are several different action buttons along the top and bottom of the search results:
 
-- **Search** - Enter your search term in the *Search* field and click this button to execute the search.  You can perform your search on a field other than *Name* by changing the value of *Search in*.  Additional search options may found in the **Advanced Search** tab. You can search the PVR recordings history instead of the available programmes by selecting *Search History* in the search panel
+- **Search** - Enter your search term in the *Search* field and click this button to execute the search.  You can perform your search on a field other than *Name* by changing the value of *Search in*.  Additional search options may found in the **Advanced Search** tab. You can search the PVR recordings history instead of the available programmes by selecting *Search History* in the search panel.
 
-> **HEY!** - With the default settings WPM will only search TV programmes.  Select the *BBC Radio* checkbox to add radio programmes to the search results.
+> With the default settings WPM will only search TV programmes.  Select the *BBC Radio* checkbox to add radio programmes to the search results.
 
 - **Record** - Select the checkbox next to the programme(s) you want to record and click this for immediate recording in a separate browser tab.
 
->**HEY!** - In Linux/BSD/macOS recordings are saved by default in the directory where you started the WPM service. With the Windows installer version of WPM recordings are saved by default in the `iPlayer Recordings` folder on your desktop. You can override this in your get_iplayer preferences, or you may enter a new location in the *Override Recordings Folder* field in the **Recording** settings tab.
+>In Linux/BSD/macOS recordings are saved by default in the directory where you started the WPM service. With the Windows installer version of WPM recordings are saved by default in the `iPlayer Recordings` folder on your desktop. You can override this in your get_iplayer preferences, or you may enter a new location in the *Override Recordings Folder* field in the **Recording** settings tab.
 
-- **Queue** - Select the checkbox next to the programme(s) you want to record and click this to queue them for when the PVR next runs (i.e.by clicking 'Run PVR').
+- **Queue** - Select the checkbox next to the programme(s) you want to record and click this to queue them for when the PVR next runs (i.e., by clicking **Run PVR**).
 
 - **Add Search to PVR** - Once you have added the search terms to get the list of programmes you wish to regularly record, click this button.
 
->**HEY!** - The queued recordings and PVR searches that you add will only actually be recorded when you click the **Run PVR** button at the top of the page.
+>The queued recordings and PVR searches that you add will only actually be recorded when you click the **Run PVR** button at the top of the page.
 
 - **Refresh Cache** - You must regularly refresh the programme cache to see new programmes. Clicking this button opens another tab or window that refreshes the list of programmes from the online feeds of the selected programme types. If you leave it open it will auto-refresh every hour unless you override the settings.
 
     **NOTE:** It may take a while to reload page when refreshing caches.
 
->**HEY!** - Like the man says: Don't forget to refresh your cache before doing a search.
+>Don't forget to refresh your cache before doing a search.
 
-- **Quick URL** - To record a BBC iPlayer audio or video URL, paste the programme episode page URL into the *Quick URL* box and click **Record**. The correct programme type (BBC TV or BBC Radio) must also be selected.
+- **Quick URL** - To record a BBC iPlayer programme, paste the programme episode page URL into the *Quick URL* box and click **Record**. The correct programme type (BBC TV or BBC Radio) must also be selected.
 
-### Programme Links
+### Action Links
 
-#### Actions
+Each item in search results has several action links:
 
-- **Queue** - Queue a programme for recording by clicking its *Queue*.
+- **Queue** - Queue the programme for recording
 
-- **Record** - Immediately record a programme (opens a new tab) by clicking its *Record* link.
+- **Record** - Immediately record the programme (opens a new tab)
 
-	**NOTE:** Only two recording tabs can work at any one time.
+    **NOTE:** Only two recording tabs can work at any one time.
 
-- **Add Series** - Add a programme's whole series (including future episodes) to the PVR by click its *Add Series*.
+- **Add Series** - Add the programme's entire series (including future episodes) to the PVR List
 
-#### Information
+### Programme Information
+
+Further information can be displaye for each item in search results:
 
 - Click the description text to retrieve full metadata for a programme
 - Click any underlined text to search only for that clicked text, e.g., a series name or content category.
 - Click a thumbnail image to go to the associated episode web site
 - Sort columns by clicking the headings
-- Add or remove columns in the search results by selecting checkboxes in the Columns settings tab
+- Add or remove columns in the search results by selecting checkboxes in the *Columns* settings tab
+
+## Recordings Page
+
+Play back your recordings from the **Recordings** page, which shows the contents of your recording history. You can search the recording history in the same way you search programme listings in the **Search** page.
+
+### Action Buttons
+
+There are several different action buttons along the top and bottom of the search results:
+
+- **Search** - Enter your search term in the *Search* field and click this button to execute the search.  You can perform your search on a field other than *Name* by changing the value of *Search in*.  Additional search options may found in the **Advanced Search** tab. In the **Recordings** page you can only search the PVR recordings history.
+
+- **Delete** - You can delete downloaded files by selecting the desired entries and clicking the **Delete** button. The files will be deleted, but the entries will remain visible (greyed out) in your recording history. If the **Actions** column is empty, it means the file has been deleted (or relocated).
+
+- **Play** - Select the recorded programmes you wish to play and click the **Play** button to send a M3U playlist to your browser that can be opened by an appropriate media player (e.g., VLC). The playlist contains links to stream the selected programmes. Streaming parameters can be selected in the **Streaming** options tab before generating the playlist. Default is to stream programmes in FLV format.
+
+- **Play Files** - Select the recorded programmes you wish to play and click the **Play Files** button to send a M3U playlist to your browser that can be opened by an appropriate media player (e.g., VLC). The playlist contains links to play the the selected programmes direct from the local disk, so it will not work with remote clients.
+
+### Action Links
+
+Each item in your download history has several action links:
+
+- **Play** - Sends a M3U playlist to your browser that can be opened by an appropriate media player (e.g., VLC). The playlist contains a link to stream the selected programme. Streaming parameters can be selected in the **Streaming** options tab before generating the playlist. Default is to stream programme in FLV format.
+
+- **Play File** - Sends a M3U playlist to your browser that can be opened by an appropriate media player (e.g., VLC). The playlist contains a link to play the file directly from the local disk, so it will not work for remote clients.
+
+- **Play Direct** - Streams recorded programme directly to your browser. Streaming parameters can be selected in the **Streaming** options tab before playback. Will not work for all streaming formats or all browsers.
 
 ## Settings
 
 Settings are grouped into 5 tabs: Advanced Search, Display, Columns, Recording and Streaming.  Hover over any form field with your mouse to see a tooltip with a brief description of its purpose.
 
-The settings correspond to options for the get_iplayer CLI.  See [this page](manpage) for a full list.  Not all get_iplayer options are available to the WPM.  For those options, get_iplayer uses either its default values or values that have been saved to its user options file with `get_iplayer --prefs-add` (examples [here](documentation#saving-settings)).
+The settings correspond to options for the get_iplayer CLI.  See [this page](options) for a full list.  Not all get_iplayer options are available to the WPM.  For those options, get_iplayer uses either its default values or values that have been saved to its user options file with `get_iplayer --prefs-add` (examples [here](documentation#saving-settings)).
 
 When you change settings, use the buttons beneath the settings tabs to apply them:
 
 - **Apply Settings** applies the options in settings tabs to the current search.
 
-- **Save As Default** saves the options in settings tabs and a few of the standard settings such as Programme Type. The settings are saved as browser cookies.
-
-- **NOTE:** When using the stream, playlist or play links directly, cookies are not sent and the settings are not applied.
+- **Save As Default** saves the options in settings tabs and a few of the standard settings such as *Programme Type*. The settings are saved as browser cookies.
 
 ## Relationship to CLI
 
-When you invoke an action in the WPM such as "Search", "Record" or "Add to PVR", behind the scenes the WPM constructs a command string and runs the get_iplayer CLI just as if you typed the equivalent command at a prompt.  However, the WPM was designed as a standalone, simpler - and more limited - interface to get_iplayer, and thus lacks a number of  options available to the CLI.  The WPM also was designed to maintain its own configuration settings separate from preferences set with the CLI using `--prefs-add`.   It is strongly recommended that if you are a WPM user you do all your configuration in the WPM.  However, there are some very particular cases where CLI preferences may be required.  Below is list of considerations to keep in mind if you attempt to use CLI preferences from the WPM.
+When you invoke an action in the WPM such as "Search", "Record" or "Add to PVR", behind the scenes the WPM constructs a command string and runs the get_iplayer CLI just as if you typed the equivalent command at a prompt.  However, the WPM was designed as a standalone, simpler and more limited interface to get_iplayer, and thus lacks a number of  options available to the CLI.  The WPM also was designed to maintain its own configuration settings separate from preferences set with the CLI using `--prefs-add`.  It is strongly recommended that if you are a WPM user you do all your configuration in the WPM.  However, there are some particular cases where CLI preferences may be required.  Below is list of considerations to keep in mind if you attempt to use CLI preferences from the WPM.
 
 1. The WPM cannot load, display, or change the values of CLI preferences.  Any settings you save in the WPM are saved for the WPM only.  In order to view or change the values of your preferences, you must use the CLI with `--prefs-show`, `--prefs-add` and `--prefs-del`.
 
@@ -104,7 +132,7 @@ When you invoke an action in the WPM such as "Search", "Record" or "Add to PVR",
 
 4. Any WPM setting with a boolean (on/off) value (e.g., "Refresh Future Schedule") will **always** override the equivalent CLI preference since it always has a value (on or off).  These settings must **always** be made in the WPM.
 
-5. Any WPM setting with a fixed set of possible values (e.g., "Download Metadata") will **always** override the equivalent CLI preference since it always has a value (one of the set). These settings must **always** be made in the WPM.
+5. Any WPM setting with a fixed set of possible values (e.g., "Sort By") will **always** override the equivalent CLI preference since it always has a value (one of the set). These settings must **always** be made in the WPM.
 
 6. Any CLI preference that does not have an equivalent WPM setting (e.g., `--exclude-supplier`) will **always** be used by the CLI when it is invoked from the WPM.
 
@@ -128,15 +156,15 @@ Examples:
 
 Web PVR Manager allows you to stream recorded audio and video to media player software such as VLC, mplayer and ffplay
 
-The [Web PVR Server README](webpvrold) gives examples.
+The [WPM Server README](webpvrold) gives examples.
 
 ### Streaming Playlist URLs
 
 Web PVR Manager allows you to create M3U playlists on-the-fly from searches to enable you to stream recorded audio and video to media player software such as VLC, mplayer and ffplay.
 
-The [Web PVR Server README](webpvrold) gives examples.
+The [WPM Server README](webpvrold) gives examples.
 
 ## CGI Deployment
 
-The [Web PVR Server README](webpvrold) contains instructions.
+The [WPM Server README](webpvrold) contains instructions.
 
