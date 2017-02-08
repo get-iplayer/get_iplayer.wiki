@@ -2,7 +2,7 @@
 
 ## About
 
-The Web PVR Manager (WPM) is a Web-based search front-end to get_iplayer which allows you, through a web browser, to manage the get_iplayer PVR and start recordings. You are able to search all of the programmes indexed by get_iplayer. It also has a built-in streaming server so you can play recorded content from the web browser or using simple HTTP URLs. It automatically generates M3U playlists for any programme type so that media players can use the streams.
+The Web PVR Manager (WPM) is a Web-based search front-end to get_iplayer which allows you, through a web browser, to manage the get_iplayer PVR and start recordings. You are able to search all of the programmes indexed by get_iplayer. It also has a built-in streaming server so you can play recorded content from the web browser or using simple HTTP URLs. It can also generates M3U playlists for recorded programmes so that media players can use the streams.
 
 **THIS IS BETA CODE!!! DO NOT RUN THIS ON AN UNTRUSTED NETWORK**
 
@@ -44,8 +44,6 @@ There are several different action buttons along the top and bottom of the searc
 
 >**HEY!** - In Linux/BSD/macOS recordings are saved by default in the directory where you started the WPM service. With the Windows installer version of WPM recordings are saved by default in the `iPlayer Recordings` folder on your desktop. You can override this in your get_iplayer preferences, or you may enter a new location in the *Override Recordings Folder* field in the **Recording** settings tab.
 
-- **Play** - Select the checkbox next to the programme(s) you want to playback and click this to download an m3u playlist (you should associate m3u playlists with VLC in your browser for immediate playback).
-
 - **Queue** - Select the checkbox next to the programme(s) you want to record and click this to queue them for when the PVR next runs (i.e.by clicking 'Run PVR').
 
 - **Add Search to PVR** - Once you have added the search terms to get the list of programmes you wish to regularly record, click this button.
@@ -58,13 +56,11 @@ There are several different action buttons along the top and bottom of the searc
 
 >**HEY!** - Like the man says: Don't forget to refresh your cache before doing a search.
 
-- **Quick URL** - To record or play a BBC iPlayer audio or video URL, paste the programme episode page URL into the *Quick URL* box and click **Play** or **Record**. The correct programme type (BBC TV or BBC Radio) must also be selected.
+- **Quick URL** - To record a BBC iPlayer audio or video URL, paste the programme episode page URL into the *Quick URL* box and click **Record**. The correct programme type (BBC TV or BBC Radio) must also be selected.
 
 ### Programme Links
 
 #### Actions
-
-- **Play** - Play back a programme by clicking its *Play* link. The *Play* link generates an m3u playlist with a single programme in it. You can associate m3u playlists with VLC for immediate playback.
 
 - **Queue** - Queue a programme for recording by clicking its *Queue*.
 
@@ -77,13 +73,9 @@ There are several different action buttons along the top and bottom of the searc
 #### Information
 
 - Click the description text to retrieve full metadata for a programme
-
 - Click any underlined text to search only for that clicked text, e.g., a series name or content category.
-
 - Click a thumbnail image to go to the associated episode web site
-
 - Sort columns by clicking the headings
-
 - Add or remove columns in the search results by selecting checkboxes in the Columns settings tab
 
 ## Settings
