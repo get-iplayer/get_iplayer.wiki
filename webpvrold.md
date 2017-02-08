@@ -1,4 +1,4 @@
-## get_iplayer Web PVR Manager (Server)
+## get_iplayer Web PVR Manager (Server README)
 
 The world's most insecure web-based PVR manager for get_iplayer
 
