@@ -114,7 +114,7 @@ When you invoke an action in the WPM such as "Search", "Record" or "Add to PVR",
 
 5. Any WPM setting with a fixed set of possible values (e.g., "Download Metadata") will **always** override the equivalent CLI preference since it always has a value (one of the set). These settings must **always** be made in the WPM.
 
-6. Any CLI preference that does not have an equivalent WPM setting (e.g., "--exclude-supplier") will **always** be used by the CLI when it is invoked from the WPM.
+6. Any CLI preference that does not have an equivalent WPM setting (e.g., `--exclude-supplier`) will **always** be used by the CLI when it is invoked from the WPM.
 
 Examples:
 
