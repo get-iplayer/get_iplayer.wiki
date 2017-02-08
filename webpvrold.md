@@ -101,9 +101,9 @@ Using Ubuntu 16.04 as an example:
 
         http://localhost/iplayer?ACTION=direct&PROGTYPES=radio&PID=b00ctl6w&MODES=dashhigh1
 
-* Example: TV programme with PID=b08cw16x and MODE=hlshd1 and OUTTYPE=mp4 (native format)
+* Example: TV programme with PID=b08cw16x and MODE=hlshd1 and OUTTYPE=none (native format - mp4)
 
-        http:////localhost/iplayer?ACTION=direct&PROGTYPES=tv&PID=b08cw16x&MODES=hlshd1&OUTTYPE=mp4
+        http:////localhost/iplayer?ACTION=direct&PROGTYPES=tv&PID=b08cw16x&MODES=hlshd1&OUTTYPE=none
 
 ### Playlists of Recorded Content
 
