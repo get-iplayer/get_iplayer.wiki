@@ -1,8 +1,6 @@
 ## get_iplayer Web PVR Manager
 
-**(document from original developer - some or all content may be obsolete)**
-
-The world's most insecure web-based PVR manager and streaming proxy for get_iplayer
+The world's most insecure web-based PVR manager for get_iplayer
 
 **WARNING:** Never run this in an untrusted environment or facing the internet
 
@@ -82,8 +80,7 @@ Using Ubuntu 16.04 as an example:
 
 ### Usage
 
-* Examples below assume web server is running with CGI script at `http://localhost/iplayer`
-* Alternatively, embedded web server can be used (assuming port 1935) at `http://localhost:1935/`
+* Where examples below Web PVR Manager running with CGI script at `http://localhost/iplayer`, you can also use embedded web server (assuming port 1935) at `http://localhost:1935/`
 * You can open most of these URLs with `vlc <URL>` or `mplayer -cache=<kb> <URL>`
 * Note: Ensure you open the playlist window in VLC
 
@@ -115,11 +112,11 @@ Playlists can be manually constructed in the **Recordings** tab.
 
 * Open an M3U playlist with pre-recorded `<TYPE>` programmes with `<SEARCH>` in the name (open this with `vlc`)
 
-        http://localhost/iplayer?ACTION=playlistdirect&SEARCHFIELDS=name&SEARCH=<SEARCH>&PROGTYPES=<TYPE>
+        http://remotehost/iplayer?ACTION=playlistdirect&SEARCHFIELDS=name&SEARCH=<SEARCH>&PROGTYPES=<TYPE>
 
 * Example: Pre-recorded radio programmes with 'quiz' in the `name` field:
 
-        http://localhost/iplayer?ACTION=playlistdirect&SEARCHFIELDS=name&SEARCH=quiz&PROGTYPES=radio
+        http://remotehost/iplayer?ACTION=playlistdirect&SEARCHFIELDS=name&SEARCH=quiz&PROGTYPES=radio
 
 ### Set up crontab for PVR to run
 
