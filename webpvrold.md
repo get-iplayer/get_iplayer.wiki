@@ -93,13 +93,17 @@ Using Ubuntu 16.04 as an example:
 
 ### Direct Streaming of Recorded Content
 
-* Stream pre-recorded `<TYPE>` programme with `<PID>` and `<MODE>`
+* Stream pre-recorded `<TYPE>` programme with `<PID>` and `<MODE>` (and optional `OUTTYPE` format)
 
         http://localhost/iplayer?ACTION=direct&PROGTYPES=<TYPE>&PID=<PID>&MODES=<MODE>
 
-* Example: Radio programme with PID=b00ctl6w and MODE=dashhigh1
+* Example: Radio programme with PID=b00ctl6w and MODE=dashhigh1 (default OUTTYPE=flv)
 
         http://localhost/iplayer?ACTION=direct&PROGTYPES=radio&PID=b00ctl6w&MODES=dashhigh1
+
+* Example: TV programme with PID=b08cw16x and MODE=hlshd1 and OUTTYPE=mp4 (native format)
+
+        http:////localhost/iplayer?ACTION=direct&PROGTYPES=tv&PID=b08cw16x&MODES=hlshd1&OUTTYPE=mp4
 
 ### Playlists of Recorded Content
 
