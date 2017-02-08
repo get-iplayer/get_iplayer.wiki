@@ -87,7 +87,7 @@ Using Ubuntu 16.04 as an example:
 
 ### Usage
 
-* Where examples below Web PVR Manager running with CGI script at `http://localhost/iplayer`, you can also use embedded web server (assuming port 1935) at `http://localhost:1935/`
+* Where examples below show Web PVR Manager running with CGI script at `http://localhost/iplayer`, you can also use embedded web server (assuming port 1935) at `http://localhost:1935/`
 * You can open most of these URLs with `vlc <URL>` or `mplayer -cache=<kb> <URL>`
 * Note: Ensure you open the playlist window in VLC
 
