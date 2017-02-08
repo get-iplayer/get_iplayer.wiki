@@ -2,7 +2,7 @@
 
 ## About
 
-The Web PVR Manager (WPM) is a Web-based search front-end to get_iplayer which allows you, through a web browser, to manage the get_iplayer PVR and start recordings. You are able to search all of the programmes indexed by get_iplayer. It also has a built-in streaming proxy server so you can play get_iplayer content from the web browser or using simple HTTP URLs. It automatically generates OPML and M3U playlists for any programme type so that media players can use the streams.
+The Web PVR Manager (WPM) is a Web-based search front-end to get_iplayer which allows you, through a web browser, to manage the get_iplayer PVR and start recordings. You are able to search all of the programmes indexed by get_iplayer. It also has a built-in streaming server so you can play recorded content from the web browser or using simple HTTP URLs. It automatically generates M3U playlists for any programme type so that media players can use the streams.
 
 **THIS IS BETA CODE!!! DO NOT RUN THIS ON AN UNTRUSTED NETWORK**
 
@@ -159,11 +159,3 @@ Examples:
 		get_iplayer --prefs-add --refresh-future
 
 	This preference will **always** be overridden by the WPM.  Instead, you must set "Refresh Future Schedule" = On in the WPM.
-
-3. You may wish to convert all your radio downloads to MP3 automatically.  To do that, set the necessary preference with the CLI:
-
-		get_iplayer --prefs-add --aactomp3
-
-	Since the WPM does not support a "aactomp3" setting - and thus cannot override it - this preference will be used for all radio downloads.
-
-*Source: linuxcentre.net*
