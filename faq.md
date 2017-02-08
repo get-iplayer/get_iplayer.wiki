@@ -12,85 +12,85 @@
 <a name="basic"/>
 ### Basic Functions
 
-**How do I install get_iplayer on Linux/BSD/macOS/Windows?**
+#### How do I install get_iplayer on Linux/BSD/macOS/Windows?
 
 See: [get_iplayer Installation](installation)
 
-**How do I get help with using get_iplayer?**
+#### How do I get help with using get_iplayer?
 
 See: [Getting Help for get_iplayer](help)
 
-**I'm a complete noob. Is there a step-by-step guide to using get_iplayer?**
+#### I'm a complete noob. Is there a step-by-step guide to using get_iplayer?
 
 See: [Guides](https://squarepenguin.co.uk/guides/)
 
-**How do I start get_iplayer on Windows?**
+#### How do I start get_iplayer on Windows?
 
 See: [Windows instructions](windows)
 
-**How do I enter get_iplayer commands on Windows?**
+#### How do I enter get_iplayer commands on Windows?
 
 See: [Windows instructions](windows)
 
-**How do I search for TV programmes with get_iplayer?**
+#### How do I search for TV programmes with get_iplayer?
 
 See: [Usage and Examples](documentation#searching)
 
 Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/)
 
-**How do I record TV programmes with get_iplayer?**
+#### How do I record TV programmes with get_iplayer?
 
 See: [Usage and Examples](documentation#recording)
 
 Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/)
 
-**How do I search for radio programmes with get_iplayer?**
+#### How do I search for radio programmes with get_iplayer?
 
 See: [Usage and Examples](documentation#searching)
 
 Also see: [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
 
-**How do I record radio programmes with get_iplayer?**
+#### How do I record radio programmes with get_iplayer?
 
 See: [Usage and Examples](documentation#recording)
 
 Also see: [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
 
-**How do I change the output directory for get_iplayer recordings?**
+#### How do I change the output directory for get_iplayer recordings?
 
 See: [Usage and Examples](documentation#filenames-and-directories)
 
 Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/), [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
 
-**How do I record TV programmes with audio description?**
+#### How do I record TV programmes with audio description?
 
 See: [Usage and Examples](documentation#recording-versions)
 
 Also see: [Audio Described Programmes Guide](https://squarepenguin.co.uk/guides/downloading-audio-described-version-programmes/)
 
-**How do I record TV programmes with signing?**
+#### How do I record TV programmes with signing?
 
 See: [Usage and Examples](documentation#recording-versions)
 
 Also see: [Signed Programmes Guide](https://squarepenguin.co.uk/guides/download-signed-programmes-get_iplayer/)
 
-**How do I record a programme using its episode URL?**
+#### How do I record a programme using its episode URL?
 
 See: [Usage and Examples](documentation#recording-url)
 
 Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/), [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
 
-**How do I record a programme using its episode PID?**
+#### How do I record a programme using its episode PID?
 
 See: [Usage and Examples](documentation#recording-pid)
 
 Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/), [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
 
-**What is a PID?**
+#### What is a PID?
 
 See: [Usage and Examples](documentation#recording-pid)
 
-**How do I use the PVR functionality in get_iplayer?**
+#### How do I use the PVR functionality in get_iplayer?
 
 See: [Usage and Examples](documentation#pvr-usage)
 
@@ -99,7 +99,7 @@ Also see: [PVR Guide](https://squarepenguin.co.uk/guides/get_iplayer-pvr-guide/)
 <a name="searching"/>
 ### Troubleshooting - Searching
 
-**I can't find a programme with a get_iplayer search.  What am I doing wrong?**
+#### I can't find a programme with a get_iplayer search.  What am I doing wrong?
 
 - Did you correctly spell the programme name (or partial name) in your search string?
     
@@ -126,11 +126,11 @@ Also see: [PVR Guide](https://squarepenguin.co.uk/guides/get_iplayer-pvr-guide/)
 <a name="recording"/>
 ### Troubleshooting - Recording
 
-**What content can be recorded by get_iplayer?**
+#### What content can be recorded by get_iplayer?
 
 get_iplayer supports downloading whole episodes of TV and radio programmes broadcast on BBC linear services within the previous 30 days and made available on the iPlayer site, plus episodes of BBC Three programmes posted within the same period. get_iplayer does not support downloading news/sport videos, other embedded media, archive sites, special collections, educational material, programme clips or any other such content. It may be possible to download excluded content directly via PID or URL (see above), but such use is not supported.
 
-**I can't record a programme with get_iplayer. What am I doing wrong?**
+#### I can't record a programme with get_iplayer. What am I doing wrong?
 
 - If you are recording programmes individually, did you enter the correct episode URL or episode PID?
 
@@ -142,27 +142,27 @@ get_iplayer supports downloading whole episodes of TV and radio programmes broad
     
 - Are you downloading an RTMP (Flash) stream with rtmpdump?. This method can be unreliable and has been deprecated. Use the default settings (which utilise HLS streams) instead. See [Recording Modes Reference](modesref) for information on stream types.
 
-**How do I record HD video for TV programmes?**
+#### How do I record HD video for TV programmes?
 
 get_iplayer records HD video by default if it is available for a TV programme. See [Recording Quality](modes) for examples and more information on recording quality settings.
     
-**I have a poor internet connection and I can't record HD video. How can I record lower-quality video?**
+#### I have a poor internet connection and I can't record HD video. How can I record lower-quality video?
 
 Specify lower-quality recording mode(s). See [Recording Quality](modes) for examples and more information on recording quality settings. For example, to limit TV programmes to the best available non-HD quality, use `--tvmode=better`.
 
-**I only listen to speech radio programmes and I don't like 320kbps audio. How can I record lower-quality audio?**
+#### I only listen to speech radio programmes and I don't like 320kbps audio. How can I record lower-quality audio?
 
 Specify lower-quality recording mode(s). See [Recording Quality](modes) for examples and more information on recording quality settings. For example, to limit radio programmes to no more than 128kbps, use `--radiomode=better`.
 
-**I am outside the UK and I can't record a programme. What can I do?**
+#### I am outside the UK and I can't record a programme. What can I do?
 
 Use of get_iplayer outside the UK is not supported, with the exception of downloading lower-quality (96k and 48k) radio programmes that are available to international users. Do not ask for help downloading TV programmes or higher-quality (320k and 128k) radio programmes from outside the UK. Do not discuss methods to circumvent BBC geoblocking in get_iplayer forums. It doesn't matter what VPN/VPS/proxy you use - you may find yourself blocked by the BBC, and get_iplayer can do nothing about it.
 
-**I am in the UK, but I am using a VPN, VPS, HTTP proxy or DNS proxy and I can't record a programme. What can I do?**
+#### I am in the UK, but I am using a VPN, VPS, HTTP proxy or DNS proxy and I can't record a programme. What can I do?
 
 Use of get_iplayer with any VPN/VPS/proxy - even if you are in the UK - is not supported. If the BBC has blocked your VPN/VPS/proxy even though you are in the UK, there is nothing get_iplayer can do about it. If your VPN/VPS/proxy is causing download problems, there is nothing get_iplayer can do to work around them.
  
-**What does it mean when I see the message "WARNING: No media streams found for requested programme versions and recording modes."?**
+#### What does it mean when I see the message "WARNING: No media streams found for requested programme versions and recording modes."?
 
 - Are you outside the UK? get_iplayer attempts to detect when the BBC is blocking you, but it doesn't always work. If not, get_iplayer will see that no streams are available, but it cannot know the reason, so only the above message will be displayed.
 
@@ -170,83 +170,83 @@ Use of get_iplayer with any VPN/VPS/proxy - even if you are in the UK - is not s
     
 - In rare cases, this message may mean that the requested programme is listed on the iPlayer site, but the media streams used by get_iplayer are temporarily unavailable or have not been configured on the partner CDN sites.
 
-**Should I be concerned when I see a message similar to `non-existing SPS 0 referenced in buffering period` in get_iplayer output?**
+#### Should I be concerned when I see a message similar to `non-existing SPS 0 referenced in buffering period` in get_iplayer output?
 
 This message comes from the H.264 video decoder in ffmpeg and is printed when re-muxing MPEG-TS files to MP4. As far as is known, the condition flagged by ffmpeg does not have any effect on get_iplayer re-muxing, so you can ignore this message.
 
-**Why does the download progress display show a percentage complete noticeably less than 100% just before a download finishes?**
+#### Why does the download progress display show a percentage complete noticeably less than 100% just before a download finishes?
 
 The file sizes and bit rates provided in media stream metadata may not match the actual sizes and bit rates of the media streams themselves. Therefore, the calculated percentage complete will be <100% when the actual size is less than the size estimated from metadata. As long as the downloaded file is complete you can ignore this.
 
-**What does it mean when I see a message similar to `WARNING: Segment not available from server (99) http://...`?**
+#### What does it mean when I see a message similar to `WARNING: Segment not available from server (99) http://...`?
 
 This means that the server was unable to locate a chunk of the requested programme. It does not mean get_iplayer failed to download that chunk - it is a server error. Chunks are typically missing from only one particular stream, so downloading with different recording modes may provide a workaround. You can also wait a few days to see if the missing chunks are restored.
 
-**What does it mean when I see a message similar to `ERROR: Failed to download segment (99) http://...`?**
+#### What does it mean when I see a message similar to `ERROR: Failed to download segment (99) http://...`?
 
 This means that get_iplayer, after several retries, was unable to download a chunk of the requested programme. This may be due to server problems or upstream connectivity problems. These problems are usually transient, so delete any partial download and retry your download at a later time.
 
 <a name="installation"/>
 ### Troubleshooting - Installation
     
-**What do I do if my anti-virus software identifies the get_iplayer Windows installer, or one of its components, as being infected?**
+#### What do I do if my anti-virus software identifies the get_iplayer Windows installer, or one of its components, as being infected?
 
 Some anti-virus software may flag the installer itself, the generated uninstaller (`uninstall.exe`) or other components as infected, and thus may quarantine or auto-delete those files. Historically, these have always been false positives, but you must check with your anti-virus vendor to be certain. **Do not install get_iplayer if you are at all unsure about the contents of its Windows installer**.
 
-**Why does `sudo apt-get install get-iplayer` install an obsolete version of get_iplayer on Ubuntu/Mint?**
+#### Why does `sudo apt-get install get-iplayer` install an obsolete version of get_iplayer on Ubuntu/Mint?
 
 The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete and partially broken versions of get_iplayer. You must use the [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) to install get_iplayer on Ubuntu/Mint, or else perform a [manual installation](unix). Also see Ubuntu section in <https://github.com/get-iplayer/get_iplayer/wiki/unixpkg>.
 
 <a name="wpm"/>
 ### Troubleshooting - Web PVR Manager
 
-**Why don't any of the links in the Web PVR Manager work in Google Chrome, Opera or Firefox?**
+#### Why don't any of the links in the Web PVR Manager work in Google Chrome, Opera or Firefox?
 
 Google Chrome 53, Opera 40 and Firefox 49 implemented a change in the WHATWG HTML specification that broke most of the links in the Web PVR Manager interface. Upgrade to get_iplayer 2.97 or higher to restore functionality in those browser versions (or higher).
 
-**Why do I get an "Unknown File Type" warning dialog when launching Web PVR Manager on Windows?**
+#### Why do I get an "Unknown File Type" warning dialog when launching Web PVR Manager on Windows?
 
 Windows update KB3185319 (2016-09-13) changes the handling of internet shortcut (.url) files in certain locations. The get_iplayer installation directory is one such location, so the internet shortcut used to launch the Web PVR Manager in your browser generates an "Unknown File Type". warning dialog. You can simply click "Open" in the warning dialog to launch the Web PVR Manager as normal. Upgrade to get_iplayer 2.97 or higher to avoid the warning dialog altogether.
 
-**On Windows, after I auto-run my PVR list (using the PVR Run tab) for an extended period, the WPM dies with the error `Cannot fork at line xxx`. What can I do to prevent that?**
+#### On Windows, after I auto-run my PVR list (using the PVR Run tab) for an extended period, the WPM dies with the error `Cannot fork at line xxx`. What can I do to prevent that?
 
 Upgrade to get_iplayer 2.96 or higher.
 
-**When I run my PVR list, the progress information for each programme isn't displayed until the entire programme has been downloaded. Why don't I see a progress bar for each download?**
+#### When I run my PVR list, the progress information for each programme isn't displayed until the entire programme has been downloaded. Why don't I see a progress bar for each download?
 
 Upgrade to get_iplayer 2.96 or higher.
 
-**How do I delete entries from the Recordings tab?**
+#### How do I delete entries from the Recordings tab?
 
 The Recordings contains your download history. When you select entries in the Recordings tab and click "Delete", the associated media files are deleted from disk and the entries are greyed out. However, the entries are not removed from your download history. This prevents you from re-downloading a programme you already downloaded. There is generally no need to remove entries from your download history. If you wish to force a deleted programme to be re-downloaded, use the "Force Recording" option. If you really can't abide the presence of old entries in the Recordings tab, you must edit the download history file directly to remove them. The file is typically located at `$HOME/.get_iplayer/download_history` (Unix/macOS) or `C:\Users\<username>\.get_iplayer\download_history` (Windows).
 
 <a name="advanced"/>
 ### Advanced Topics
 
-**How do I convert a radio programme into an MP3 file?**
+#### How do I convert a radio programme into an MP3 file?
 
 The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](documentation#custom-commands) in documentation.
 
-**How do I repackage audio and video from a TV programme into an MKV file?**
+#### How do I repackage audio and video from a TV programme into an MKV file?
 
 The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](documentation#custom-commands) in documentation.
 
-**How do I repackage audio and video from a TV programme into an AVI file?**
+#### How do I repackage audio and video from a TV programme into an AVI file?
 
 The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](documentation#custom-commands) in documentation.
 
-**How do I create .nfo files for Kodi?**
+#### How do I create .nfo files for Kodi?
 
 See [custom command examples](documentation#custom-commands) in documentation.
     
-**How do I record an entire series?**
+#### How do I record an entire series?
 
 If the series is still ongoing and episodes are available in get_iplayer search results, then catch up by downloading episodes normally. You can also use the PVR functionality to record an ongoing series. You can download episodes individually via PID or URL if they do not appear in search results. If the series is still available on iPlayer but the episodes have expired from the get_iplayer index cache, see [recursive recording examples](documentation#recording-recursive) for information on using `--pid-recursive` to download all episodes in a series.
 
-**Where is the download history stored?**
+#### Where is the download history stored?
 
 The download history is stored in a file named `download_history` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\<username>\.get_iplayer` for Windows.
 
-**Can I run multiple instances of get_iplayer?**
+#### Can I run multiple instances of get_iplayer?
 
 Yes. You can open multiple command prompts and run get_iplayer in each one. This may make better use of your available bandwidth. But - this does **NOT** work with pvr functionality. Only one instance of `get_iplayer --pvr` (or the Web PVR Manager) can be run.
