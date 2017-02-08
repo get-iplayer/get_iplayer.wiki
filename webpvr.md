@@ -8,11 +8,11 @@ The Web PVR Manager (WPM) is a Web-based search front-end to get_iplayer which a
 
 ## Installation
 
-See the [get_iplayer installation page](installation) for instructions on how to install and run the WPM.  Bear in mind that the WPM is a front end for the get_iplayer command-line interface (CLI), so you must install the CLI, its related Perl modules and the necessary external applications along with the WPM.  In particular, note that [ffmpeg](http://ffmpeg.org) and [rtmpdump](http://rtmpdump.mplayerhq.hu/) are required for streaming or recording of the Flash streams that comprise the bulk of BBC iPlayer content.
+See the [get_iplayer installation page](installation) for instructions on how to install and run the WPM.  Bear in mind that the WPM is a front end for the get_iplayer command-line interface (CLI), so you must install the CLI, its related Perl modules and the necessary external applications along with the WPM.  In particular, note that [ffmpeg](http://ffmpeg.org) is required for recording and streaming programmes.
 
 Windows users should download and run the latest [get_iplayer installer](https://github.com/get-iplayer/get_iplayer_win32/releases/latest), which will set up everything you need.  You can launch the WPM from `All Programs -> get_iplayer -> Web PVR Manager` on the Start Menu (`All Apps -> get_iplayer -> Web PVR Manager` on Windows 10) or the `Web PVR Manager` tile in the Windows 8 Start screen.
 
-It is also recommended to install [VLC Media Player](http://www.videolan.org/vlc/) to use with the **Play** links (see below).
+It is also recommended to install [VLC Media Player](http://www.videolan.org/vlc/) to use with the **Play** and **Play File** links (see below).
 
 ## Usage
 
@@ -100,36 +100,6 @@ When you change settings, use the buttons beneath the settings tabs to apply the
 
 - **NOTE:** When using the stream, playlist or play links directly, cookies are not sent and the settings are not applied.
 
-## Streaming
-
-### Direct Streaming URLs
-
-Web PVR Manager allows you to stream audio and video to media player software such as VLC, mplayer, ffplay and hardware streamers such as the Logitech Squeezebox by creating URLs for the following:
-
-- Stream BBC iPlayer programmes directly from the Internet as FLV streams
-
-- Stream pre-recorded programmes losslessly or by transcoding on-the-fly
-
-- Stream mp3 files using the localfiles get_iplayer plugin
-
-The [original README](webpvrold) gives examples.
-
-### Automatic Playlist URLs
-
-Web PVR Manager allows you to create M3U playlists on-the-fly from searches to enable you to stream audio and video to media player software such as VLC, mplayer, ffplay and hardware streamers such as the Logitech Squeezebox. These playlist URLs can:
-
-- Create playlists of currently available programmes based on user defined search criteria
-
-- Create playlists of pre-recorded programmes based on user defined search criteria
-
-- Create OPML playlists which can be used to selectively navigate on devices like the Logitech Squeezebox
-
-The [original README](webpvrold) gives examples.
-
-## CGI Deployment
-
-The [original README](webpvrold) contains instructions.
-
 ## Relationship to CLI
 
 When you invoke an action in the WPM such as "Search", "Record" or "Add to PVR", behind the scenes the WPM constructs a command string and runs the get_iplayer CLI just as if you typed the equivalent command at a prompt.  However, the WPM was designed as a standalone, simpler - and more limited - interface to get_iplayer, and thus lacks a number of  options available to the CLI.  The WPM also was designed to maintain its own configuration settings separate from preferences set with the CLI using `--prefs-add`.   It is strongly recommended that if you are a WPM user you do all your configuration in the WPM.  However, there are some very particular cases where CLI preferences may be required.  Below is list of considerations to keep in mind if you attempt to use CLI preferences from the WPM.
@@ -144,13 +114,13 @@ When you invoke an action in the WPM such as "Search", "Record" or "Add to PVR",
 
 5. Any WPM setting with a fixed set of possible values (e.g., "Download Metadata") will **always** override the equivalent CLI preference since it always has a value (one of the set). These settings must **always** be made in the WPM.
 
-6. Any CLI preference that does not have an equivalent WPM setting (e.g., "aactomp3") will **always** be used by the CLI when it is invoked from the WPM.
+6. Any CLI preference that does not have an equivalent WPM setting (e.g., "--exclude-supplier") will **always** be used by the CLI when it is invoked from the WPM.
 
 Examples:
 
-1. You may wish to permanently exclude BBC Three from your search results.  To do that, set the necessary preference with the CLI:
+1. You may wish to permanently exclude CBeebies from your search results.  To do that, set the necessary preference with the CLI:
 
-		get_iplayer --prefs-add --exclude-channel "BBC Three"
+		get_iplayer --prefs-add --exclude-channel "CBeebies"
 
 	However, if you enter any value in the "Exclude Channels Containing" setting in the WPM, it will override your CLI preference.  It will **not** be added to it.  It is strongly recommended that you make this and similar settings in the WPM.
 
@@ -159,3 +129,22 @@ Examples:
 		get_iplayer --prefs-add --refresh-future
 
 	This preference will **always** be overridden by the WPM.  Instead, you must set "Refresh Future Schedule" = On in the WPM.
+
+## Streaming
+
+### Direct Streaming URLs
+
+Web PVR Manager allows you to stream recorded audio and video to media player software such as VLC, mplayer and ffplay
+
+The [Web PVR Server README](webpvrold) gives examples.
+
+### Streaming Playlist URLs
+
+Web PVR Manager allows you to create M3U playlists on-the-fly from searches to enable you to stream recorded audio and video to media player software such as VLC, mplayer and ffplay.
+
+The [Web PVR Server README](webpvrold) gives examples.
+
+## CGI Deployment
+
+The [Web PVR Server README](webpvrold) contains instructions.
+
