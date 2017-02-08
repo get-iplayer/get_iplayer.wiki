@@ -78,6 +78,13 @@ Using Ubuntu 16.04 as an example:
 * Access using `http://<virtualhost>/iplayer`
 * Recordings will be in `/var/www/webpvr/output`
 
+#### Set up crontab for PVR to run (optional)
+
+* Example assumes Apache user/group is www-data/www-data
+* Add a line in /etc/crontab to run the pvr daily:
+
+        * 0 * * * www-data /var/www/webpvr/get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --pvr 2>/dev/null
+
 ### Usage
 
 * Where examples below Web PVR Manager running with CGI script at `http://localhost/iplayer`, you can also use embedded web server (assuming port 1935) at `http://localhost:1935/`
@@ -117,13 +124,6 @@ Playlists can be manually constructed in the **Recordings** tab.
 * Example: Pre-recorded radio programmes with 'quiz' in the `name` field:
 
         http://remotehost/iplayer?ACTION=playlistdirect&SEARCHFIELDS=name&SEARCH=quiz&PROGTYPES=radio
-
-### Set up crontab for PVR to run
-
-* Example assumes Apache user/group is www-data/www-data
-* Add a line in /etc/crontab to run the pvr:
-
-        0 * * * * www-data /var/www/webpvr/get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --pvr 2>/dev/null
 
 ### Caveats
 
