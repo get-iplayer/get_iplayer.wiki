@@ -12,7 +12,7 @@ See the [get_iplayer installation page](installation) for instructions on how to
 
 Windows users should download and run the latest [get_iplayer installer](https://github.com/get-iplayer/get_iplayer_win32/releases/latest), which will set up everything you need.  You can launch the WPM from `All Programs -> get_iplayer -> Web PVR Manager` on the Start Menu (`All Apps -> get_iplayer -> Web PVR Manager` on Windows 10) or the `Web PVR Manager` tile in the Windows 8 Start screen.
 
-It is also recommended to install [VLC Media Player](http://www.videolan.org/vlc/) to use with the **Play** and **Play File** links (see below).
+It is also recommended to install [VLC Media Player](http://www.videolan.org/vlc/) to use with the **Play** and **Play File** links in the **Recordings** tab.
 
 ## Usage
 
