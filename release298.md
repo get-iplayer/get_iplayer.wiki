@@ -122,6 +122,7 @@ The features below were deprecated in get_iplayer 2.95 and have now been removed
 	- There are many applications available that can convert get_iplayer output files to MP3/AVI/MKV
 	- CLI converters can be used with `--command`
 - Built-in support for alternative metadata formats (Kodi/Freevo/MythTV)
+        - `--metadata=generic` is the only metadata option now available
 	- See custom command examples in documentation for alternative method to create Kodi .nfo files
 - Built-in support for alternative search results formats (HTML/Freevo/MythTV)
 - Multimode recording
