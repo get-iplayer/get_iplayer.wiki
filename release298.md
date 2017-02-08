@@ -116,7 +116,7 @@ The features below were deprecated in get_iplayer 2.95 and have now been removed
 - Streaming of on-demand programmes
 	- Includes removal of "Play" links in Web PVR search results
 	- Web PVR can still stream downloaded programmes
-- ID3 metadata tagging
+- ID3 metadata tagging (for MP3 files)
 - Built-in support for alternative media output formats or containers (MP3/AVI/MKV)
 	- See custom command examples in documentation for some alternatives
 	- There are many applications available that can convert get_iplayer output files to MP3/AVI/MKV
