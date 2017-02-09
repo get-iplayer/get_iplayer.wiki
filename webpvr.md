@@ -75,7 +75,7 @@ Each item in search results has several action links:
 Further information can be displaye for each item in search results:
 
 - Click the description text to retrieve full metadata for a programme
-- Click any underlined text to search only for that clicked text, e.g., a series name or content category.
+- Click any underlined text to search only for that clicked text, e.g., a series name.
 - Click a thumbnail image to go to the associated episode web site
 - Sort columns by clicking the headings
 - Add or remove columns in the search results by selecting checkboxes in the *Columns* settings tab
