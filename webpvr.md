@@ -44,9 +44,9 @@ There are several different action buttons along the top and bottom of the searc
 
 - **Record** - Select the checkbox next to the programme(s) you want to record and click this for immediate recording in a separate browser tab.
 
->In Linux/BSD/macOS recordings are saved by default in the directory where you started the WPM service. With the Windows installer version of WPM recordings are saved by default in the `iPlayer Recordings` folder on your desktop. You can override this in your get_iplayer preferences, or you may enter a new location in the *Override Recordings Folder* field in the **Recording** settings tab.
+>In Linux/BSD/macOS recordings are saved by default in the directory where you started the WPM service. With the Windows installer version of WPM recordings are saved by default in the `iPlayer Recordings` folder on your desktop. You can specify the output directory in your get_iplayer preferences, or you may enter a new location in the *Override Recordings Folder* field in the **Recording** settings tab.
 
-- **Queue** - Select the checkbox next to the programme(s) you want to record and click this to queue them for when the PVR next runs (i.e., by clicking **Run PVR**).
+- **Queue** - Select the checkbox next to the programme(s) you want to record and click this button to queue them for when the PVR next runs (i.e., by clicking **Run PVR**).
 
 - **Add Search to PVR** - Once you have added the search terms to get the list of programmes you wish to regularly record, click this button.
 
