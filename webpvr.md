@@ -27,9 +27,9 @@ It is also recommended to install [VLC Media Player](http://www.videolan.org/vlc
 There are several different tabs along the top of the page to navigate the different WPM pages:
 
 - **Search** - Shows you a list of all **available** programmes that match your default options. Use any of the search criteria presented, enter a search term then click the **Search** button below (select the **Advanced Search** tab to get more search options).
-- **Recordings** - Shows you a list of all **recorded** programmes (this view is generated from your get_iplayer download history). Use any of the search criteria presented, enter a search term then click the **Search** button (select the **Advanced Search** tab to get more search options). The **Recordings** page is where you play your recorded programmes. See "Recordings Page" below.
+- **Recordings** - Shows you a list of all **recorded** programmes (this view is generated from your get_iplayer download history). Use any of the search criteria presented, enter a search term, then click the **Search** button (select the **Advanced Search** tab to get more search options). You can play your recorded programmes from the search results. See "Recordings Page" below.
 - **PVR List** - Shows you a list of currently saved PVR searches or queued recordings. You can delete PVR searches by selecting the desired entries and clicking the **Delete** button. Click the name of a PVR search to edit it.
-- **Run PVR** - Runs the PVR immediately in a new tab - make sure you wait for it to fully complete before closing the browser screen. If you do not close the tab it will automatically run the PVR every 4 hours.
+- **Run PVR** - Runs the PVR immediately in a new tab - make sure you wait for it to fully complete before closing the browser tab. If you do not close the tab it will automatically run the PVR every 4 hours.
 - **Help** - Sends you here.
 
 ## Search Page
@@ -50,7 +50,7 @@ There are several different action buttons along the top and bottom of the searc
 
 - **Add Search to PVR** - Once you have added the search terms to get the list of programmes you wish to regularly record, click this button.
 
->The queued recordings and PVR searches that you add will only actually be recorded when you click the **Run PVR** button at the top of the page.
+>The queued recordings and PVR searches that you add will only actually be recorded when you click the **Run PVR** tab at the top of the page.
 
 - **Refresh Cache** - You must regularly refresh the programme cache to see new programmes. Clicking this button opens another tab or window that refreshes the list of programmes from the online feeds of the selected programme types. If you leave it open it will auto-refresh every hour unless you override the settings.
 
@@ -72,7 +72,7 @@ Each item in search results has several action links:
 
 ### Programme Information
 
-Further information can be displaye for each item in search results:
+Further information can be displayed for each item in search results:
 
 - Click the description text to retrieve full metadata for a programme
 - Click any underlined text to search only for that clicked text, e.g., a series name.
