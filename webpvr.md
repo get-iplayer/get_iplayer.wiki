@@ -27,8 +27,8 @@ It is also recommended to install [VLC Media Player](http://www.videolan.org/vlc
 There are several different tabs along the top of the page to navigate the different WPM pages:
 
 - **Search** - Shows you a list of all **available** programmes that match your default options. Use any of the search criteria presented, enter a search term then click the **Search** button below (select the **Advanced Search** tab to get more search options).
-- **Recordings** - Shows you a list of all **recorded** programmes (this view is generated from your get_iplayer download history). Use any of the search criteria presented, enter a search term then click the **Search** button (select the **Advanced Search** tab to get more search options). You can delete downloaded files by selecting the desired entries and clicking the **Delete** button. The files will be deleted, but the entries will remain visible (greyed out) in your recording history. If the **Actions** column is empty, it means the file has been deleted (or relocated). The **Recordings** page is where you play your recorded programmes. See "Recordings Page" below.
-- **PVR List** - Shows you a list of currently saved PVR searches or queued recordings. You can delete PVR searches by selecting the desired entries and clicking the **Delete** button.
+- **Recordings** - Shows you a list of all **recorded** programmes (this view is generated from your get_iplayer download history). Use any of the search criteria presented, enter a search term then click the **Search** button (select the **Advanced Search** tab to get more search options). The **Recordings** page is where you play your recorded programmes. See "Recordings Page" below.
+- **PVR List** - Shows you a list of currently saved PVR searches or queued recordings. You can delete PVR searches by selecting the desired entries and clicking the **Delete** button. Click the name of a PVR search to edit it.
 - **Run PVR** - Runs the PVR immediately in a new tab - make sure you wait for it to fully complete before closing the browser screen. If you do not close the tab it will automatically run the PVR every 4 hours.
 - **Help** - Sends you here.
 
