@@ -11,7 +11,7 @@
 
 ## Fixed
 
-- Implemented a workaround for a BBC change in DASH stream manifests. That change broke downloading of all DASH streams (**dvf** and **daf** recording modes) for programmes broadcast on or after 8 Feb. The problem manifested as an initial warning: 
+- Implemented a fix for a BBC change in DASH stream manifests. That change broke downloading of all DASH streams (**dvf** and **daf** recording modes) for programmes broadcast on or after 8 Feb. The problem manifested as an initial warning: 
 
 		WARNING: Failed to download segment [0]) 
 
