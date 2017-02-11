@@ -10,7 +10,7 @@
 |`--no-tag`|notag&#160;(0/1)|Do not tag downloaded programmes
 |`--tag-format-show`|tag_formatshow (string)|Format template for programme name in metadata (use [substitution parameters](documentation#substitution-parameters)). Default: `<name>`
 |`--tag-format-title`|tag_formattitle (string)|Format template for episode title in metadata (use [substitution parameters](documentation#substitution-parameters)). Default: `<episodeshort>`
-|`--tag-isodate`|tag_isodate&#160;(0/1)|Use ISO8601 dates (YYYY-MM-DD) in album/show names and track title
+|`--tag-isodate`|tag_isodate&#160;(0/1)|Use ISO8601 dates (YYYY-MM-DD) in programme names and episode titles
 |`--tag-podcast`|tag_podcast&#160;(0/1)|Tag downloaded radio and tv programmes as iTunes podcasts
 |`--tag-podcast-radio`|tag_podcast_radio&#160;(0/1)|Tag only downloaded radio programmes as iTunes podcasts
 |`--tag-podcast-tv`|tag_podcast_tv&#160;(0/1)|Tag only downloaded tv programmes as iTunes podcasts
