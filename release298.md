@@ -39,7 +39,7 @@ There haven't been any more reports of the corrupted **hls** streams that were c
 
 ### 2. Use new --fps50 option to access 50fps streams
 
-Access to 50fps TV streams is now configured with a new `--fps50` option. If you use that option, 50fps streams will be used in preference to 25fps streams where both are available for a given video size. Without the `--fps50` option, 50fps streams will never be used.
+Access to 50fps TV streams is now configured with a new `--fps50` option. If you use that option, 50fps streams will be used in preference to 25fps streams where both are available for a given video size. Without the `--fps50` option, 50fps streams will never be used unless you specify the associated recording modes specifically.
 
 - With `--tvmode=hvf` or `--tvmode=dvf`, no HD streams will be available without `--fps50` since there are no HD 25fps streams for those formats.
 - Some programmes that are not available in HD may have a 704x396@50fps stream. But, since it will typically not have the best video size available - and thus won't be used by defauilt - you will need to target that 50fps stream explicitly by using `--tvmode=good --fps50`.
