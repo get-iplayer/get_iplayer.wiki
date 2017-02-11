@@ -67,7 +67,7 @@ The table below describes the scheme used to convert get_iplayer metadata into t
 
 4. Year taken from `<dldate>`, e.g.: (C) 2011 British Broadcasting Corporation, all rights reserved
 
-5. `<title>` used if `--tag-fulltitle` given
+5. Use `--tag-format-title="<title>"` for full title
 
 6. *BBC TV*, *BBC Radio*
 
