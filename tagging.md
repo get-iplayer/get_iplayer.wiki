@@ -33,10 +33,10 @@ The table below describes the scheme used to convert get_iplayer metadata into t
 |stik<sup>2</sup>|`<ext>`|`--stik`|stik|Options:Media&#160;Kind
 |advisory<sup>3</sup>|`<guidance>`|`--advisory`|rtng|Summary:Advisory
 |copyright<sup>4</sup>|`<dldate>`|`--copyright`|cprt|Summary:Copyright
-|title|`<episode>`<sup>5</sup>|`--title`|©nam|Info:Name
+|title|`<episode>`<sup>5</sup>|`--title`|©nam|Info:Song/Title
 |artist|`<channel>`|`--artist`|©ART|Info:Artist
 |albumArtist|BBC `<type>`<sup>6</sup>|`--albumArtist`|aART|Info:Album&#160;Artist
-|album|`<name>`|`--album`|©alb|Info:Album
+|album|`<name>`|`--album`|©alb|Info:Album/Programme
 |grouping|`<categories>`|`--grouping`|©grp|Info:Grouping
 |composer|BBC iPlayer|`--composer`|©wrt|Info:Composer
 |comment|`<descshort>`|`--comment`|©cmt|Info:Comments
