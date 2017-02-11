@@ -69,7 +69,7 @@ The table below describes the scheme used to convert get_iplayer metadata into t
 
 5. `<title>` used if `--tag-fulltitle` given
 
-6. *BBC TV*, *BBC Radio*, *BBC Podcast*
+6. *BBC TV*, *BBC Radio*
 
 7. First item in `<categories>` used unless it is one of: ("Films", "Sign Zone", "Audio Described", "Northern Ireland", "Scotland", "Wales", "England"), in which case second item is used.  If `<categories>` is empty, set to *get_iplayer*
 
