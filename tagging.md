@@ -33,31 +33,31 @@ The table below describes the scheme used to convert get_iplayer metadata into t
 |stik<sup>2</sup>|`<ext>`|`--stik`|stik|Options:Media&#160;Kind
 |advisory<sup>3</sup>|`<guidance>`|`--advisory`|rtng|Summary:Advisory
 |copyright<sup>4</sup>|`<dldate>`|`--copyright`|cprt|Summary:Copyright
-|title|`<episode>`<sup>5</sup>|`--title`|©nam|Info:Name
+|title|`<episodeshort>`|`--title`|©nam|Info:Name
 |artist|`<channel>`|`--artist`|©ART|Info:Artist
-|albumArtist|BBC `<type>`<sup>6</sup>|`--albumArtist`|aART|Info:Album&#160;Artist
+|albumArtist|BBC `<type>`<sup>5</sup>|`--albumArtist`|aART|Info:Album&#160;Artist
 |album|`<name>`|`--album`|©alb|Info:Album
 |grouping|`<categories>`|`--grouping`|©grp|Info:Grouping
 |composer|BBC iPlayer|`--composer`|©wrt|Info:Composer
 |comment|`<descshort>`|`--comment`|©cmt|Info:Comments
-|genre<sup>7</sup>|`<categories>`|`--genre`|©ge|Info:Genre
-|year|`<firstbcast>`<sup>8</sup>|`--year`|©day|Info:Year
+|genre<sup>6</sup>|`<categories>`|`--genre`|©ge|Info:Genre
+|year|`<firstbcast>`<sup>7</sup>|`--year`|©day|Info:Year
 |tracknum|`<episodenum>`|`--tracknum`|trkn|Info:Track&#160;Number
 |disk|`<seriesnum>`|`--disk`|disk|Info:Disc&#160;Number
-|lyrics|`<desc>`<sup>9</sup>|`--lyrics`|©lyr|Lyrics
+|lyrics|`<desc>`<sup>8</sup>|`--lyrics`|©lyr|Lyrics
 |description|`<descshort>`|`--description`|desc|Video:Description
-|longDescription|`<desc>`|`--longdesc`<sup>10</sup>&#160;*OR*<br/>`--longDescription`<sup>11</sup>|ldes|(Hidden):Long&#160;Description
-|hdvideo<sup>12</sup>|`<mode>`|`--hdvideo`<sup>13</sup>|hdvd|(Browser):HD&#160;Icon
+|longDescription|`<desc>`|`--longdesc`<sup>9</sup>&#160;*OR*<br/>`--longDescription`<sup>10</sup>|ldes|(Hidden):Long&#160;Description
+|hdvideo<sup>11</sup>|`<mode>`|`--hdvideo`<sup>12</sup>|hdvd|(Browser):HD&#160;Icon
 |TVShowName|`<name>`|`--TVShowName`|tvsh|Video:Show
-|TVEpisode|`<senum>`<sup>14</sup>|`--TVEpisode`|tven|Video:Episode&#160;ID
+|TVEpisode|`<senum>`<sup>13</sup>|`--TVEpisode`|tven|Video:Episode&#160;ID
 |TVSeasonNum|`<seriesnum>`|`--TVSeasonNum`|tvsh|Video:Season&#160;Number
 |TVEpisodeNum|`<episodenum>`|`--TVEpisodeNum`|tves|Video:Episode&#160;Number
 |TVNetwork|`<channel>`|`--TVNetwork`|tvnn|(Hidden):TV&#160;Network
 |artwork|`<thumbfile>`|`--artwork`|covr|Artwork
-|podcastFlag<sup>15</sup>|true|`--podcastFlag`|pcst|Options:Media&#160;Kind
-|category<sup>15</sup>|`<categories>`<sup>16</sup>|`--category`|catg|(Hidden):Podcast&#160;Category
-|keyword<sup>15</sup>|`<categories>`|`--keyword`|keyw|(Hidden):Podcast&#160;Keywords
-|podcastGUID<sup>15</sup>|`<player>`|`--podcastGUID`|egid|(Hidden):Podcast&#160;GUID
+|podcastFlag<sup>14</sup>|true|`--podcastFlag`|pcst|Options:Media&#160;Kind
+|category<sup>14</sup>|`<categories>`<sup>15</sup>|`--category`|catg|(Hidden):Podcast&#160;Category
+|keyword<sup>14</sup>|`<categories>`|`--keyword`|keyw|(Hidden):Podcast&#160;Keywords
+|podcastGUID<sup>14</sup>|`<player>`|`--podcastGUID`|egid|(Hidden):Podcast&#160;GUID
 
 1. Full list of substitution parameters may be found [here](documentation#substitution-parameters).
 
@@ -67,26 +67,24 @@ The table below describes the scheme used to convert get_iplayer metadata into t
 
 4. Year taken from `<dldate>`, e.g.: (C) 2011 British Broadcasting Corporation, all rights reserved
 
-5. `<title>` used if `--tag-fulltitle` given
+5. *BBC TV*, *BBC Radio*
 
-6. *BBC TV*, *BBC Radio*
+6. First item in `<categories>` used unless it is one of: ("Films", "Sign Zone", "Audio Described", "Northern Ireland", "Scotland", "Wales", "England"), in which case second item is used.  If `<categories>` is empty, set to *get_iplayer*
 
-7. First item in `<categories>` used unless it is one of: ("Films", "Sign Zone", "Audio Described", "Northern Ireland", "Scotland", "Wales", "England"), in which case second item is used.  If `<categories>` is empty, set to *get_iplayer*
+7. If `<firstbcast>` is not valid date, current date is used
 
-8. If `<firstbcast>` is not valid date, current date is used
+8. `<player>` and `<web>` appended if present
 
-9. `<player>` and `<web>` appended if present
+9. `--tag-longdesc` required for compatible AtomicParsley version
 
-10. `--tag-longdesc` required for compatible AtomicParsley version
+10. `--tag-longdescription` required for compatible AtomicParsley version
 
-11. `--tag-longdescription` required for compatible AtomicParsley version
+11. *true* if `<mode>` contains "hd", *false* otherwise
 
-12. *true* if `<mode>` contains "hd", *false* otherwise
+12. `--tag-hdvideo` required for compatible AtomicParsley version
 
-13. `--tag-hdvideo` required for compatible AtomicParsley version
+13. If `<senum>` empty, `<pid>` is used
 
-14. If `<senum>` empty, `<pid>` is used
+14. `--tag-podcast` required
 
-15. `--tag-podcast` required if `<type>` != "podcast"
-
-16. Uses same rules as genre [6]
+15. Uses same rules as genre [6]
