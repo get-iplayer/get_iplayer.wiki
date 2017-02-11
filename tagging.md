@@ -18,7 +18,7 @@
 
 #### Obsolete AtomicParsley
 
-Some Linx/Unix distros ship obsolete versions of AtomicParsley. Tagging will likely fail on large files (>4GB) if you are using AtomicParsley < 0.94. See the [AtomicParsley Bitbucket repository](https://bitbucket.org/wez/atomicparsley) for instructions on building an up-to-date version. If you use Windows or macOS and follow the [installation instructions](installation), you will have an up-to-date build of AtomicParsley.
+Some Linux/BSD distros ship obsolete versions of AtomicParsley. Tagging will likely fail on large files (>4GB) if you are using AtomicParsley < 0.94. See the [AtomicParsley Bitbucket repository](https://bitbucket.org/wez/atomicparsley) for instructions on building an up-to-date version. If you use Windows or macOS and follow the [installation instructions](installation), you will have an up-to-date build of AtomicParsley.
 
 #### Content Encoding
 
