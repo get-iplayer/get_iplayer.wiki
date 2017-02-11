@@ -77,16 +77,16 @@ The table below describes the scheme used to convert get_iplayer metadata into t
 
 9. `<player>` and `<web>` appended if present
 
-10. `--tag-longdesc` required for compatible AtomicParsley version
+10. Not available with all AtomicParsley versions
 
-11. `--tag-longdescription` required for compatible AtomicParsley version
+11. Not available with all AtomicParsley versions
 
 12. *true* if `<mode>` contains "hd", *false* otherwise
 
-13. `--tag-hdvideo` required for compatible AtomicParsley version
+13. Not available with all AtomicParsley versions
 
 14. If `<senum>` empty, `<pid>` is used
 
-15. `--tag-podcast` required if `<type>` != "podcast"
+15. `--tag-podcast` required
 
 16. Uses same rules as genre [6]
