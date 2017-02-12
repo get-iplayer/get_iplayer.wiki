@@ -52,7 +52,7 @@ TV modes remapped:
 
 		hlshigh   -> hlsstd
 		hlslow    -> hlsxstd
-		hvfvhigh  -> hvfhigh (NOTE: This is a bug. hvfvhigh should be remapped to hvfxsd. Amend your preferences if necessary.)
+		hvfvhigh  -> hvfhigh (NOTE: This is a bug. hvfvhigh should be remapped to hvfxsd. Fixed in 2.99.)
 		hvfstd    -> hvflow
 		flashhigh -> flashstd
 		flashlow  -> flashxstd
