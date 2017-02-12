@@ -51,7 +51,8 @@ The `--fps50` option configures get_iplayer to use 50fps streams where available
 |960x540|50|3 Mbps|`get_iplayer --prefs-add --tvmode=better --fps50`|
 |704x396|50|1.7 Mbps|`get_iplayer --prefs-add --tvmode=good --fps50`|50fps not available for all programmes at this size
 
-**NOTE**: For TV, the bit rate of available streams may vary at a given quality level. The best variants are always tried first. Higher-quality streams may not be available for all programmes.
+**NOTE**: For TV, the bit rate of available streams may vary at a given quality level. The best variants are always tried first. Higher-quality streams may not be available for all programmes. It is also possible that there may be TV programmes with HD (1280x720) streams only available with `--fps50`.
+
 
 #### Radio
 
