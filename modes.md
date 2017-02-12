@@ -34,7 +34,7 @@ You can enforce maximum quality levels by adding the necessary settings to your 
 
 #### TV
 
-|Size|Max FPS|Max Bit Rate|Max Quality Configuration|Notes
+|Max Size|Max FPS|Max Bit Rate|Max Quality Configuration|Notes
 |---|---|---|---|---
 |1280x720|25|2.3 Mbps|`get_iplayer --prefs-add --tvmode=best`|default
 |960x540|25|1.7 Mbps|`get_iplayer --prefs-add --tvmode=better`|
@@ -45,7 +45,7 @@ You can enforce maximum quality levels by adding the necessary settings to your 
 
 The `--fps50` option configures get_iplayer to use 50fps streams where available (with fallback to 25fps):
 
-|Size|Max FPS|Max Bit Rate|Max Quality Configuration|Notes
+|Max Size|Max FPS|Max Bit Rate|Max Quality Configuration|Notes
 |---|---|---|---|---
 |1280x720|50|5 Mbps|`get_iplayer --prefs-add --tvmode=best --fps50`|default with `--fps50`
 |960x540|50|3 Mbps|`get_iplayer --prefs-add --tvmode=better --fps50`|
@@ -70,7 +70,7 @@ The `--fps50` option configures get_iplayer to use 50fps streams where available
 
 You can use the `--modes` option to configure the maximum quality level for both TV and radio. If you do so, you should employ separate quality levels for TV and radio, using a "tv" or "radio" prefix as appropriate. The table below assumes you wish to always download the best available radio streams while adjusting the maximum quality for TV, but the maximum quality for radio can be adjusted independently.
 
-|Size|Max FPS|Max Bit Rate|Max Quality Configuration|Notes
+|Max Size|Max FPS|Max Bit Rate|Max Quality Configuration|Notes
 |---|---|---|---|---
 |1280x720|25|2.3 Mbps|`get_iplayer --prefs-add --modes=tvbest,radiobest`|default
 |960x540|25|1.7 Mbps|`get_iplayer --prefs-add --modes=tvbetter,radiobest`|
@@ -81,7 +81,7 @@ You can use the `--modes` option to configure the maximum quality level for both
 
 The `--fps50` option configures get_iplayer to use 50fps streams where available (with fallback to 25fps):
 
-|Size|Max FPS|Max Bit Rate|Max Quality Configuration|Notes
+|Max Size|Max FPS|Max Bit Rate|Max Quality Configuration|Notes
 |---|---|---|---|---
 |1280x720|50|5 Mbps|`get_iplayer --prefs-add --modes=tvbest,radiobest --fps50`|default with `--fps50`
 |960x540|50|3 Mbps|`get_iplayer --prefs-add --modes=tvbetter,radiobest --fps50`|
@@ -93,7 +93,7 @@ NOTE: Do not insert spaces between mode values
 
 For the Web PVR Manager, use the **Recording Modes** field. The Web PVR Manager uses `--modes` behind the scenes, so configuration is much the same as the combined TV and radio settings. After entering the desired values in the **Recording Modes** field, click **Save As Default** to apply the new settings to all recordings. The table below assumes you wish to always download the best available radio streams while adjusting the maximum quality for TV, but the maximum quality for radio can be adjusted independently. 
 
-|Size|Max FPS|Max Bit Rate|Max Quality Configuration|Notes
+|Max Size|Max FPS|Max Bit Rate|Max Quality Configuration|Notes
 |---|---|---|---|---
 |1280x720|25|2.3 Mbps|`tvbest,radiobest`|default
 |960x540|25|1.7 Mbps|`tvbetter,radiobest`|
@@ -104,7 +104,7 @@ For the Web PVR Manager, use the **Recording Modes** field. The Web PVR Manager 
 
 The `--fps50` option cannot be specified in the Web PVR Manager, but you can configure it (with fallback to 25fps) from the command line with `get_iplayer --prefs-add --fps50`. If you do, use this table as a guide:
 
-|Size|Max FPS|Max Bit Rate|Recording Modes|Notes
+|Max Size|Max FPS|Max Bit Rate|Recording Modes|Notes
 |---|---|---|---|---|---
 |1280x720|50|5Mbps|`tvbest,radiobest`|default with `--fps50`
 |960x540|50|3Mbps|`tvbetter,radiobest`|
