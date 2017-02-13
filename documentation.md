@@ -478,11 +478,11 @@ Additionally save programme type for preset named 'my\_preset' (this will only u
 
 Unix/macOS
 
-    get_iplayer --preset=mp3_320k --prefs-add --command-radio='ffmpeg -i "<filename>" -vn -c:a libmp3lame -ab 320k -y "<dir>/<fileprefix>.mp3"'
+    get_iplayer --preset=mp3_320k --prefs-add --command-radio='ffmpeg -loglevel error -i "<filename>" -c:v copy -c:a libmp3lame -ab 320k -y "<dir>/<fileprefix>.mp3"'
 
 Windows
 
-    get_iplayer --preset=mp3_320k --prefs-add --command-radio="ffmpeg -i \""<filename>"\" -vn -c:a libmp3lame -ab 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
+    get_iplayer --preset=mp3_320k --prefs-add --command-radio="ffmpeg -loglevel error -i \""<filename>"\" -c:v copy -c:a libmp3lame -ab 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
 
 Remove a specific option from those saved in the preset named 'my\_preset' (e.g. `--since=24`):
 
