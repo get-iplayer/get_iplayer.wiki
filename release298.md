@@ -82,7 +82,7 @@ The HLS/DASH downloader can now resume downloads interrupted by dropped connecti
 
 ### 7. Other changes
 
-- get_iplayer now verifies that the size of each downloaded HLS/DASH stream segment matches the size reported by the CDN web server. This verification can be suppressed with the `--no-verify` option.
+- get_iplayer now verifies that the size of each downloaded HLS/DASH stream segment matches the size reported by the CDN web server. If they don't match, an "Unexpected size for segment" message is displayed and the download is retried. This verification can be suppressed with the `--no-verify` option, but you may find the resulting file has gaps or corrupted segments.
 - You can now configure separate custom commands for post-processing TV and radio programmes. Use the new `--command-tv` and `--command-radio` options. They will override `--command` if specified.
 - get_iplayer now attempts to check your ffmpeg version and enables the `--raw` option if it is not suitable for converting the downloaded file to MP4. 
 	- If the version cannot be determined (e.g., from a snapshot build), a warning is issued but MP4 conversion is still attempted. 
