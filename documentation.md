@@ -788,7 +788,7 @@ Windows:
 
 	get_iplayer --prefs-add --command-tv="ffmpeg -loglevel error -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>/<fileprefix>.mkv"\""
 
-Remember to override `--command-tv` manually if you want to do something different with your TV programmes.
+Remember to override `--command-tv` on the command line if you want to do something different with your TV programmes.
 
 #### Remux TV programmes into AVI files:
 
