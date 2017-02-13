@@ -8,7 +8,7 @@ Use `--command-radio` to run a custom user command using [substitution parameter
 
 Examples are give for converting at both variable and constant bit rate. Some MP3 players may not properly handle variable bit rate files. In that case, convert radio programmes to MP3 using a constant bit rate.
 
-The examples below show you how to remove the original M4A file after conversion to MP3. If you wish to retain the original MP4 file, remove `&& rm "<filename>"` or `&& del \""<filename>"\"` from the command string as appropriate.
+The examples below show you how to remove the original M4A file after conversion to MP3. If you wish to retain the original M4A file, remove `&& rm "<filename>"` or `&& del \""<filename>"\"` from the command string as appropriate.
 
 Ignore `--get 12345` in the following examples. It is merely a placeholder for whatever options you may be using to download programmes.
 
