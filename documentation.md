@@ -790,6 +790,8 @@ Windows:
 
 Remember to override `--command-tv` on the command line if you want to do something different with your TV programmes.
 
+**NOTE:** When you set `--command-tv` in preferences, it will also be applied to downloads in the Web PVR Manager.
+
 #### Remux TV programmes into AVI files:
 
 Use the instructions above for MKV and change `mkv` to `avi`.
