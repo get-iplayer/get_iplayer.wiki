@@ -47,7 +47,7 @@ Use the preset with recording commands. Examples:
     get_iplayer --pvr-add myshow --preset=aactomp3 "My Show"
 
 <a name="aactomp3-vbr-all"></a>
-#### Always convert every radio programme to MP3 format at best variable bit rate (VBR) and automatically delete M4A file:
+#### Always convert every radio programme to MP3 format at best variable bit rate (VBR) and automatically delete M4A file by setting `--command-radio` in preferences:
 
 Unix/macOS:
 
