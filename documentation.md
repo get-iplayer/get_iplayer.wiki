@@ -763,7 +763,7 @@ Windows:
 
 You can remux to an AVI file by changing `.mkv` to `.avi` in the commands above.
 
-#### Create a preset named `mp4tomkv` that can be used to remux TV programmes into MKV files:
+#### Create a preset named `mp4tomkv` that can be used to remux TV programmes into MKV files by setting `--command-tv` in preset:
 
 Unix/macOS:
 
