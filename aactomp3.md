@@ -16,7 +16,7 @@ Ignore `--get 12345` in the following examples. It is merely a placeholder for w
 ### Convert radio programmes to MP3 at variable bit rate (VBR)
 
 <a name="aactomp3-vbr-single"></a>
-#### Convert a radio programme to MP3 format at best variable bit rate (VBR) and automatically delete M4A file:
+#### Convert a single radio programme to MP3 format at best variable bit rate (VBR) and automatically delete M4A file:
 
 Unix/macOS:
 
@@ -65,7 +65,7 @@ Remember to override `--command-radio` manually if you want to do something diff
 ### Convert radio programmes to MP3 at constant bit rate (CBR)
 
 <a name="aactomp3-cbr-single"></a>
-#### Convert a radio programme to MP3 format at 320kbps constant bit rate (CBR) and automatically delete M4A file:
+#### Convert a single radio programme to MP3 format at 320kbps constant bit rate (CBR) and automatically delete M4A file:
 
 Unix/macOS:
 
