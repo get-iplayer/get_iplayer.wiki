@@ -740,50 +740,18 @@ Use `--command` to run a custom user command using [substitution parameters](#su
 * Custom commands may be added to presets and pvr jobs for ease of reuse. 
 * You will find it helpful to first work out the syntax of your custom commands at a command prompt before using `--command{-tv,-radio}`. 
 
-#### Examples:
+#### Radio Examples
 
-Ignore the "--get 123" in the following examples. It is merely a placeholder for whatever options you may be using to download programmes.
+<a name="aactomp3"></a>
+#### Convert radio programmes to MP3
 
-#### Extract the audio from a radio programme and convert to MP3 format at 320kbps constant bit rate (CBR):
+Examples of using custom commands to convert radio programmes to MP3 can be found **[here](aactomp3)**.
 
-Unix/macOS:
+#### TV Examples
 
-    get_iplayer --get 123 --command-radio='ffmpeg -i "<filename>" -c:v copy -c:a libmp3lame -b:a 320k -y "<dir>/<fileprefix>.mp3"'
+Ignore `--get 123` in the following examples. It is merely a placeholder for whatever options you may be using to download programmes.
 
-Windows:
-
-    get_iplayer --get 123 --command-radio="ffmpeg -i \""<filename>"\" -c:v copy -c:a libmp3lame -b:a 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
-
-Adjust the CBR value (`-b:a` ffmpeg option) as desired. To transcode at best variable bit rate (VBR), replace `-b:a 320k` with `-q:a 0`. Lower-quality VBR output can be generated using values 1-9 for `-q:a` ffmpeg option.
-
-#### Create a preset named `aactomp3` that can be used to extract the audio from a radio programme and transcode to MP3 format at best variable bit rate (VBR):
-
-Unix/macOS:
-
-    get_iplayer --prefs-add --preset aactomp3 --command-radio='ffmpeg -i "<filename>" -c:v copy -c:a libmp3lame -q:a 0 -y "<dir>/<fileprefix>.mp3"'
-
-Windows:
-
-    get_iplayer --prefs-add --preset aactomp3 --command-radio="ffmpeg -i \""<filename>"\" -c:v copy -c:a libmp3lame -q:a 0 -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
-
-Use the preset with recording commands. Examples:
-
-    get_iplayer --get 12345 --preset=aactomp3
-    get_iplayer --pvr-add myshow --preset=aactomp3 "My Show"
-
-#### Transcode every radio programme, every time, no matter what, to MP3 format at best variable bit rate (VBR) by setting `--command-radio` in your default preferences:
-
-Unix/macOS:
-
-    get_iplayer --prefs-add --command-radio='ffmpeg -i "<filename>" -c:v copy -c:a libmp3lame -q:a 0 -y "<dir>/<fileprefix>.mp3"'
-
-Windows:
-
-    get_iplayer --prefs-add --command-radio="ffmpeg -i \""<filename>"\" -c:v copy -c:a libmp3lame -q:a 0 -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
-
-Just remember to override `--command-radio` manually if you want to do something different with your radio programmes
-
-#### Remux audio and video from a TV programme into a MKV file:
+#### Remux TV programme into an MKV file:
 
 Unix/macOS:
 
@@ -795,17 +763,62 @@ Windows:
 
 You can remux to an AVI file by changing `.mkv` to `.avi` in the commands above.
 
-#### Remux audio and video from a raw MPEG-DASH TV download into a MKV file:
+#### Create a preset named `mp4tomkv` that can be used to remux TV programmes into MKV files:
 
 Unix/macOS:
 
-	get_iplayer --get 123 --tvmode=dvf --raw --command-tv='ffmpeg -i "<rawvideo>" -i "<rawaudio>" -c:v copy -c:a copy  -y "<dir>/<fileprefix>.mkv"'
+	get_iplayer --prefs-add --preset=mp4tomkv --command-tv='ffmpeg -i "<filename>" -c:v copy -c:a copy -y "<dir>/<fileprefix>.mkv"'
 
 Windows:
 
-	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy  -y \""<dir>/<fileprefix>.mkv"\""
+	get_iplayer --prefs-add --preset=mp4tomkv --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>/<fileprefix>.mkv"\""
 
-You can remux to an AVI file by changing `.mkv` to `.avi` in the commands above.
+Use the preset with recording commands. Examples:
+
+    get_iplayer --get 123 --preset=mp4tomkv
+    get_iplayer --pvr-add myshow --preset=mp4tomkv "^My Show$"
+
+#### Always remux every TV programme into an MKV file by setting `--command-tv` in preferences:
+
+Unix/macOS:
+
+	get_iplayer --prefs-add --command-tv='ffmpeg -i "<filename>" -c:v copy -c:a copy -y "<dir>/<fileprefix>.mkv"'
+
+Windows:
+
+	get_iplayer --prefs-add --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>/<fileprefix>.mkv"\""
+
+Remember to override `--command-tv` manually if you want to do something different with your TV programmes.
+
+#### Remux TV programmes into AVI files:
+
+Use the instructions above for MKV and change `mkv` to `avi`.
+
+#### Remux raw MPEG-DASH TV download into an MKV file:
+
+Raw MPEG-DASH TV downloads consist of two files (one for audio, one for video), so a slightly different ffmpeg command is required to combine the two files during remuxing.
+
+Unix/macOS:
+
+	get_iplayer --get 123 --tvmode=dvf --raw --command-tv='ffmpeg -i "<rawvideo>" -i "<rawaudio>" -c:v copy -c:a copy -y "<dir>/<fileprefix>.mkv"'
+
+Windows:
+
+	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -y \""<dir>/<fileprefix>.mkv"\""
+
+#### Remux raw MPEG-DASH TV download into an AVI file:
+
+The "h264_mp4toannexb" video filter must be used when remuxing a raw MPEG-DASH TV download to an AVI file.
+
+Unix/macOS:
+
+	get_iplayer --get 123 --tvmode=dvf --raw --command-tv='ffmpeg -i "<rawvideo>" -i "<rawaudio>" -c:v copy -c:a copy -bsf:v h264_mp4toannexb -y "<dir>/<fileprefix>.avi"'
+
+Windows:
+
+	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -bsf:v h264_mp4toannexb -y \""<dir>/<fileprefix>.avi"\""
+
+#### Metadata Examples
 
 #### Create a Kodi `.nfo` file for a TV or radio programme:
 
