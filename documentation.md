@@ -736,8 +736,8 @@ get_iplayer adds metadata tags to output files in MP4 and M4A format.  Details o
 
 Use `--command` to run a custom user command using [substitution parameters](#substitution-parameters) after a successful recording of a TV or radio programme. Use  `--command-tv` or  `--command-radio` (which override `--command`) for TV or radio programmes, respectively
 
-* Only one `--command{-tv,-radio}` option may be specified, but it can execute multiple commands though the use of command separators and conditional operators appropriate to your command shell. 
-* Custom commands may be added to presets and pvr jobs for ease of reuse. 
+* Only one `--command{-tv,-radio}` option may be specified, but it can execute multiple commands though the use of command separators and conditional operators appropriate to your command shell. You can also use shell scripts or batch files.
+* Custom commands may be added to preferences, presets and pvr jobs for ease of reuse. 
 * You will find it helpful to first work out the syntax of your custom commands at a command prompt before using `--command{-tv,-radio}`. 
 
 #### Radio Examples
