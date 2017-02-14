@@ -1,5 +1,7 @@
 ## get_iplayer Recording Modes Reference
 
+**STOP**: You almost certainly do not need the reference information contained in this document. Most users only need to configure maximum recording quality, and then only if the defaults are not acceptable. Read the [Recording Quality](modes) documentation instead and configure your maximum recording quality as described there. Only refer to this document if you need to know specifics for a particular recording mode or shortcut.
+
 ### Modes
 
 BBC iPlayer makes programmes available in different streaming formats at multiple levels of video and audio quality. get_iplayer represents each combination of format and quality with an alphanumeric code, referred to as a "mode". The mode value is a combination of a stream type prefix and bit rate/video size suffix. You may have seen references to these: "hvf" + "hd" = "hvfhd", "dash" + "high" = "dafhigh", etc. You can find details of available recording modes [below](#mode-details), though in general you will not need to use them directly. Use shortcuts instead.
