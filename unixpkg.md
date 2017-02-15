@@ -15,6 +15,7 @@ The packages are maintained by volunteers and may not be updated for a long time
 - OpenBSD (in default repos, [package info](http://openports.se/multimedia/get_iplayer))
 - OpenMandriva (in default repos)
 - openSUSE (from [openSUSE Build Service](http://software.opensuse.org), [multiple packages](https://software.opensuse.org/search?q=get_iplayer))
+    - If you have dependency errors or other problems with the ffmpeg build from the PackMan repo, see the ffmpeg instructions below to install a working build.
 - PCLinuxOS (in default repos, [package info](http://rpm.pbone.net/index.php3?stat=3&search=get_iplayer&dist%5B%5D=50&srodzaj=3))
 - Raspbian/Raspberry Pi (from [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk))
     - Raspbian users should **NOT** install the get_iplayer package in the default Raspbian repositories. It will likely be obsolete and at least partially broken. Use the get_iplayer Raspbian repo.
