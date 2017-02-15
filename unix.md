@@ -15,7 +15,7 @@ Perl is part of the base system for most Linux/BSD distros.  If not, it will alm
 <a name="perl-packaged"></a>
 #### Packaged Modules
 
-Perl modules required by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distros.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case. The package names for the **LWP**, **LWP::Protocol::https**,  **XML::Simple** and **XML::LibXML** modules in some different distros are:
+Perl modules required by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distros.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case. The package names for the `LWP`, `LWP::Protocol::https`,  `XML::Simple` and `XML::LibXML` modules in some different distros are:
 
 * DEB-based (e.g., Ubuntu): **libwww-perl** **liblwp-protocol-https-perl" **libxml-simple-perl** **libxml-libxml-perl**
 * RPM-based (e.g., Fedora): **perl-libwww-perl** **perl-LWP-Protocol-https** **perl-XML-Simple** **perl-XML-LibXML**
