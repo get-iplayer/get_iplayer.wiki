@@ -15,11 +15,11 @@ Perl is part of the base system for most Linux/BSD distros.  If not, it will alm
 <a name="perl-packaged"></a>
 #### Packaged Modules
 
-Perl modules required by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distros.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case. The package names for the **LWP**, **XML::Simple** and **XML::LibXML** modules in some different distros are:
+Perl modules required by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distros.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case. The package names for the **LWP**, **LWP::Protocol::https**,  **XML::Simple** and **XML::LibXML** modules in some different distros are:
 
-* DEB-based (e.g., Ubuntu): **libwww-perl** **libxml-simple-perl** **libxml-libxml-perl**
-* RPM-based (e.g., Fedora): **perl-libwww** **perl-XML-Simple** **perl-XML-LibXML**
-* Ports-based (e.g, OpenBSD): **p5-libwww** **p5-XML-Simple** **p5-XML-LibXML**
+* DEB-based (e.g., Ubuntu): **libwww-perl** **liblwp-protocol-https-perl" **libxml-simple-perl** **libxml-libxml-perl**
+* RPM-based (e.g., Fedora): **perl-libwww-perl** **perl-LWP-Protocol-https** **perl-XML-Simple** **perl-XML-LibXML**
+* Ports-based (e.g, OpenBSD): **p5-libwww** **p5-LWP-Protocol-https** **p5-XML-Simple** **p5-XML-LibXML**
 
 Users of Perl 5.22 and higher may also need to install the `CGI` module to use the Web PVR Manager. 
 
@@ -31,7 +31,9 @@ For example, to install the Perl modules for get_iplayer in Arch Linux with Perl
 
     pacman -S perl-libwww perl-libwww-protocol-https perl-xml-simple perl-xml-libxml perl-cgi
 
-Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to run your installation commands with `sudo`.
+Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `dnf install`, `pkg install`).  If you are not logged in as root, you will need to run your installation commands with `sudo`.
+
+Note that the package for `LWP::Protocol::https` may be automatically installed with the package for `LWP`, but that varies by distro. To be safe you should specify it separately in your install command.
 
 <a name="perl-locallib"></a>
 #### local::lib
