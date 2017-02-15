@@ -24,8 +24,8 @@ The packages are maintained by volunteers and may not be updated for a long time
             # adjust path to avconv if necessary
             get_iplayer --prefs-add --ffmpeg=/usr/bin/avconv --tvmode=hls
 
-    - Raspbian Jessie users must install a modern version of ffmpeg (3.0+), which is not available from default repositories. Read this forum thread for information on how to install a suitable version of ffmpeg <https://squarepenguin.co.uk/forums/thread-964.html>. This ffmpeg build requires the libx264-142 package (for iPlayer video), which must be installed separately.
-    - Ubuntu on Raspberry Pi users should refer to Ubuntu/Mint instructions below.
+    - Raspbian Jessie users must install a modern version of ffmpeg (3.0+), which is not available from default repositories. See ffmpeg instructions below.
+<!---    - Read this forum thread for information on how to install an alternative version of ffmpeg: <https://squarepenguin.co.uk/forums/thread-964.html>. This ffmpeg build requires the libx264-142 package (for iPlayer video), which must be installed separately. This ffmpeg build cannot convert radio programmes to MP3.--->
 - Slackware (from [SlackBuilds](https://slackbuilds.org), [package info](https://slackbuilds.org/result/?search=get_iplayer&sv=))
 - Ubuntu/Mint (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
     - Ubuntu/Mint users should **NOT** install the get-iplayer package in the default Ubuntu/Mint repos. It will likely be obsolete and at least partially broken. It is particularly likely to be broken in long-term support releases. Use the get-iplayer PPA.
@@ -35,7 +35,7 @@ The packages are maintained by volunteers and may not be updated for a long time
 
 ### ffmpeg for old Linux distros
 
-get_iplayer uses ffmpeg to convert raw downloads to MP4/M4A files. Old Linux distros or long-term support releases do not provide a modern version of ffmpeg (3.0+) that can support all of the raw formats used. However, you can install a static build of the latest ffmpeg from  <https://johnvansickle.com/ffmpeg>. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "64bit" to "32bit" for 32-bit systems. Raspberry Pi Debian/Ubuntu users should install an ARM build from the same source. Before installing, check the version of ffmpeg supplied with your system with `ffmpeg -version`.
+get_iplayer uses ffmpeg to convert raw downloads to MP4/M4A files. Old Linux distros or long-term support releases do not provide a modern version of ffmpeg (3.0+) that can support all of the raw formats used. However, you can install a static build of the latest ffmpeg from  <https://johnvansickle.com/ffmpeg>. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "64bit" to "32bit" for 32-bit systems. For Raspberry Pi, change "64bit" to "armhf-32bit" or "armel-32bit" as appropriate. Before installing, check the version of ffmpeg supplied with your system with `ffmpeg -version`.
 
     wget http://johnvansickle.com/ffmpeg/releases/ffmpeg-release-64bit-static.tar.xz
     tar -xf ffmpeg-release-64bit-static.tar.xz
