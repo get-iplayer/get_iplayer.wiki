@@ -29,7 +29,7 @@ Users of Perl 5.22 and higher may also need to install the `CGI` module to use t
 
 For example, to install the Perl modules for get_iplayer in Arch Linux with Perl 5.24:
 
-    pacman -S perl-libwww perl-xml-simple perl-xml-libxml perl-cgi
+    pacman -S perl-libwww perl-libwww-protocol-https perl-xml-simple perl-xml-libxml perl-cgi
 
 Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to run your installation commands with `sudo`.
 
