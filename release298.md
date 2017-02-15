@@ -218,8 +218,10 @@ With the removal of deprecated features, the following options have been removed
 
 The BBC is on a drive to use HTTPS for all services. Programme data now includes HTTPS URLs for subtitles and DASH media sources. That means you will see twice the number of available streams for those resources in programme information listings, though the HTTPS URLs refer to duplicates of the HTTP streams.
 
-- The HTTPS URLs have a higher priority in metadata than HTTP URLs, so they will be tried first for each recording mode. This shouldn't be an issue since most users will have HTTPS support already installed. 
-- If you have a DIY Perl installation (e.g. Perlbrew), ensure that the `LWP::Protocol::https` Perl module is installed.
+- The HTTPS URLs have a higher priority in metadata than HTTP URLs, so they will be tried first for each recording mode. 
+- Typically, only the HTTPS subtitles URL for a programme will be used.
+- macOS and Windows users will have HTTPS support already installed. 
+- Linux/BSD users and those with a DIY Perl installation (e.g. Perlbrew) should ensure that the `LWP::Protocol::https` Perl module (or equivalent software package) is installed.
 
 ### Rescinded deprecations
 
