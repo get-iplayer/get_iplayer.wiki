@@ -21,7 +21,7 @@ Perl modules required by get_iplayer should be available in the package reposito
 * RPM-based (e.g., Fedora): **perl-libwww-perl** **perl-LWP-Protocol-https** **perl-XML-Simple** **perl-XML-LibXML**
 * Ports-based (e.g, OpenBSD): **p5-libwww** **p5-LWP-Protocol-https** **p5-XML-Simple** **p5-XML-LibXML**
 
-Users of Perl 5.22 and higher may also need to install the `CGI` module to use the Web PVR Manager. 
+Users of Perl 5.22 and higher will also need to install the `CGI` module to use the Web PVR Manager. 
 
 * DEB-based (e.g., Ubuntu): **libcgi-pm-perl**
 * RPM-based (e.g., Fedora): **perl-CGI**
@@ -59,7 +59,7 @@ After your local library is set up, you can install modules with `cpanm Module::
 <a name="external-programs"></a>
 ### External Programs
 
-The external programs used by get_iplayer should be available in the package repositories for your system. The package name will usually be the same as the program itself, though not always.  For example, to install the utilities for get_iplayer in Arch Linux:
+The external programs used by get_iplayer should be available in the package repositories for your system. The package name will usually be the same as the program itself, though not always. For example, to install the external programs for get_iplayer in Arch Linux:
 
 	pacman -S atomicparsley ffmpeg rtmpdump
 
@@ -74,7 +74,7 @@ Replace the command above with the appropriate package names and installation co
 
 These instructions should work for any Linux distro lacking ffmpeg 3.0+. ffmpeg 3.0+ is required to handle the conversion of all available streaming formats to MP4.
 
-NOTE: Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg3"), use the `--ffmpeg` option to  configure get_iplayer to use the correct program executable.
+Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg3"), use the `--ffmpeg` option to  configure get_iplayer to use the correct program executable.
 
 A few distros do not have packaged versions of all the necessary external programs in their repositories.  You may need to acquire external programs from unofficial repositories or - in rare instances - be required to build your own.  Check your distro's repositories before installing.
 
