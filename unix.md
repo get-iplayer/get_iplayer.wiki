@@ -78,7 +78,7 @@ NOTE: Some distros may offer multiple versions of ffmpeg. Install the most recen
 
 A few distros do not have packaged versions of all the necessary external programs in their repositories.  You may need to acquire external programs from unofficial repositories or - in rare instances - be required to build your own.  Check your distro's repositories before installing.
 
-**NOTE**: Raspberry PI users should **NOT** install AtomicParsley or rtmpdump from system repositories. Use the  [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk) instead.
+**NOTE**: Raspberry PI users should **NOT** install AtomicParsley from system repositories. Use the  [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk) instead.
 
 <a name="cli"></a>
 ### Command-line Interface (CLI)
