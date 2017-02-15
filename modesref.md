@@ -276,15 +276,15 @@ The table below shows the external programmes required to download and - if appl
 |TV|dvfhd, dvfsd, dvfxsd, dvfhigh, dvfxhigh, dvflow (with --raw)|fragmented m4v/m4a (separate h264/aac files)|---|---|---
 |TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow|mp4 (h264/aac)|---|X|X
 |TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow (with --raw)|mpegts (h264/aac)|---|---|---
-|TV|hlshd, hlsvhigh, hlsstd, hlsxstd|mp4 (h264/aac)|---|X|X|---
+|TV|hlshd, hlsvhigh, hlsstd, hlsxstd|mp4 (h264/aac)|---|X|X
 |TV|hlshd, hlsvhigh, hlsstd, hlsxstd (with --raw)|mpegts (h264/aac)|---|---|---
-|TV|flashhd, flashvhigh, flashstd, flashxstd|mp4 (h264/aac)|X|X|X|---
+|TV|flashhd, flashvhigh, flashstd, flashxstd|mp4 (h264/aac)|X|X|X
 |TV|flashhd, flashvhigh, flashstd, flashxstd (with --raw)|flv (h264/aac)|X|---|---
 |Radio|dafhigh, dafstd, dafmed, daflow|m4a (aac)|---|X|X
-|Radio|dafhigh, dafstd, dafmed, daflow (with --raw)|fragmented m4a (aac)|---|X|---
+|Radio|dafhigh, dafstd, dafmed, daflow (with --raw)|fragmented m4a (aac)|---|---|---
 |Radio|hafhigh, hafstd, hafmed, haflow|m4a (aac)|---|X|X
-|Radio|hafhigh, hafstd, hafmed, haflow (with --raw)|mpegts (aac)|---|X|---
+|Radio|hafhigh, hafstd, hafmed, haflow (with --raw)|mpegts (aac)|---|---|---
 |Radio|hlsaacstd, hlsaaclow|m4a (aac)|---|X|X
-|Radio|hlsaacstd, hlsaaclow (with --raw)|mpegts (aac)|---|X|---
+|Radio|hlsaacstd, hlsaaclow (with --raw)|mpegts (aac)|---|---|---
 |Radio|flashaachigh, flashaacstd, flashaaclow|m4a (aac)|X|X|X
 |Radio|flashaachigh, flashaacstd, flashaaclow (with --raw)|flv (aac)|X|---|---
