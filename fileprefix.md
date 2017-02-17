@@ -48,7 +48,7 @@ Below are some examples showing how the output file prefix is altered by the cha
 
 ### Dates in Episode Names
 
-Some programmes (EastEnders, for example) have episode names that contain only the date of broadcast in UK short format: dd/mm/yyyy.  By default, the date will be interpolated into the name of the output file as yyyy-mm-dd. Kodi/Plex scrapers may only be able to recognise a date in that format. If you do not wish to convert dates for some reason, use the `--no-isodate` option **[DEPRECATED]**.
+Some programmes (EastEnders, for example) have episode names that contain only the date of broadcast in UK short format: dd/mm/yyyy.  The date will be interpolated into the name of the output file as yyyy-mm-dd.
 
 ### Zero-padding in `<episodenum>` and `<seriesnum>`
 
