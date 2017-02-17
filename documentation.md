@@ -525,6 +525,12 @@ A subtitle delay can be inserted (specified in milliseconds, here 5 secs):
 
     get_iplayer --subtitles-only --get 123
 
+get_iplayer automatically converts subtitles to [SRT (SubRip text)](https://en.wikipedia.org/wiki/SubRip) format. You can retain the raw [TTML (Timed Text Markup Language)](https://en.wikipedia.org/wiki/Timed_Text_Markup_Language) file with `--subsraw`:
+
+    get_iplayer --subtitles --subsraw --get 123
+
+The TTML file will have a `.ttxt` extension.
+
 <a name="more-programme-information"></a>
 ### More Programme Information
 
