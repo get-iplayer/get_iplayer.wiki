@@ -17,7 +17,7 @@
 
    followed by a different warning on subsequent retries similar to:
 
-		WARNING: Invalid resume data: -1,637,0,637,0,1486640737`)
+		WARNING: Invalid resume data: -1,637,0,637,0,1486640737
 
 - Fixed a problem that sometimes prevented subtitles from being downloaded when using `--pid` combined with `--type=tv,radio`.
 - Fixed erroneous remapping of old **hvfvhigh** recording mode to **hvfhigh**. It is now remapped to **hvfxsd**.
