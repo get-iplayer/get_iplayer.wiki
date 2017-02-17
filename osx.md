@@ -124,6 +124,6 @@ Upgrade to future releases with:
 <a name="macports"></a>
 ### MacPorts
 
-A [MacPorts](https://www.macports.org) package is available. Package info can be found [here](https://www.macports.org/ports.php?by=name&substr=get_iplayer). Ensure that it has been updated to the latest version of get_iplayer before installing (you can find the version number of the latest get_iplayer release [here](https://github.com/get-iplayer/get_iplayer/releases)). If not, you may either wait a short while for the new release to be packaged or else remove the obsolete package and perform a [manual installation](#manual). 
+A [MacPorts](https://www.macports.org) package is available. Package info can be found [here](https://www.macports.org/ports.php?by=name&substr=get_iplayer). Ensure that it has been updated to the latest version of get_iplayer before installing (you can find the version number of the latest get_iplayer release [here](https://github.com/get-iplayer/get_iplayer/releases)). If not, you may either wait for the new release to be packaged or else remove the obsolete package and perform a [manual installation](#manual). 
 
 **This package is NOT part of get_iplayer itself and is not supported by the get_iplayer maintainer**. If you have any problems installing the MacPorts package, or you are left with an incomplete or broken installation, contact the packager via whatever channel is appropriate for MacPorts.
