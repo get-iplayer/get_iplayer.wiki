@@ -10,7 +10,7 @@
 <a name="perl"></a>
 #### Perl
 
-Perl is part of the macOS base system, so no installation is necessary. Note also that the LWP, XML::Simple, and XML::LibXML modules are already installed with the system Perl on macOS. If you do not use the system Perl (e.g., you use Perlbrew), you will need to install those modules for your Perl version.
+Perl is part of the macOS base system, so no installation is necessary. Note also that the LWP, LWP::Protocol::https, XML::Simple, and XML::LibXML modules are already installed with the system Perl on macOS. If you do not use the system Perl (e.g., you use Perlbrew), you will need to install those modules for your Perl version.
 
 <a name="external-programs"></a>
 #### External Programs
@@ -63,7 +63,7 @@ Perl is part of the macOS base system, so no installation is necessary. Note als
 
 1. Download the latest release to working directory
 
-		curl -kLO https://raw.github.com/get-iplayer/get_iplayer/master/get_iplayer.cgi
+	curl -kLO https://raw.github.com/get-iplayer/get_iplayer/master/get_iplayer.cgi
 
 2. Create the installation directory if it does not exist:
 
@@ -92,7 +92,7 @@ get_iplayer can also be installed with [Homebrew](http://brew.sh). Tap the get_i
 
     brew install dinkypumpkin/get_iplayer/get_iplayer
 
-If you do not use the macOS system Perl (e.g., you use Homebrew Perl or Perlbrew), you must install the LWP, XML::Simple and XML::LibXML modules.
+If you do not use the macOS system Perl (e.g., you use Homebrew Perl or Perlbrew), you must install the LWP, LWP::Protocol::https, XML::Simple and XML::LibXML modules.
 
 Upgrade to future releases with:
 
