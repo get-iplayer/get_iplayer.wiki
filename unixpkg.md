@@ -18,14 +18,10 @@ The packages are maintained by volunteers and may not be updated for a long time
     - If you have dependency errors or other problems with the ffmpeg build from the PackMan repo, see the ffmpeg instructions below to install a working build.
 - PCLinuxOS (in default repos, [package info](http://rpm.pbone.net/index.php3?stat=3&search=get_iplayer&dist%5B%5D=50&srodzaj=3))
 - Raspbian/Raspberry Pi (from [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk))
+    - Raspbian Jessie users will find that ffmpeg and other dependencies are installed automatically when using the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk)
     - Raspbian users should **NOT** install the get_iplayer package in the default Raspbian repositories. It will likely be obsolete and at least partially broken. Use the get_iplayer Raspbian repo.
     - Raspbian users should **NOT** install the AtomicParsley package in the default Raspbian repositories. It will fail on some files downloaded by get_iplayer. Use the get_iplayer Raspbian repo.
-<!---    - Raspbian Wheezy users should configure get_iplayer to use avconv (instead of ffmpeg) and the **hls** TV recording modes. Other TV modes will not work with avconv. This approach may work for Raspbian Jessie as well.
-
-            # adjust path to avconv if necessary
-            get_iplayer --prefs-add --ffmpeg=/usr/bin/avconv --tvmode=hls
--->
-    - Raspbian Wheezy and Jessie users must install a modern version of ffmpeg (3.0+), which is not available from default repositories. See ffmpeg instructions below.
+    - Raspbian Wheezy users must install a modern version of ffmpeg (3.0+), which is not available from default repositories. See ffmpeg instructions below (not necessary for Jessie).
 <!---    - Read this forum thread for information on how to install an alternative version of ffmpeg: <https://squarepenguin.co.uk/forums/thread-964.html>. This ffmpeg build requires the libx264-142 package (for iPlayer video), which must be installed separately. This ffmpeg build cannot convert radio programmes to MP3.
 --->
 - Slackware (from [SlackBuilds](https://slackbuilds.org), [package info](https://slackbuilds.org/result/?search=get_iplayer&sv=))
