@@ -58,12 +58,12 @@ The `--fps50` option configures get_iplayer to use 50fps streams where available
 
 |Max Bit Rate|Max Quality Configuration|Notes
 |---|---|---
-|320kbps|`get_iplayer --prefs-add --radiomode=best`|default
-|128kbps|`get_iplayer --prefs-add --radiomode=better`|
-|128kbps|`get_iplayer --prefs-add --radiomode=vgood`|same as `better`
-|96kbps|`get_iplayer --prefs-add --radiomode=good`|
-|48kbps|`get_iplayer --prefs-add --radiomode=worse`|
-|48kbps|`get_iplayer --prefs-add --radiomode=worst`|same as `worse`
+|320 kbps|`get_iplayer --prefs-add --radiomode=best`|default
+|128 kbps|`get_iplayer --prefs-add --radiomode=better`|
+|128 kbps|`get_iplayer --prefs-add --radiomode=vgood`|same as `better`
+|96 kbps|`get_iplayer --prefs-add --radiomode=good`|
+|48 kbps|`get_iplayer --prefs-add --radiomode=worse`|
+|48 kbps|`get_iplayer --prefs-add --radiomode=worst`|same as `worse`
 
 **NOTE**: 96kbps is the highest bit rate available to international users.
 
@@ -107,8 +107,8 @@ The `--fps50` option cannot be specified in the Web PVR Manager, but you can con
 
 |Max Size|Max FPS|Max Bit Rate|Recording Modes|Notes
 |---|---|---|---|---|---
-|1280x720|50|5Mbps|`tvbest,radiobest`|default with `--fps50`
-|960x540|50|3Mbps|`tvbetter,radiobest`|
+|1280x720|50|5 Mbps|`tvbest,radiobest`|default with `--fps50`
+|960x540|50|3 Mbps|`tvbetter,radiobest`|
 |704x396|50|1.7 Mbps|`tvgood,radiobest`|50fps not available for all programmes at this size
 
 NOTE: Do not insert spaces between mode values
