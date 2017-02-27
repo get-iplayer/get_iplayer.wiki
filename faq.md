@@ -7,6 +7,7 @@
 * [Troubleshooting - Recording](#recording)
 * [Troubleshooting - Installation](#installation)
 * [Troubleshooting - Web PVR Manager](#wpm)
+* [Converting Files](#convert)
 * [Advanced Topics](#advanced)
 
 <a name="basic"/>
@@ -220,8 +221,8 @@ Upgrade to get_iplayer 2.96 or higher.
 
 The Recordings contains your download history. When you select entries in the Recordings tab and click "Delete", the associated media files are deleted from disk and the entries are greyed out. However, the entries are not removed from your download history. This prevents you from re-downloading a programme you already downloaded. There is generally no need to remove entries from your download history. If you wish to force a deleted programme to be re-downloaded, use the "Force Recording" option. If you really can't abide the presence of old entries in the Recordings tab, you must edit the download history file directly to remove them. The file is typically located at `$HOME/.get_iplayer/download_history` (Unix/macOS) or `C:\Users\<username>\.get_iplayer\download_history` (Windows).
 
-<a name="advanced"/>
-### Advanced Topics
+<a name="convert"/>
+### Converting Files
 
 #### How do I convert a radio programme into an MP3 file?
 
@@ -234,6 +235,9 @@ The best solution is to use a separate media converter utility on your downloade
 #### How do I repackage audio and video from a TV programme into an AVI file?
 
 The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](documentation#custom-commands) in documentation.
+
+<a name="advanced"/>
+### Advanced Topics
 
 #### How do I create .nfo files for Kodi?
 
