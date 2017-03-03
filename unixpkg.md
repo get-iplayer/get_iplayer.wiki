@@ -20,11 +20,10 @@ The packages are maintained by volunteers and may not be updated for a long time
 - openSUSE (from [openSUSE Build Service](http://software.opensuse.org), [multiple packages](https://software.opensuse.org/search?q=get_iplayer))
     - If you have dependency errors or other problems with the ffmpeg build from the PackMan repo, see the ffmpeg instructions below to install a working build.
 <!--- - PCLinuxOS (in default repos, [package info](https://pkgs.org/download/get_iplayer)) --->
-- Raspbian/Raspberry Pi (from [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk))
+- Raspbian Jessie/Raspberry Pi (from [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk))
     - Raspbian Jessie users will find that ffmpeg and other dependencies are installed automatically when using the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk)
     - Raspbian users should **NOT** install the get_iplayer package in the default Raspbian repositories. It will likely be obsolete and at least partially broken. Use the get_iplayer Raspbian repo.
     - Raspbian users should **NOT** install the AtomicParsley package in the default Raspbian repositories. It will fail on some files downloaded by get_iplayer. Use the get_iplayer Raspbian repo.
-    - Raspbian Wheezy users must install a modern version of ffmpeg (3.0+), which is not available from default repositories. See ffmpeg instructions below (not necessary for Jessie).
 - Slackware (from [SlackBuilds](https://slackbuilds.org), [package info](https://slackbuilds.org/result/?search=get_iplayer&sv=))
 - Ubuntu/Mint (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
     - Ubuntu/Mint users will find that ffmpeg, AtomicParsley, and other dependencies are installed automatically when using the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer).
