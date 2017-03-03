@@ -30,7 +30,7 @@ The packages are maintained by volunteers and may not be updated for a long time
     - Ubuntu/Mint users should **NOT** install the get-iplayer package in the default Ubuntu/Mint repos. It will likely be obsolete and at least partially broken. It is particularly likely to be broken in long-term support releases. Use the get-iplayer PPA.
     - Ubuntu/Mint users should **NOT** install the AtomicParsley package in the default Ubuntu/Mint repositories. It will fail on some files downloaded by get_iplayer. Use the get-iplayer PPA.
     - Ubuntu/Mint users must install a modern version of ffmpeg (3.0+), which is not available from default repositories. See ffmpeg instructions below (not necessary for Ubuntu 16.10+)
-    - A script is provided to launch the Web PVR Manager. Run `get_iplayer_web_pvr` from a command prompt.
+    - A script is provided to launch the Web PVR Manager server. Run `get_iplayer_web_pvr` from a command prompt and open <http://127.0.0.1:1935> in your browser.
 
 #### ffmpeg for old Linux distros
 
