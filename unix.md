@@ -65,7 +65,7 @@ The external programs used by get_iplayer should be available in the package rep
 
 Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
 
-**NOTE**: Users of Debian/Raspbian 8 (jessie) and below, Ubuntu 16.04 and below, and all versions of Mint must install a modern version of ffmpeg (3.0+), which is not available from default repositories. Use the commands below as a guide to install and configure a suitable static build of ffmpeg. Change "64bit" to "32bit" for 32-bit systems. For Raspbberry Pi, change "64bit" to "armhf-32bit" or "armel-32bit" as appropriate. If you're not sure which, try "armhf-32bit" first.
+**NOTE**: Users of Debian/Raspbian 8 (jessie) and below, Ubuntu 16.04 and below, and all versions of Mint must install a modern version of ffmpeg (3.0+), which is not available from default repositories. Use the commands below as a guide to install and configure a suitable static build of ffmpeg. Change "64bit" to "32bit" for 32-bit systems. For Raspberry Pi, change "64bit" to "armhf-32bit" or "armel-32bit" as appropriate. If you're not sure which, try "armhf-32bit" first.
 
     wget http://johnvansickle.com/ffmpeg/releases/ffmpeg-release-64bit-static.tar.xz
     tar -xf ffmpeg-release-64bit-static.tar.xz
