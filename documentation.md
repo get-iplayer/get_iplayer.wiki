@@ -615,7 +615,7 @@ Use the download date instead of episode name:
 
     --file-prefix="<name> - <dldate> <pid> <version>"
 
-Use an abbreviated format with broadcast date instead of episode name:
+Use an abbreviated format with first broadcast date instead of episode name:
 
     --file-prefix="<name> - <firstbcastdate>"
 
