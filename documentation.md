@@ -609,7 +609,15 @@ Override the above for all radio (or TV) programmes recorded:
 
 Use a filename prefix format with [substitution parameters](#substitution-parameters):
 
-    --file-prefix="<name>-<episode>-<longname>-<version>-<pid>"
+    --file-prefix="<name> - <episode> <pid> <version>"
+
+Use the download date instead of episode name:
+
+    --file-prefix="<name> - <dldate> <pid> <version>"
+
+Use an abbreviated format with broadcast date instead of episode name:
+
+    --file-prefix="<name> - <firstbcastdate>"
 
 Use a filename format that is friendly to Kodi scrapers:
 
@@ -619,7 +627,7 @@ Use whitespace in Kodi-friendly filename:
 
     --fileprefix="<nameshort><.senum><.episodeshort>" --whitespace
 
-Details on filename prefixes can be found **[here](fileprefix)**.
+Further details on filename prefixes can be found **[here](fileprefix)**.
 
 #### Subdirectories
 
