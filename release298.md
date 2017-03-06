@@ -92,7 +92,7 @@ The HLS/DASH downloader can now resume downloads interrupted by dropped connecti
 - HLS/DASH download progress values are now expressed in binary units to conform with the underlying arithmetic.
 - If you use `--raw` with radio programmes, the output files from the default **daf** streams are now saved with a `.raw.m4a` extension rather than just `.m4a`. This distinguishes them from the normal remuxed and tagged output files.
 - You can now use `--pid <series-pid> --pid-recursive` with `--pvr-add`. This has one very limited purpose: using the pvr functionality to download timed-release BBC Three series. Don't use it for any other programmes.
-- Temporary files used to store downloaded media streams are retained if remuxing fails (e.g., if you have an obsolete version of ffmpeg) and checked on subsequent attempts. You can re-run the exact same get_iplayer command with `--force` added to attempt the remuxing again without re-downloading the media streams.
+- Temporary files used to store downloaded media streams are retained if remuxing fails (e.g., if you have an obsolete version of ffmpeg) and checked on subsequent attempts. You can re-run the exact same get_iplayer command with `--force` added (`--overwrite` may also be required) to attempt the remuxing again without re-downloading the media streams.
 
 ## Removed
 
