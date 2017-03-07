@@ -4,7 +4,7 @@ get_iplayer has been packaged for several distros (list below). **These packages
 
 The packages are maintained by volunteers and may not be updated for a long time after a new release of get_iplayer, thus the version of get_iplayer packaged for your system may be obsolete. You can find the version number of the latest get_iplayer release [here](https://github.com/get-iplayer/get_iplayer/releases). If the version packaged for your system is older than the latest release, you may either wait for the new release to be packaged or else remove the obsolete package and perform a [manual installation](unix). 
 
-This page lists packages that have been updated within one month of the get_iplayer release following the one currently provided. If you find a previously-removed package has subsequently been updated, create an entry in the list below.
+This page lists packages that have been updated within one month of the get_iplayer release following the one previously provided. If you find a previously-removed package has subsequently been updated, create an entry in the list below.
 
 ### Available Packages
 
