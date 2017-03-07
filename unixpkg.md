@@ -7,19 +7,19 @@ The packages are maintained by volunteers and may not be updated for a long time
 ### Available Packages
 
 - Arch (from [ArchLinux User Repository](https://aur.archlinux.org), [multiple packages](https://aur.archlinux.org/packages/?K=get_iplayer))
-<!--- - CentOS/RHEL (from [Nux Dextop](http://li.nux.ro/repos.html), [package info](https://pkgs.org/download/get_iplayer)) --->
+- CentOS/RHEL (from [Nux Dextop](http://li.nux.ro/repos.html), [package info](https://pkgs.org/download/get_iplayer))
 - Debian (from [Debian testing](https://wiki.debian.org/DebianTesting), [package info](https://packages.debian.org/testing/get-iplayer))
     - Debian 8 (jessie) users must install a modern version of ffmpeg (3.0+), which is not available from default repositories. See ffmpeg instructions below.
 - Fedora (from [RPMFusion](http://rpmfusion.org), [package info](https://pkgs.org/download/get_iplayer))
-<!--- - FreeBSD/TrueOS (in default repos, [package info](https://www.freshports.org/net/get_iplayer/)) --->
-<!--- - Mageia (in default repos, [package info](https://pkgs.org/download/get_iplayer)) --->
+- FreeBSD/TrueOS (in default repos, [package info](https://www.freshports.org/net/get_iplayer/))
+- Mageia (in default repos, [package info](https://pkgs.org/download/get_iplayer))
 - NetBSD (in default repos, [package info](http://pkgsrc.se/net/get_iplayer))
 - NixOS (in default repos, [package info](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/misc/get_iplayer))
 - OpenBSD (in default repos, [package info](http://openports.se/multimedia/get_iplayer))
-<!--- - OpenMandriva (in default repos, [package info](https://pkgs.org/download/get_iplayer)) --->
+- OpenMandriva (in default repos, [package info](https://pkgs.org/download/get_iplayer))
 - openSUSE (from [openSUSE Build Service](http://software.opensuse.org), [multiple packages](https://software.opensuse.org/search?q=get_iplayer))
     - If you have dependency errors or other problems with the ffmpeg build from the PackMan repo, see the ffmpeg instructions below to install a working build.
-<!--- - PCLinuxOS (in default repos, [package info](https://pkgs.org/download/get_iplayer)) --->
+- PCLinuxOS (in default repos, [package info](https://pkgs.org/download/get_iplayer))
 - Raspbian Jessie/Raspberry Pi (from [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk))
     - Raspbian Jessie users will find that ffmpeg and other dependencies are installed automatically when using the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk)
     - Raspbian users should **NOT** install the get_iplayer package in the default Raspbian repositories. It will likely be obsolete and at least partially broken. Use the get_iplayer Raspbian repo.
