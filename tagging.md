@@ -89,4 +89,4 @@ The table below describes the scheme used to convert get_iplayer metadata into t
 
 15. `--tag-podcast` required
 
-16. Uses same rules as genre [6]
+16. Uses same rules as genre [7]
