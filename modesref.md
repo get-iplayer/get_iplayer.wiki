@@ -16,14 +16,14 @@ get_iplayer uses a system of recording mode shortcuts that should work for most 
 |------|-----------|-----
 |**dvf**|MPEG-DASH (Dynamic Adaptive Streaming over HTTP)|TV
 |**hvf**|HLS (Apple HTTP Live Streaming)|TV
-|**hls**|HLS (Apple HTTP Live Streaming)|TV and video clips
-|**tv**|Combined **hvf**, **dvf** and **hls**|TV and video clips (default)
+|**hls**|HLS (Apple HTTP Live Streaming)|TV
+|**tv**|Combined **hvf**, **dvf** and **hls**|TV (default)
 |**daf**|MPEG-DASH (Dynamic Adaptive Streaming over HTTP)|radio
 |**haf**|HLS (Apple HTTP Live Streaming)|radio
-|**hlsaac**|HLS (Apple HTTP Live Streaming)|audio clips and podcast edits
-|**radio**|Combined **daf**, **haf** and **hlsaac**|radio and audio clips (default)
-|**flash** **[DEPRECATED]**|RTMP (Real-Time Messaging Protocol)|TV and video clips
-|**flashaac** **[DEPRECATED]**|RTMP (Real-Time Messaging Protocol)|radio and audio clips
+|**hlsaac**|HLS (Apple HTTP Live Streaming)|radio (podcast edits)
+|**radio**|Combined **daf**, **haf** and **hlsaac**|radio (default)
+|**flash** **[DEPRECATED]**|RTMP (Real-Time Messaging Protocol)|TV
+|**flashaac** **[DEPRECATED]**|RTMP (Real-Time Messaging Protocol)|radio
 
 #### Quality levels
 
