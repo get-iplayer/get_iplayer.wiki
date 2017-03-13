@@ -619,6 +619,8 @@ Use an abbreviated format with first broadcast date instead of episode name:
 
     --file-prefix="<name> - <firstbcastdate>"
 
+If a substitution parameter has a separator as a prefix inside the left angle bracket, the prefix will be omitted if the associated parameter value is empty:
+
 Use a filename format that is friendly to Kodi scrapers:
 
     --fileprefix="<nameshort><.senum><.episodeshort>"
