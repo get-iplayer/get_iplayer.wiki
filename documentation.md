@@ -745,6 +745,12 @@ To save the ffmpeg location to your default settings in Unix/macOS (you don't ne
 
 get_iplayer adds metadata tags to output files in MP4 and M4A format.  Details on metadata tagging can be found **[here](tagging)**.
 
+#### Re-tagging files
+
+Metadata tags can be added (or re-added) to existing files with the `--tag-only` option. Use `--pid` to identify the programme whose metadata is to be used and `--tag-only-filename` to identify the file to modify.
+
+    get_iplayer --pid=b08h31x5 --tag-only --tag-only-filename="Weather_for_the_Week_Ahead_-_2017-03-13_b08h31x5_original.mp4"
+
 <a name="custom-commands"></a>
 ### Custom Commands
 
