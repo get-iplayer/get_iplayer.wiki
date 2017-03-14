@@ -1,6 +1,6 @@
 ## Convert radio programmes to MP3
 
-Use `--command-radio` to run a [custom user command](documentation#custom-commands) using [substitution parameters](documentation#substitution-parameters) after a successful recording of a radio programme. This facility can be used to convert radio programmes to MP3, replacing the functionality formerly supplied by the `--aactomp3` and `--mp3vbr` options.
+Use `--command-radio` to run a [custom user command](documentation#custom-commands) using [substitution parameters](documentation#substitution-parameters) after a successful recording of a radio programme. This facility can be used to convert radio programmes to MP3, replacing the functionality formerly supplied by the `--aactomp3` and `--mp3vbr` options. This requires a version of ffmpeg built with libmp3lame.
 
 * Only one `--command-radio` option may be specified, but it can execute multiple commands though the use of command separators and conditional operators appropriate to your command shell. You can also use shell scripts or batch files.
 * Custom commands may be added to preferences, presets and pvr jobs for ease of reuse. 
