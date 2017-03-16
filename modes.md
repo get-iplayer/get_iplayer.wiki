@@ -65,7 +65,7 @@ The `--fps50` option configures get_iplayer to use 50fps streams where available
 |48 kbps|`get_iplayer --prefs-add --radiomode=worse`|
 |48 kbps|`get_iplayer --prefs-add --radiomode=worst`|same as `worse`
 
-**NOTE**: 96kbps is the highest bit rate available to international users.
+**NOTE**: 96kbps is the highest bit rate normally available to international users, though some have reported higher bit rates available.
 
 #### Combined TV and radio
 
