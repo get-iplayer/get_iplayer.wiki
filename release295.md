@@ -127,6 +127,7 @@ The `--ybbcy` option triggers a fallback mode for indexing programme data and po
 - If you are indexing both radio and TV, you need to update your cache at least once every seven days. The TV indexing will still only run once per calendar week.
 - Local BBC One variants are excluded from TV indexing (as in get_iplayer 2.94)
 - The `--refresh-future` option is ignored, so searching of future schedules will not work.
+- Recursive downloading is not available, so `--pid-recursive` is effectively ignored. With `--ybbcy` in force, get_iplayer will expect the value for `--pid` to be an episode PID.
 - All programmes will be retained in the cache for 30 days even if they should expire sooner (availability information is not available via web scraping of schedule pages). This means that false positives will appear in search results. Many of these are ephemeral programmes such as newscasts and weather forecasts, but some unavailable entertainment programmes and films will also be returned in search results.
 
 **NOTE: Fallback indexing is NOT SUPPORTED unless and until the BBC permanently removes the data sources used by get_iplayer, and there is no guarantee it will still work when the time comes.**
