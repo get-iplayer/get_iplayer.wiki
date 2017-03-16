@@ -611,6 +611,8 @@ Use a filename prefix format with [substitution parameters](#substitution-parame
 
     --file-prefix="<name> - <episode> <pid> <version>"
 
+(This is the default file prefix)
+
 Use the download date instead of episode name:
 
     --file-prefix="<name> - <dldate> <pid> <version>"
