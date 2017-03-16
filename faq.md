@@ -11,6 +11,7 @@
 * [Advanced Topics](#advanced)
 
 <a name="basic"/>
+
 ### Basic Functions
 
 #### How do I install get_iplayer on Linux/BSD/macOS/Windows?
@@ -98,6 +99,7 @@ See: [Usage and Examples](documentation#pvr-usage)
 Also see: [PVR Guide](https://squarepenguin.co.uk/guides/get_iplayer-pvr-guide/)
 
 <a name="searching"/>
+
 ### Troubleshooting - Searching
 
 #### I can't find a programme with a get_iplayer search.  What am I doing wrong?
@@ -199,6 +201,7 @@ Some anti-virus software may flag the installer itself, the generated uninstalle
 The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete and partially broken versions of get_iplayer. You must use the [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) to install get_iplayer on Ubuntu/Mint, or else perform a [manual installation](unix). Also see Ubuntu section in <https://github.com/get-iplayer/get_iplayer/wiki/unixpkg>.
 
 <a name="wpm"/>
+
 ### Troubleshooting - Web PVR Manager
 
 #### Why don't any of the links in the Web PVR Manager work in Google Chrome, Opera or Firefox?
@@ -222,6 +225,7 @@ Upgrade to get_iplayer 2.96 or higher.
 The Recordings contains your download history. When you select entries in the Recordings tab and click "Delete", the associated media files are deleted from disk and the entries are greyed out. However, the entries are not removed from your download history. This prevents you from re-downloading a programme you already downloaded. There is generally no need to remove entries from your download history. If you wish to force a deleted programme to be re-downloaded, use the "Force Recording" option. If you really can't abide the presence of old entries in the Recordings tab, you must edit the download history file directly to remove them. The file is typically located at `$HOME/.get_iplayer/download_history` (Unix/macOS) or `C:\Users\<username>\.get_iplayer\download_history` (Windows).
 
 <a name="convert"/>
+
 ### Converting Files
 
 #### How do I convert a radio programme into an MP3 file?
@@ -237,6 +241,7 @@ The best solution is to use a separate media converter utility on your downloade
 The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](documentation#custom-commands) in documentation.
 
 <a name="advanced"/>
+
 ### Advanced Topics
 
 #### How do I create .nfo files for Kodi?
