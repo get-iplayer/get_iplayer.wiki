@@ -141,7 +141,7 @@ Experimental: If you use Unix/OS X, you can speed up the fallback TV indexing a 
 - The web pvr manager has had a minor visual makeover (thanks to James Ross for CSS improvements)
 - In most cases, it is no longer necessary to use `--type=radio` when downloading on-demand radio programmes with `--pid`. However, an unnecessary search of the TV cache is still performed. If you have any problems, revert to using `--type=radio`. 
 - Metadata tags are no longer added to podcasts. The BBC already tags them.
-- Where available, brand or series images are used for TV thumbnails rather than the frame grabs previously used.
+- Where available, brand or series images are used for thumbnails rather than the frame grabs or other images previously used.
 - The `<version>` substitution parameter (used in default file prefix) now always includes the actual programme version downloaded, rather than sometimes using "default" as a catch-all value. This will make it easier to determine if you have downloaded an edited version of a programme.
 - No more plugins will be distributed with get_iplayer. The podcast and localfiles plugins have been incorporated into the main get_iplayer script.
 - The `--iso-date` option is now set by default. If you wish to revert to the previous behaviour, use `--no-iso-date`.
