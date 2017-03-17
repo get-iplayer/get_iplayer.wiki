@@ -256,6 +256,10 @@ If the series is still ongoing and episodes are available in get_iplayer search 
 
 The download history is stored in a file named `download_history` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\<username>\.get_iplayer` for Windows.
 
+#### Where are the programme index cache files stored?
+
+The are stored in the same location as the download history (above), in the files `tv.cache` and `radio.cache`. The previous versions of those files from before the most recent refresh are found in `tv.cache.old` and `radio.cache.old`.
+
 #### Can I run multiple instances of get_iplayer?
 
 Yes. You can open multiple command prompts and run get_iplayer in each one. This may make better use of your available bandwidth. But - this does **NOT** work with pvr functionality. Only one instance of `get_iplayer --pvr` (or the Web PVR Manager) can be run.
