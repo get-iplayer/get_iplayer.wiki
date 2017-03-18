@@ -106,7 +106,7 @@ For the Web PVR Manager, use the **Recording Modes** field. The Web PVR Manager 
 The `--fps50` option cannot be specified in the Web PVR Manager, but you can configure it (with fallback to 25fps) from the command line with `get_iplayer --prefs-add --fps50`. If you do, use this table as a guide:
 
 |Max Size|Max FPS|Max Bit Rate|Recording Modes|Notes
-|---|---|---|---|---|---
+|---|---|---|---|---
 |1280x720|50|5 Mbps|`tvbest,radiobest`|default with `--fps50`
 |960x540|50|3 Mbps|`tvbetter,radiobest`|
 |704x396|50|1.7 Mbps|`tvgood,radiobest`|50fps not available for all programmes at this size
