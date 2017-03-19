@@ -928,7 +928,6 @@ The following substitution parameters are available to certain options such as `
     <senum>          = series and episode numbers in s##e## format (may be absent)
     <series>         = series title (may be absent)
     <seriesnum>      = series number
-    <symlink>        = filename of any symlink file if specified
     <thumbnail>      = programme thumbnail URL
     <timeadded>      = time when programme was added to cache (epoch format)
     <title>          = programme full title
