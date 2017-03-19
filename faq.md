@@ -252,6 +252,10 @@ See [custom command examples](documentation#custom-commands) in documentation.
 
 If the series is still ongoing and episodes are available in get_iplayer search results, then catch up by downloading episodes normally. You can also use the PVR functionality to record an ongoing series. You can download episodes individually via PID or URL if they do not appear in search results. If the series is still available on iPlayer but the episodes have expired from the get_iplayer index cache, see [recursive recording examples](documentation#recording-recursive) for information on using `--pid-recursive` to download all episodes in a series.
 
+#### Where are preferences stored?
+
+Preferences are stored in a file named `options` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\<username>\.get_iplayer` for Windows.
+
 #### Where is the download history stored?
 
 The download history is stored in a file named `download_history` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\<username>\.get_iplayer` for Windows.
