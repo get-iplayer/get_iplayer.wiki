@@ -478,11 +478,11 @@ Additionally save programme type for preset named 'my\_preset' (this will only u
 
 Unix/macOS
 
-    get_iplayer --preset=mp3_320k --prefs-add --command-radio='ffmpeg -loglevel error -i "<filename>" -c:v copy -c:a libmp3lame -ab 320k -y "<dir>/<fileprefix>.mp3"'
+    get_iplayer --preset=mp3_320k --prefs-add --command-radio='ffmpeg -i "<filename>" -c:v copy -c:a libmp3lame -ab 320k -y "<dir>/<fileprefix>.mp3"'
 
 Windows
 
-    get_iplayer --preset=mp3_320k --prefs-add --command-radio="ffmpeg -loglevel error -i \""<filename>"\" -c:v copy -c:a libmp3lame -ab 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
+    get_iplayer --preset=mp3_320k --prefs-add --command-radio="ffmpeg -i \""<filename>"\" -c:v copy -c:a libmp3lame -ab 320k -id3v2_version 3 -write_id3v1 1 -y \""<dir>/<fileprefix>.mp3"\""
 
 Remove a specific option from those saved in the preset named 'my\_preset' (e.g. `--since=24`):
 
@@ -779,11 +779,11 @@ Ignore `--get 123` in the following examples. It is merely a placeholder for wha
 
 Unix/macOS:
 
-	get_iplayer --get 123 --command-tv='ffmpeg -loglevel error -i "<filename>" -c:v copy -c:a copy  -y "<dir>/<fileprefix>.mkv"'
+	get_iplayer --get 123 --command-tv='ffmpeg -i "<filename>" -c:v copy -c:a copy  -y "<dir>/<fileprefix>.mkv"'
 
 Windows:
 
-	get_iplayer --get 123 --command-tv="ffmpeg -loglevel error -i \""<filename>"\" -c:v copy -c:a copy  -y \""<dir>/<fileprefix>.mkv"\""
+	get_iplayer --get 123 --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy  -y \""<dir>/<fileprefix>.mkv"\""
 
 You can remux to an AVI file by changing `.mkv` to `.avi` in the commands above.
 
@@ -791,11 +791,11 @@ You can remux to an AVI file by changing `.mkv` to `.avi` in the commands above.
 
 Unix/macOS:
 
-	get_iplayer --prefs-add --preset=mp4tomkv --command-tv='ffmpeg -loglevel error -i "<filename>" -c:v copy -c:a copy -y "<dir>/<fileprefix>.mkv"'
+	get_iplayer --prefs-add --preset=mp4tomkv --command-tv='ffmpeg -i "<filename>" -c:v copy -c:a copy -y "<dir>/<fileprefix>.mkv"'
 
 Windows:
 
-	get_iplayer --prefs-add --preset=mp4tomkv --command-tv="ffmpeg -loglevel error -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>/<fileprefix>.mkv"\""
+	get_iplayer --prefs-add --preset=mp4tomkv --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>/<fileprefix>.mkv"\""
 
 Use the preset with recording commands. Examples:
 
@@ -806,11 +806,11 @@ Use the preset with recording commands. Examples:
 
 Unix/macOS:
 
-	get_iplayer --prefs-add --command-tv='ffmpeg -loglevel error -i "<filename>" -c:v copy -c:a copy -y "<dir>/<fileprefix>.mkv"'
+	get_iplayer --prefs-add --command-tv='ffmpeg -i "<filename>" -c:v copy -c:a copy -y "<dir>/<fileprefix>.mkv"'
 
 Windows:
 
-	get_iplayer --prefs-add --command-tv="ffmpeg -loglevel error -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>/<fileprefix>.mkv"\""
+	get_iplayer --prefs-add --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>/<fileprefix>.mkv"\""
 
 Remember to override `--command-tv` on the command line if you want to do something different with your TV programmes.
 
@@ -826,11 +826,11 @@ Raw MPEG-DASH TV downloads consist of two files (one for audio, one for video), 
 
 Unix/macOS:
 
-	get_iplayer --get 123 --tvmode=dvf --raw --command-tv='ffmpeg -loglevel error -i "<rawvideo>" -i "<rawaudio>" -c:v copy -c:a copy -y "<dir>/<fileprefix>.mkv"'
+	get_iplayer --get 123 --tvmode=dvf --raw --command-tv='ffmpeg -i "<rawvideo>" -i "<rawaudio>" -c:v copy -c:a copy -y "<dir>/<fileprefix>.mkv"'
 
 Windows:
 
-	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -loglevel error -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -y \""<dir>/<fileprefix>.mkv"\""
+	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -y \""<dir>/<fileprefix>.mkv"\""
 
 #### Remux raw MPEG-DASH TV download into an AVI file:
 
@@ -838,11 +838,11 @@ The "h264_mp4toannexb" video filter must be used when remuxing a raw MPEG-DASH T
 
 Unix/macOS:
 
-	get_iplayer --get 123 --tvmode=dvf --raw --command-tv='ffmpeg -loglevel error -i "<rawvideo>" -i "<rawaudio>" -c:v copy -c:a copy -bsf:v h264_mp4toannexb -y "<dir>/<fileprefix>.avi"'
+	get_iplayer --get 123 --tvmode=dvf --raw --command-tv='ffmpeg -i "<rawvideo>" -i "<rawaudio>" -c:v copy -c:a copy -bsf:v h264_mp4toannexb -y "<dir>/<fileprefix>.avi"'
 
 Windows:
 
-	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -loglevel error -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -bsf:v h264_mp4toannexb -y \""<dir>/<fileprefix>.avi"\""
+	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -bsf:v h264_mp4toannexb -y \""<dir>/<fileprefix>.avi"\""
 
 #### Metadata Examples
 
