@@ -35,6 +35,7 @@ For advanced and extended options run:
 ## Examples
 
 <a name="searching"></a>
+
 ### Searching
 
 **[Click Here for All Search Options](manpage#search-options)**
@@ -156,6 +157,7 @@ To search for a programme whose complete name is a number, use a regular express
 On the command line, always quote search strings containing regular expressions.
 
 <a name="recording"></a>
+
 ### Recording
 
 **[Click Here for All Recording Options](manage#recording-options)**
@@ -197,6 +199,7 @@ Record all programmes with 'hello' in the name, episode or description:
     get_iplayer --long --get hello
 
 <a name="recording-url"></a>
+
 #### Recording with episode URL
 
 If you cannot find a programme in get_iplayer search results, but it is available on the iPlayer site or iPlayer Radio site, you can download it directly using its episode URL (or episode PID - see below). The episode URL is the URL of the web page containing the media player for the specific episode of interest. In other words, it is the web page where you can actually play your programme.
@@ -218,6 +221,7 @@ You can record multiple URLs:
     get_iplayer --url="http://www.bbc.co.uk/programmes/b07hfwrr" --url="http://www.bbc.co.uk/programmes/b07hfwxx"
 
 <a name="recording-pid"></a>
+
 #### Recording with episode PID
 
 See [BBC Programme Identifier](https://en.wikipedia.org/wiki/BBC_Programme_Identifier) for a description of PIDs.
@@ -248,6 +252,7 @@ Multiple `--pid` options
     get_iplayer --pid=b012h9yn --pid=b012hbg5
 
 <a name="recording-force"></a>
+
 #### Re-recording a programme
 
 When a programme is successfully recorded, it is logged in the `download_history` file in get_iplayer's [profile directory](#saving-settings). If a programme is in the download history it cannot be re-downloaded unless you explicitly use the `--force` option, e.g.:
@@ -261,6 +266,7 @@ If an output file with exactly the same name already exists, `--force` will not 
 Exercise caution when overwriting files.
 
 <a name="recording-versions"></a>
+
 #### Recording alternate versions
 
 A single iPlayer programme episode may be available in several versions. For example, some TV programmes may be available with and without signing or audio description. Some programmes may be available in "original" and "editorial" versions, with the latter being edited after transmission. Some radio programmes may be available in "original" and "podcast" versions, with the latter having music clips removed or other edits made for podcast distribution. Use the `--versions` options to indicate the version you wish to download.
@@ -296,6 +302,7 @@ You can discover what versions of a programme are available by using the `--info
     get_iplayer --info 123 
 
 <a name="recording-recursive"></a>
+
 #### Recursive (series/brand) recording
 
 PIDs can also reference brands or series as well as individual programme episodes. You can find the relevant PID in the brand/series home page URL. For example, the brand home page for Casualty is:
@@ -319,6 +326,7 @@ Type Ctrl+C to stop get_iplayer after the list of series and episodes has been p
 **NOTE**: Recursive recording is crude and often unreliable. The metadata that get_iplayer relies upon for recursive recording may be incomplete or incorrect or absent, so not all brands/series can be recorded with `--pid-recursive`. You may also find many episodes listed in a brand/series are no longer available, but get_iplayer will attempt to process them anyway.
 
 <a name="recording-modes"></a>
+
 #### Recording specific media streams or configuring maximum recording quality
 
 iPlayer programmes are streamed in several formats and quality levels.  However, you can also pick specific media streams or maximum quality levels for recording. See [Recording Quality](modes) for details.
@@ -326,6 +334,7 @@ iPlayer programmes are streamed in several formats and quality levels.  However,
 With default settings, get_iplayer will download the best quality stream for your programme. "Best" means "largest video size" for TV programmes and "highest audio bit rate" for radio programmes. However, you may prefer to use lower quality streams to save bandwidth and disk space. For example, HD TV downloaded with default settings requires 1GB+ per hour of video, so if that is too much for your needs you may wish to configure get_iplayer to restrict the maximum quality of downloads. See [Configuring maximum recording quality](modes#config-quality) in [Recording Quality](modes) for information. 
 
 <a name="searching-the-future-programme-schedule"></a>
+
 ### Searching the Future Programme Schedule
 
 **[Click Here for All Search Options](manpage#search-options)**
@@ -349,6 +358,7 @@ You cannot record a programme in the future but you can queue it in the PVR for 
     get_iplayer --pvr-queue 123
 
 <a name="searching-the-recording-history"></a>
+
 ### Searching the Recording History
 
 **[Click Here for All Search Options](manpage#search-options)**
@@ -372,6 +382,7 @@ Download thumbnails for all recorded programmes matching “Doctor Who” in the
     get_iplayer --history "Doctor Who" --thumbnailonly --skipdeleted
 
 <a name="indexing-and-caching-features"></a>
+
 ### Indexing and Caching Features
 
 **[Click Here for All Config Options](manpage#config-options)**
@@ -410,6 +421,7 @@ Index only specific channels (e.g., CBBC and CBeebies):
     get_iplayer --refresh-include="cbbc,cbeebies" --refresh
 
 <a name="using-a-web-proxy"></a>
+
 ### Using a Web Proxy
 
 **[Click Here for All Recording Options](manpage#recording-options)**
@@ -421,6 +433,7 @@ If you are behind a web proxy you can use the following to specify it:
 To make only the metadata web requests go through the proxy add the `--partial-proxy` option. If you use RTMP streaming, this will only work if your network allows direct access to the streaming port (typically port 1935).
 
 <a name="saving-settings"></a>
+
 ### Saving Settings
 
 **[Click Here for All Config Options](manpage#config-options)**
@@ -460,6 +473,7 @@ The key and value are separated by a space. The option key is the option name wi
     raw 1
 
 <a name="option-presets-and-shortcuts"></a>
+
 ### Option Presets and Shortcuts
 
 **[Click Here for All Config Options](manpage#config-options)**
@@ -509,6 +523,7 @@ Now, to run the preset at any time simply type:
     get_iplayer --preset=last24
 
 <a name="subtitles"></a>
+
 ### Subtitles
 
 **[Click Here for All Recording Options](manpage#recording-options)**
@@ -532,6 +547,7 @@ get_iplayer automatically converts subtitles to [SRT (SubRip text)](https://en.w
 The TTML file will have a `.ttxt` extension.
 
 <a name="more-programme-information"></a>
+
 ### More Programme Information
 
 **[Click Here for All Display Options](manpage#display-options)**
@@ -591,7 +607,9 @@ Get all subtitles for files that still exist (Note that you can only get subs if
     get_iplayer --subtitles-only --history --skipdeleted
 
 <a name="filenames-and-directories"></a>
+
 ### Filenames and Directories
+
 **[Click Here for All Output Options](manpage#output-options)**
 
 #### Recording to Specific Directories
@@ -650,6 +668,7 @@ All filenames and subdirectories are converted to ASCII-only with most punctuati
     --whitespace
 
 <a name="pvr-usage"></a>
+
 ### PVR Usage
 
 **[Click Here for All PVR Options](manpage#pvr-options)**
@@ -699,6 +718,7 @@ Run the PVR (this really should be added to a scheduler such as cron):
     get_iplayer --pvr
 
 <a name="scheduling-the-pvr"></a>
+
 ### Scheduling the PVR
 
 **[Click Here for All PVR Options](manpage#pvr-options)**
@@ -722,6 +742,7 @@ Or, run the PVR Scheduler from the command line. This will fire off the PVR ever
 With the latest installer there will be an entry in the Start menu to 'Run PVR Scheduler Now'. This will start a command window which will fire off the PVR every 4 hours. Alternatively if, you wish to use the Windows Scheduler see [this guide](http://www.beebotron.org/helper_get_iplayer_help.php) for full instructions.
 
 <a name="external-programs"></a>
+
 ### External Programs
 
 **[Click Here for All External Program Options](manpage#external-program-options)**
@@ -741,6 +762,7 @@ To save the ffmpeg location to your default settings in Unix/macOS (you don't ne
     get_iplayer --prefs-add --ffmpeg="/usr/local/bin/ffmpeg"
 
 <a name="metadata-tagging"></a>
+
 ### Metadata Tagging
 
 **[Click Here for All Metadata Tagging Options](manpage#tagging-options)**
@@ -754,6 +776,7 @@ Metadata tags can be added (or re-added) to existing files with the `--tag-only`
     get_iplayer --pid=b08h31x5 --tag-only --tag-only-filename="Weather_for_the_Week_Ahead_-_2017-03-13_b08h31x5_original.mp4"
 
 <a name="custom-commands"></a>
+
 ### Custom Commands
 
 **[Click Here for All Output Options](manpage#output-options)**
@@ -767,6 +790,7 @@ Use `--command` to run a custom user command using [substitution parameters](#su
 #### Radio Examples
 
 <a name="aactomp3"></a>
+
 #### Convert radio programmes to MP3
 
 Examples of using custom commands to convert radio programmes to MP3 can be found **[here](aactomp3)**.
@@ -885,6 +909,7 @@ where `nfo.xsl` is:
     </xsl:stylesheet>
 
 <a name="substitution-parameters"></a>
+
 ### Substitution Parameters
 
 The following substitution parameters are available to certain options such as `--command` and `--fileprefix`. They are expanded into the corresponding values for the current programme begin recorded. Preview the values for a specific programme with `--info`.
