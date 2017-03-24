@@ -783,6 +783,7 @@ Metadata tags can be added (or re-added) to existing files with the `--tag-only`
 
 ### get_iplayer NO LONGER SUPPORTS CONVERTING FILES TO CUSTOM FORMATS
 ### THE EXAMPLES GIVEN BELOW ARE NOT SUPPORTED IN ANY WAY
+### DO NOT ASK FOR HELP IF YOU DO NOT UNDERSTAND THEM
 ### YOU ARE RESPONSIBLE FOR YOUR OWN FILE CONVERSIONS AND OTHER CUSTOM COMMANDS
 
 Use `--command` to run a custom user command using [substitution parameters](#substitution-parameters) after a successful recording of a TV or radio programme. Use  `--command-tv` or  `--command-radio` (which override `--command`) for TV or radio programmes, respectively
