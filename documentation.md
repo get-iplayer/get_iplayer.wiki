@@ -315,7 +315,7 @@ get_iplayer can use brand/series PIDs to recursively download all episodes in th
 
     get_iplayer --pid=b006m8wd --pid-recursive
 
-The value for `--pid` is the brand/series PID and `--pid-recursive` instructs get_iplayer to examine the brand/series metadata to pick out the associated episode PIDs and download them. If you are using a brand PID, you may find a number of clips included along with the programme episodes. If you don't want to download those clips, add `--pid-recursive-noclips` to your command.
+The value for `--pid` is the brand/series PID and `--pid-recursive` instructs get_iplayer to examine the brand/series metadata to pick out the associated episode PIDs and download them. If you are using a brand PID, be aware the programme clips will not be downloaded.
 
 Recursive recording of a brand/series will first print a list of the enclosed series/episodes. If you don't want to record the entire brand and cannot find a home page for a particular series, run the recursive recording in test mode:
 
