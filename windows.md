@@ -1,5 +1,7 @@
 ## Windows Installation
 
+**NOTE: Windows XP and Vista are not supported**
+
 <a name="installer"></a>
 Windows users should install get_iplayer with the provided installer.  Download the latest version from:
 
