@@ -26,5 +26,5 @@
 
 [Contribute to get_iplayer](contribute)
 
-[Known Issues](https://github.com/get-iplayer/get_iplayer/issues)
+[Known Issues](issues)
 
