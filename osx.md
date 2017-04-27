@@ -37,7 +37,7 @@ Perl is part of the macOS base system, so no installation is necessary. Note als
 
 4. Install the external programs
 
-        sudo install -m 755 AtomicParsley ffmpeg ffplay ffprobe ffserver id3v2 rtmpdump /usr/local/bin
+        sudo install -m 755 AtomicParsley ffmpeg rtmpdump /usr/local/bin
 
 <a name="cli"></a>
 #### Command-line Interface (CLI)
