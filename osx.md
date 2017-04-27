@@ -46,15 +46,11 @@ Perl is part of the macOS base system, so no installation is necessary. Note als
 
         curl -kLO https://raw.github.com/get-iplayer/get_iplayer/master/get_iplayer
 
-2. Create the installation directory if it does not exist:
-
-        sudo mkdir -p /usr/local/bin
-
-3. Install get_iplayer CLI script
+2. Install get_iplayer CLI script
 
     	sudo install -m 755 ./get_iplayer /usr/local/bin
 
-4. Run CLI at a command prompt
+3. Run CLI at a command prompt
 
     	get_iplayer [...]
 
