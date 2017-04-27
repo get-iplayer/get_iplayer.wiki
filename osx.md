@@ -31,11 +31,7 @@ Perl is part of the macOS base system, so no installation is necessary. Note als
 
         cd ~/Downloads/get_iplayer-osx-utils-x86_64-20160402
 
-3. Create the installation directory if it does not exist
-
-        sudo mkdir -p /usr/local/bin
-
-4. Install the external programs
+3. Install the external programs
 
         sudo install -m 755 AtomicParsley ffmpeg rtmpdump /usr/local/bin
 
