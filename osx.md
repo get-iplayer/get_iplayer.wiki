@@ -54,7 +54,7 @@ Perl is part of the macOS base system, so no installation is necessary. Note als
 
     	sudo install -m 755 ./get_iplayer /usr/local/bin
 
-5. Run CLI at a command prompt
+4. Run CLI at a command prompt
 
     	get_iplayer [...]
 
@@ -63,34 +63,30 @@ Perl is part of the macOS base system, so no installation is necessary. Note als
 
 1. Download the latest release to working directory
 
-	curl -kLO https://raw.github.com/get-iplayer/get_iplayer/master/get_iplayer.cgi
+        curl -kLO https://raw.github.com/get-iplayer/get_iplayer/master/get_iplayer.cgi
 
-2. Create the installation directory if it does not exist:
-
-        sudo mkdir -p /usr/local/bin
-
-3. Install get_iplayer.cgi WPM script
+2. Install get_iplayer.cgi WPM script
 
     	sudo install -m 755 ./get_iplayer.cgi /usr/local/bin
 
-5. Launch the WPM server at a command prompt
+3. Launch the WPM server at a command prompt
 
     	get_iplayer.cgi --listen 127.0.0.1 --port 1935
 
-6. Once the WPM server is running, connect to it by opening the URL below in your web browser:
+4. Once the WPM server is running, connect to it by opening the URL below in your web browser:
 
     <http://127.0.0.1:1935>
 
-7. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed.  Leave that tab or window open to have the cache refreshed automatically every hour.  You can also manually refresh the cache at any time.
+5. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed.  Leave that tab or window open to have the cache refreshed automatically every hour.  You can also manually refresh the cache at any time.
 
-8. Stop the WPM by typing Ctrl-C.
+6. Stop the WPM by typing Ctrl-C.
 
 <a name="homebrew"></a>
 ### Homebrew
 
 get_iplayer can also be installed with [Homebrew](http://brew.sh). If you don't already use Homebrew, the one-step installation process can be found at: https://brew.sh
 
-With Hombrew installed, tap the get_iplayer repository and install with:
+With Homebrew installed, tap the get_iplayer repository and install with:
 
     brew install dinkypumpkin/get_iplayer/get_iplayer
 
