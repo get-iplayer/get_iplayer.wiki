@@ -88,7 +88,9 @@ Perl is part of the macOS base system, so no installation is necessary. Note als
 <a name="homebrew"></a>
 ### Homebrew
 
-get_iplayer can also be installed with [Homebrew](http://brew.sh). Tap the get_iplayer repository and install with:
+get_iplayer can also be installed with [Homebrew](http://brew.sh). If you don't already use Homebrew, the one-step installation process can be found at: https://brew.sh
+
+With Hombrew installe, tap the get_iplayer repository and install with:
 
     brew install dinkypumpkin/get_iplayer/get_iplayer
 
