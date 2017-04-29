@@ -1,8 +1,52 @@
 ## macOS Installation
 
-- [Manual Installation](#manual)
+**NOTE: Only macOS 10.7 and higher are supported**
+
 - [Homebrew](#homebrew)
+- [Manual Installation](#manual)
 - [MacPorts](#macports)
+
+<a name="homebrew"></a>
+### Homebrew
+
+**NOTE: Requires macOS 10.10 or higher**
+
+get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager. If you don't already use Homebrew, the one-step installation process can be found at: <https://brew.sh>
+
+With Homebrew installed, tap the get_iplayer repository and install with:
+
+    brew install dinkypumpkin/get_iplayer/get_iplayer
+
+If you do not use the macOS system Perl (e.g., you use Homebrew Perl or Perlbrew), you must install the CGI, LWP, LWP::Protocol::https, XML::Simple and XML::LibXML modules from CPAN. The get_iplayer Homebrew formula will install a private copy of the Mojolicious module by default.
+
+#### Command-line Interface (CLI)
+
+1. Run CLI at a command prompt with:
+
+        get_iplayer [...]
+
+#### Web PVR Manager (WPM)
+
+1. Run WPM at a command prompt with:
+
+        get_iplayer_web_pvr
+
+2. The WPM server will launch in a console window and your default browser will be opened to this URL: 
+
+    <http://127.0.0.1:1935>
+
+    If not, click the link above or enter the URL in your web browser.
+
+3. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button. A new tab or window will open that shows the cache being refreshed.
+
+4. Stop the WPM by typing Ctrl-C.
+
+#### Updates
+
+Upgrade to future releases via Homebrew with:
+
+    brew update
+    brew upgrade get_iplayer
 
 <a name="manual"></a>
 ### Manual Installation
@@ -10,30 +54,36 @@
 <a name="perl"></a>
 #### Perl
 
-Perl is part of the macOS base system, so no installation is necessary. Note also that the LWP, LWP::Protocol::https, XML::Simple, and XML::LibXML modules are already installed with the system Perl on macOS. If you do not use the system Perl (e.g., you use Perlbrew), you will need to install those modules for your Perl version.
+Perl is part of the macOS base system, so no installation is necessary. Note also that the CGI, LWP, LWP::Protocol::https, XML::Simple, and XML::LibXML modules are already installed with the system Perl (as of macOS 10.12 Sierra release). If you do not use the system Perl (e.g., you use Homebrew Perl or Perlbrew), you will need to install those modules, plus the Mojolicious module, from CPAN. These instructions assume you are using the system Perl.
+
+You will first need to create a local libary for Perl modules. You can create a local module library with [cpanminus](http://search.cpan.org/~miyagawa/App-cpanminus/) and the Perl [local::lib](http://search.cpan.org/~ether/local-lib) module.  Your local library will contain just the additional Perl modules you need. The instructions below are taken from:
+
+<http://stackoverflow.com/questions/2980297/how-can-i-use-cpan-as-a-non-root-user>
+
+To install cpanminus and local::lib and set up your local library in ~/perl5, run these commands:
+
+	curl -L "http://cpanmin.us" | perl - -l ~/perl5 App::cpanminus local::lib
+	eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`
+	echo 'eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`' >> ~/.bashrc
+
+Because the Mojolicious module is not installed with the system Perl on macOS, you will need to install it in the local library you just set up. Install Mojolicious with:
+
+    cpanm Mojolicous
 
 <a name="external-programs"></a>
 #### External Programs
 
-1. Download a bundle containing the external programs from one of the links below (select the link appropriate for your version of macOS):
+1. Download AtomicParsley at: 
+    
+    <https://bitbucket.org/dinkypumpkin/atomicparsley/downloads/AtomicParsley-0.9.6-macos-bin.zip>
 
-    macOS 10.6 (Snow Leopard) or higher, 64-bit Intel only:
+2. Download the latest release of ffmpeg from <https://evermeet.cx/pub/ffmpeg/> or <http://www.ffmpegmac.net/>
 
-    <http://sourceforge.net/projects/get-iplayer/files/osx/utils/x86_64/20160402/get_iplayer-osx-utils-x86_64-20160402.zip>
+3. Extract the `AtomicParsley` and `ffmpeg` binaries from their respective archives into your working directory.
 
-    macOS 10.5 (Leopard), 32-bit Intel only **[DEPRECATED, NOT SUPPORTED]**:
+4. Install the programs
 
-    <http://sourceforge.net/projects/get-iplayer/files/osx/utils/i386/20141227/get_iplayer-osx-utils-i386-20141227.zip>
-
-    **NOTE:** There is no bundle available for PowerPC machines.
-
-2. Extract the zip file, open a command prompt and navigate to the directory containing the extracted files.  For example:
-
-        cd ~/Downloads/get_iplayer-osx-utils-x86_64-20160402
-
-3. Install the external programs
-
-        sudo install -m 755 AtomicParsley ffmpeg rtmpdump /usr/local/bin
+        sudo install -m 755 AtomicParsley ffmpeg /usr/local/bin
 
 <a name="cli"></a>
 #### Command-line Interface (CLI)
@@ -69,47 +119,9 @@ Perl is part of the macOS base system, so no installation is necessary. Note als
 
     <http://127.0.0.1:1935>
 
-5. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed.  Leave that tab or window open to have the cache refreshed automatically every hour.  You can also manually refresh the cache at any time.
+5. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed.
 
 6. Stop the WPM by typing Ctrl-C.
-
-<a name="homebrew"></a>
-### Homebrew
-
-get_iplayer can also be installed with [Homebrew](http://brew.sh). If you don't already use Homebrew, the one-step installation process can be found at: https://brew.sh
-
-With Homebrew installed, tap the get_iplayer repository and install with:
-
-    brew install dinkypumpkin/get_iplayer/get_iplayer
-
-If you do not use the macOS system Perl (e.g., you use Homebrew Perl or Perlbrew), you must install the LWP, LWP::Protocol::https, XML::Simple and XML::LibXML modules.
-
-Upgrade to future releases with:
-
-    brew update
-    brew upgrade get_iplayer
-
-#### Command-line Interface (CLI)
-
-1. Run CLI at a command prompt with:
-
-        get_iplayer [...]
-
-#### Web PVR Manager (WPM)
-
-1. Run WPM at a command prompt with:
-
-        get_iplayer_web_pvr
-
-2. The WPM server will launch in a console window and your default browser will be opened to this URL: 
-
-    <http://127.0.0.1:1935>
-
-    If not, click the link above or enter the URL in your web browser.
-
-3. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button. Leave that tab or window open to have the cache refreshed automatically every hour. You can also manually refresh the cache at any time. 
-
-4. Stop the WPM by typing Ctrl-C.
 
 <a name="macports"></a>
 ### MacPorts

@@ -1,3 +1,5 @@
+[get_iplayer 3.00](release300) - 2017-04-30
+
 [get_iplayer 2.99](release299) - 2017-02-11
 
 [get_iplayer 2.98](release298) - 2017-02-03

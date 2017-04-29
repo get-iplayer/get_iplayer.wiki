@@ -1,12 +1,23 @@
+<a name="top"></a>
+
 ## get_iplayer Usage and Examples
 
 ## Table of Contents
 
 * [Searching](#searching)
+	* [Search examples](#search-examples) 
+	* [Search strings as regular expressions](#search-strings-regex")
 * [Recording](#recording)
+	* [Recording with episode URL](#recording-url)
+	* [Recording with episode PID](#recording-pid)
+	* [Re-recording a programme](#recording-force)
+	* [Recording alternate versions (audio described, signed)](#recording-versions)
+	* [Recursive (series/brand) recording](#recording-recursive)
+	* [Configuring recording quality](#recording-modes)
 * [Searching the Future Programme Schedule](#searching-the-future-programme-schedule)
 * [Searching the Recording History](#searching-the-recording-history)
 * [Indexing and Caching Features](#indexing-and-caching-features)
+	* [Filtering channels for indexing](#indexing-filtering-channels)
 * [Saving Settings](#saving-settings)
 * [Using a Web Proxy](#using-a-web-proxy)
 * [Option Presets and Shortcuts](#option-presets-and-shortcuts)
@@ -17,8 +28,10 @@
 * [Scheduling the PVR](#scheduling-the-pvr)
 * [External Programs](#external-programs)
 * [Metadata Tagging](#metadata-tagging)
+	* [Re-tagging files](#metadata-retagging) 
 * [Custom Commands](#custom-commands)
 * [Substitution Parameters](#substitution-parameters)
+* [Channel Groups](#channel-groups)
 
 ## Command Usage
 
@@ -34,11 +47,13 @@ For advanced and extended options run:
 
 ## Examples
 
+Examples of get_iplayer usage in various areas are described below.
+
 <a name="searching"></a>
 
-### Searching
+## Searching
 
-**[Click Here for All Search Options](manpage#search-options)**
+**[Click Here for All Search Options](manpage#search-options)** ([return to top](#top))
 
 **NOTE: get_iplayer can only search for programmes that were broadcast on BBC linear services within the previous 30 days, even if some are available for more than 30 days on the iPlayer site. BBC Three programmes are not searchable. Old programmes that are still available after 30 days must be located on the iPlayer site and downloaded directly via PID or URL (see below).**
  
@@ -64,8 +79,12 @@ Format = index: name - episode, channel, pid
 
 The index number is intended as an easy-to-type way to indicate a programme to download (see [recording](#recording)). However, index numbers are not persistent. They are regenerated every time the cache is updated. You can also use `<pid>` for recording. The `<pid>` value is persistent across cache refreshes.
 
-#### Search examples
+<a name="search-examples"></a>
 
+### Search examples
+
+([return to top](#top))
+ 
 List all TV programmes (`--type=tv` is default):
 
     get_iplayer
@@ -134,7 +153,11 @@ List all programme metadata and available recording modes for programme with ind
 
     get_iplayer --info 123
 
-#### Search strings as regular expressions
+<a name="search-strings-regex"></a>
+
+### Search strings as regular expressions
+
+([return to top](#top))
 
 Search strings are interpreted as [regular expressions](http://www.regular-expressions.info/quickstart.html). If you don't use any regular expression metacharacters in your search string, get_iplayer looks for a substring match. get_iplayer searches are case-insensitive.
 
@@ -158,9 +181,9 @@ On the command line, always quote search strings containing regular expressions.
 
 <a name="recording"></a>
 
-### Recording
+## Recording
 
-**[Click Here for All Recording Options](manage#recording-options)**
+**[Click Here for All Recording Options](manage#recording-options)** ([return to top](#top))
 
 **NOTE: get_iplayer does not support downloading news/sport videos, other embedded media, archive sites, special collections, educational material, programme clips or any content other than whole episodes of programmes broadcast on BBC linear services within the previous 30 days, plus episodes of BBC Three programmes posted within the same period. It may be possible to download other content directly via PID or URL (see below), but such use is not supported.**
 
@@ -200,8 +223,10 @@ Record all programmes with 'hello' in the name, episode or description:
 
 <a name="recording-url"></a>
 
-#### Recording with episode URL
+### Recording with episode URL
 
+([return to top](#top))
+ 
 If you cannot find a programme in get_iplayer search results, but it is available on the iPlayer site or iPlayer Radio site, you can download it directly using its episode URL (or episode PID - see below). The episode URL is the URL of the web page containing the media player for the specific episode of interest. In other words, it is the web page where you can actually play your programme.
 
 Record a radio programme using its episode URL on the iPlayer Radio site:
@@ -222,7 +247,9 @@ You can record multiple URLs:
 
 <a name="recording-pid"></a>
 
-#### Recording with episode PID
+### Recording with episode PID
+
+([return to top](#top))
 
 See [BBC Programme Identifier](https://en.wikipedia.org/wiki/BBC_Programme_Identifier) for a description of PIDs.
     
@@ -253,8 +280,10 @@ Multiple `--pid` options
 
 <a name="recording-force"></a>
 
-#### Re-recording a programme
+### Re-recording a programme
 
+([return to top](#top))
+ 
 When a programme is successfully recorded, it is logged in the `download_history` file in get_iplayer's [profile directory](#saving-settings). If a programme is in the download history it cannot be re-downloaded unless you explicitly use the `--force` option, e.g.:
 
     get_iplayer --pid=b01sc0wf --force
@@ -267,8 +296,10 @@ Exercise caution when overwriting files.
 
 <a name="recording-versions"></a>
 
-#### Recording alternate versions
+### Recording alternate versions
 
+([return to top](#top))
+ 
 A single iPlayer programme episode may be available in several versions. For example, some TV programmes may be available with and without signing or audio description. Some programmes may be available in "original" and "editorial" versions, with the latter being edited after transmission. Some radio programmes may be available in "original" and "podcast" versions, with the latter having music clips removed or other edits made for podcast distribution. Use the `--versions` options to indicate the version you wish to download.
 
 Download a TV programme with audio description, with no download if a version with audio description is not available:
@@ -303,7 +334,9 @@ You can discover what versions of a programme are available by using the `--info
 
 <a name="recording-recursive"></a>
 
-#### Recursive (series/brand) recording
+### Recursive (series/brand) recording
+
+([return to top](#top))
 
 PIDs can also reference brands or series as well as individual programme episodes. You can find the relevant PID in the brand/series home page URL. For example, the brand home page for Casualty is:
 
@@ -327,7 +360,9 @@ Type Ctrl+C to stop get_iplayer after the list of series and episodes has been p
 
 <a name="recording-modes"></a>
 
-#### Recording specific media streams or configuring maximum recording quality
+### Recording specific media streams or configuring maximum recording quality
+
+([return to top](#top))
 
 iPlayer programmes are streamed in several formats and quality levels.  However, you can also pick specific media streams or maximum quality levels for recording. See [Recording Quality](modes) for details.
 
@@ -335,9 +370,9 @@ With default settings, get_iplayer will download the best quality stream for you
 
 <a name="searching-the-future-programme-schedule"></a>
 
-### Searching the Future Programme Schedule
+## Searching the Future Programme Schedule
 
-**[Click Here for All Search Options](manpage#search-options)**
+**[Click Here for All Search Options](manpage#search-options)** ([return to top](#top))
 
 It is possible to index, search and queue recordings for specific programmes that have not yet been made available. This is currently only available for BBC TV and radio programmes up to 14 days in advance. Note that some of the programmes in the BBC schedules are never released on iPlayer and therefore will never get recorded even if you can find them in the search results. Note that indexing can take quite a bit longer with `--refresh-future` specified.
 
@@ -359,9 +394,9 @@ You cannot record a programme in the future but you can queue it in the PVR for 
 
 <a name="searching-the-recording-history"></a>
 
-### Searching the Recording History
+## Searching the Recording History
 
-**[Click Here for All Search Options](manpage#search-options)**
+**[Click Here for All Search Options](manpage#search-options)** ([return to top](#top))
 
 The recording history is a text database of the programmes you have recorded since you started using get_iplayer. Its primary purpose is to prevent get_iplayer from downloading the same programme more than once. You can search the recordings history much like the normal programme types.
 
@@ -383,20 +418,33 @@ Download thumbnails for all recorded programmes matching “Doctor Who” in the
 
 <a name="indexing-and-caching-features"></a>
 
-### Indexing and Caching Features
+## Indexing and Caching Features
 
-**[Click Here for All Config Options](manpage#config-options)**
+**[Click Here for All Config Options](manpage#config-options)** ([return to top](#top))
 
-Key points to remember:
+get_iplayer maintains a local cache of programme data indexed from BBC schedules. This is used for searching and support of PVR functionality. Key points to remember:
 
-- **get_iplayer does NOT index 30 days of programme listings every time the cache is updated** - it indexes no further back than the beginning of the previous calendar week. This means that you must update your cache each calendar week for a month after installation in order to build up a full 30 days of programme data. From then on, the 30-day buffer should be maintained as long as you update the cache at least once per calendar week.
-- No programme is retained in the cache for longer than 30 days, regardless of how long it is available from the iPlayer site.
-- Some programmes will expire from the cache in less than 30 days. For example, TV news bulletins generally expire after 1 day and week-ahead weather forecasts expire after 7 days. Films also generally expire in less than 30 days.
-- Some files will remain in the cache after they have expired on the iPlayer site. This typically happens with news and weather programmes.
-- Whenever a cache file is updated, the previous version is now saved in your profile directory with `.old` appended to the file name. If you encounter any problems, you can restore the previous cache file by copying the `.old` backup over the current version.
 - Indexing only covers programmes scheduled for broadcast on BBC linear services. BBC Three, iPlayer exclusives and red button programmes are not indexed.
+- **get_iplayer does NOT index 30 days of programme listings every time the cache is updated** - it indexes no further back than the beginning of the previous calendar week. This means that you must update your cache each calendar week for a month after installation in order to build up a full 30 days of programme data. From then on, the 30-day buffer should be maintained as long as you update the cache at least once per calendar week.
+- All programmes will be retained in the cache for 30 days even if they should expire sooner (availability information is not available from schedule pages). This means that unavailable programmes will appear in search results. Many of these are ephemeral programmes such as newscasts and weather forecasts, but some unavailable entertainment programmes and films will also be returned in search results.
+- No programme is retained in the cache for longer than 30 days, regardless of how long it is available from the iPlayer site.
+- Whenever a cache file is updated, the previous version is now saved in your profile directory with `.old` appended to the file name. If you encounter any problems, you can restore the previous cache file by copying the `.old` backup over the current version.
 
-Refresh the TV programme cache (this happens after 4 hrs automatically - see `--expiry` option):
+#### Programme types
+
+By default, get_iplayer only indexes and searches for TV programmes. You can configure it to index and search both TV and radio programmes with:
+
+    get_iplayer --prefs-add --type=tv,radio
+
+Or just radio programmes:
+
+    get_iplayer --prefs-add --type=radio
+
+#### Cache update period
+
+The programme index cache is automatically updated the first time you run get_iplayer in any calendar week. There is typically no need to refresh it again during that week. However, you can use the `--refresh-limit` option with `--refresh` to force programme indexing to include.
+
+Refresh the TV programme cache (or whatever you have defined for `--type` in preferences:
 
     get_iplayer --refresh
 
@@ -408,23 +456,75 @@ Alternative syntax to refresh the TV and radio caches:
 
     get_iplayer --refresh --type=all
 
-Set the expiry of the caches (in seconds):
+Normal cache updates will only incorporate programme schedules for the current calendar week unless you didn't update during the previous calendar week, in which case it will be included as well. There is typically never any value in re-indexing programme schedules from the previous week. However, you can use an appropriate value for the `--refresh-limit` option with `--refresh` to force programme indexing to include a previous week.
 
-    get_iplayer --add-prefs --expiry=3600
+#### Cache update frequency
 
-Exclude specific channels (e.g., CBBC and CBeebies) from indexing:
+From v3.00, the `--expiry` option no longer controls the frequency of cache updates. As noted above, the cache is only actually updated once per calendar week. However, the `--expiry` option is still used for checking the cache timestamp, which ultimately triggers the weekly update. That means you can configure get_iplayer to temporarily prevent cache updates by setting  `--expiry` to a very large value.
 
-    get_iplayer --refresh-exclude="cbeebies,cbbc" --refresh
+Suppress automatic cache update by setting `--expiry` to a huge number:
 
-Index only specific channels (e.g., CBBC and CBeebies):
+    get_iplayer --get 123 --expiry=99999999
 
-    get_iplayer --refresh-include="cbbc,cbeebies" --refresh
+<a name="indexing-filtering-channels"></a>
+
+### Filtering channels for indexing
+
+From v3.00, programme indexing is a very slow process. You can greatly speed up indexing by configuring get_iplayer to ignore channels that are not of interest. Examples:
+
+Exclude kiddie channels, but index all others:
+
+    get_iplayer --prefs-add --refresh-exclude="CBBC,CBeebies"
+
+Index only kiddie channels:
+
+    get_iplayer --prefs-add --refresh-include="CBBC,CBeebies"
+
+Index only Radio 4 and Radio 4 Extra (assumes `--type` in preferences includes "radio"). The string "Radio 4" will match both channels:
+
+    get_iplayer --prefs-add --refresh-include="Radio 4"
+
+Index only Radio 4 (assumes `--type` in preferences includes "radio"). The regular expression "Radio 4$" will match only Radio 4:
+
+    get_iplayer --prefs-add --refresh-include="Radio 4$"
+
+You can also exclude/include channels by group. There are three groups for both TV and radio: "national", "regional" and "local". The contents of the groups can be found [here](#channel-groups). Examples:
+
+Except for short-lived local news bulletins, there are very few unique programmes on local BBC One variants. They can be ignored with:
+
+    get_iplayer --prefs-add --refresh-exclude-groups-tv="local"
+
+If you are not interested in programmes on any local radio stations, they can be excluded with:
+
+    get_iplayer --prefs-add --refresh-exclude-groups-radio="local"
+
+There is also a combined syntax to exclude the same group(s) for both TV and radio:
+
+    get_iplayer --prefs-add --refresh-exclude-groups="local"
+
+Exclusion/inclusion of individual channels can layered onto group exclusions/inclusions. Examples:
+
+To exclude all regional and local TV channels as well kiddie channels:
+
+    get_iplayer --prefs-add --refresh-exclude-groups-tv="regional,local" --refresh-exclude="CBBC,CBeebies"
+
+To exclude all regional and local radio stations as well as news/talk radio:
+
+    get_iplayer --prefs-add --refresh-exclude-groups-radio="regional,local" --refresh-exclude="Radio 5 live,World Service"
+
+To exclude all regional and local TV channels except BBC Two England and BBC One London:
+
+    get_iplayer --prefs-add --refresh-exclude-groups-tv="regional,local" --refresh-include="BBC Two England,BBC One London"
+
+To exclude all regional and local radio stations except Radio Scotland and Radio Kent:
+
+    get_iplayer --prefs-add --refresh-exclude-groups-radio="regional,local" --refresh-include="Radio Scotland,Radio Kent"
 
 <a name="using-a-web-proxy"></a>
 
-### Using a Web Proxy
+## Using a Web Proxy
 
-**[Click Here for All Recording Options](manpage#recording-options)**
+**[Click Here for All Recording Options](manpage#recording-options)** ([return to top](#top))
 
 If you are behind a web proxy you can use the following to specify it:
 
@@ -434,9 +534,9 @@ To make only the metadata web requests go through the proxy add the `--partial-p
 
 <a name="saving-settings"></a>
 
-### Saving Settings
+## Saving Settings
 
-**[Click Here for All Config Options](manpage#config-options)**
+**[Click Here for All Config Options](manpage#config-options)** ([return to top](#top))
 
 Default user settings can be added, removed or changed as follows:
 
@@ -474,9 +574,9 @@ The key and value are separated by a space. The option key is the option name wi
 
 <a name="option-presets-and-shortcuts"></a>
 
-### Option Presets and Shortcuts
+## Option Presets and Shortcuts
 
-**[Click Here for All Config Options](manpage#config-options)**
+**[Click Here for All Config Options](manpage#config-options)** ([return to top](#top))
 
 User-defined groups of options can be added, removed or changed as presets. Preset files have the same format as the user settings files (see above).
 
@@ -524,9 +624,9 @@ Now, to run the preset at any time simply type:
 
 <a name="subtitles"></a>
 
-### Subtitles
+## Subtitles
 
-**[Click Here for All Recording Options](manpage#recording-options)**
+**[Click Here for All Recording Options](manpage#recording-options)** ([return to top](#top))
 
 Record programme number 123 with subtitles (if available):
 
@@ -546,19 +646,25 @@ get_iplayer automatically converts subtitles to [SRT (SubRip text)](https://en.w
 
 The TTML file will have a `.ttxt` extension.
 
+#### Subtitle colours (or not)
+
+get_iplayer places `<font>` tags in SRT output to retain the subtitle colours in the TTML original. If your media player cannot use `<font>` tags in SRT files, or you don't like colour subtitles, you can configure get_iplayer to always produce monochrome subtitles with:
+
+    get_iplayer --prefs-add --subs-mono
+
 <a name="more-programme-information"></a>
 
-### More Programme Information
+## More Programme Information
 
-**[Click Here for All Display Options](manpage#display-options)**
+**[Click Here for All Display Options](manpage#display-options)** ([return to top](#top))
 
-#### Programme Detailed Stream Information
+### Programme Detailed Stream Information
 
 Display the Various stream URLs for programme index 123:
 
     get_iplayer --streaminfo 123
 
-#### Full Program Information Display
+### Full Program Information Display
 
 Display the programme metadata for index 123:
 
@@ -568,7 +674,7 @@ Display the programme metadata for PID b012hbg5:
 
     get_iplayer --info --pid=b012hbg5
 
-#### Metadata Files
+### Metadata Files
 
 The programme metadata can be additionally downloaded using the `--metadata=generic` option..
 
@@ -580,7 +686,7 @@ Save **only** the metadata for a programme into an xml file (but don't record th
 
     get_iplayer --metadata-only --metadata=generic 123
 
-#### Thumbnail
+### Thumbnail
 
  A programme thumbnail can be automatically downloaded using the `--thumbnail` option.
 
@@ -590,7 +696,7 @@ Save **only** the thumbnail(s) for a programme (but don't record the programme).
 
     get_iplayer --thumbnail-only 123
 
-#### Update Your Entire Recording Collection with Thumbnails, Metadata and Subtitles
+### Update Your Entire Recording Collection with Thumbnails, Metadata and Subtitles
 
 As long as your programmes remain in the directory they were originally recorded into you can retrospectively download the thumbnail, metadata or subtitles of the shows in your recordings history, provided that the resources are still available from the iPlayer site.
 
@@ -608,11 +714,11 @@ Get all subtitles for files that still exist (Note that you can only get subs if
 
 <a name="filenames-and-directories"></a>
 
-### Filenames and Directories
+## Filenames and Directories
 
-**[Click Here for All Output Options](manpage#output-options)**
+**[Click Here for All Output Options](manpage#output-options)** ([return to top](#top))
 
-#### Recording to Specific Directories
+### Recording to Specific Directories
 
 Use a specific directory for all programmes recorded:
 
@@ -623,9 +729,19 @@ Override the above for all radio (or TV) programmes recorded:
     --outputradio="/home/user/recordings-radio/"
     --outputtv="/home/user/recordings-tv/"
 
-#### Filenames
+### Subdirectories
 
-Use a filename prefix format with [substitution parameters](#substitution-parameters):
+Use a subdirectory for each programme name:
+
+    --subdir
+
+Create a custom subdirectory format with [substitution parameters](#substitution-parameters):
+
+    --subdir --subdir-format="<nameshort>-<seriesnum>"
+
+### Filenames
+
+Create a custom filename prefix format with [substitution parameters](#substitution-parameters):
 
     --file-prefix="<name> - <episode> <pid> <version>"
 
@@ -639,6 +755,8 @@ Use an abbreviated format with first broadcast date instead of episode name:
 
     --file-prefix="<name> - <firstbcastdate>"
 
+### Conditional separators
+
 If a substitution parameter has a separator as a prefix inside the left angle bracket, the prefix will be omitted if the associated parameter value is empty:
 
 Use a filename format that is friendly to Kodi scrapers:
@@ -649,29 +767,27 @@ Use whitespace in Kodi-friendly filename:
 
     --fileprefix="<nameshort><.senum><.episodeshort>" --whitespace
 
-Further details on filename prefixes can be found **[here](fileprefix)**.
+**NOTE:** This separator syntax is only useful with `<senum>` and `<episodeshort>` since all other metadata fields will almost always be populated.  The new syntax was implemented primarily to make it easier (along with the `--whitespace` option, if desired) to create output file names compatible with Kodi scrapers.
 
-#### Subdirectories
-
-Use a subdirectory for each programme name:
-
-    --subdir
-
-Use a subdirectory format with [substitution parameters](#substitution-parameters):
-
-    --subdir-format="<nameshort>-<seriesnum>"
-
-#### Valid Characters
+### Valid Characters
 
 All filenames and subdirectories are converted to ASCII-only with most punctuation removed. However, you can specify that whitespace be allowed (by default it is converted to '\_'):
 
     --whitespace
 
+### Dates in Episode Names
+
+Some programmes (EastEnders, for example) have episode names that contain only the date of broadcast in UK short format: dd/mm/yyyy.  The date will be interpolated into the name of the output file as yyyy-mm-dd.
+
+### Zero-padding in `<episodenum>` and `<seriesnum>`
+
+In `--fileprefix` or `--subdir-format`, you can now use parameters in the form `<00episodenum>` or `<00seriesnum>` to produce values padded with zeroes. Padded string width is determined by number of zeroes, so the above would pad "5" to "05". If you are also using an optional prefix character, it must come before the padding indicator, e.g., `<.00episodenum>`.  Zero-padding is supported in get_iplayer 2.86+.
+
 <a name="pvr-usage"></a>
 
-### PVR Usage
+## PVR Usage
 
-**[Click Here for All PVR Options](manpage#pvr-options)**
+**[Click Here for All PVR Options](manpage#pvr-options)** ([return to top](#top))
 
 The PVR functionality allows you to record any number of iPlayer programmes using any combination of search terms that you would normally run on the command line. The PVR searches are saved in `$HOME/.get_iplayer/pvr/` or `%USERPROFILE%\.get_iplayer\pvr\` in Windows.
 
@@ -719,11 +835,11 @@ Run the PVR (this really should be added to a scheduler such as cron):
 
 <a name="scheduling-the-pvr"></a>
 
-### Scheduling the PVR
+## Scheduling the PVR
 
-**[Click Here for All PVR Options](manpage#pvr-options)**
+**[Click Here for All PVR Options](manpage#pvr-options)** ([return to top](#top))
 
-#### Unix/macOS
+### Unix/macOS
 
 Add this line to add to user's crontab (use `crontab -e` to edit) - this will run all of the PVR jobs every hour:
 
@@ -737,21 +853,20 @@ Or, run the PVR Scheduler from the command line. This will fire off the PVR ever
 
     get_iplayer --pvrscheduler 3600
 
-#### Windows
+### Windows
 
 With the latest installer there will be an entry in the Start menu to 'Run PVR Scheduler Now'. This will start a command window which will fire off the PVR every 4 hours. Alternatively if, you wish to use the Windows Scheduler see [this guide](http://www.beebotron.org/helper_get_iplayer_help.php) for full instructions.
 
 <a name="external-programs"></a>
 
-### External Programs
+## External Programs
 
-**[Click Here for All External Program Options](manpage#external-program-options)**
+**[Click Here for All External Program Options](manpage#external-program-options)** ([return to top](#top))
 
 Several external programs can be used by get_iplayer. The required programs for each mode and type are listed **[here](modes#external-programs)**. The following options are used to specify the exact path so that get_iplayer knows where they are. If they are already in $PATH then there is no need to specify them:
 
     --atomicparsley
     --ffmpeg
-    --rtmpdump [DEPRECATED]
 
 For example, to save the ffmpeg location to your default settings in Windows (you don't need to do this if you use the get_iplayer installer):
 
@@ -763,13 +878,15 @@ To save the ffmpeg location to your default settings in Unix/macOS (you don't ne
 
 <a name="metadata-tagging"></a>
 
-### Metadata Tagging
+## Metadata Tagging
 
-**[Click Here for All Metadata Tagging Options](manpage#tagging-options)**
+**[Click Here for All Metadata Tagging Options](manpage#tagging-options)** ([return to top](#top))
 
-get_iplayer adds metadata tags to output files in MP4 and M4A format.  Details on metadata tagging can be found **[here](tagging)**.
+get_iplayer adds metadata tags to output files in MP4 and M4A format.  Details on metadata tagging can be found in **[this page](tagging)**.
 
-#### Re-tagging files
+<a name="metadata-retagging"></a>
+
+### Re-tagging files
 
 Metadata tags can be added (or re-added) to existing files with the `--tag-only` option. Use `--pid` to identify the programme whose metadata is to be used and `--tag-only-filename` to identify the file to modify.
 
@@ -777,9 +894,9 @@ Metadata tags can be added (or re-added) to existing files with the `--tag-only`
 
 <a name="custom-commands"></a>
 
-### Custom Commands
+## Custom Commands
 
-**[Click Here for All Output Options](manpage#output-options)**
+**[Click Here for All Output Options](manpage#output-options)** ([return to top](#top))
 
 ### get_iplayer NO LONGER SUPPORTS CONVERTING FILES TO CUSTOM FORMATS
 ### THE EXAMPLES GIVEN BELOW ARE NOT SUPPORTED IN ANY WAY
@@ -792,19 +909,19 @@ Use `--command` to run a custom user command using [substitution parameters](#su
 * Custom commands may be added to preferences, presets and pvr jobs for ease of reuse. 
 * You will find it helpful to first work out the syntax of your custom commands at a command prompt before using `--command{-tv,-radio}`. 
 
-#### Radio Examples
+### Radio Examples
 
 <a name="aactomp3"></a>
 
-#### Convert radio programmes to MP3
+### Convert radio programmes to MP3
 
 Examples of using custom commands to convert radio programmes to MP3 can be found **[here](aactomp3)**.
 
-#### TV Examples
+### TV Examples
 
 Ignore `--get 123` in the following examples. It is merely a placeholder for whatever options you may be using to download programmes.
 
-#### Remux TV programme into an MKV file:
+### Remux TV programme into an MKV file:
 
 Unix/macOS:
 
@@ -816,7 +933,7 @@ Windows:
 
 You can remux to an AVI file by changing `.mkv` to `.avi` in the commands above.
 
-#### Create a preset named `mp4tomkv` that can be used to remux TV programmes into MKV files by setting `--command-tv` in preset:
+### Create a preset named `mp4tomkv` that can be used to remux TV programmes into MKV files by setting `--command-tv` in preset:
 
 Unix/macOS:
 
@@ -831,7 +948,7 @@ Use the preset with recording commands. Examples:
     get_iplayer --get 123 --preset=mp4tomkv
     get_iplayer --pvr-add myshow --preset=mp4tomkv "^My Show$"
 
-#### Always remux every TV programme into an MKV file by setting `--command-tv` in preferences:
+### Always remux every TV programme into an MKV file by setting `--command-tv` in preferences:
 
 Unix/macOS:
 
@@ -845,11 +962,11 @@ Remember to override `--command-tv` on the command line if you want to do someth
 
 **NOTE:** When you set `--command-tv` in preferences, it will also be applied to downloads in the Web PVR Manager.
 
-#### Remux TV programmes into AVI files:
+### Remux TV programmes into AVI files:
 
 Use the instructions above for MKV and change `mkv` to `avi`.
 
-#### Remux raw MPEG-DASH TV download into an MKV file:
+### Remux raw MPEG-DASH TV download into an MKV file:
 
 Raw MPEG-DASH TV downloads consist of two files (one for audio, one for video), so a slightly different ffmpeg command is required to combine the two files during remuxing.
 
@@ -861,7 +978,7 @@ Windows:
 
 	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -y \""<dir>/<fileprefix>.mkv"\""
 
-#### Remux raw MPEG-DASH TV download into an AVI file:
+### Remux raw MPEG-DASH TV download into an AVI file:
 
 The "h264_mp4toannexb" video filter must be used when remuxing a raw MPEG-DASH TV download to an AVI file.
 
@@ -873,9 +990,9 @@ Windows:
 
 	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -bsf:v h264_mp4toannexb -y \""<dir>/<fileprefix>.avi"\""
 
-#### Metadata Examples
+### Metadata Examples
 
-#### Create a Kodi `.nfo` file for a TV or radio programme:
+### Create a Kodi `.nfo` file for a TV or radio programme:
 
 You can use [XSLT](https://en.wikipedia.org/wiki/XSLT) to transform the XML metadata file for a programme into a `.nfo` file.
 
@@ -900,7 +1017,7 @@ where `nfo.xsl` is:
         exclude-result-prefixes="gip">
     <xsl:template match="gip:program_meta_data">
     <episodedetails>
-        <aired><xsl:value-of select="gip:lastbcastdate"/></aired>
+        <aired><xsl:value-of select="gip:firstbcastdate"/></aired>
         <episode><xsl:value-of select="gip:episodenum"/></episode>
         <genre><xsl:value-of select="gip:category"/></genre>
         <id><xsl:value-of select="gip:pid"/></id>
@@ -915,7 +1032,9 @@ where `nfo.xsl` is:
 
 <a name="substitution-parameters"></a>
 
-### Substitution Parameters
+## Substitution Parameters
+
+([return to top](#top))
 
 The following substitution parameters are available to certain options such as `--command` and `--fileprefix`. They are expanded into the corresponding values for the current programme begin recorded. Preview the values for a specific programme with `--info`.
 
@@ -943,9 +1062,6 @@ The following substitution parameters are available to certain options such as `
     <firstbcastdate> = date portion of <firstbcast> in YYYY-MM-DD format
     <firstbcastrel>  = relative time when programme was first broadcast
     <index>          = index number (changes with every cache refresh)
-    <lastbcast>      = date and time when programme was last broadcast
-    <lastbcastdate>  = date portion of <lastbcast> in YYYY-MM-DD format
-    <lastbcastrel>   = relative time when programme was last broadcast
     <longname>       = programme long name
     <mode>           = mode used to record programme
     <name>           = programme name
@@ -965,3 +1081,112 @@ The following substitution parameters are available to certain options such as `
     <version>        = selected version e.g 'signed'
     <versions>       = comma separated list of versions
     <web>            = series URL
+
+<a name="channel-groups"></a>
+
+## Channel Groups
+
+([return to top](#top))
+
+The contents of the "national", "regional" and "local" channel groups for TV and radio (used for [filtering channels in the programme index cache](#indexing-filtering-channels)) are shown below.
+
+```
+tv
+	national
+		BBC Four
+		BBC News
+		BBC One
+		BBC Parliament
+		BBC Two
+		CBBC
+		CBeebies
+	regional
+		BBC Alba
+		BBC One Northern Ireland
+		BBC One Scotland
+		BBC One Wales
+		BBC Two England
+		BBC Two Northern Ireland
+		BBC Two Scotland
+		BBC Two Wales
+		S4C
+	local
+		BBC One Cambridge
+		BBC One Channel Islands
+		BBC One East Midlands
+		BBC One East Yorkshire
+		BBC One East
+		BBC One London
+		BBC One North East
+		BBC One North West
+		BBC One Oxford
+		BBC One South East
+		BBC One South
+		BBC One West Midlands
+		BBC One West
+		BBC One Yorks
+
+radio
+	national
+		BBC Asian Network
+		BBC Radio 1
+		BBC Radio 1Xtra
+		BBC Radio 2
+		BBC Radio 3
+		BBC Radio 4 Extra
+		BBC Radio 4 FM
+		BBC Radio 4 LW
+		BBC Radio 5 live sports extra
+		BBC Radio 5 live
+		BBC Radio 6 Music
+		BBC World Service
+	regional
+		BBC Radio Cymru
+		BBC Radio Foyle
+		BBC Radio Nan Gaidheal
+		BBC Radio Scotland FM
+		BBC Radio Scotland MW
+		BBC Radio Ulster
+		BBC Radio Wales
+	local
+		BBC Coventry & Warwickshire
+		BBC Essex
+		BBC Hereford & Worcester
+		BBC Newcastle
+		BBC Radio Berkshire
+		BBC Radio Bristol
+		BBC Radio Cambridgeshire
+		BBC Radio Cornwall
+		BBC Radio Cumbria
+		BBC Radio Derby
+		BBC Radio Devon
+		BBC Radio Gloucestershire
+		BBC Radio Guernsey
+		BBC Radio Humberside
+		BBC Radio Jersey
+		BBC Radio Kent
+		BBC Radio Lancashire
+		BBC Radio Leeds
+		BBC Radio Leicester
+		BBC Radio Lincolnshire
+		BBC Radio London
+		BBC Radio Manchester
+		BBC Radio Merseyside
+		BBC Radio Norfolk
+		BBC Radio Northampton
+		BBC Radio Nottingham
+		BBC Radio Oxford
+		BBC Radio Sheffield
+		BBC Radio Shropshire
+		BBC Radio Solent
+		BBC Radio Stoke
+		BBC Radio Suffolk
+		BBC Radio York
+		BBC Somerset
+		BBC Surrey
+		BBC Sussex
+		BBC Tees
+		BBC Three Counties Radio
+		BBC Wiltshire
+		BBC WM 95.6
+```

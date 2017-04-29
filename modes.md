@@ -133,10 +133,6 @@ You usually record HD programmes, but you wish to record lower-quality TV becaus
 
     get_iplayer --tvmode=good [...]
 
-You wish to revert to the pre-2.95 default for TV programmes **[DEPRECATED]**:
-
-    get_iplayer --tvmode=flashbetter [...]
-
 You usually record 128kbps speech radio programmes, but you wish to record the best available quality for a music programme:
 
     get_iplayer --radiomode=best [...]

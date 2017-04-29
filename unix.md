@@ -15,11 +15,11 @@ Perl is part of the base system for most Linux/BSD distros.  If not, it will alm
 <a name="perl-packaged"></a>
 #### Packaged Modules
 
-Perl modules required by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distros.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case. The package names for the `LWP`, `LWP::Protocol::https`,  `XML::Simple` and `XML::LibXML` modules in some different distros are:
+Perl modules required by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distros.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case. The package names for the `LWP`, `LWP::Protocol::https`,   `Mojolicious`, `XML::Simple` and `XML::LibXML` modules in some different distros are:
 
-* DEB-based (e.g., Ubuntu): **libwww-perl** **liblwp-protocol-https-perl** **libxml-simple-perl** **libxml-libxml-perl**
-* RPM-based (e.g., Fedora): **perl-libwww-perl** **perl-LWP-Protocol-https** **perl-XML-Simple** **perl-XML-LibXML**
-* Ports-based (e.g, OpenBSD): **p5-libwww** **p5-LWP-Protocol-https** **p5-XML-Simple** **p5-XML-LibXML**
+* DEB-based (e.g., Ubuntu): **libwww-perl** **liblwp-protocol-https-perl**  **libmojolicious-perl** **libxml-simple-perl** **libxml-libxml-perl**
+* RPM-based (e.g., Fedora): **perl-libwww-perl** **perl-LWP-Protocol-https** **perl-Mojolicious** **perl-XML-Simple** **perl-XML-LibXML**
+* Ports-based (e.g, OpenBSD): **p5-libwww** **p5-LWP-Protocol-https** **p5-Mojolicious** **p5-XML-Simple** **p5-XML-LibXML**
 
 Users of Perl 5.22 and higher will also need to install the `CGI` module to use the Web PVR Manager. 
 
@@ -29,7 +29,7 @@ Users of Perl 5.22 and higher will also need to install the `CGI` module to use 
 
 For example, to install the Perl modules for get_iplayer in Arch Linux with Perl 5.24:
 
-    pacman -S perl-libwww perl-libwww-protocol-https perl-xml-simple perl-xml-libxml perl-cgi
+    pacman -S perl-libwww perl-libwww-protocol-https perl-mojolicious perl-xml-simple perl-xml-libxml perl-cgi
 
 Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `dnf install`, `pkg install`).  If you are not logged in as root, you will need to run your installation commands with `sudo`.
 
@@ -54,14 +54,14 @@ This example is for the bash shell and assumes that your environment is loaded f
 
 After your local library is set up, you can install modules with `cpanm Module::Name [Module::Name ...]`. For example, to install the Perl modules for get_iplayer on a platform with Perl 5.24:
 
-    cpanm LWP LWP::Protocol::https XML::Simple XML::LibXML CGI
+    cpanm LWP LWP::Protocol::https Mojolicious XML::Simple XML::LibXML CGI
 
 <a name="external-programs"></a>
 ### External Programs
 
 The external programs used by get_iplayer should be available in the package repositories for your system. The package name will usually be the same as the program itself, though not always. For example, to install the external programs for get_iplayer in Arch Linux:
 
-	pacman -S atomicparsley ffmpeg rtmpdump
+	pacman -S atomicparsley ffmpeg
 
 Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
 
@@ -132,6 +132,6 @@ A few distros do not have packaged versions of all the necessary external progra
 
 5. Once the WPM server is running, connect to it by opening <http://127.0.0.1:1935> in your web browser.
 
-6. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed.  Leave that tab or window open to have the cache refreshed automatically every hour.  You can also manually refresh the cache at any time.
+6. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed.
 
 7. Stop the WPM by typing Ctrl-C.

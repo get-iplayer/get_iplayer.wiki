@@ -143,8 +143,6 @@ get_iplayer supports downloading whole episodes of TV and radio programmes broad
     
 - Are you outside the UK? Only lower-quality radio programmes are available to international users. Even if you have a VPS, VPN, HTTP proxy or DNS proxy, you may still be blocked by the BBC.
     
-- Are you downloading an RTMP (Flash) stream with rtmpdump?. This method can be unreliable and has been deprecated. Use the default settings (which utilise HLS streams) instead. See [Recording Modes Reference](modesref) for information on stream types.
-
 #### How do I record HD video for TV programmes?
 
 get_iplayer records HD video by default if it is available for a TV programme. See [Recording Quality](modes) for examples and more information on recording quality settings.
@@ -173,19 +171,19 @@ Use of get_iplayer with any VPN/VPS/proxy - even if you are in the UK - is not s
     
 - In rare cases, this message may mean that the requested programme is listed on the iPlayer site, but the media streams used by get_iplayer are temporarily unavailable or have not been configured on the partner CDN sites.
 
-#### Should I be concerned when I see a message similar to `non-existing SPS 0 referenced in buffering period` in get_iplayer output?
+#### Should I be concerned when I see a message similar to "non-existing SPS 0 referenced in buffering period" or "SPS unavailable in decode_picture_timing" in get_iplayer output?
 
-This message comes from the H.264 video decoder in ffmpeg and is printed when re-muxing MPEG-TS files to MP4. As far as is known, the condition flagged by ffmpeg does not have any effect on get_iplayer re-muxing, so you can ignore this message.
+These messages comes from the H.264 video decoder in ffmpeg and ar printed when re-muxing MPEG-TS files to MP4. As far as is known, the conditions flagged by ffmpeg do not have any effect on get_iplayer re-muxing, so you can ignore these messages.
 
 #### Why does the download progress display show a percentage complete noticeably less than 100% just before a download finishes?
 
 The file sizes and bit rates provided in media stream metadata may not match the actual sizes and bit rates of the media streams themselves. Therefore, the calculated percentage complete will be <100% when the actual size is less than the size estimated from metadata. As long as the downloaded file is complete you can ignore this.
 
-#### What does it mean when I see a message similar to `WARNING: Segment not available from server (99) http://...`?
+#### What does it mean when I see a message similar to "WARNING: Segment not available from server (99) http://..."?
 
 This means that the server was unable to locate a chunk of the requested programme. It does not mean get_iplayer failed to download that chunk - it is a server error. Chunks are typically missing from only one particular stream, so downloading with different recording modes may provide a workaround. You can also wait a few days to see if the missing chunks are restored.
 
-#### What does it mean when I see a message similar to `ERROR: Failed to download segment (99) http://...`?
+#### What does it mean when I see a message similar to "ERROR: Failed to download segment (99) http://..."?
 
 This means that get_iplayer, after several retries, was unable to download a chunk of the requested programme. This may be due to server problems or upstream connectivity problems. These problems are usually transient, so delete any partial download and retry your download at a later time.
 
@@ -243,6 +241,10 @@ The best solution is to use a separate media converter utility on your downloade
 <a name="advanced"/>
 
 ### Advanced Topics
+
+#### Why does it take so long to update the programme index cache?
+
+From v3.00, programme indexing is very slow because it relies on BBC schedule pages. However, the cache is now updated only once per calendar week, so less overall time is spent on updating. See the [get_iplayer 3.00 release notes](release300) for information.
 
 #### How do I create .nfo files for Kodi?
 

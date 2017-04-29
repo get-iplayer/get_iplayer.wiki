@@ -22,8 +22,6 @@ get_iplayer uses a system of recording mode shortcuts that should work for most 
 |**haf**|HLS (Apple HTTP Live Streaming)|radio
 |**hlsaac**|HLS (Apple HTTP Live Streaming)|radio (podcast edits)
 |**radio**|Combined **daf**, **haf** and **hlsaac**|radio (default)
-|**flash** **[DEPRECATED]**|RTMP (Real-Time Messaging Protocol)|TV
-|**flashaac** **[DEPRECATED]**|RTMP (Real-Time Messaging Protocol)|radio
 
 #### Quality levels
 
@@ -51,8 +49,8 @@ Mode values are supplied as a comma-separated list of values which get_iplayer p
 
 You can determine the recording modes available for a programme with `get_iplayer --info <index>|<pid>`. The listing of available modes will look like:
 
-    modes:          original: dvfhd1,dvfhd2,dvfhd3,dvfhd4,dvfsd1,dvfsd2,dvfsd3,dvfsd4,dvfxsd1,dvfxsd2,dvfxsd3,dvfxsd4,dvfhigh1,dvfhigh2,dvfxhigh1,dvfxhigh2,dvfxhigh3,dvfxhigh4,dvflow1,dvflow2,dvflow3,dvflow4,flashhd1,flashvhigh1,flashvhigh2,flashstd1,flashstd2,flashxstd1,flashxstd2,hlshd1,hlsvhigh1,hlsstd1,hlsxstd1,hvfhd1,hvfhd2,hvfsd1,hvfsd2,hvfxsd1,hvfxsd2,hvfhigh1,hvfhigh2,hvfxhigh1,hvfxhigh2,hvflow1,hvflow2,subtitles1,subtitles2
-    modesizes:      original: dvfhd1=126MB,dvfhd2=126MB,dvfhd3=126MB,dvfhd4=126MB,dvfsd1=70MB,dvfsd2=70MB,dvfsd3=70MB,dvfsd4=70MB,dvfxsd1=40MB,dvfxsd2=40MB,dvfxsd3=40MB,dvfxsd4=40MB,dvfhigh1=39MB,dvfhigh2=39MB,dvfxhigh1=21MB,dvfxhigh2=21MB,dvfxhigh3=21MB,dvfxhigh4=21MB,dvflow1=11MB,dvflow2=11MB,dvflow3=11MB,dvflow4=11MB,flashhd1=59MB,flashvhigh1=38MB,flashvhigh2=38MB,flashstd1=20MB,flashstd2=20MB,flashxstd1=13MB,flashxstd2=13MB,hlshd1=84MB,hlsvhigh1=54MB,hlsstd1=29MB,hlsxstd1=18MB,hvfhd1=197MB,hvfhd2=197MB,hvfsd1=111MB,hvfsd2=111MB,hvfxsd1=64MB,hvfxsd2=64MB,hvfhigh1=64MB,hvfhigh2=64MB,hvfxhigh1=35MB,hvfxhigh2=35MB,hvflow1=20MB,hvflow2=20MB,subtitles1=12KB,subtitles2=12KB
+    modes:          original: dvfhd1,dvfhd2,dvfhd3,dvfhd4,dvfsd1,dvfsd2,dvfsd3,dvfsd4,dvfxsd1,dvfxsd2,dvfxsd3,dvfxsd4,dvfhigh1,dvfhigh2,dvfxhigh1,dvfxhigh2,dvfxhigh3,dvfxhigh4,dvflow1,dvflow2,dvflow3,dvflow4,hlshd1,hlsvhigh1,hlsstd1,hlsxstd1,hvfhd1,hvfhd2,hvfsd1,hvfsd2,hvfxsd1,hvfxsd2,hvfhigh1,hvfhigh2,hvfxhigh1,hvfxhigh2,hvflow1,hvflow2,subtitles1,subtitles2
+    modesizes:      original: dvfhd1=126MB,dvfhd2=126MB,dvfhd3=126MB,dvfhd4=126MB,dvfsd1=70MB,dvfsd2=70MB,dvfsd3=70MB,dvfsd4=70MB,dvfxsd1=40MB,dvfxsd2=40MB,dvfxsd3=40MB,dvfxsd4=40MB,dvfhigh1=39MB,dvfhigh2=39MB,dvfxhigh1=21MB,dvfxhigh2=21MB,dvfxhigh3=21MB,dvfxhigh4=21MB,dvflow1=11MB,dvflow2=11MB,dvflow3=11MB,dvflow4=11MB,hlshd1=84MB,hlsvhigh1=54MB,hlsstd1=29MB,hlsxstd1=18MB,hvfhd1=197MB,hvfhd2=197MB,hvfsd1=111MB,hvfsd2=111MB,hvfxsd1=64MB,hvfxsd2=64MB,hvfhigh1=64MB,hvfhigh2=64MB,hvfxhigh1=35MB,hvfxhigh2=35MB,hvflow1=20MB,hvflow2=20MB,subtitles1=12KB,subtitles2=12KB
 
 NOTE: The `modesizes` values are only estimates generated from programme metadata and may be quite inaccurate. The actual file sizes cannot be discovered before download.
 #### Mode Options
@@ -62,8 +60,8 @@ Recording modes are configured using the options below.
 |Options file|Command line|Description
 |------------|------------|-----------
 |modes|--modes &lt;mode&gt;,&lt;mode&gt;,...| Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults. Shortcuts: tvworst,tvworse,tvgood,tvvgood,tvbetter,tvbest,radioworst,radioworse,radiogood,radiovgood,radiobetter,radiobest (default=default for programme type).
-|radiomode|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,flashaachigh,flashaacstd,flashaaclow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,flashaac,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
-|tvmode|--tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,flashhd,flashvhigh,flashstd,flashxstd,hlshd,hlsvhigh,hlsstd,hlsxstd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: worst,worse,vgood,better,best,dvf,flash,hls,hvf (default=hlshd,hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow).
+|radiomode|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
+|tvmode|--tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hlsvhigh,hlsstd,hlsxstd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: worst,worse,vgood,better,best,dvf,hls,hvf (default=hlshd,hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow).
 
 <a name="mode-details"></a>
 ## Recording Mode Details
@@ -83,20 +81,16 @@ Below are representative values for recordings made with each of the TV recordin
 |**dvfhigh**|MPEG-DASH|H.264|704 x 396|**50**|1481 kbps|AAC|128 kbps|1604 kbps
 |**dvfxhigh**|MPEG-DASH|H.264|704 x 396|25|810 kbps|AAC|96 kbps|914 kbps
 |**dvflow**|MPEG-DASH|H.264|512 x 288|25|413 kbps|AAC|96 kbps|518 kbps
-|**hvfhd**|HLS|H.264|1280 x 720|**50**|4852 kbps|AAC|128 kbps|4991 kbps
-|**hvfsd**|HLS|H.264|960 x 540|**50**|2648 kbps|AAC|128 kbps|2787 kbps
-|**hvfxsd**|HLS|H.264|960 x 540|25|1542 kbps|AAC|96 kbps|1646 kbps
-|**hvfhigh**|HLS|H.264|704 x 396|**50**|1481 kbps|AAC|128 kbps|1604 kbps
-|**hvfxhigh**|HLS|H.264|704 x 396|25|810 kbps|AAC|96 kbps|914 kbps
+|**hvfhd**|HLS|H.264|1280 x 720|**50**|4852 kbps|AAC|320 or 128 kbps|4991 kbps
+|**hvfsd**|HLS|H.264|960 x 540|**50**|2648 kbps|AAC|320 or 128 kbps|2787 kbps
+|**hvfxsd**|HLS|H.264|960 x 540|25|1542 kbps|AAC|320 or 96 kbps|1646 kbps
+|**hvfhigh**|HLS|H.264|704 x 396|**50**|1481 kbps|AAC|320 or 128 kbps|1604 kbps
+|**hvfxhigh**|HLS|H.264|704 x 396|25|810 kbps|AAC|320 or 96 kbps|914 kbps
 |**hvflow**|HLS|H.264|512 x 288|25|413 kbps|AAC|96 kbps|518 kbps
 |**hlshd**|HLS|H.264|1280 x 720|25|2280 kbps|AAC|96 kbps|2379 kbps
 |**hlsvhigh**|HLS|H.264|832 x 468|25|1404 kbps|AAC|96 kbps|1496 kbps
 |**hlsstd**|HLS|H.264|640 x 360|25|700 kbps|AAC|96 kbps|801 kbps
 |**hlsxstd**|HLS|H.264|640 x 360|25|416 kbps|AAC|96 kbps|516 kbps
-|**flashhd** **[DEPRECATED]**|RTMP|H.264|1280 x 720|25|2301 kbps|AAC|96 kbps|2400 kbps
-|**flashvhigh** **[DEPRECATED]**|RTMP|H.264|832 x 468|25|1404 kbps|AAC|96 kbps|1505 kbps
-|**flashstd** **[DEPRECATED]**|RTMP|H.264|640 x 360|25|700 kbps|AAC|96 kbps|801 kbps
-|**flashxstd** **[DEPRECATED]**|RTMP|H.264|640 x 360|25|416 kbps|AAC|96 kbps|516 kbps
 
 <a name="radio-modes"></a>
 ### Radio Modes
@@ -115,9 +109,6 @@ Below are representative values for recordings made with each of the radio recor
 |**haflow**|HLS|AAC|48 kbps|UK and Intl
 |**hlsaacstd**|HLS|AAC|128 kbps|UK only
 |**hlsaaclow**|HLS|AAC|48 kbps|UK and Intl
-|**flashaachigh** **[DEPRECATED]**|RTMP|AAC|320 kbps|UK only, Radio 3 only
-|**flashaacstd** **[DEPRECATED]**|RTMP|AAC|128 kbps|UK only
-|**flashaaclow** **[DEPRECATED]**|RTMP|AAC|48 kbps|UK and Intl
 
 <a name="shortcut-expansions"></a>
 ## Shortcut Expansions
@@ -186,13 +177,6 @@ TV shortcut expansions depend on whether or not you use the `--fps50` option, wh
 |**hlsgood**|hlsstd,hlsxstd
 |**hlsworse**|hlsstd,hlsxstd
 |**hlsworst**|hlsxstd
-|**flash** **[DEPRECATED]**|synonym for **flashbest**
-|**flashbest** **[DEPRECATED]**|flashhd,flashvhigh,flashstd,flashxstd
-|**flashbetter** **[DEPRECATED]**|flashvhigh,flashstd,flashxstd
-|**flashvgood** **[DEPRECATED]**|flashvhigh,flashstd,flashxstd
-|**flashgood** **[DEPRECATED]**|flashstd,flashxstd
-|**flashworse** **[DEPRECATED]**|flashstd,flashxstd
-|**flashworst** **[DEPRECATED]**|flashxstd
 
 ### Radio Shortcuts
 
@@ -231,13 +215,6 @@ TV shortcut expansions depend on whether or not you use the `--fps50` option, wh
 |**hlsaacgood**|hlsaaclow
 |**hlsaacworse**|hlsaaclow
 |**hlsaacworst**|hlsaaclow
-|**flashaac** **[DEPRECATED]**|synonym for **flashaacbest**
-|**flashaacbest** **[DEPRECATED]**|flashaachigh,flashaacstd,flashaaclow
-|**flashaacbetter** **[DEPRECATED]**|flashaacstd,flashaaclow
-|**flashaacvgood** **[DEPRECATED]**|flashaacstd,flashaaclow
-|**flashaacgood** **[DEPRECATED]**|flashaaclow
-|**flashaacworse** **[DEPRECATED]**|flashaaclow
-|**flashaacworst** **[DEPRECATED]**|flashaaclow
 
 ## Modes and CDNs
 
@@ -270,21 +247,17 @@ The table below shows the external programmes required to download and - if appl
 
 **NOTE:** ffmpeg 2.5 or higher is required to remux **hvf** downloads. avconv and earlier versions of ffmpeg will not work.
 
-|Type|Modes|Format|rtmpdump|ffmpeg|atomicparsley
-|----|----|------|--------|------|-------------
-|TV|dvfhd, dvfsd, dvfxsd, dvfhigh, dvfxhigh, dvflow|mp4 (h264/aac)|---|X|X
-|TV|dvfhd, dvfsd, dvfxsd, dvfhigh, dvfxhigh, dvflow (with --raw)|fragmented m4v/m4a (separate h264/aac files)|---|---|---
-|TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow|mp4 (h264/aac)|---|X|X
-|TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow (with --raw)|mpegts (h264/aac)|---|---|---
-|TV|hlshd, hlsvhigh, hlsstd, hlsxstd|mp4 (h264/aac)|---|X|X
-|TV|hlshd, hlsvhigh, hlsstd, hlsxstd (with --raw)|mpegts (h264/aac)|---|---|---
-|TV|flashhd, flashvhigh, flashstd, flashxstd|mp4 (h264/aac)|X|X|X
-|TV|flashhd, flashvhigh, flashstd, flashxstd (with --raw)|flv (h264/aac)|X|---|---
+|Type|Modes|Format|ffmpeg|atomicparsley
+|----|-----|------|------|-------------
+|TV|dvfhd, dvfsd, dvfxsd, dvfhigh, dvfxhigh, dvflow|mp4 (h264/aac)|X|X
+|TV|dvfhd, dvfsd, dvfxsd, dvfhigh, dvfxhigh, dvflow (with --raw)|fragmented m4v/m4a (separate h264/aac files)|---|---
+|TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow|mp4 (h264/aac)|X|X
+|TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow (with --raw)|mpegts (h264/aac)|---|---
+|TV|hlshd, hlsvhigh, hlsstd, hlsxstd|mp4 (h264/aac)|X|X
+|TV|hlshd, hlsvhigh, hlsstd, hlsxstd (with --raw)|mpegts (h264/aac)|---|---
 |Radio|dafhigh, dafstd, dafmed, daflow|m4a (aac)|---|X|X
-|Radio|dafhigh, dafstd, dafmed, daflow (with --raw)|fragmented m4a (aac)|---|---|---
-|Radio|hafhigh, hafstd, hafmed, haflow|m4a (aac)|---|X|X
-|Radio|hafhigh, hafstd, hafmed, haflow (with --raw)|mpegts (aac)|---|---|---
-|Radio|hlsaacstd, hlsaaclow|m4a (aac)|---|X|X
-|Radio|hlsaacstd, hlsaaclow (with --raw)|mpegts (aac)|---|---|---
-|Radio|flashaachigh, flashaacstd, flashaaclow|m4a (aac)|X|X|X
-|Radio|flashaachigh, flashaacstd, flashaaclow (with --raw)|flv (aac)|X|---|---
+|Radio|dafhigh, dafstd, dafmed, daflow (with --raw)|fragmented m4a (aac)|---|---
+|Radio|hafhigh, hafstd, hafmed, haflow|m4a (aac)|X|X
+|Radio|hafhigh, hafstd, hafmed, haflow (with --raw)|mpegts (aac)|---|---
+|Radio|hlsaacstd, hlsaaclow|m4a (aac)|X|X
+|Radio|hlsaacstd, hlsaaclow (with --raw)|mpegts (aac)|---|---

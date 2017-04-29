@@ -236,7 +236,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Show recording progress as hashes
 
 **--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
-: Comma-delimited list of media stream suppliers to use if not included by default.  Possible values: level3,akamai,limelight,bidi
+: Comma-delimited list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
 
 **--log-progress**
 : Force HLS/DASH download progress display to be captured when screen output is redirected to file. Progress display is normally omitted unless writing to terminal.
@@ -272,10 +272,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;. Sets http_proxy environment variable for child processes (e.g., ffmpeg) unless --partial-proxy is specified.
 
 **--radiomode &lt;mode&gt;,&lt;mode&gt;,...**
-: Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,flashaachigh,flashaacstd,flashaaclow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,flashaac,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
+: Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
 
 **--raw**
-: Don&#39;t remux or change the recording in any way. Saves output file in native container format (RTMP-&gt;FLV, HLS-&gt;MPEG-TS, DASH-&gt;MP4)
+: Don&#39;t remux or change the recording in any way. Saves output file in native container format (HLS-&gt;MPEG-TS, DASH-&gt;MP4)
 
 **--start &lt;secs|hh:mm:ss&gt;**
 : Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
@@ -286,8 +286,8 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--suboffset &lt;offset&gt;**
 : Offset the subtitle timestamps by the specified number of milliseconds
 
-**--subsfmt &lt;format&gt;**
-: Subtitles format.  One of: default, compact.  Default: &#39;default&#39;
+**--subs-mono**
+: Create monochrome titles, with leading hyphen used to denote change of speaker.
 
 **--subsraw**
 : Additionally save the raw subtitles file
@@ -317,7 +317,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Only Download Thumbnail image if available, not the programme
 
 **--tvmode &lt;mode&gt;,&lt;mode&gt;,...**
-: TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,flashhd,flashvhigh,flashstd,flashxstd,hlshd,hlsvhigh,hlsstd,hlsxstd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: worst,worse,vgood,better,best,dvf,flash,hls,hvf (default=hlshd,hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow).
+: TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hlsvhigh,hlsstd,hlsxstd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: worst,worse,vgood,better,best,dvf,hls,hvf (default=hlshd,hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow).
 
 **--url &lt;url&gt;,&lt;url&gt;,...**
 : Record the embedded media in the specified iPlayer episode URLs. Use with --type.
@@ -365,9 +365,6 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 **--thumbsize &lt;index|width&gt;**
 : Default thumbnail size/index to use for the current recording and metadata. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
-
-**--thumbsizecache &lt;index|width&gt;**
-: Default thumbnail size/index to use when building cache. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
 
 **--whitespace, -w**
 : Keep whitespace in file and directory names. Default behaviour is to replace whitespace with underscores unless --no-sanitise specified.
@@ -562,43 +559,31 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--encoding-locale-fs &lt;name&gt;**
 : Character encoding used to encode file and directory names. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
 
-**--index-concurrent**
-: Perform fork()-based concurrent (i.e., faster) indexing when web scraping TV schedules only. Requires --ybbcy and Parallel::ForkManager Perl module. Not supported on Windows.
-
 **--index-maxconn &lt;number&gt;**
-: Maximum number of forks (connections) to use for concurrent indexing. Requires --index-concurrent. Default: 4 Max: 10
-
-**--no-scrape-versions**
-: Do not scrape episode web pages as extra measure to find audiodescribed/signed versions.
+: Maximum number of connections to use for concurrent programme indexing. Default: 5 Min: 1 Max: 10
 
 **--trim-history &lt;# days to retain&gt;**
 : Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history
-
-**--ybbcy**
-: Use alternate programme indexing and metadata retrieval if the BBC removes its XML data sources. TV programme indexing will be extremely slow. Some metadata will be missing or incorrect.
 
 <a id="deprecated-options"></a>
 
 ## Deprecated Options
 
 
-**--check-duration**
-: Print message showing recorded duration, expected duration and difference between them.
+**--cache-init**
+: Update cache with full two-week programme index (ensures complete cache when updating from 2.99 and earlier)
 
-**--rtmp-radio-opts &lt;options&gt;**
-: Add custom options to rtmpdump for radio
+**--no-index-concurrent**
+: Do not use concurrent indexing to update programme cache. Cache updates will be very slow.
 
-**--rtmp-tv-opts &lt;options&gt;**
-: Add custom options to rtmpdump for tv
+**--no-scrape-versions**
+: Do not scrape episode web pages as extra measure to find audiodescribed/signed versions.
 
-**--rtmpdump &lt;path&gt;**
-: Location of rtmpdump binary. Synonyms: --flvstreamer
+**--subsfmt &lt;format&gt;**
+: Subtitles format.  One of: default, compact.  Default: &#39;default&#39;
 
-**--rtmpport &lt;port&gt;**
-: Override the RTMP port (e.g. 443)
-
-**--swfurl &lt;URL&gt;**
-: URL of Flash player used by rtmpdump for verification.  Only use if default Flash player URL is not working.
+**--thumbsizecache &lt;index|width&gt;**
+: Default thumbnail size/index to use when building cache. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
 
 <a id="author"></a>
 
@@ -612,7 +597,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 # COPYRIGHT NOTICE
 
-get_iplayer v2.98, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.00, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

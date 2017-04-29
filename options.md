@@ -91,7 +91,7 @@
 |--fps50|fps50|Prefer 50 fps streams for TV programmes (not available for all video sizes).
 |--get, -g||Start recording matching programmes. Search terms required unless --pid specified. Use  --search=.* to force download of all available programmes.
 |--hash|hash 1|Show recording progress as hashes
-|--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|includesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-delimited list of media stream suppliers to use if not included by default.  Possible values: level3,akamai,limelight,bidi
+|--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|includesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-delimited list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
 |--log-progress|logprogress 1|Force HLS/DASH download progress display to be captured when screen output is redirected to file. Progress display is normally omitted unless writing to terminal.
 |--metadata-only|metadataonly 1|Create specified metadata info file without any recording or streaming (can also be used with thumbnail option).
 |--modes &lt;mode&gt;,&lt;mode&gt;,...|modes &lt;mode&gt;,&lt;mode&gt;,...|Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults. Shortcuts: tvworst,tvworse,tvgood,tvvgood,tvbetter,tvbest,radioworst,radioworse,radiogood,radiovgood,radiobetter,radiobest (default=default for programme type).
@@ -103,12 +103,12 @@
 |--pid &lt;pid&gt;,&lt;pid&gt;,...|pid &lt;pid&gt;,&lt;pid&gt;,...|Record arbitrary PIDs that do not necessarily appear in the index.
 |--pid-recursive|pidrecursive 1|Record all related episodes if value of --pid is a series or brand PID. Requires --pid.
 |--proxy, -p &lt;url&gt;|proxy &lt;url&gt;|Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;. Sets http_proxy environment variable for child processes (e.g., ffmpeg) unless --partial-proxy is specified.
-|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,flashaachigh,flashaacstd,flashaaclow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,flashaac,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
-|--raw|raw 1|Don&#39;t remux or change the recording in any way. Saves output file in native container format (RTMP-&gt;FLV, HLS-&gt;MPEG-TS, DASH-&gt;MP4)
+|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
+|--raw|raw 1|Don&#39;t remux or change the recording in any way. Saves output file in native container format (HLS-&gt;MPEG-TS, DASH-&gt;MP4)
 |--start &lt;secs&#124;hh:mm:ss&gt;|start &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
 |--stop &lt;secs&#124;hh:mm:ss&gt;|stop &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming stop offset (actual stop may be several seconds later for HLS and DASH streams)
 |--suboffset &lt;offset&gt;|suboffset &lt;offset&gt;|Offset the subtitle timestamps by the specified number of milliseconds
-|--subsfmt &lt;format&gt;|subsfmt &lt;format&gt;|Subtitles format.  One of: default, compact.  Default: &#39;default&#39;
+|--subs-mono|subsmono 1|Create monochrome titles, with leading hyphen used to denote change of speaker.
 |--subsraw|subsraw 1|Additionally save the raw subtitles file
 |--subtitles|subtitles 1|Download subtitles into srt/SubRip format if available and supported
 |--subtitles-only|subsonly 1|Only download the subtitles, not the programme
@@ -118,7 +118,7 @@
 |--test, -t|test 1|Test only - no recording (will show programme type)
 |--thumb|thumb 1|Download Thumbnail image if available
 |--thumbnail-only|thumbonly 1|Only Download Thumbnail image if available, not the programme
-|--tvmode &lt;mode&gt;,&lt;mode&gt;,...|tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,flashhd,flashvhigh,flashstd,flashxstd,hlshd,hlsvhigh,hlsstd,hlsxstd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: worst,worse,vgood,better,best,dvf,flash,hls,hvf (default=hlshd,hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow).
+|--tvmode &lt;mode&gt;,&lt;mode&gt;,...|tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hlsvhigh,hlsstd,hlsxstd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: worst,worse,vgood,better,best,dvf,hls,hvf (default=hlshd,hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow).
 |--url &lt;url&gt;,&lt;url&gt;,...|url &lt;url&gt;,&lt;url&gt;,...|Record the embedded media in the specified iPlayer episode URLs. Use with --type.
 |--versions &lt;versions&gt;|versionlist &lt;versions&gt;|Version of programme to record. List is processed from left to right and first version found is downloaded. Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
 
@@ -140,7 +140,6 @@
 |--subdir-format &lt;format&gt;|subdirformat &lt;format&gt;|The format to be used for subdirectory naming. Use substitution parameters, e.g., &#39;&lt;nameshort&gt;-&lt;seriesnum&gt;&#39;
 |--thumb-ext &lt;ext&gt;|thumbext &lt;ext&gt;|Thumbnail filename extension to use
 |--thumbsize &lt;index&#124;width&gt;|thumbsize &lt;index&#124;width&gt;|Default thumbnail size/index to use for the current recording and metadata. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
-|--thumbsizecache &lt;index&#124;width&gt;|thumbsizecache &lt;index&#124;width&gt;|Default thumbnail size/index to use when building cache. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
 |--whitespace, -w|whitespace 1|Keep whitespace in file and directory names. Default behaviour is to replace whitespace with underscores unless --no-sanitise specified.
 
 <a id="pvr-options"></a>
@@ -232,11 +231,8 @@
 |--encoding-console-out &lt;name&gt;||Character encoding used to encode search results and other output. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp850
 |--encoding-locale &lt;name&gt;||Character encoding used to decode command-line arguments. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
 |--encoding-locale-fs &lt;name&gt;||Character encoding used to encode file and directory names. Encoding name must be known to Perl Encode module. Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
-|--index-concurrent|indexconcurrent 1|Perform fork()-based concurrent (i.e., faster) indexing when web scraping TV schedules only. Requires --ybbcy and Parallel::ForkManager Perl module. Not supported on Windows.
-|--index-maxconn &lt;number&gt;|indexmaxconn &lt;number&gt;|Maximum number of forks (connections) to use for concurrent indexing. Requires --index-concurrent. Default: 4 Max: 10
-|--no-scrape-versions|noscrapeversions 1|Do not scrape episode web pages as extra measure to find audiodescribed/signed versions.
+|--index-maxconn &lt;number&gt;|indexmaxconn &lt;number&gt;|Maximum number of connections to use for concurrent programme indexing. Default: 5 Min: 1 Max: 10
 |--trim-history &lt;# days to retain&gt;|trimhistory &lt;# days to retain&gt;|Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history
-|--ybbcy|ybbcy 1|Use alternate programme indexing and metadata retrieval if the BBC removes its XML data sources. TV programme indexing will be extremely slow. Some metadata will be missing or incorrect.
 
 <a id="deprecated-options"></a>
 
@@ -244,9 +240,8 @@
 
 |Command line|Options file|Description|
 |------------|------------|-----------|
-|--check-duration|checkduration 1|Print message showing recorded duration, expected duration and difference between them.
-|--rtmp-radio-opts &lt;options&gt;|rtmpradioopts &lt;options&gt;|Add custom options to rtmpdump for radio
-|--rtmp-tv-opts &lt;options&gt;|rtmptvopts &lt;options&gt;|Add custom options to rtmpdump for tv
-|--rtmpdump &lt;path&gt;|rtmpdump &lt;path&gt;|Location of rtmpdump binary. Synonyms: --flvstreamer
-|--rtmpport &lt;port&gt;|rtmpport &lt;port&gt;|Override the RTMP port (e.g. 443)
-|--swfurl &lt;URL&gt;|swfurl &lt;URL&gt;|URL of Flash player used by rtmpdump for verification.  Only use if default Flash player URL is not working.
+|--cache-init|cacheinit 1|Update cache with full two-week programme index (ensures complete cache when updating from 2.99 and earlier)
+|--no-index-concurrent|noindexconcurrent 1|Do not use concurrent indexing to update programme cache. Cache updates will be very slow.
+|--no-scrape-versions|noscrapeversions 1|Do not scrape episode web pages as extra measure to find audiodescribed/signed versions.
+|--subsfmt &lt;format&gt;|subsfmt &lt;format&gt;|Subtitles format.  One of: default, compact.  Default: &#39;default&#39;
+|--thumbsizecache &lt;index&#124;width&gt;|thumbsizecache &lt;index&#124;width&gt;|Default thumbnail size/index to use when building cache. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920

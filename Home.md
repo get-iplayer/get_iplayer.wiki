@@ -14,13 +14,13 @@
 
 [Unix Manual Page](manpage)
 
-[Complete Options List](options)
+[Options List](options)
 
 [Recording Quality](modes)
 
 [Metadata Tagging](tagging)
 
-[Output File Naming](fileprefix)
+[Output File Naming](documentation#filenames-and-directories)
 
 [Using the PVR with cron](pvrcron)
 
@@ -29,5 +29,3 @@
 [Contribute to get_iplayer](contribute)
 
 [Known Issues](issues)
-
-*Some material in this wiki was taken from the defunct get_iplayer site at linuxcentre.net*
