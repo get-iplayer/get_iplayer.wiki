@@ -1,6 +1,6 @@
 ## Known Issues
 
-### get_iplayer is mostly dead for a few days since the BBC removed XML data feeds
+### 2017-04-26: get_iplayer is mostly dead for a few days since the BBC removed XML data feeds
 
 See: <https://squarepenguin.co.uk/forums/announcement-23.html>
 
