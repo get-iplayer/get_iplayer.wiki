@@ -63,4 +63,4 @@ You can run your customised copy of the CLI or WPM by invoking the appropriate b
 
 If you wish to use your own version of Perl, remove or rename the `perl` subdirectory and get_iplayer should pick it up (perl.exe should be in `%PATH%`). Remember that the LWP, LWP::Protocol::https, XML::Simple and XML::LibXML modules must be installed in your version of Perl.
 
-If you wish to use your own versions of AtomicParsley, ffmpeg and rtmpdump, remove or rename the `utils` subdirectory (location of the embedded utilities) and get_iplayer should pick up your versions if they are in `%PATH%`. If your utilities are not in `%PATH%`, use the `--atomicparsley`, `--ffmpeg`  and `--rtmpdump` options to configure get_iplayer to use them.
+If you wish to use your own versions of AtomicParsley, ffmpeg and rtmpdump, remove or rename the `utils` subdirectory (location of the embedded utilities) and get_iplayer should pick up your versions if they are in `%PATH%`. If your utilities are not in `%PATH%`, use the `--atomicparsley` and `--ffmpeg` options to configure get_iplayer to use them.
