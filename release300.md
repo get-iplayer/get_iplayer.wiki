@@ -73,7 +73,11 @@ The recursive download functionality (via `--pid-recursive`) has been re-impleme
 
 The SRT subtitles produced by get_iplayer now include `<font>` tags to preserve the colour information from the TTML originals. Subtitles from get_iplayer should now appear as a reasonable approximation of the subtitles on the iPlayer site. If your media player is unable to cope with `<font>` tags in SRT subtitles, or you don't like colour subtitles, you can revert back to the old monochrome format with `--subs-mono`.
 
-The subtitles conversion in get_iplayer has been re-implemented using XML::LibXML. If you encounter problems with the new implementation, you can temporarily revert back to the old conversion code with `--subsfmt=default`. However, that option is deprecated and will be removed in a future release, so if you find programmes whose subtitles can't be processed with the new implementation, [report them in the forums](https://squarepenguin.co.uk/forums/).
+The subtitles conversion in get_iplayer has been re-implemented using XML::LibXML. If you encounter problems with the new implementation, you can configure get_iplayer revert back to the old conversion code with:
+
+    get_iplayer --prefs-add --subsfmt=default
+
+However, that option is deprecated and will be removed in a future release, so if you find programmes whose subtitles can't be processed with the new implementation, [report them in the forums](https://squarepenguin.co.uk/forums/).
 
 ### 3. Other changes
 
