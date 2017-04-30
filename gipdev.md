@@ -1,6 +1,6 @@
 ## get_iplayer Development Version
 
-The development version of get_iplayer is maintained on the **develop** branch in the [GitHub repo](https://github.com/get-iplayer/get_iplayer). It contains fixes and new features for the next release of get_iplayer. There may be occasions when you wish to use the development version of get_iplayer for testing or to get a bug fix in advance of the next release.
+The development version of get_iplayer is maintained on the **develop** branch in the [GitHub repo](https://github.com/get-iplayer/get_iplayer). It contains fixes and new features for the next release of get_iplayer. There may be occasions when you wish to use the development version of get_iplayer for testing or to get a bug fix in advance of the next release. Note that a development version may not be made available before every release.
 
 **IMPORTANT: The development version of get_iplayer may contain new bugs and breaking changes - use with caution. Before installing it, be sure you know how to restore your previous version.**
 
