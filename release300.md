@@ -83,6 +83,8 @@ The subtitles conversion in get_iplayer has been re-implemented using XML::LibXM
 
 However, that option is deprecated and will be removed in a future release, so if you find programmes whose subtitles can't be processed with the new implementation, [report them in the forums](https://squarepenguin.co.uk/forums/).
 
+EDIT: A bug has been reported in the new subtitles implementation. See: [Known Issues](issues).
+
 ### 3. Other changes
 
 - get_iplayer now supports the BBC "bidi" CDN, so additional streams are available for TV programmes.
