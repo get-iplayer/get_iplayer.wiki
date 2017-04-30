@@ -9,7 +9,7 @@
 <a name="homebrew"></a>
 ### Homebrew
 
-**NOTE: macOS 10.10 or higher is required for Homebrew installation**
+**NOTE: macOS 10.10 or higher is now required for Homebrew installation. Users of 10.7-10.9 must perform a manual installation. If you are upgrading from a Homebrew installation of get_iplayer 2.99 or lower on 10.7-10.9, see the "Manual Installation" section below**
 
 get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager. If you don't already use Homebrew, the one-step installation process can be found at: <https://brew.sh>
 
@@ -50,6 +50,8 @@ Upgrade to future releases via Homebrew with:
 
 <a name="manual"></a>
 ### Manual Installation
+
+NOTE: If you installed get_iplayer 2.99 or earlier on macOS 10.7-10.9 via Homebrew, run `brew rm get_iplayer` to remove it before proceeding with an upgrade via manual installation. If you keep Homebrew on your system, you can retain the AtomicParsley and ffmpeg from your prior get_iplayer installation.
 
 <a name="perl"></a>
 #### Perl
