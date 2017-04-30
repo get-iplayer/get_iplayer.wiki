@@ -9,7 +9,7 @@
 <a name="homebrew"></a>
 ### Homebrew
 
-**NOTE: Requires macOS 10.10 or higher**
+**NOTE: macOS 10.10 or higher is required for Homebrew installation**
 
 get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager. If you don't already use Homebrew, the one-step installation process can be found at: <https://brew.sh>
 
