@@ -1,6 +1,6 @@
 ## Known Issues
 
-**1. In v3.00, subtitles conversion fails for some files**
+**1. In v3.00, subtitles conversion fails for some programmes**
 
 You may encounter errors like the following when downloading subtitles:
 
