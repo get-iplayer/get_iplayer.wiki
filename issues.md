@@ -9,4 +9,4 @@ XPath error : Undefined namespace prefix
  error : xmlXPathCompiledEval: evaluation failed at ...
 ```
 
-The [v3.00 release notes](release300) and the [relevant documentation](documentation#subtitles-fail) tell you how to work around this problem
+This is a bug that will be have to fixed in the next release. The [v3.00 release notes](release300) and the [relevant documentation](documentation#subtitles-fail) tell you how to work around this problem
