@@ -35,7 +35,11 @@ The BBC removed all the XML-based data sources used by get_iplayer on 2017-04-26
 
 #### Do this first
 
-Immediately after installing get_iplayer 3.00, run `get_iplayer --cache-init --type="tv,radio"`. Exclude the `--type` option if you only want TV programmes. The `--cache-init` option will update your cache with programmes from both the previous and current calendar weeks. It is a temporary means to avoid any holes in your cache when updating from 2.99. **This initial update may be very slow** (up to 10-20 mins unless your're using Perl <5.10.1 or didn't install Mojolicious, in which case it will take twice as long - see "Programme indexing" below), but you only have to do it once. The time it takes on your system may vary quite a bit from that estimate.
+Immediately after installing get_iplayer 3.00, run:
+
+    get_iplayer --cache-init --type="tv,radio" 
+
+Exclude the `--type` option if you only want TV programmes. The `--cache-init` option will update your cache with programmes from both the previous and current calendar weeks. It is a temporary means to avoid any holes in your cache when updating from 2.99. **This initial update may be very slow** (up to 10-20 mins unless your're using Perl <5.10.1 or didn't install Mojolicious, in which case it will take twice as long - see "Programme indexing" below), but you only have to do it once. The time it takes on your system may vary quite a bit from that estimate.
 
 #### Cache updates
 
