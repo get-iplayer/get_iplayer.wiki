@@ -551,9 +551,33 @@ Additionally save programme type settings (this will only update the specified o
 
     get_iplayer --prefs-add --type=radio,tv
 
-Remove a specific option from those saved (e.g. --proxy):
+Change your default file prefix:
 
-    get_iplayer --prefs-del --proxy=http://proxy.domain.com:3128
+    get_iplayer --prefs-add --file-prefix="<name> - <dldate> <pid> <version>"
+
+Change your default output directory:
+
+    get_iplayer --prefs-add --output="/home/user/get_iplayer"
+
+Always create subdirectories in output directory and retain whitespace in file names:
+
+    get_iplayer --prefs-add --subdir --whitespace
+
+Set default recording qualities:
+
+    get_iplayer --prefs-add --tvmode=best --radiomode=better
+
+Remove a boolean option from those saved (e.g. --subdir):
+
+    get_iplayer --prefs-del --subdir
+
+Remove a string-valued option from those saved (e.g. --tvmode):
+
+    get_iplayer --prefs-del --tvmode=best
+
+You don't necessarily need to know the existing string value. A placeholder string will do:
+
+    get_iplayer --prefs-del --tvmode=X
 
 Show all saved default options:
 
