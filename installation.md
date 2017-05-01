@@ -24,7 +24,7 @@ The source code for the latest get_iplayer release can be downloaded as a tarbal
 <a name="requirements"></a>
 ## Requirements
 
-get_iplayer runs on Linux/BSD (numerous distros supported), macOS (10.7+) and Windows (7/8/10 - XP/Vista not supported).
+get_iplayer runs on Linux/BSD (numerous distros supported), macOS (10.10+) and Windows (7/8/10 - XP/Vista not supported).
 
 <a name="perl"></a>
 ### Perl
