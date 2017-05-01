@@ -110,7 +110,7 @@ Because the Mojolicious module is not installed with the system Perl on macOS, y
     
     <https://bitbucket.org/dinkypumpkin/atomicparsley/downloads/AtomicParsley-0.9.6-macos-bin.zip>
 
-2. Download the latest release of ffmpeg from <https://evermeet.cx/pub/ffmpeg/> or <http://www.ffmpegmac.net/>
+2. Download the latest release of ffmpeg from <http://www.ffmpegmac.net/>
 
 3. Extract the `AtomicParsley` and `ffmpeg` binaries from their respective archives into your working directory.
 
