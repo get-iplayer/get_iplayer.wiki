@@ -9,6 +9,8 @@ Windows users should install get_iplayer with the provided installer.  Download 
 
 The installer includes all necessary dependencies: AtomicParsley, ffmpeg and a customised version of [Strawberry Perl](http://strawberryperl.com/). This is the only supported configuration of get_iplayer on Windows.
 
+Before installation, close all running instances of get_iplayer, including any Web PVR Manager server window that is open.
+
 ### Command-line Interface (CLI)
 
 1. Start the installer and follow the wizard steps in the usual manner. There are no user-selectable options in the installer. Once you agree to the licence, an "All Users" installation will be performed, with get_iplayer installed into `C:\Program Files\get_iplayer` (`C:\Program Files (x86)\get_iplayer` on 64-bit Windows).
