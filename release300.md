@@ -50,6 +50,8 @@ Exclude the `--type` option if you only want TV programmes. The `--cache-init` o
 - All programmes will be retained in the cache for 30 days even if they should expire sooner (availability information is not available from schedule pages). This means that unavailable programmes will appear in search results. Many of these are ephemeral programmes such as newscasts and weather forecasts, but some unavailable entertainment programmes and films will also be returned in search results.
 - Thumbnail image URLs are no longer generated in the cache. You will only notice this if you use the Web PVR, where thumbnails are no longer displayed. Thumbnails used for metadata tagging are still available.
 
+EDIT: A bug has been reported that leads to incorrect cache entries for programmes with repeats scheduled later in the current calendar week.  See: [Known Issues](issues)
+
 #### Programme indexing
 
 - Programme indexing for cache updates is now much, much slower. It may take up to 5-10 mins (with concurrent indexing - see below) for a weekly update with all tv and radio channels, but the indexing time on your system may vary quite a bit from that estimate.
