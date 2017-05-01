@@ -129,9 +129,13 @@ You may have noticed substantial differences in download speed between the iPlay
 
 For whatever life it has left, get_iplayer will rely more heavily on web scraping. This is fragile and easily broken by BBC changes. This is just a warning that it may be necessary to make smaller, more frequent releases of get_iplayer for a while. Hopefully, downloading of individual episodes via PID or URL will still work in some fashion during those outages, but there is no way to know.
 
-### Homebrew installation (macOS only)
+### EDIT: Homebrew installation (macOS only)
 
 If you are one of the hardy few who install get_iplayer via Homebrew, be aware that macOS 10.10 (Yosemite) is now required to install or upgrade to v3.00.0. Users of 10.7-10.9 can still perform a [manual installation](https://github.com/get-iplayer/get_iplayer/wiki/osx#manual) to upgrade (remove get_iplayer 2.99 via Homebrew first). See: [Upgrading](osx#upgrading).
+
+### EDIT: Reminder: Windows XP/Vista not supported
+
+Support for XP/Vista was dropped nearly a year ago. The version of ffmpeg supplied with the get_installer is not compatible with XP (Vista status unknown), and there may be other problems. You will have to find a compatible version of ffmpeg if you want to keep using XP/Vista.
 
 ## Deprecations
 
