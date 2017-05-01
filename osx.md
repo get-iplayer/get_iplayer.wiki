@@ -101,7 +101,7 @@ To install cpanminus and local::lib and set up your local library in ~/perl5, ru
 
 Because the Mojolicious module is not installed with the system Perl on macOS, you will need to install it in the local library you just set up. Install Mojolicious with:
 
-    cpanm Mojolicous
+    cpanm Mojolicious
 
 <a name="external-programs"></a>
 #### External Programs
