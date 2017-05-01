@@ -10,3 +10,7 @@ XPath error : Undefined namespace prefix
 ```
 
 This is a bug that will be have to fixed in the next release. The [v3.00 release notes](release300) and the [relevant documentation](documentation#subtitles-fail) tell you how to work around this problem
+
+**2. In v3.00, repeats supersede original broadcast in cache**
+
+If a programme is to be repeated later in the current week, that listing will supersede the cache entry for the original broadcast. To find/download such programmes, use `--future` with the CLI or set "Search Future Programmes" to "On" in the Web PVR. This affects PVR searches as well, though the affected programmes will eventually be downloaded when the repeat broadcast date passes.
