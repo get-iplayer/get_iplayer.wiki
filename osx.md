@@ -55,7 +55,7 @@ Upgrade to future releases via Homebrew with:
 <a name="manual"></a>
 ### Manual Installation
 
-**NOTE: If you installed get_iplayer 2.99 or earlier on macOS 10.7-10.9 via Homebrew, run `brew rm get_iplayer` to remove it before proceeding with an upgrade via manual installation. If you keep Homebrew on your system, retain the AtomicParsley and ffmpeg from your prior get_iplayer installation instead of installing fresh copies. However, if you installed Homebrew only for get_iplayer, you are strongly recommended to completely remove it along with all applications installed with it, then use the instructions below.**
+**NOTE: If you installed get_iplayer 2.99 or earlier on macOS 10.7-10.9 via Homebrew, run `brew uninstall --force get_iplayer` to remove it before proceeding with an upgrade via manual installation. If you keep Homebrew on your system, retain the AtomicParsley and ffmpeg from your prior get_iplayer installation instead of installing fresh copies. However, if you installed Homebrew only for get_iplayer, you are strongly recommended to completely remove it along with all applications installed with it, then use the instructions below, including the installation of AtomicParsley and ffmpeg**
 
 <a name="perl"></a>
 #### Perl
