@@ -39,12 +39,14 @@ Immediately after installing get_iplayer 3.00, run:
 
     get_iplayer --cache-init --type="tv,radio" 
 
-Exclude the `--type` option if you only want TV programmes. The `--cache-init` option will update your cache with programmes from both the previous and current calendar weeks. It is a temporary means to avoid any holes in your cache when updating from 2.99. **This initial update may be very slow** (up to 10-20 mins unless your're using Perl <5.10.1 or didn't install Mojolicious, in which case it will take twice as long - see "Programme indexing" below), but you only have to do it once. The time it takes on your system may vary quite a bit from that estimate. You cannot do this cache initialisation from the web pvr. It must run from the command line.
+Exclude the `--type` option if you only want TV programmes. The `--cache-init` option will update your cache with programmes from both the previous and current calendar weeks. It is a temporary means to avoid any holes in your cache when updating from 2.99. This initial update will take a a little while (2-5 minutes), but you only have to do it once. If you're using Perl <5.10.1 or didn't install Mojolicious, it may take 5-10 minutes because you won't be able to take advantage of concurrent indexing (see "Programme indexing" below). The time it takes on your system may vary quite a bit from this estimate. Note that you cannot do this cache initialisation from the web pvr. It must run from the command line.
+
+EDIT: Along with some other site changes, it appears that the BBC has improved the performance of their schedule pages. The estimates of cache refresh time in the original version of this document have been reduced.
 
 #### Cache updates
 
-- Cache updates are now much, much slower. See "Programme indexing" below.
-- The slow updates are compensated for by the fact that **the cache is now updated only once per calendar week** (Mon-Sun). The cache will be updated the first time get_iplayer runs during the week.
+- Cache updates are now a bit slower. See "Programme indexing" below.
+- The slower updates are compensated for by the fact that **the cache is now updated only once per calendar week** (Mon-Sun). The cache will be updated the first time get_iplayer runs during the week.
 - There is virtually no reason you should need to force a cache update once it has been updated during the current calendar week. Rare last-minute additions to the BBC schedule would not be indexed, but you can always download such programmes directly via PID or URL.
 - If you run PVR searches via cron, Task Scheduler or similar, you may wish to schedule a weekly cache update before your first PVR run of each week. Just run `get_iplayer --refresh --type="tv,radio"` (omit `--type` for TV only) to update the cache from the current week's programme schedule.
 - All programmes will be retained in the cache for 30 days even if they should expire sooner (availability information is not available from schedule pages). This means that unavailable programmes will appear in search results. Many of these are ephemeral programmes such as newscasts and weather forecasts, but some unavailable entertainment programmes and films will also be returned in search results.
@@ -54,8 +56,8 @@ EDIT: A bug has been reported that leads to search and download failures for pro
 
 #### Programme indexing
 
-- Programme indexing for cache updates is now much, much slower. It may take up to 5-10 mins (with concurrent indexing - see below) for a weekly update with all tv and radio channels, but the indexing time on your system may vary quite a bit from that estimate.
-- The slow indexing derives from that fact that get_iplayer now depends on BBC schedule pages for programme information. A high-speed connection won't help a lot because most of the delay lies in page rendering at the BBC end.
+- Programme indexing for cache updates is now a bit slower. It may take 2-5 mins (with concurrent indexing - see below) for a weekly update with all tv and radio channels, but the indexing time on your system can vary quite a bit from that estimate.
+- The slower indexing derives from that fact that get_iplayer now depends on BBC schedule pages for programme information. A high-speed connection won't help a lot because most of any delay lies in page rendering at the BBC end.
 - Reliance on web scraping makes programme indexing much more fragile than in previous releases. Expect it to break more often, which will require new releases to fix.
 - get_iplayer now uses concurrent indexing (implemented with Mojolicious) to speed up cache updates. If Mojolicious isn't installed, you will fall back to sequential indexing. If you encounter problems with concurrent indexing, you can temporarily revert to sequential indexing by using `--no-index-concurrent`. Sequential indexing will take at least twice as long, or even longer. Also, sequential indexing is deprecated and will disappear in a future release. 
 - The most effective way to reduce indexing time is to eliminate channels you don't need from your cache updates. For example: Except for short-lived local news bulletins, there are very few unique programmes on local BBC One variants. Exclude them with:
