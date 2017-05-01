@@ -13,4 +13,4 @@ This is a bug that will be have to fixed in the next release. The [v3.00 release
 
 **2. In v3.00, repeats may supersede original broadcast in cache**
 
-If a programme is to be repeated later in the current week, that listing may supersede the cache entry for the original broadcast. To find/download such programmes, use `--future` with the CLI or set "Search Future Programmes" to "On" in the Web PVR. This affects PVR searches as well, though the affected programmes will eventually be downloaded when the repeat broadcast date passes.
+If a programme is to be repeated later in the current week, that listing may supersede the cache entry for the original broadcast. To find/download such programmes, use `--future` with the CLI or set "Search Future Programmes" to "On" in the Web PVR. This affects PVR searches as well, though the affected programmes will eventually be downloaded when the repeat broadcast date passes. This is likely to be a bug to be fixed in the next release.
