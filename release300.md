@@ -107,6 +107,7 @@ With the removal of deprecated features, the following options have been removed
 
 ```
 --check-duration
+--flvstreamer
 --rtmp-radio-opts
 --rtmp-tv-opts
 --rtmpdump
