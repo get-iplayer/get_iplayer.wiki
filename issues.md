@@ -11,6 +11,6 @@ XPath error : Undefined namespace prefix
 
 This is a bug that will be have to fixed in the next release. The [v3.00 release notes](release300) and the [relevant documentation](documentation#subtitles-fail) tell you how to work around this problem
 
-**2. In v3.00, repeats may supersede original broadcast in cache, with programmes not found**
+**2. In v3.00, repeats may supersede original broadcast in cache, with programmes not found by search or via --pid**
 
 If a programme is to be repeated later in the current week, that listing may supersede the cache entry for the original broadcast. This leads to download attempts stopping with no output displayed because the programme is not found by the default search mechanism (i.e., get_iplayer thinks the programme has not yet been broadcast). To find/download such programmes, use `--future` with the CLI or set "Search Future Programmes" to "On" in the Web PVR. This affects PVR searches as well, though the affected programmes will eventually be downloaded when the repeat broadcast date passes. This is a bug that will be have to fixed in the next release.
