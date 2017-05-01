@@ -13,6 +13,8 @@
 
 **NOTE: macOS 10.10 or higher is now required for Homebrew installation. Users of 10.7-10.9 must perform a manual installation. If you are upgrading from a Homebrew installation of get_iplayer 2.99 or lower on 10.7-10.9, see the "Manual Installation" section below**
 
+**NOTE: If you are upgrading to Homebrew installation from a previous manual installation, delete you previous installation completely before installing from Homebrew.**
+
 get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager. If you don't already use Homebrew, the one-step installation process can be found at: <https://brew.sh>
 
 With Homebrew installed, tap the get_iplayer repository and install with:
