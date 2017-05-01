@@ -1,6 +1,6 @@
 ## macOS Installation
 
-**Before you begin: Do not mix or combine Homebrew installation and manual installation. Pick one.**
+**Before you begin: Do not mix Homebrew installation and manual installation. Pick one.**
 
 **NOTE: Only macOS 10.7 and higher are supported**
 
