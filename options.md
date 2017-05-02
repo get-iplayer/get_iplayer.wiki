@@ -140,7 +140,7 @@
 |--subdir-format &lt;format&gt;|subdirformat &lt;format&gt;|The format to be used for subdirectory naming. Use substitution parameters, e.g., &#39;&lt;nameshort&gt;-&lt;seriesnum&gt;&#39;
 |--thumb-ext &lt;ext&gt;|thumbext &lt;ext&gt;|Thumbnail filename extension to use
 |--thumbsize &lt;index&#124;width&gt;|thumbsize &lt;index&#124;width&gt;|Default thumbnail size/index to use for the current recording and metadata. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
-|--whitespace, -w|whitespace 1|Keep whitespace in file and directory names. Default behaviour is to replace whitespace with underscores unless --no-sanitise specified.
+|--whitespace, -w|whitespace 1|Keep whitespace in file and directory names. Default behaviour is to replace whitespace with underscores.
 
 <a id="pvr-options"></a>
 
