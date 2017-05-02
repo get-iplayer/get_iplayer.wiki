@@ -9,7 +9,7 @@ XPath error : Undefined namespace prefix
  error : xmlXPathCompiledEval: evaluation failed at ...
 ```
 
-This is a bug that will be have to fixed in the next release. The [v3.00 release notes](release300) and the [relevant documentation](documentation#subtitles-fail) tell you how to work around this problem
+This is a bug that will be have to be fixed in the next release. The [v3.00 release notes](release300) and the [relevant documentation](documentation#subtitles-fail) tell you how to work around this problem
 
 **2. In v3.00, future repeats may supersede original broadcast in cache, resulting in programmes not found by search or not downloaded via --pid**
 
