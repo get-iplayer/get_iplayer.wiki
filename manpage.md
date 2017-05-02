@@ -367,7 +367,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Default thumbnail size/index to use for the current recording and metadata. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
 
 **--whitespace, -w**
-: Keep whitespace in file and directory names. Default behaviour is to replace whitespace with underscores unless --no-sanitise specified.
+: Keep whitespace in file and directory names. Default behaviour is to replace whitespace with underscores.
 
 <a id="pvr-options"></a>
 
