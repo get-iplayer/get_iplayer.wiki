@@ -41,7 +41,7 @@ Immediately after installing get_iplayer 3.00, run:
 
 Exclude the `--type` option if you only want TV programmes. The `--cache-init` option will update your cache with programmes from both the previous and current calendar weeks. It is a temporary means to avoid any holes in your cache when updating from 2.99. This initial update will take a a little while (2-5 minutes), but you only have to do it once. If you're using Perl <5.10.1 or didn't install Mojolicious, it may take 5-10 minutes because you won't be able to take advantage of concurrent indexing (see "Programme indexing" below). The time it takes on your system may vary quite a bit from this estimate. Note that you cannot do this cache initialisation from the web pvr. It must run from the command line.
 
-EDIT: Along with some other site changes, it appears that the BBC has improved the performance of their schedule pages. The estimates of cache refresh time in the original version of this document have been reduced.
+**EDIT: Along with some other site changes, it appears that the BBC has improved the performance of their schedule pages. The estimates of cache refresh time in the original version of this document have been reduced.**
 
 #### Cache updates
 
@@ -52,7 +52,7 @@ EDIT: Along with some other site changes, it appears that the BBC has improved t
 - All programmes will be retained in the cache for 30 days even if they should expire sooner (expiry information is not available from schedule pages). This means that unavailable programmes will appear in search results. Many of these are ephemeral programmes such as newscasts and weather forecasts, but some unavailable entertainment programmes and films will also be returned in search results.
 - Thumbnail image URLs are no longer generated in the cache. You will only notice this if you use the Web PVR, where thumbnails are no longer displayed. Thumbnails used for metadata tagging are still available.
 
-EDIT: A bug has been reported that leads to search and download failures for programmes with repeats scheduled later in the current calendar week.  See: [Known Issues](issues)
+**EDIT: A bug has been reported that leads to search and download failures for programmes with repeats scheduled later in the current calendar week.  See: [Known Issues](issues)**
 
 #### Programme indexing
 
@@ -87,7 +87,7 @@ The subtitles conversion in get_iplayer has been re-implemented using XML::LibXM
 
 However, that option is deprecated and will be removed in a future release, so if you find programmes whose subtitles can't be processed with the new implementation, [report them in the forums](https://squarepenguin.co.uk/forums/).
 
-EDIT: A bug has been reported in the new subtitles implementation. See: [Known Issues](issues).
+**EDIT: A bug has been reported in the new subtitles implementation. See: [Known Issues](issues).**
 
 ### 3. Other changes
 
