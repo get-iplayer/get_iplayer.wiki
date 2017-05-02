@@ -22,4 +22,4 @@ The above workarounds don't work with the PVR (CLI or Web). You can't do this:
 
     get_iplayer --pvr --future ...
 
-However, the programmes in question will eventually be downloaded via PVR when the repeat broadcast date passes.  If you can't wait, download the episodes individually. This is a bug that will be have to be fixed in the next release.
+However, the programmes in question will eventually be downloaded via PVR when the repeat broadcast date passes.  If you can't wait, download the episodes individually using `--future`. This is a bug that will be have to be fixed in the next release.
