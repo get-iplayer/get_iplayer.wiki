@@ -3,7 +3,7 @@
 ## Read First
 
 - Deprecated features have been removed in this release. See the "Removed" section below. There are also new deprecations.
-- Packagers:
+- Linux/BSD Packagers:
 	- get_iplayer no longer uses rtmpdump (or flvstreamer). You can remove those as dependencies for your package.
 	- get_iplayer 3.00 introduces a new dependency on the Mojolicious Perl module. It has been tested against the ancient Mojolicious 4.63 in Ubuntu 14.04, but a higher required version may be necessary in subsequent releases.
 	- get_iplayer 3.00 also introduces a dependency on the JSON::PP Perl module. That is a core module in Perl 5.14+, and would normally be pulled in by Mojolicious if installing on 5.10.1 or 5.12. It is unlikely any of you are targeting Perl <5.14, but if you are, make sure that JSON::PP is installed along with any packaged version of Mojolicious.
