@@ -13,4 +13,13 @@ This is a bug that will be have to be fixed in the next release. The [v3.00 rele
 
 **2. In v3.00, future repeats may supersede original broadcast in cache, resulting in programmes not found in search results or not downloaded via --pid. This problem will also cause delayed or failed PVR downloads.**
 
-If a programme is to be repeated later in the current week, that listing may supersede the cache entry for the original broadcast. This leads to search results without the repeated programmes and download attempts stopping with no output displayed because the programme is not found (i.e., get_iplayer thinks the programme has not yet been broadcast). For such programmes, use `--future` with the CLI or set "Search Future Programmes" to "On" in the Web PVR to download individual episodes.  This problem also affects recursive recording, where the same workaround can be used. The above workarounds don't work with the PVR (CLI or Web), but the programmes in question will eventually be downloaded via PVR when the repeat broadcast date passes. This is a bug that will be have to be fixed in the next release.
+If a programme is to be repeated later in the current week, that listing may supersede the cache entry for the original broadcast. This leads to search results without that programme and download attempts stopping with no output displayed because the programme is not found. Essentially, get_iplayer thinks the programme has not yet been broadcast. For such programmes, use `--future` with the CLI or set "Search Future Programmes" to "On" in the Web PVR to download individual episodes. This problem also affects recursive recording, where the same workaround can be used. For example:
+
+    get_iplayer --pid <xxxxxx> --future ...
+    get_iplayer --pid <xxxxxx> --pid-recursive --future ...
+
+The above workarounds don't work with the PVR (CLI or Web). You can't do this:
+
+    get_iplayer --pvr --future ...
+
+However, the programmes in question will eventually be downloaded via PVR when the repeat broadcast date passes.  If you can't wait, download the episodes individually. This is a bug that will be have to be fixed in the next release.
