@@ -755,7 +755,7 @@ Get all subtitles for files that still exist (Note that you can only get subs if
 
 Use a specific directory for all programmes recorded:
 
-    get_iplayer --output="/home/user/recordings/" --get 123
+    get_iplayer --get 123 --output="/home/user/recordings/"
 
 Override the above for all radio (or TV) programmes recorded:
 
