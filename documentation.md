@@ -755,38 +755,44 @@ Get all subtitles for files that still exist (Note that you can only get subs if
 
 Use a specific directory for all programmes recorded:
 
-    --output="/home/user/recordings/"
+    get_iplayer --output="/home/user/recordings/" --get 123
 
 Override the above for all radio (or TV) programmes recorded:
 
-    --outputradio="/home/user/recordings-radio/"
-    --outputtv="/home/user/recordings-tv/"
+    get_iplayer --get 12345 --outputradio="/home/user/recordings-radio/"
+    get_iplayer --get 123 --outputtv="/home/user/recordings-tv/"
 
 ### Subdirectories
 
 Use a subdirectory for each programme name:
 
-    --subdir
+    get_iplayer --get 123 --subdir 
 
 Create a custom subdirectory format with [substitution parameters](#substitution-parameters):
 
-    --subdir --subdir-format="<nameshort>-<seriesnum>"
+    get_iplayer --get 123 --subdir --subdir-format="<nameshort>-<seriesnum>"
 
 ### Filenames
 
 Create a custom filename prefix format with [substitution parameters](#substitution-parameters):
 
-    --file-prefix="<name> - <episode> <pid> <version>"
+    get_iplayer --get 123 --file-prefix="<name> - <episode> <pid> <version>"
 
 (This is the default file prefix)
 
 Use the download date instead of episode name:
 
-    --file-prefix="<name> - <dldate> <pid> <version>"
+    get_iplayer --get 123 --file-prefix="<name> - <dldate> <pid> <version>"
 
 Use an abbreviated format with first broadcast date instead of episode name:
 
-    --file-prefix="<name> - <firstbcastdate>"
+    get_iplayer --get 123 --file-prefix="<name> - <firstbcastdate>"
+
+### Valid Characters
+
+All filenames and subdirectories are converted to ASCII-only with most punctuation removed. However, you can specify that whitespace be allowed (by default it is converted to '\_'):
+
+    get_iplayer --get 123 --whitespace
 
 ### Conditional separators
 
@@ -794,19 +800,13 @@ If a substitution parameter has a separator as a prefix inside the left angle br
 
 Use a filename format that is friendly to Kodi scrapers:
 
-    --fileprefix="<nameshort><.senum><.episodeshort>"
+    get_iplayer --get 123 --fileprefix="<nameshort><.senum><.episodeshort>"
 
 Use whitespace in Kodi-friendly filename:
 
-    --fileprefix="<nameshort><.senum><.episodeshort>" --whitespace
+    get_iplayer --get 123 --fileprefix="<nameshort><.senum><.episodeshort>" --whitespace
 
 **NOTE:** This separator syntax is only useful with `<senum>` and `<episodeshort>` since all other metadata fields will almost always be populated.  The new syntax was implemented primarily to make it easier (along with the `--whitespace` option, if desired) to create output file names compatible with Kodi scrapers.
-
-### Valid Characters
-
-All filenames and subdirectories are converted to ASCII-only with most punctuation removed. However, you can specify that whitespace be allowed (by default it is converted to '\_'):
-
-    --whitespace
 
 ### Dates in Episode Names
 
