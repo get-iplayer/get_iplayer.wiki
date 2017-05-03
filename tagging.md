@@ -26,7 +26,9 @@ The get_iplayer metadata is assumed to be encoded as UTF-8 and is then re-encode
 
 ## Tag Scheme
 
-The table below describes the scheme used to convert get_iplayer metadata into tags for downloaded programmes.  The tag names were selected to match AtomicParsley parameter names.  Each tag is mapped, where possible, to the corresponding get_iplayer substitution parameter, AtomicParsley arg, MP4 atom.  The list of iTunes fields indicate where each tag will appear in the iTunes *Get Info* dialog.  Conversion rules specific to particular fields are indicated in the footnotes.  If you wish to experiment with variations, the conversion of get_iplayer metadata to tag values is encapsulated in the *Tagger::tags_from_metadata* subroutine.
+The table below describes the scheme used to convert get_iplayer metadata into tags for downloaded programmes. The tag names were selected to match AtomicParsley parameter names.  Each tag is mapped, where possible, to the corresponding get_iplayer substitution parameter, AtomicParsley arg, MP4 atom.  The list of iTunes fields indicate where each tag will appear in the iTunes *Get Info* dialog.  Conversion rules specific to particular fields are indicated in the footnotes.  If you wish to experiment with variations, the conversion of get_iplayer metadata to tag values is encapsulated in the *Tagger::tags_from_metadata* subroutine.
+
+The TV and hdvideo tags are written to TV programmes only. The iTunes podcast-related tags are written when a `--tag-podcast` option is specified. All other tags are written to all files.
 
 |Tag&#160;Name|Substitution&#160;Param<sup>1</sup>|AtomicParsley&#160;arg|MP4 atom|iTunes Field
 |-----|-----|-----|-----|-----
