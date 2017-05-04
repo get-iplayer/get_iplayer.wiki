@@ -88,6 +88,8 @@ Upgrade to future releases via Homebrew with:
 
 #### Xcode command line tools
 
+NOTE: If you have installed Homebrew, the Xcode command line tools will already be available.
+
 The Xcode command line tools must be installed before installing any Perl Modules. From a command prompt, run:
 
     xcode-select --install
