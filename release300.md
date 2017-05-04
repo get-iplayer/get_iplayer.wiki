@@ -94,7 +94,7 @@ However, that option is deprecated and will be removed in a future release, so i
 - get_iplayer now supports the BBC "bidi" CDN, so additional streams are available for TV programmes.
 - Additional subtitle streams are now picked up from the BBC stream data, so you will see more "subtitle" modes for TV programmes. The subtitle streams for a programme all provide the same subtitles, but there is now some backup if the initial subtitles stream fails to download.
 - Series thumbnails are now preferred to brand thumbnails where possible. This should provide more appropriate thumbnails for strands within radio anthology series.
-- **hvf** modes for TV programmes will now produce files with 320k audio, if available. 320k audio is not available for **hls** or **dvf** modes.
+- **hvf** modes (the default) for TV programmes will now produce files with 320k audio, if available. 320k audio is not available for **hls** or **dvf** modes.
 - When `--no-tag` is used, get_iplayer now adds `-movflags faststart` to the ffmpeg command it uses to remux files to MP4. This optimises files for streaming by placing the "moov" atom before the media data in the file. This optimisation is normally performed by AtomicParsley when files are tagged. If your version of ffmpeg is too ancient to understand `-movflags faststart`, suppress this behaviour with `--ffmpeg-obsolete`. 
 
 ## Removed
