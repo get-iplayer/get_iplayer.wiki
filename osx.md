@@ -3,6 +3,7 @@
 ### Before you begin
 
 - Only macOS 10.10 or higher is supported
+- Homebrew installation is recommended
 - Only macOS system Perl is supported. If you use perlbrew, plenv, ActivePerl, MacPorts Perl, etc., you are responsible for configuring it correctly and installing the modules required by get_iplayer.
 - Do not mix Homebrew installation and manual installation. Pick one.
 - If you are upgrading from a previous version, read the "Upgrading" section before installing.
