@@ -105,6 +105,8 @@ If that doesn't work, or if you are running an obsolete and unsupported version 
 
 <https://developer.apple.com/downloads>
 
+Download the latest release for your version of macOS and run the installer.
+
 <a name="perl"></a>
 #### Perl
 
