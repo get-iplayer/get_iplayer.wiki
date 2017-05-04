@@ -86,6 +86,18 @@ Upgrade to future releases via Homebrew with:
 
 **NOTE: get_iplayer is only supported for macOS 10.10 or higher. You can attempt a manual installation on earlier releases, but it is unsupported and get_iplayer may fail.**
 
+#### Xcode command line tools
+
+The Xcode command line tools must be installed before installing any Perl Modules. From a command prompt, run:
+
+    xcode-select --install
+
+and follow the instructions.
+
+If that doesn't work, or if you are running an obsolete and unsupported version of macOS, you can download an installer for the Xcode command line tools from the Apple Developer site (account required):
+
+    https://developer.apple.com/downloads
+
 <a name="perl"></a>
 #### Perl
 
@@ -107,7 +119,7 @@ Because the Mojolicious module is not installed with the system Perl on macOS, y
 
     cpanm Mojolicious
 
-If your are attempt to install get_iplayer on a obsolete, unsupported version of macOS, you may find it necessary to install other modules if the versions in system Perl are too old to support get_iplayer. Install them the same way, using cpanm to install in your local module library.
+If you are attempting to install get_iplayer on a obsolete, unsupported version of macOS, you may find it necessary to install other modules if the versions in system Perl are too old to support get_iplayer. Install them the same way, using cpanm to install in your local module library.
 
 <a name="external-programs"></a>
 #### External Programs
