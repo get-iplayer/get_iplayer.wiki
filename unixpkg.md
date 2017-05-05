@@ -8,7 +8,7 @@ The packages are maintained by volunteers and may not be updated for a long time
 
 - Arch (from [ArchLinux User Repository](https://aur.archlinux.org), [multiple packages](https://aur.archlinux.org/packages/?K=get_iplayer))
 - CentOS/RHEL (from [Nux Dextop](http://li.nux.ro/repos.html), [package info](https://pkgs.org/download/get_iplayer))
-- Debian (from [Debian testing](https://wiki.debian.org/DebianTesting), [package info](https://packages.debian.org/testing/get-iplayer))
+- Debian (from [Debian unstable](https://wiki.debian.org/DebianUnstable), [package info](https://packages.debian.org/unstable/get-iplayer))
     - Debian 8 (jessie) users must install a modern version of ffmpeg (3.0+), which is not available from default repositories. See ffmpeg instructions below.
 - Fedora (from [RPMFusion](http://rpmfusion.org), [package info](https://pkgs.org/download/get_iplayer))
 - FreeBSD/TrueOS (in default repos, [package info](https://www.freshports.org/net/get_iplayer/))
