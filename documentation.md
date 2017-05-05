@@ -285,7 +285,7 @@ Multiple `--pid` options
 
 ([return to top](#top))
  
-When a programme is successfully recorded, it is logged in the `download_history` file in get_iplayer's [profile directory](#saving-settings). If a programme is in the download history it cannot be re-downloaded unless you explicitly use the `--force` option, e.g.:
+When a programme is successfully recorded, it is logged in the `download_history` file in get_iplayer's profile directory (`$HOME/.get_iplayer/options` or `%USERPROFILE%\.get_iplayer\options` in Windows). If a programme is in the download history it cannot be re-downloaded unless you explicitly use the `--force` option, e.g.:
 
     get_iplayer --pid=b01sc0wf --force
 
