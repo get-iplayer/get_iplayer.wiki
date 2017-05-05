@@ -36,4 +36,4 @@ This is a bug that will be have to be fixed in the next release. It manifests as
 
     WARNING: Failed to fetch episode PIDs from http://www.bbc.co.uk/programmes/b08htmdj/episodes/player?page=1
 
-and then get_iplayer stops. The workaround is to remove --pid-recursive from preferences until this is fixed. Only specify on the command line when you are actually performing a recursive download, not just a single episode.
+and then get_iplayer stops. The workaround is to remove `--pid-recursive` from preferences until this is fixed. Only specify it on the command line when you are actually performing a recursive download, not downloading just a single episode.
