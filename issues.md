@@ -32,4 +32,8 @@ However, the programmes in question will eventually be downloaded via PVR when t
 
 **4. v3.00: --pid-recursive saved in preferences breaks download of individual episodes with --pid**
 
-This is a bug that will be have to be fixed in the next release. It manifests as a warning similar to `WARNING: Failed to fetch episode PIDs from http://www.bbc.co.uk/programmes/b08htmdj/episodes/player?page=1` and then get_iplayer stops. The workaround is to remove --pid-recursive from preferences until this is fixed. Only specify on the command line when you are actually performing a recursive download, not just a single episode.
+This is a bug that will be have to be fixed in the next release. It manifests as a warning similar to:
+
+    WARNING: Failed to fetch episode PIDs from http://www.bbc.co.uk/programmes/b08htmdj/episodes/player?page=1
+
+and then get_iplayer stops. The workaround is to remove --pid-recursive from preferences until this is fixed. Only specify on the command line when you are actually performing a recursive download, not just a single episode.
