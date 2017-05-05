@@ -18,8 +18,8 @@
 * [Searching the Recording History](#searching-the-recording-history)
 * [Indexing and Caching Features](#indexing-and-caching-features)
 	* [Filtering channels for indexing](#indexing-filtering-channels)
-* [Setting Preferences](#setting-preferences)
 * [Using a Web Proxy](#using-a-web-proxy)
+* [Setting Preferences](#setting-preferences)
 * [Option Presets and Shortcuts](#option-presets-and-shortcuts)
 * [Subtitles](#subtitles)
 	* [When subtitles fail](#subtitles-fail)
@@ -531,7 +531,7 @@ If you are behind a web proxy you can use the following to specify it:
 
     get_iplayer --proxy=http://[username:password@]<server:<port
 
-To make only the metadata web requests go through the proxy add the `--partial-proxy` option. If you use RTMP streaming, this will only work if your network allows direct access to the streaming port (typically port 1935).
+To make only the metadata web requests go through the proxy add the `--partial-proxy` option.
 
 <a name="saving-settings"></a>
 <a name="setting-preferencess"></a>
