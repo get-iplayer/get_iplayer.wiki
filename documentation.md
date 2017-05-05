@@ -803,9 +803,13 @@ Use a filename format that is friendly to Kodi scrapers:
 
     get_iplayer --get 123 --fileprefix="<nameshort><.senum><.episodeshort>"
 
+This would produce a file prefix like "Dancing_on_the_Edge.s01e01.Episode_1" for TV series episode, but just "The_Painted_Veil" for a film.
+
 Use whitespace in Kodi-friendly filename:
 
     get_iplayer --get 123 --fileprefix="<nameshort><.senum><.episodeshort>" --whitespace
+
+This would produce a file prefix like "Dancing on the Edge.s01e01.Episode 1" for TV series episode, but just "The Painted Veil" for a film.
 
 **NOTE:** This separator syntax is only useful with `<senum>` and `<episodeshort>` since all other metadata fields will almost always be populated.  The new syntax was implemented primarily to make it easier (along with the `--whitespace` option, if desired) to create output file names compatible with Kodi scrapers.
 

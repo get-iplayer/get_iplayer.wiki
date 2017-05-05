@@ -228,7 +228,7 @@ The Recordings contains your download history. When you select entries in the Re
 
 #### How do I convert a radio programme into an MP3 file?
 
-The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](documentation#custom-commands) in documentation.
+The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](aactomp3) in documentation.
 
 #### How do I repackage audio and video from a TV programme into an MKV file?
 
