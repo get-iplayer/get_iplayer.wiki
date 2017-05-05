@@ -18,7 +18,7 @@
 * [Searching the Recording History](#searching-the-recording-history)
 * [Indexing and Caching Features](#indexing-and-caching-features)
 	* [Filtering channels for indexing](#indexing-filtering-channels)
-* [Saving Settings](#saving-settings)
+* [Setting Preferences](#setting-preferences)
 * [Using a Web Proxy](#using-a-web-proxy)
 * [Option Presets and Shortcuts](#option-presets-and-shortcuts)
 * [Subtitles](#subtitles)
@@ -534,12 +534,13 @@ If you are behind a web proxy you can use the following to specify it:
 To make only the metadata web requests go through the proxy add the `--partial-proxy` option. If you use RTMP streaming, this will only work if your network allows direct access to the streaming port (typically port 1935).
 
 <a name="saving-settings"></a>
+<a name="setting-preferencess"></a>
 
-## Saving Settings
+## Setting Preferences
 
 **[Click Here for All Config Options](manpage#config-options)** ([return to top](#top))
 
-Default user settings can be added, removed or changed as follows:
+Default user preferences can be added, removed or changed as follows:
 
 Save or update proxy settings and verbose mode as user defaults in get_iplayer profile directory (`$HOME/.get_iplayer/options` or `%USERPROFILE%\.get_iplayer\options` in Windows):
 
