@@ -77,6 +77,8 @@ Programme metadata (used for tagging) has been restored nearly to its former sta
 
 The recursive download functionality (via `--pid-recursive`) has been re-implemented. It also now relies on web scraping, so it should be considered fragile and subject to breakage at any time.
 
+**EDIT: A bug has been reported that causes download failures for individual episodes with --pid when --pid-recursive is saved in preferences. See: [Known Issues](issues)**
+
 ### 2. Subtitles now in colour
 
 The SRT subtitles produced by get_iplayer now include `<font>` tags to preserve the colour information from the TTML originals. Subtitles from get_iplayer should now appear as a reasonable approximation of the subtitles on the iPlayer site. If your media player is unable to cope with `<font>` tags in SRT subtitles, or you don't like colour subtitles, you can revert back to the old monochrome format with `--subs-mono`.
