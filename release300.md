@@ -52,8 +52,6 @@ Exclude the `--type` option if you only want TV programmes. The `--cache-init` o
 - All programmes will be retained in the cache for 30 days even if they should expire sooner (expiry information is not available from schedule pages). This means that unavailable programmes will appear in search results. Many of these are ephemeral programmes such as newscasts and weather forecasts, but some unavailable entertainment programmes and films will also be returned in search results.
 - Thumbnail image URLs are no longer generated in the cache. You will only notice this if you use the Web PVR, where thumbnails are no longer displayed. Thumbnails used for metadata tagging are still available.
 
-**EDIT: A bug has been reported that leads to search and download failures for programmes with repeats scheduled later in the current calendar week.  See: [Known Issues](issues)**
-
 #### Programme indexing
 
 - Programme indexing for cache updates is now a bit slower. It may take 2-5 mins (with concurrent indexing - see below) for a weekly update with all tv and radio channels, but the indexing time on your system can vary quite a bit from that estimate.
@@ -77,8 +75,6 @@ Programme metadata (used for tagging) has been restored nearly to its former sta
 
 The recursive download functionality (via `--pid-recursive`) has been re-implemented. It also now relies on web scraping, so it should be considered fragile and subject to breakage at any time.
 
-**EDIT: A bug has been reported that causes download failures for individual episodes with --pid when --pid-recursive is saved in preferences. See: [Known Issues](issues)**
-
 ### 2. Subtitles now in colour
 
 The SRT subtitles produced by get_iplayer now include `<font>` tags to preserve the colour information from the TTML originals. Subtitles from get_iplayer should now appear as a reasonable approximation of the subtitles on the iPlayer site. If your media player is unable to cope with `<font>` tags in SRT subtitles, or you don't like colour subtitles, you can revert back to the old monochrome format with `--subs-mono`.
@@ -88,8 +84,6 @@ The subtitles conversion in get_iplayer has been re-implemented using XML::LibXM
     get_iplayer --prefs-add --subsfmt=default
 
 However, that option is deprecated and will be removed in a future release, so if you find programmes whose subtitles can't be processed with the new implementation, [report them in the forums](https://squarepenguin.co.uk/forums/).
-
-**EDIT: A bug has been reported in the new subtitles implementation. See: [Known Issues](issues).**
 
 ### 3. Other changes
 
