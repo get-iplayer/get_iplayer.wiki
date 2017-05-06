@@ -38,7 +38,7 @@ There is no requirement to perform a full cache rebuild, but you may do so if yo
 ### 2. Other changes
 
 - Added `--ffmpeg-verbose` option. The existing `--verbose` option is no longer used to enable verbose logging by ffmpeg. It can produce a huge spew of "Invalid timestamp" messages in get_iplayer output that are not of very much use. If you want the spew, use `--ffmpeg-verbose`.
-- Added `--limitprefixlength` option (from @abudden). Use to force maximum file prefix length to be less than default value of 240. For users with output directory on ecryptfs volume, where file name lengths must be limited to approximately 140 chars.
+- Added `--limitprefixlength` option (from @abudden). Use to truncate the file prefix to less than default value of 240. This is for users with output directory on an ecryptfs volume, where file name lengths must be limited to approximately 140 chars.
 
 ## Removed
 
