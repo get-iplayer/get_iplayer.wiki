@@ -25,7 +25,7 @@ If you are upgrading from v2.99 or lower, there will be holes in your cache, i.e
 
     get_iplayer --cache-rebuild --type=tv,radio
 
-Omit the `--type` option for TV programmes only. 
+Omit the `--type` option for TV programmes only. Note that you cannot rebuild your cache from the Web PVR.
 
 Needless to say, a cache rebuild will take a while, depending on how many channels you index. A full update of all channels could take 15 mins or more. Your mileage may vary. 
 
