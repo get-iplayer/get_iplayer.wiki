@@ -2,12 +2,12 @@
 
 ## Read First
 
-- [Read the release notes for get_iplayer 3.00](release300).
-- [Read the release notes for get_iplayer 2.99](release299).
-- [Read the release notes for get_iplayer 2.98](release298).
-- [Read the release notes for get_iplayer 2.97](release297).
-- [Read the release notes for get_iplayer 2.96](release296).
-- [Read the release notes for get_iplayer 2.95](release295).
+- [Read the release notes for get_iplayer 3.00](release300)
+- [Read the release notes for get_iplayer 2.99](release299)
+- [Read the release notes for get_iplayer 2.98](release298)
+- [Read the release notes for get_iplayer 2.97](release297)
+- [Read the release notes for get_iplayer 2.96](release296)
+- [Read the release notes for get_iplayer 2.95](release295)
 
 This is primarily a bug-fix release to address problems in get_iplayer 3.00. There are other changes, however - see below.
 
