@@ -11,6 +11,10 @@ The installer includes all necessary dependencies: AtomicParsley, ffmpeg and a c
 
 Before installation, close all running instances of get_iplayer, including any Web PVR Manager server window that is open.
 
+### Upgrading
+
+There is generally no need to uninstall the previous version of get_iplayer before uninstalling a new version. You can simply install over the previous version. However, if you prefer to uninstall and re-install, that should work just as well
+
 ### Command-line Interface (CLI)
 
 1. Start the installer and follow the wizard steps in the usual manner. There are no user-selectable options in the installer. Once you agree to the licence, an "All Users" installation will be performed, with get_iplayer installed into `C:\Program Files\get_iplayer` (`C:\Program Files (x86)\get_iplayer` on 64-bit Windows).
