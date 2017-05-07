@@ -443,7 +443,9 @@ Or just radio programmes:
 
 #### Cache update period
 
-The programme index cache is automatically updated the first time you run get_iplayer in any calendar week. There is typically no need to refresh it again during that week. However, you can use the `--refresh-limit` option with `--refresh` to force programme indexing to include.
+The programme index cache is automatically updated whenever its files haven't been updated for the period of time defined by `--expiry` (default 4 hours). You can use `--refresh` to force a cache update at any time.
+
+Normal cache updates will only incorporate programme schedules for the current calendar week unless you didn't update during the previous calendar week, in which case it will be included as well. There is typically never any value in re-indexing programme schedules from the previous week. However, you can use an appropriate value for the `--refresh-limit` option with `--refresh` to force programme indexing to include a previous week.
 
 Refresh the TV programme cache (or whatever you have defined for `--type` in preferences:
 
@@ -457,21 +459,25 @@ Alternative syntax to refresh the TV and radio caches:
 
     get_iplayer --refresh --type=all
 
-Normal cache updates will only incorporate programme schedules for the current calendar week unless you didn't update during the previous calendar week, in which case it will be included as well. There is typically never any value in re-indexing programme schedules from the previous week. However, you can use an appropriate value for the `--refresh-limit` option with `--refresh` to force programme indexing to include a previous week.
-
-#### Cache update frequency
-
-From v3.00, the `--expiry` option no longer controls the frequency of cache updates. As noted above, the cache is only actually updated once per calendar week. However, the `--expiry` option is still used for checking the cache timestamp, which ultimately triggers the weekly update. That means you can configure get_iplayer to temporarily prevent cache updates by setting  `--expiry` to a very large value.
-
-Suppress automatic cache update by setting `--expiry` to a huge number:
+Don't automatically update cache until it is at least a day old:
 
     get_iplayer --get 123 --expiry=99999999
+
+Effectively suppress automatic cache update by setting `--expiry` to a huge number:
+
+    get_iplayer --get 123 --expiry=99999999
+
+You can completely rebuild a new cache with:
+
+    get_iplayer --cache-rebuild --type=tv,radio
+
+Omit the `--type` option to cache only TV programmes. Rebuilding your cache is a slow process.
 
 <a name="indexing-filtering-channels"></a>
 
 ### Filtering channels for indexing
 
-From v3.00, programme indexing is a very slow process. You can greatly speed up indexing by configuring get_iplayer to ignore channels that are not of interest. Examples:
+From v3.00, programme indexing is slower than in previous releases. You can greatly speed up indexing by configuring get_iplayer to ignore channels that are not of interest. Examples:
 
 Exclude kiddie channels, but index all others:
 
