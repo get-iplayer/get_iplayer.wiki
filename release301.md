@@ -52,7 +52,7 @@ The features below were deprecated in get_iplayer 3.00 and have now been removed
 - Fixed a bug that caused repeat programme availability dates to overwrite those of the corresponding original broadcasts in cache, thus requiring `--future` to locate some programmes that had actually already been broadcast.
 - Fixed a bug that prevented downloading invidual episodes via `--pid` when `--pid-recursive` was configured in preferences.
 - Fixed an incompatibility with very old versions of XML:LibXML that caused strings like "XML::LibXML::Text=SCALAR(0x55de870)" to be written in name/episode fields in cache.
-- Whitespace and type code cleanup (from @praxilian)
+- Whitespace and typo cleanup (from @praxilian)
 
 ## Support Notes
 
