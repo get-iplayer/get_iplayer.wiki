@@ -86,7 +86,7 @@
 |Command line|Options file|Description|
 |------------|------------|-----------|
 |--attempts &lt;number&gt;|attempts &lt;number&gt;|Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  Many modes have two or more streams available.
-|--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|excludesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to skip.  Possible values: akamai,limelight
+|--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|excludesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to skip.  Possible values: akamai,limelight,bidi
 |--force|force 1|Ignore programme history (unsets --hide option also).  Forces a script update if used with -u
 |--fps50|fps50|Prefer 50 fps streams for TV programmes (not available for all video sizes).
 |--get, -g||Start recording matching programmes.  Search terms required unless --pid specified.  Use  --search=.* to force download of all available programmes.
