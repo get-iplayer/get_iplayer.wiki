@@ -33,7 +33,7 @@ Needless to say, a cache rebuild will take a while, depending on how many channe
 
 #### Upgrading from get_iplayer 3.00
 
-There is no requirement to perform a full cache rebuild, but you may do so if you wish. Some (but not necessarily all) cache entries with erroneous availability dates in the future (see "Fixed" below) will be fixed automatically in the normal refresh process with v3.01, and all of them will eventually move into the past and thus appear in search results as they should.. However, to avoid doubt do a full cache rebuild.
+There is no requirement to perform a full cache rebuild, but you may do so if you wish. Some (but not necessarily all) cache entries with erroneous availability dates in the future (see "Fixed" below) will be fixed automatically in the normal refresh process with v3.01, and all of them will eventually move into the past and thus appear in search results as they should. However, to avoid doubt do a full cache rebuild.
 
 ### 2. Other changes
 
