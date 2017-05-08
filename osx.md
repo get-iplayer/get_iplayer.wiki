@@ -111,7 +111,7 @@ Download the latest release for your version of macOS and run the installer.
 <a name="perl"></a>
 #### Perl
 
-Perl is part of the macOS base system, so no installation is necessary. Note also that the CGI, LWP, LWP::Protocol::https, XML::Simple, and XML::LibXML modules are already installed with the system Perl. If you do not use the system Perl (e.g., you use Homebrew Perl or Perlbrew), you will need to install those modules, plus the Mojolicious module, from CPAN. These instructions assume you are using the system Perl.
+Perl is part of the macOS base system, so no installation is necessary. Note also that the CGI, LWP, LWP::Protocol::https, XML::Simple, and XML::LibXML modules are already installed with the system Perl. If you do not use the system Perl (e.g., you use Homebrew Perl or Perlbrew), you will need to install those modules, plus the Mojolicious module, from CPAN. On obsolete, unsupported versions of macOS, the JSON::PP module must be installed, but this should normally be pulled in by Mojolicious. These instructions assume you are using the system Perl on macOS 10.10+.
 
 You will first need to create a local libary for Perl modules. You can create a local module library with [cpanminus](http://search.cpan.org/~miyagawa/App-cpanminus/) and the Perl [local::lib](http://search.cpan.org/~ether/local-lib) module.  Your local library will contain just the additional Perl modules you need. The instructions below are taken from:
 
