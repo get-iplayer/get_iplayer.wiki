@@ -50,7 +50,7 @@ To install cpanminus and local::lib and set up your local library in ~/perl5:
 
 **NOTE**: If your system does not have `curl` try `wget`.  Replace `curl -L` with `wget -O-`.
 
-This example is for bash or other Bourne-like shells and assumes that your profile is loaded from ~/.profile. If you use ~/.bash_profile, place the "eval" statement there.  You may also prefer to initialise your environment in ~/.bashrc (for non-login shells) and source that file from ~/.bash_profile. The equivalent locations are different for different shells, e.g., ~/.login and ~/.cshrc for csh or ~/.login and ~/.tcshrc for tcsh.  The "eval" statement initialises environment variables necessary for local::lib to function, so place it in whichever file you use to set up your shell environment.
+This example is for bash or other Bourne-like shells and assumes that your profile is loaded from ~/.profile. If you use ~/.bash_profile, place the "eval" statement there.  You may also prefer to initialise your environment in ~/.bashrc (for non-login shells) and source that file from ~/.bash_profile. The "eval" statement initialises environment variables necessary for local::lib to function, so place it in whichever file you use to set up your shell environment. If you are not using bash, use whatever initialisation file is appropriate for your shell.
 
 After your local library is set up, you can install modules with `cpanm Module::Name [Module::Name ...]`. For example, to install the Perl modules for get_iplayer on a platform with Perl 5.24:
 
