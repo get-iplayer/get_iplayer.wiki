@@ -44,7 +44,7 @@ Special care must be taken if you are upgrading from a previous manual installat
 
 **NOTE: macOS 10.10 (Yosemite) or higher is now required for Homebrew installation.**
 
-**NOTE: Do not install via Homebrew unless you are using the system Perl provided with macOS.**
+**NOTE: Do not install via Homebrew unless you are using the system Perl provided with macOS.** These instructions assume you are using the system Perl on macOS 10.10+.
 
 get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager. If you don't already use Homebrew, the one-step installation process can be found at: <https://brew.sh>
 
@@ -123,7 +123,7 @@ To install cpanminus and local::lib and set up your local library in ~/perl5, ru
 	eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`
 	echo 'eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`' >> ~/.profile
 
-This example is for bash or other Bourne-like shells and assumes that your profile is loaded from ~/.profile. If you use ~/.bash_profile, place the "eval" statement there.  You may also prefer to initialise your environment in ~/.bashrc (for non-login shells) and source that file from ~/.bash_profile. The equivalent locations are different for different shells, e.g., ~/.login and ~/.cshrc for csh or ~/.login and ~/.tcshrc for tcsh.  The "eval" statement initialises environment variables necessary for local::lib to function, so place it in whichever file you use to set up your shell environment.
+This example is for bash or other Bourne-like shells and assumes that your profile is loaded from ~/.profile. If you use ~/.bash_profile, place the "eval" statement there.  You may also prefer to initialise your environment in ~/.bashrc (for non-login shells) and source that file from ~/.bash_profile. The "eval" statement initialises environment variables necessary for local::lib to function, so place it in whichever file you use to set up your shell environment. If you are not using bash, use whatever initialisation file is appropriate for your shell.
 
 Because the Mojolicious module is not installed with the system Perl on macOS, you will need to install it in the local library you just set up. Install Mojolicious with:
 
