@@ -8,3 +8,5 @@ This has happened before, and will likely happen again. The last time this probl
 
 ### Do not report broken streams in the forums unless: a) you are using get_iplayer 3.01 or higher; b) the first broadcast of the programme was on or after 6 May.
 
+The date cutoff is necessary to ascertain whether this problem affects new programmes or merely affected older programmes but has now been rectified.
+
