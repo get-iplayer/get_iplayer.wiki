@@ -127,6 +127,7 @@ Also see: [PVR Guide](https://squarepenguin.co.uk/guides/get_iplayer-pvr-guide/)
 - When in doubt, use the programme PID or URL to download a programme directly (see above).  All available programmes can be downloaded via PID or URL regardless of whether or not they are in the get_iplayer index cache.
 
 <a name="recording"/>
+
 ### Troubleshooting - Recording
 
 #### What content can be recorded by get_iplayer?
