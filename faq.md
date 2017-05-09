@@ -118,7 +118,7 @@ Also see: [PVR Guide](https://squarepenguin.co.uk/guides/get_iplayer-pvr-guide/)
     
 - Have you just installed get_iplayer for the first time? After your first installation of get_iplayer, you much refresh the programme index cache each calendar week for a month in order to build up 30 days of listings. Once that is done, the 30-day buffer will be maintained as long as you refresh once per calendar week. You can use `--refresh` if you need to force indexing back to the beginning of the previous calendar week.
     
-- Is the programme a film, newscast or weather forecast? Such programmes, among others, expire in less than 30 days. Films may expire after 1 week and newscasts may expire after 1 day. get_iplayer can no longer track expiry dates for programmes, so unavailable programmes will appear in search results.
+- Is the programme a film, newscast or weather forecast? Such programmes, among others, expire in less than 30 days. Films may expire after 1 week and newscasts may expire after 1 day. From v3.00, get_iplayer can no longer track expiry dates for programmes, so unavailable programmes will appear in search results.
     
 - Is the programme actually available on the iPlayer site? Not every programme will be available, or there may be a delay of up to several days before a programme is made available.
 
@@ -245,7 +245,7 @@ The best solution is to use a separate media converter utility on your downloade
 
 #### Why does it take so long to update the programme index cache?
 
-From v3.00, programme indexing is very slow because it relies on BBC schedule pages. However, the cache is now updated only once per calendar week, so less overall time is spent on updating. See the [get_iplayer 3.00 release notes](release300) for information.
+From v3.00, programme indexing is slower because it relies on BBC schedule pages.
 
 #### How do I create .nfo files for Kodi?
 
