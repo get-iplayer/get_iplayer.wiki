@@ -118,7 +118,7 @@ Also see: [PVR Guide](https://squarepenguin.co.uk/guides/get_iplayer-pvr-guide/)
     
 - Have you just installed get_iplayer for the first time? After your first installation of get_iplayer, you much refresh the programme index cache each calendar week for a month in order to build up 30 days of listings. Once that is done, the 30-day buffer will be maintained as long as you refresh once per calendar week. You can use `--refresh` if you need to force indexing back to the beginning of the previous calendar week.
     
-- Is the programme a film, newscast or weather forecast? Such programmes, among others, expire in less than 30 days. Films may expire after 1 week and newscasts may expire after 1 day.
+- Is the programme a film, newscast or weather forecast? Such programmes, among others, expire in less than 30 days. Films may expire after 1 week and newscasts may expire after 1 day. get_iplayer can no longer track expiry dates for programmes, so unavailable programmes will appear in search results.
     
 - Is the programme actually available on the iPlayer site? Not every programme will be available, or there may be a delay of up to several days before a programme is made available.
 
