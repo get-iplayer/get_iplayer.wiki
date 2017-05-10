@@ -1,6 +1,6 @@
 ## Known Issues
 
-**1. 2017-05-06: "Segment not available from server" warnings and failed downloads**
+**1. 2017-05-06: "File segment not available from server" warnings and failed downloads**
 
 Some programmes are producing the above warning when attempting to download streams for **hls** recording modes. Since **hlshd** streams are the default for TV programmes, many users are not getting 1280x720 downloads, but rather the fallback size of 960x540 (or lower). The warning message means exactly what it says: part of the file is not available from the server. It may be that the entire file is missing on the server. If you really, truly can't live without 1280x720 video, you can try your luck with the 50fps streams (not available for all programmes) by adding `--fps50` to your command, but that will double the storage required for programmes.
 
