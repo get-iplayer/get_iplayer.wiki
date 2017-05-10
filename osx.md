@@ -121,9 +121,9 @@ To install cpanminus and local::lib and set up your local library in ~/perl5, ru
 
 	curl -L "http://cpanmin.us" | perl - -l ~/perl5 App::cpanminus local::lib
 	eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`
-	echo 'eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`' >> ~/.profile
+	echo 'eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`' >> ~/.bash_profile
 
-This example is for bash or other Bourne-like shells and assumes that your profile is loaded from ~/.profile. If you use ~/.bash_profile, place the "eval" statement there.  You may also prefer to initialise your environment in ~/.bashrc (for non-login shells) and source that file from ~/.bash_profile. The "eval" statement initialises environment variables necessary for local::lib to function, so place it in whichever file you use to set up your shell environment. If you are not using bash, use whatever initialisation file is appropriate for your shell.
+This example is for the bash shell. You may also prefer to initialise your environment in ~/.bashrc (for non-login shells) and source that file from ~/.bash_profile. The "eval" statement initialises environment variables necessary for local::lib to function. If you are not using bash, use the appropriate initialisation mechanism for your shell.
 
 Because the Mojolicious module is not installed with the system Perl on macOS, you will need to install it in the local library you just set up. Install Mojolicious with:
 
