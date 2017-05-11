@@ -221,10 +221,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  Many modes have two or more streams available.
 
 **--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
-: Comma-separated list of media stream suppliers to skip.  Possible values: akamai,limelight
+: Comma-separated list of media stream suppliers to skip.  Possible values: akamai,limelight,bidi
 
 **--force**
-: Ignore programme history (unsets --hide option also).  Forces a script update if used with -u
+: Ignore programme history (unsets --hide option also).
 
 **--fps50**
 : Prefer 50 fps streams for TV programmes (not available for all video sizes).
