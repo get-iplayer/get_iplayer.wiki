@@ -10,7 +10,7 @@ This has happened before, and will likely happen again. The last time this probl
 
 The date cutoff is necessary to ascertain whether this problem affects new programmes or merely affected older programmes but has now been rectified.
 
-### 2. 2017-05-11: DASH streams missing for radio programmes
+### 2. 2017-05-11: DASH streams unavailable for radio programmes
 
 The BBC has made some changes, and as a result DASH radio streams (**daf** modes) are not currently available to get_iplayer. HLS radio streams (**haf** modes) are still available at time of writing. If you are using default settings or the suggested shortcut settings for recording quality, you shouldn't notice any hiccups except that HLS streams may download slower. If you have configured get_iplayer to download only **daf** modes, you will need to change your configuration, at least temporarily.
 
