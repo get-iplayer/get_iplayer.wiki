@@ -15,7 +15,7 @@ Quality level can be one of six possible values, in decreasing order of bit rate
 - **worse**
 - **worst**
 
-The quality is treated as a maximum. If a stream at the specified quality is not available, the best available lower-quality version is used. If you wish to target a specific media stream, use the desired [mode](modesref) directly rather than a quality level.
+The quality is treated as a maximum. If a stream at the specified quality is not available, the best available lower-quality version is used. If you wish to target a specific media stream, use the desired mode directly rather than a quality level. See [modes reference](modesref).
 
 The quality levels are used for the `--modes`, `--tvmode` and `--radiomode` options of the get_iplayer CLI (command-line interface), the **modes**, **tvmode** and **radiomode** options in your preferences or the **Recording Modes** field in the get_iplayer WPM (Web PVR Manager).
 
