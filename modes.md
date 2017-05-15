@@ -2,7 +2,7 @@
 
 ### Modes
 
-BBC iPlayer makes programmes available in different streaming formats at multiple levels of video and audio quality. get_iplayer represents each combination of format and quality with an alphanumeric code, referred to as a "mode".  You can find details of available recording modes [here](modesref), though in general you will not need to use them directly. Most users will only need to configure the maximum recording quality for TV and radio programmes.
+BBC iPlayer makes programmes available in different streaming formats at multiple levels of video and audio quality. get_iplayer represents each combination of format and quality with an alphanumeric code, referred to as a "mode".  You can find details of available recording modes in the [modes reference](modesref), though in general you will not need to use them directly. Most users will only need to configure the maximum recording quality for TV and radio programmes.
 
 #### Quality levels
 
