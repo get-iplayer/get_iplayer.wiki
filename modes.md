@@ -121,6 +121,10 @@ You wish to record only a programme's 25fps HD stream without fallback to lower-
 
     get_iplayer --tvmode=hlshd [...]
 
+You wish to record only a programme's HD streams (25fps preferred) without fallback to lower-quality streams:
+
+    get_iplayer --tvmode=hlshd,hvfhd,dvfhd [...]
+
 You wish to record only the best available 50fps stream, e.g., for a sporting event:
 
     get_iplayer --tvmode=hvfhd,hvfsd,hvfhigh [...]
