@@ -269,7 +269,7 @@ The are stored in the same location as the download history (above), in the file
 
 #### Where are the pvr searches stored?
 
-The pvr searches are stored in a subdirectory named `pvr` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\<username>\.get_iplayer` for Windows. Each file in that directory contains a single pvr search. If you create pvr searches with the CLI, the files have the names you specified for `--pvr-add`. Filenames beginning with "ONCE" are for one-off downloads created with `--pvr-queue` in the CLI or "Queue" links in the Web PVR . Filenames for searches created from the Web PVR are auto-generated from search criteria and have names like `_eastenders_name_tv` or `musical_talent_desc_radio`. Filenames can be changed in the Web PVR by editing the value of the `pvrsearch` field.
+The pvr searches are stored in a subdirectory named `pvr` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\<username>\.get_iplayer` for Windows. Each file in that `pvr` subdirectory contains a single pvr search. If you create pvr searches with the CLI, the files have the names you specified for `--pvr-add`. Filenames beginning with "ONCE" are for one-off downloads created with `--pvr-queue` in the CLI or "Queue" links in the Web PVR . Filenames for searches created from the Web PVR are auto-generated from search criteria and have names like `_eastenders_name_tv` or `musical_talent_desc_radio`. Filenames can be changed in the Web PVR by editing the value of the `pvrsearch` field.
 
 #### Can I run multiple instances of get_iplayer?
 
