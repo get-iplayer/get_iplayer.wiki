@@ -267,6 +267,10 @@ The download history is stored in a file named `download_history` in your profil
 
 The are stored in the same location as the download history (above), in the files `tv.cache` and `radio.cache`. The previous versions of those files from before the most recent refresh are found in `tv.cache.old` and `radio.cache.old`.
 
+#### Where are the pvr searches stored?
+
+The pvr searches are stored in a subdirectory named `pvr` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\<username>\.get_iplayer` for Windows. Each file in that directory contains a single pvr search. If you create pvr searches with the CLI, the files have the names you specified for `--pvr-add`. Filenames beginning with "ONCE" are for one-off downloads created with `--pvr-queue` in the CLI or "Queue" links in the Web PVR . Filenames for searches created from the Web PVR are auto-generated from search criteria and have names like `_eastenders_name_tv` or `musical_talent_desc_radio`. Filenames can be changed in the Web PVR by editing the value of the `pvrsearch` field.
+
 #### Can I run multiple instances of get_iplayer?
 
 Yes. You can open multiple command prompts and run get_iplayer in each one. This may make better use of your available bandwidth. But - this does **NOT** work with pvr functionality. Only one instance of `get_iplayer --pvr` (or the Web PVR Manager) can be run.
