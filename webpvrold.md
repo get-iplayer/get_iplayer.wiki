@@ -27,6 +27,8 @@ The world's most insecure web-based PVR manager for get_iplayer
 
 ### Installation as Apache CGI script
 
+**NOTE: CGI installation is unsupported. This is an example for information purposes only.**
+
 Example uses Ubuntu 16.04. Adjust to suit your system.
 
 * Run the commands below as root
