@@ -164,5 +164,4 @@ The [WPM Server README](webpvrold) gives examples.
 
 ## CGI Deployment
 
-The [WPM Server README](webpvrold) contains instructions.
-
+The [WPM Server README](webpvrold) contains instructions. **NOTE: CGI installation is unsupported.**
