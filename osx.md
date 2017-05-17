@@ -94,7 +94,7 @@ Upgrade to future releases via Homebrew with:
 
 #### Xcode command line tools
 
-**NOTE**: If you install the Homebrew package manager, the Xcode command line tools will be installed as well. This may be a simpler option for users of obsolete and unsupported versions of macOS.
+**NOTE**: If you install the Homebrew package manager on macOS 10.10 or higher, the Xcode command line tools will be installed as well.  
 
 The Xcode command line tools must be installed before installing any Perl Modules. From a command prompt, run:
 
