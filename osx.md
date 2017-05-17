@@ -129,7 +129,11 @@ Because the Mojolicious module is not installed with the system Perl on macOS, y
 
     cpanm Mojolicious
 
-If you are attempting to install get_iplayer on a obsolete, unsupported version of macOS, you may find it necessary to install other modules if the versions in system Perl are too old to support get_iplayer. Install them the same way, using cpanm to install in your local module library.
+If you are attempting to install get_iplayer on a obsolete, unsupported version of macOS, you may find it necessary to install other modules if the versions in system Perl are too old to support get_iplayer. Install them the same way, using cpanm to install in your local module library. For example, on 10.9 and lower you will need to install the latest version of the HTML::Parser module:
+
+    cpanm HTML::Parser
+
+It must be version 3.71 or higher or else it will break on many BBC pages.
 
 <a name="external-programs"></a>
 #### External Programs
