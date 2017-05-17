@@ -102,7 +102,7 @@ The Xcode command line tools must be installed before installing any Perl Module
 
 and follow the instructions.
 
-If that doesn't work, or if you are running an obsolete and unsupported version of macOS, you can download an installer for the Xcode command line tools from the Apple Developer site (account required):
+If that doesn't work, or if you are running an obsolete and unsupported version (10.8 or lower) of macOS, you can download an installer for the Xcode command line tools from the Apple Developer site (account required):
 
 <https://developer.apple.com/downloads>
 
