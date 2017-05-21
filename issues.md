@@ -10,4 +10,4 @@ This has happened before, and will likely happen again. The last time this probl
 
 The date cutoff is necessary to ascertain whether this problem affects new programmes or merely affected older programmes but has now been rectified.
 
-**2017-05-13**: No broken streams for new programmes have been reported to date, so the media production problems may have been rectified. There are still numerous programmes first broadcast before 6 May with broken **hls** streams, however.
+**2017-05-21**: No broken streams for new programmes have been reported to date, so the media production problems may have been rectified. There are still numerous programmes first broadcast before 6 May with broken **hls** streams, however.
