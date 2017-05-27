@@ -44,7 +44,7 @@ Special care must be taken if you are upgrading from a previous manual installat
 
 **NOTE: macOS 10.10 (Yosemite) or higher is now required for Homebrew installation.**
 
-**NOTE: Do not install via Homebrew unless you are using the system Perl provided with macOS.** These instructions assume you are using the system Perl on macOS 10.10+.
+**NOTE: Do not install via Homebrew unless you are using the system Perl provided with macOS or you know how to manage your own Perl installation.** These instructions assume you are using the system Perl on macOS 10.10+.
 
 get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager. If you don't already use Homebrew, the one-step installation process can be found at: <https://brew.sh>
 
