@@ -56,9 +56,10 @@ With Homebrew installed, tap the get_iplayer repository and install with:
 
     brew install dinkypumpkin/get_iplayer/get_iplayer
 
-You can tap the repository separately if necessary:
+You can tap the repository and install separately if necessary:
 
     brew tap dinkypumpkin/get_iplayer
+    brew install get_iplayer
 
 If you do not use the macOS system Perl (e.g., you use Homebrew Perl or Perlbrew), you must install the CGI, LWP, LWP::Protocol::https, XML::Simple and XML::LibXML modules from CPAN. The get_iplayer Homebrew formula will install a private copy of the Mojolicious module by default. These instructions assume you are using the system Perl.
 
