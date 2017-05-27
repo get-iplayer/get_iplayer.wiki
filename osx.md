@@ -52,6 +52,8 @@ get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager
 
 <https://discourse.brew.sh/>
 
+Use `brew doctor` to check your Homebrew installation BEFORE attempting to install get_iplayer.
+
 With Homebrew installed, tap the get_iplayer repository and install with:
 
     brew install dinkypumpkin/get_iplayer/get_iplayer
