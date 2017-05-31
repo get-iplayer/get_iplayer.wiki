@@ -33,7 +33,7 @@ Special care must be taken if you are upgrading from a previous manual installat
 
         brew uninstall --force get_iplayer
 
-    to remove get_iplayer before proceeding. If you elect to keep Homebrew on your system, retain the AtomicParsley and ffmpeg from your prior get_iplayer installation - don't try to download and install fresh copies as directed in the manual installation instructions below. 
+    to remove get_iplayer before proceeding. If you elect to keep Homebrew on your system, retain the AtomicParsley and ffmpeg from your prior get_iplayer installation with Homebrew - don't try to download and install fresh copies as directed in the manual installation instructions below. 
     
     However, if you previously installed Homebrew only for get_iplayer, you are strongly recommended to completely remove it along with all applications installed with it, including AtomicParsley and ffmpeg. See <http://docs.brew.sh/FAQ.html> for information on completely uninstalling Homebrew.
 
@@ -42,17 +42,19 @@ Special care must be taken if you are upgrading from a previous manual installat
 <a name="homebrew"></a>
 ### Homebrew
 
-**NOTE: macOS 10.10 (Yosemite) or higher is now required for Homebrew installation.**
-
-**NOTE: Do not install via Homebrew unless you are using the system Perl provided with macOS or you know how to manage your own Perl installation.** These instructions assume you are using the system Perl on macOS 10.10+.
-
 get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager. If you don't already use Homebrew, the one-step installation process can be found at: <https://brew.sh>
 
-**If you have problems installing Homebrew itself, do NOT report them in the get_iplayer forums**. Go to the Homebrew forum:
+**NOTES:**
 
-<https://discourse.brew.sh/>
+- **macOS 10.10 (Yosemite) or higher is now required for Homebrew installation.**
 
-Use `brew doctor` to check your Homebrew installation BEFORE attempting to install get_iplayer.
+- **If you do not understand how Homebrew works, DO NOT install it just to use get_iplayer. Perform a manual installation as described below.**
+
+- **Do not install get_iplayer via Homebrew unless you are using the system Perl provided with macOS or you know how to manage your own Perl installation.** These instructions assume you are using the system Perl on macOS 10.10+.
+
+- **If you have problems installing Homebrew itself, do NOT report them in the get_iplayer forums.** Go to the Homebrew forum: <https://discourse.brew.sh/>
+
+- **Use `brew doctor` to check your Homebrew installation BEFORE attempting to install get_iplayer.**
 
 With Homebrew installed, tap the get_iplayer repository and install with:
 
@@ -89,7 +91,7 @@ If you do not use the macOS system Perl (e.g., you use Homebrew Perl or Perlbrew
 
 #### Updates
 
-Upgrade to future releases via Homebrew with:
+Update to future releases via Homebrew with:
 
     brew update
     brew upgrade get_iplayer
@@ -118,7 +120,7 @@ Download the latest release for your version of macOS and run the installer.
 <a name="perl"></a>
 #### Perl
 
-Perl is part of the macOS base system, so no installation is necessary. Note also that the CGI, LWP, LWP::Protocol::https, XML::Simple, and XML::LibXML modules are already installed with the system Perl. If you do not use the system Perl (e.g., you use Homebrew Perl or Perlbrew), you will need to install those modules, plus the Mojolicious module, from CPAN. On obsolete, unsupported versions of macOS, the JSON::PP module must be installed, but this should normally be pulled in by installing Mojolicious. These instructions assume you are using the system Perl on macOS 10.10+.
+Perl is part of the macOS base system, so no installation is necessary. Note also that the CGI, LWP, LWP::Protocol::https, XML::Simple, and XML::LibXML modules are already installed with the system Perl. If you do not use the system Perl (e.g., you use Homebrew Perl or Perlbrew), you will need to install those modules, plus the Mojolicious module, from CPAN. On obsolete and unsupported versions of macOS, the JSON::PP module must be installed, but that should normally be pulled in by installing Mojolicious. These instructions assume you are using the system Perl on macOS 10.10+.
 
 You will first need to create a local libary for Perl modules. You can create a local module library with [cpanminus](http://search.cpan.org/~miyagawa/App-cpanminus/) and the Perl [local::lib](http://search.cpan.org/~ether/local-lib) module.  Your local library will contain just the additional Perl modules you need. The instructions below are taken from:
 
@@ -136,7 +138,7 @@ Because the Mojolicious module is not installed with the system Perl on macOS, y
 
     cpanm Mojolicious
 
-If you are attempting to install get_iplayer on a obsolete, unsupported version of macOS, you may find it necessary to install other modules if the versions in system Perl are too old to support get_iplayer. Install them the same way, using cpanm to install in your local module library. For example, on 10.9 and lower you will need to install the latest version of the HTML::Parser module:
+If you are attempting to install get_iplayer on a obsolete and unsupported version of macOS, you may find it necessary to install other modules if the versions in system Perl are too old to support get_iplayer. Install them the same way, using cpanm to install in your local module library. For example, on 10.9 and lower you will need to install the latest version of the HTML::Parser module:
 
     cpanm HTML::Parser
 
