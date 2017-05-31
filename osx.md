@@ -46,7 +46,7 @@ get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager
 
 **NOTES:**
 
-- **macOS 10.10 (Yosemite) or higher is now required for Homebrew installation.**
+- **macOS 10.10 (Yosemite) or higher is now required for get_iplayer installation via Homebrew.**
 
 - **If you do not understand how Homebrew works, DO NOT install it just to use get_iplayer. Perform a manual installation as described below.**
 
