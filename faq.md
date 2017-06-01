@@ -180,13 +180,13 @@ These messages comes from the H.264 video decoder in ffmpeg and ar printed when 
 
 The file sizes and bit rates provided in media stream metadata may not match the actual sizes and bit rates of the media streams themselves. Therefore, the calculated percentage complete will be <100% when the actual size is less than the size estimated from metadata. As long as the downloaded file is complete you can ignore this.
 
-#### What does it mean when I see a message similar to "WARNING: Segment not available from server (99) http://..."?
+#### What does it mean when I see a message similar to "WARNING: File segment not available from server (99) http://..."?
 
-This means that the server was unable to locate a chunk of the requested programme. It does not mean get_iplayer failed to download that chunk - it is a server error. Chunks are typically missing from only one particular stream, so downloading with different recording modes may provide a workaround. You can also wait a few days to see if the missing chunks are restored.
+This means that the server was unable to locate a chunk of the requested programme - it is not a get_iplayer problem. It does not mean get_iplayer failed to download that chunk - it is a server error. Chunks are typically missing from only one particular stream, so downloading with different recording modes may provide a workaround. You can also wait a few days to see if the missing chunks are restored.
 
-#### What does it mean when I see a message similar to "ERROR: Failed to download segment (99) http://..."?
+#### What does it mean when I see a message similar to "ERROR: Failed to download file segment (99) http://..."?
 
-This means that get_iplayer, after several retries, was unable to download a chunk of the requested programme. This may be due to server problems or upstream connectivity problems. These problems are usually transient, so delete any partial download and retry your download at a later time.
+This means that get_iplayer, after several retries, was unable to download a chunk of the requested programme. This may be due to server problems or upstream connectivity problems - it is not a get_iplayer problem. These problems are usually transient, so delete any partial download and retry your download at a later time.
 
 <a name="installation"/>
 ### Troubleshooting - Installation
