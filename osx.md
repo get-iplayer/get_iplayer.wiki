@@ -12,7 +12,6 @@
 - [Upgrading](#upgrading)
 - [Homebrew](#homebrew)
 - [Manual Installation](#manual)
-- [MacPorts](#macports)
 
 <a name="upgrading"></a>
 ### Upgrading
@@ -196,10 +195,3 @@ It must be version 3.71 or higher or else it will break on many BBC pages.
 5. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed.
 
 6. Stop the WPM by typing Ctrl-C.
-
-<a name="macports"></a>
-### MacPorts
-
-A [MacPorts](https://www.macports.org) package is available. Package info can be found [here](https://www.macports.org/ports.php?by=name&substr=get_iplayer). Ensure that it has been updated to the latest version of get_iplayer before installing (you can find the version number of the latest get_iplayer release [here](https://github.com/get-iplayer/get_iplayer/releases)). If not, you may either wait for the new release to be packaged or else remove the obsolete package and perform a [manual installation](#manual). 
-
-**This package is NOT part of get_iplayer itself and is not supported by the get_iplayer maintainer**. If you have any problems installing the MacPorts package, or you are left with an incomplete or broken installation, contact the packager via whatever channel is appropriate for MacPorts. Also, MacPorts Perl is not supported for use with get_iplayer. It may work, but it is your responsibility to install and configure it correctly.
