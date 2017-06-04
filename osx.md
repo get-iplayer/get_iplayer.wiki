@@ -38,6 +38,8 @@ Special care must be taken if you are upgrading from a previous manual installat
 
 - If you have been using a Homebrew installation on macOS 10.7-10.9, you cannot upgrade to get_iplayer 3.00 or higher because macOS 10.10 is now required. You can attempt a manual installation (see instructions above for migrating from Homebrew to a manual installation), but it is unsupported and get_iplayer may fail.
 
+If upgrading like-for-like, see the upgrade notes below for Homebrew and manual installation.
+
 <a name="homebrew"></a>
 ### Homebrew
 
@@ -88,9 +90,9 @@ If you do not use the macOS system Perl (e.g., you use Homebrew Perl or Perlbrew
 
 4. Stop the WPM by typing Ctrl-C.
 
-#### Updates
+#### Upgrades
 
-Update to future releases via Homebrew with:
+Upgrade to future releases via Homebrew with:
 
     brew update
     brew upgrade get_iplayer
@@ -195,3 +197,7 @@ It must be version 3.71 or higher or else it will break on many BBC pages.
 5. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed.
 
 6. Stop the WPM by typing Ctrl-C.
+
+#### Upgrades
+
+Upgrade to future releases by downloading new CLI/WPM scripts and installing them as described above, over the old versions. You may also need to install updated Perl Modules or external programs. Consult the release notes for details.
