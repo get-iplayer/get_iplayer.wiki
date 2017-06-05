@@ -53,7 +53,7 @@ get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager
 
 - **Do not install get_iplayer via Homebrew unless you are using the system Perl provided with macOS or you know how to manage your own Perl installation.** These instructions assume you are using the system Perl on macOS 10.10+.
 
-- **If you have problems installing Homebrew itself, do NOT report them in the get_iplayer forums.** Go to the Homebrew forum: <https://discourse.brew.sh/>
+- **If you have problems installing Homebrew itself, do NOT report them in the [get_iplayer forums](https://squarepenguin.co.uk/forums/).** Go to the Homebrew forum: <https://discourse.brew.sh/>
 
 - **Use `brew doctor` to check your Homebrew installation BEFORE attempting to install get_iplayer.**
 
