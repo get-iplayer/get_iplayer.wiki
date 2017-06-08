@@ -36,7 +36,7 @@ Special care must be taken if you are upgrading from a previous manual installat
     
     However, if you previously installed Homebrew only for get_iplayer, you are strongly recommended to completely remove it along with all applications installed with it, including AtomicParsley and ffmpeg. See <http://docs.brew.sh/FAQ.html> for information on completely uninstalling Homebrew.
 
-- If you have been using a Homebrew installation on macOS 10.7-10.9, you cannot upgrade to get_iplayer 3.00 or higher because macOS 10.10 is now required. You can attempt a manual installation (see instructions above for migrating from Homebrew to a manual installation), but it is unsupported and get_iplayer may fail.
+- If you have been using a Homebrew installation on macOS 10.7-10.9, you cannot upgrade to get_iplayer 3.00 or higher because macOS 10.10 is now required. Uninstall get_iplayer as described above. You can attempt a manual installation (see instructions above for migrating from Homebrew to a manual installation), but it is unsupported and get_iplayer may fail.
 
 If upgrading like-for-like, see the upgrade notes below for Homebrew and manual installation.
 
@@ -51,22 +51,18 @@ get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager
 
 - **If you do not understand how Homebrew works, DO NOT install it just to use get_iplayer. Perform a manual installation as described below.**
 
-- **Do not install get_iplayer via Homebrew unless you are using the system Perl provided with macOS or you know how to manage your own Perl installation.** These instructions assume you are using the system Perl on macOS 10.10+.
+- **Do not install get_iplayer via Homebrew unless you are using the system Perl.** These instructions assume you are using the system Perl on macOS 10.10+.
 
 - **If you have problems installing Homebrew itself, do NOT report them in the [get_iplayer forums](https://squarepenguin.co.uk/forums/).** Go to the Homebrew forum: <https://discourse.brew.sh/>
 
 - **Use `brew doctor` to check your Homebrew installation BEFORE attempting to install get_iplayer.**
 
-With Homebrew installed, tap the get_iplayer repository and install with:
+With Homebrew installed, install get_iplayer with:
 
-    brew install dinkypumpkin/get_iplayer/get_iplayer
-
-You can tap the repository and install separately if necessary:
-
-    brew tap dinkypumpkin/get_iplayer
+    brew update
     brew install get_iplayer
 
-If you do not use the macOS system Perl (e.g., you use Homebrew Perl or Perlbrew), you must install the CGI, LWP, LWP::Protocol::https, XML::Simple and XML::LibXML modules from CPAN. The get_iplayer Homebrew formula will install a private copy of the Mojolicious module by default. These instructions assume you are using the system Perl.
+Note that the get_iplayer Homebrew formula will install a private copy of the Mojolicious Perl module.
 
 #### Command-line Interface (CLI)
 
