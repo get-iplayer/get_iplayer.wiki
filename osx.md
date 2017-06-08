@@ -59,7 +59,6 @@ get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager
 
 With Homebrew installed, install get_iplayer with:
 
-    brew update
     brew install get_iplayer
 
 Note that the get_iplayer Homebrew formula will install a private copy of the Mojolicious Perl module.
