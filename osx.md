@@ -43,10 +43,6 @@ If upgrading like-for-like, see the upgrade notes below for Homebrew and manual 
 <a name="homebrew"></a>
 ### Homebrew
 
-get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager. If you don't already use Homebrew, the one-step installation process can be found at: <https://brew.sh>
-
-**NOTES:**
-
 - **macOS 10.10 (Yosemite) or higher is now required for get_iplayer installation via Homebrew.**
 
 - **If you do not understand how Homebrew works, DO NOT install it just to use get_iplayer. Perform a manual installation as described below.**
@@ -55,9 +51,11 @@ get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager
 
 - **The get_iplayer Homebrew package is no longer maintained as part of get_iplayer. If you you have problems installing get_iplayer via Homebrew, do NOT report them in the get_iplayer forums.** Go to the Homebrew forum: <https://discourse.brew.sh/>
 
-- **If you have problems installing Homebrew itself, do NOT report them in the [get_iplayer forums](https://squarepenguin.co.uk/forums/).** Go to the Homebrew forum: <https://discourse.brew.sh/>
+- **If you have problems installing Homebrew itself, do NOT report them in the get_iplayer forums.** Go to the Homebrew forum: <https://discourse.brew.sh/>
 
 - **Use `brew doctor` to check your Homebrew setup BEFORE attempting to install get_iplayer.**
+
+get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager. If you don't already use Homebrew, the one-step installation process can be found at: <https://brew.sh>
 
 With Homebrew itself installed, install get_iplayer with:
 
