@@ -83,6 +83,49 @@ Note that the get_iplayer Homebrew formula will install a private copy of the Mo
 
 4. Stop the WPM by typing Ctrl-C.
 
+#### WPM Launcher script
+
+You can use a shell script to launch the WPM server and your web browser together.
+
+1. Copy the following into a new text file named `get_iplayer_web_pvr` in your working directory. Adjust paths if necessary.
+
+```bash
+#!/bin/bash
+# path to get_iplayer CLI
+GIPCLI=/usr/local/bin/get_iplayer
+# path to get_iplayer WPM server
+GIPWPM=/usr/local/bin/get_iplayer.cgi
+# use 0.0.0.0 to bind to all interfaces
+LISTEN=127.0.0.1
+# port must be higher than 1024 for unprivileged users
+PORT=1935
+echo "Starting Web PVR Manager (Ctrl-C to stop)..."
+/usr/bin/screen -d -m /usr/bin/perl "$GIPWPM" -g "$GIPCLI" -l $LISTEN -p $PORT
+echo "Waiting for Web PVR Manager to start..."
+sleep 5
+echo "Opening Web PVR Manager..."
+open "http://$LISTEN:$PORT"
+echo "Showing Web PVR Manager output..."
+/usr/bin/screen -r
+```
+2. Install the script
+
+        sudo install -m 755 get_iplayer_web_pvr /usr/local/bin
+
+3. Launch the WPM with:
+
+        get_iplayer_web_pvr
+
+4. The WPM server will launch in a console window and your default browser will be opened to this URL: 
+
+     <http://127.0.0.1:1935>
+ 
+    If not, click the link above or enter the URL in your web browser.
+
+5. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button. A new tab or window will open that shows the cache being refreshed.
+ 
+6. Stop the WPM by typing Ctrl-C.
+
 #### Upgrades
 
 Upgrade to future releases via Homebrew with:
@@ -190,6 +233,10 @@ It must be version 3.71 or higher or else it will break on many BBC pages.
 5. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed.
 
 6. Stop the WPM by typing Ctrl-C.
+
+#### WPM Launcher script
+
+You can use a shell script to launch the WPM server and your web browser together, as described above for Homebrew installation.
 
 #### Upgrades
 
