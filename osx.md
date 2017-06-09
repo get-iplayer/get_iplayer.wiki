@@ -49,7 +49,7 @@ If upgrading like-for-like, see the upgrade notes below for Homebrew and manual 
 
 - **get_iplayer installed via Homebrew requires using the system Perl.** These instructions assume you are using the system Perl on macOS 10.10+.
 
-- **The get_iplayer Homebrew package is no longer maintained as part of get_iplayer. If you you have problems installing get_iplayer via Homebrew, do NOT report them in the get_iplayer forums.** Go to the Homebrew forum: <https://discourse.brew.sh/>
+- **The get_iplayer Homebrew package is no longer maintained as part of get_iplayer. If you have problems installing get_iplayer via Homebrew, do NOT report them in the get_iplayer forums.** Go to the Homebrew forum: <https://discourse.brew.sh/>
 
 - **If you have problems installing Homebrew itself, do NOT report them in the get_iplayer forums.** Go to the Homebrew forum: <https://discourse.brew.sh/>
 
