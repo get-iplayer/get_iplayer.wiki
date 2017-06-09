@@ -4,7 +4,7 @@
 
 - Only macOS 10.10 (Yosemite) or higher is supported
 - If you are upgrading from a previous version, read the "Upgrading" section before installing.
-- **Only macOS system Perl is supported for use with get_iplayer.** If you use perlbrew, plenv, ActivePerl, MacPorts Perl, Homebrew Perl, etc., you are responsible for configuring it correctly and installing the modules required by get_iplayer.
+- Only macOS system Perl is supported for use with get_iplayer. If you use perlbrew, plenv, ActivePerl, MacPorts Perl, Homebrew Perl, etc., you are responsible for configuring it correctly and installing the modules required by get_iplayer.
 - Do not mix Homebrew installation and manual installation. Pick one.
 
 ### Installation options
@@ -34,7 +34,7 @@ Special care must be taken if you are upgrading from a previous manual installat
 
     to remove get_iplayer before proceeding. If you elect to keep Homebrew on your system, retain the AtomicParsley and ffmpeg from your prior get_iplayer installation with Homebrew - don't try to download and install fresh copies as directed in the manual installation instructions below. 
     
-    However, if you previously installed Homebrew only for get_iplayer, you are strongly recommended to completely remove it along with all applications installed with it, including AtomicParsley and ffmpeg. See <http://docs.brew.sh/FAQ.html> for information on completely uninstalling Homebrew.
+    However, if you previously installed Homebrew and only used it to install get_iplayer, you are strongly recommended to completely remove it along with all applications installed with it, including AtomicParsley and ffmpeg. See <http://docs.brew.sh/FAQ.html> for information on completely uninstalling Homebrew.
 
 - If you have been using a Homebrew installation on macOS 10.7-10.9, you cannot upgrade to get_iplayer 3.00 or higher because macOS 10.10 is now required. Uninstall get_iplayer as described above. You can attempt a manual installation (see instructions above for migrating from Homebrew to a manual installation), but it is unsupported and get_iplayer may fail.
 
@@ -53,11 +53,13 @@ get_iplayer can be installed with the [Homebrew](http://brew.sh) package manager
 
 - **Do not install get_iplayer via Homebrew unless you are using the system Perl.** These instructions assume you are using the system Perl on macOS 10.10+.
 
+- **The get_iplayer Homebrew package is no longer maintained as part of get_iplayer. If you you have problems installing get_iplayer via Homebrew, do NOT report them in the get_iplayer forums.** Go to the Homebrew forum: <https://discourse.brew.sh/>
+
 - **If you have problems installing Homebrew itself, do NOT report them in the [get_iplayer forums](https://squarepenguin.co.uk/forums/).** Go to the Homebrew forum: <https://discourse.brew.sh/>
 
-- **Use `brew doctor` to check your Homebrew installation BEFORE attempting to install get_iplayer.**
+- **Use `brew doctor` to check your Homebrew setup BEFORE attempting to install get_iplayer.**
 
-With Homebrew installed, install get_iplayer with:
+With Homebrew itself installed, install get_iplayer with:
 
     brew install get_iplayer
 
@@ -71,15 +73,13 @@ Note that the get_iplayer Homebrew formula will install a private copy of the Mo
 
 #### Web PVR Manager (WPM)
 
-1. Run WPM at a command prompt with:
+1. Launch the WPM server at a command prompt
 
-        get_iplayer_web_pvr
+    	get_iplayer.cgi --listen 127.0.0.1 --port 1935
 
-2. The WPM server will launch in a console window and your default browser will be opened to this URL: 
+2. Once the WPM server is running, connect to it by opening the URL below in your web browser:
 
     <http://127.0.0.1:1935>
-
-    If not, click the link above or enter the URL in your web browser.
 
 3. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button. A new tab or window will open that shows the cache being refreshed.
 
