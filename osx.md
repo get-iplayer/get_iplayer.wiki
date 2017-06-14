@@ -51,6 +51,8 @@ If upgrading like-for-like, see the upgrade notes below for Homebrew and manual 
 
 - **The get_iplayer Homebrew package is no longer maintained as part of get_iplayer. If you have problems installing get_iplayer via Homebrew, do NOT report them in the get_iplayer forums.** Go to the Homebrew forum: <https://discourse.brew.sh/>
 
+- **If the get_iplayer Homebrew package has not been updated to the latest version of get_iplayer, do NOT report that in the get_iplayer forums.** Go to the Homebrew forum: <https://discourse.brew.sh/> Or better yet, submit a pull request to Homebrew with the necessary updates.
+
 - **If you have problems installing Homebrew itself, do NOT report them in the get_iplayer forums.** Go to the Homebrew forum: <https://discourse.brew.sh/>
 
 - **Use `brew doctor` to check your Homebrew setup BEFORE attempting to install get_iplayer.**
