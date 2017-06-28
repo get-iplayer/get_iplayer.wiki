@@ -255,7 +255,7 @@ The table below shows the external programmes required to download and - if appl
 |TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow (with --raw)|mpegts (h264/aac)|---|---
 |TV|hlshd, hlsvhigh, hlsstd, hlsxstd|mp4 (h264/aac)|X|X
 |TV|hlshd, hlsvhigh, hlsstd, hlsxstd (with --raw)|mpegts (h264/aac)|---|---
-|Radio|dafhigh, dafstd, dafmed, daflow|m4a (aac)|---|X|X
+|Radio|dafhigh, dafstd, dafmed, daflow|m4a (aac)|X|X
 |Radio|dafhigh, dafstd, dafmed, daflow (with --raw)|fragmented m4a (aac)|---|---
 |Radio|hafhigh, hafstd, hafmed, haflow|m4a (aac)|X|X
 |Radio|hafhigh, hafstd, hafmed, haflow (with --raw)|mpegts (aac)|---|---
