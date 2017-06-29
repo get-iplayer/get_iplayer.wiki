@@ -75,17 +75,17 @@ Below are representative values for recordings made with each of the TV recordin
 
 |Recording Mode|Stream Format|Video Codec|Video Size|Video FPS|Video Bit Rate|Audio Codec|Audio Bit Rate|Overall Bit Rate
 |--------------|-------------|-----------|----------------|----------------|-------------|-----------|-------------|---------------
-|**dvfhd**|MPEG-DASH|H.264|1280 x 720|**50**|4852 kbps|AAC|128 kbps|4991 kbps
-|**dvfsd**|MPEG-DASH|H.264|960 x 540|**50**|2648 kbps|AAC|128 kbps|2787 kbps
+|**dvfhd**|MPEG-DASH|H.264|1280 x 720|**50**|4852 kbps|AAC|96 kbps|4991 kbps
+|**dvfsd**|MPEG-DASH|H.264|960 x 540|**50**|2648 kbps|AAC|96 kbps|2787 kbps
 |**dvfxsd**|MPEG-DASH|H.264|960 x 540|25|1542 kbps|AAC|96 kbps|1646 kbps
-|**dvfhigh**|MPEG-DASH|H.264|704 x 396|**50**|1481 kbps|AAC|128 kbps|1604 kbps
+|**dvfhigh**|MPEG-DASH|H.264|704 x 396|**50**|1481 kbps|AAC|96 kbps|1604 kbps
 |**dvfxhigh**|MPEG-DASH|H.264|704 x 396|25|810 kbps|AAC|96 kbps|914 kbps
 |**dvflow**|MPEG-DASH|H.264|512 x 288|25|413 kbps|AAC|96 kbps|518 kbps
-|**hvfhd**|HLS|H.264|1280 x 720|**50**|4852 kbps|AAC|320 or 128 kbps|4991 kbps
-|**hvfsd**|HLS|H.264|960 x 540|**50**|2648 kbps|AAC|320 or 128 kbps|2787 kbps
-|**hvfxsd**|HLS|H.264|960 x 540|25|1542 kbps|AAC|320 or 96 kbps|1646 kbps
-|**hvfhigh**|HLS|H.264|704 x 396|**50**|1481 kbps|AAC|320 or 128 kbps|1604 kbps
-|**hvfxhigh**|HLS|H.264|704 x 396|25|810 kbps|AAC|320 or 96 kbps|914 kbps
+|**hvfhd**|HLS|H.264|1280 x 720|**50**|4852 kbps|AAC|320 kbps|4991 kbps
+|**hvfsd**|HLS|H.264|960 x 540|**50**|2648 kbps|AAC|320 kbps|2787 kbps
+|**hvfxsd**|HLS|H.264|960 x 540|25|1542 kbps|AAC|320 kbps|1646 kbps
+|**hvfhigh**|HLS|H.264|704 x 396|**50**|1481 kbps|AAC|320 kbps|1604 kbps
+|**hvfxhigh**|HLS|H.264|704 x 396|25|810 kbps|AAC|96 kbps|914 kbps
 |**hvflow**|HLS|H.264|512 x 288|25|413 kbps|AAC|96 kbps|518 kbps
 |**hlshd**|HLS|H.264|1280 x 720|25|2280 kbps|AAC|96 kbps|2379 kbps
 |**hlsvhigh**|HLS|H.264|832 x 468|25|1404 kbps|AAC|96 kbps|1496 kbps
