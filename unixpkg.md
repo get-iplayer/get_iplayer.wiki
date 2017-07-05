@@ -18,7 +18,7 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
 - Ubuntu/Mint (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
     - Ubuntu/Mint users will find that ffmpeg, AtomicParsley, and other dependencies are installed automatically when using the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer).
 
-        **NOTE: the ffmpeg provided for Ubuntu 14.04/16.04 and Mint 17/18 via the get_iplayer PPA is not capable of converting all iPlayer formats. You are strongly encouraged to follow the instructions below to install a modern version of ffmpeg (3.0+).**
+        **NOTE: the ffmpeg provided for Ubuntu 14.04 and Mint 17 via the get_iplayer PPA is not capable of converting all iPlayer formats. You are strongly encouraged to follow the instructions below to install a modern version of ffmpeg (3.0+).**
     
     - Ubuntu/Mint users should **NOT** install the get-iplayer package in the default Ubuntu/Mint repos. It will likely be obsolete and at least partially broken. It is particularly likely to be broken in long-term support releases. Use the get-iplayer PPA.
     - Ubuntu/Mint users should **NOT** install the AtomicParsley package in the default Ubuntu/Mint repositories. It will fail on some files downloaded by get_iplayer. Use the get-iplayer PPA.
