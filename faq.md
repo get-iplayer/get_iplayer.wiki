@@ -168,7 +168,7 @@ Use of get_iplayer with any VPN/VPS/proxy - even if you are in the UK - is not s
 
 - Are you outside the UK? get_iplayer attempts to detect when the BBC is blocking you, but it doesn't always work. If not, get_iplayer will see that no streams are available, but it cannot know the reason, so only the above message will be displayed.
 
-- This message may appear if the requested programme was not made available via iPlayer for contractual reasons, as is the case for some films.
+- This message may appear if the requested programme was not made available via iPlayer for contractual or copyright reasons, as is the case for some films.
 
 - This message may appear if the requested programme has expired on the iPlayer site and thus is no longer available to get_iplayer.
     
