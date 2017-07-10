@@ -191,6 +191,7 @@ This means that the server was unable to locate a chunk of the requested program
 This means that get_iplayer, after several retries, was unable to download a chunk of the requested programme. This may be due to server problems or upstream connectivity problems - it is not a get_iplayer problem. These problems are usually transient, so delete any partial download and retry your download at a later time.
 
 <a name="installation"/>
+
 ### Troubleshooting - Installation
     
 #### What do I do if my anti-virus software identifies the get_iplayer Windows installer, or one of its components, as being infected?
