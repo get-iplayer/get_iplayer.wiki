@@ -4,29 +4,29 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
 
 ### Available Packages
 
-- Arch (from [ArchLinux User Repository](https://aur.archlinux.org), [multiple packages](https://aur.archlinux.org/packages/?K=get_iplayer))
-- Fedora (from [RPMFusion](http://rpmfusion.org), [package info](https://pkgs.org/download/get_iplayer))
-- NetBSD (in default repos, [package info](http://pkgsrc.se/net/get_iplayer))
-- OpenBSD (in default repos, [package info](http://openports.se/multimedia/get_iplayer))
-- openSUSE (from [openSUSE Build Service](http://software.opensuse.org), [multiple packages](https://software.opensuse.org/search?q=get_iplayer))
+- **Arch** (from [ArchLinux User Repository](https://aur.archlinux.org), [multiple packages](https://aur.archlinux.org/packages/?K=get_iplayer))
+- **Fedora** (from [RPMFusion](http://rpmfusion.org), [package info](https://pkgs.org/download/get_iplayer))
+- **NetBSD** (in default repos, [package info](http://pkgsrc.se/net/get_iplayer))
+- **OpenBSD** (in default repos, [package info](http://openports.se/multimedia/get_iplayer))
+- **openSUSE** (from [openSUSE Build Service](http://software.opensuse.org), [multiple packages](https://software.opensuse.org/search?q=get_iplayer))
     - If you have dependency errors or other problems with the ffmpeg builds from the openSUSE and PackMan repos, see the ffmpeg instructions below to install a working build.
-- PCLinuxOS (in default repos, [package info](https://repology.org/metapackage/get-iplayer/versions))
-- Raspbian Jessie/Raspberry Pi (from [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk))
-    - Raspbian Jessie users will find that ffmpeg and other dependencies are installed automatically when using the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk)
-    - Raspbian users should **NOT** install the get_iplayer package in the default Raspbian repositories. It will likely be obsolete and at least partially broken. Use the get_iplayer Raspbian repo.
-    - Raspbian users should **NOT** install the AtomicParsley package in the default Raspbian repositories. It will fail on some files downloaded by get_iplayer. Use the get_iplayer Raspbian repo.
-- Ubuntu/Mint (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
+- **PCLinuxOS** (in default repos, [package info](https://repology.org/metapackage/get-iplayer/versions))
+- **Raspbian Jessie/Raspberry Pi** (from [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk))
+    - Raspbian Jessie users will find that AtomicParsley, ffmpeg and other dependencies are installed automatically when using the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk)
+    - Raspbian users should **NOT** install the get_iplayer, AtomicParsley or ffmpeg packages from the default Raspbian repositories. They are obsolete and at least partially broken. Use the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk).
+- **Ubuntu/Mint** (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
     - Ubuntu/Mint users will find that ffmpeg, AtomicParsley, and other dependencies are installed automatically when using the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer).
 
         **NOTE: the ffmpeg provided for Ubuntu 14.04 and Mint 17 via the get_iplayer PPA is not capable of converting all iPlayer formats. You are strongly encouraged to follow the instructions below to install a modern version of ffmpeg (3.0+).**
     
-    - Ubuntu/Mint users should **NOT** install the get-iplayer package in the default Ubuntu/Mint repos. It will likely be obsolete and at least partially broken. It is particularly likely to be broken in long-term support releases. Use the get-iplayer PPA.
-    - Ubuntu/Mint users should **NOT** install the AtomicParsley package in the default Ubuntu/Mint repositories. It will fail on some files downloaded by get_iplayer. Use the get-iplayer PPA.
+    - Ubuntu/Mint users should **NOT** install the get-iplayer, AtomicParsley or ffmpeg packages from the default Ubuntu/Mint repos. They are obsolete and at least partially broken.  Use the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer).
     - A script is provided to launch the Web PVR Manager server. Run `get_iplayer_web_pvr` from a command prompt and open <http://127.0.0.1:1935> in your browser.
 
 ### ffmpeg for old Linux distros
 
-get_iplayer uses ffmpeg to convert raw downloads to MP4/M4A files. Old Linux distros or long-term support releases do not provide a modern version of ffmpeg (3.0+) that can support all of the raw formats used. In particular, users of Debian 8 (jessie) and below, Ubuntu 16.04 and below, and Mint 18.x and below must install a modern version of ffmpeg (3.0+), which is not available from default repositories. If you are not using the get_iplayer Raspbian repo to install get_iplayer on Raspberry Pi, you should also install ffmpeg 3.0+ as instructed below.
+get_iplayer uses ffmpeg to convert raw downloads to MP4/M4A files. Old Linux distros and old long-term support releases do not provide a modern version of ffmpeg (3.0+) that can support all of the raw formats used. In particular, users of Debian 8 (jessie) and below, Ubuntu 14.04 and below, and Mint 17.x and below must install a modern version of ffmpeg (3.0+), which is not available from default repositories.
+
+Note that users of the get_iplayer Ubuntu PPA (for Ubuntu 16.04 and later) and Raspbian repo do not need to install ffmpeg 3.0+ as this is provided by the package repository.
 
 You can install a static build of the latest ffmpeg from <https://johnvansickle.com/ffmpeg>. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "64bit" to "32bit" for 32-bit systems. For Raspberry Pi, change "64bit" to "armhf-32bit" or "armel-32bit" as appropriate.  If you're not sure which, try "armhf-32bit" first. Before installing, check the version of ffmpeg supplied with your system with `ffmpeg -version`.
 
@@ -35,4 +35,4 @@ You can install a static build of the latest ffmpeg from <https://johnvansickle.
     sudo install -m 755 ffmpeg-*-static/ffmpeg /usr/local/bin
     get_iplayer --prefs-add --ffmpeg=/usr/local/bin/ffmpeg
 
-These instructions should work for any Linux distro that lacks ffmpeg 3.0+. By installing a separate static build of ffmpeg, you can support get_iplayer without interfering with your system's ffmpeg or libav packages and their dependents.
+These instructions should work for any Linux distro that lacks ffmpeg 3.0+. By installing a separate static build of ffmpeg, you can support get_iplayer without interfering with your system's ffmpeg or libav packages and their dependencies.
