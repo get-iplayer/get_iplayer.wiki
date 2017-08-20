@@ -121,7 +121,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Limit search to programmes added to the cache in the last &lt;hours&gt; hours
 
 **--type &lt;type&gt;,&lt;type&gt;,...**
-: Only search in these types of programmes: radio,tv,all (tv is default)
+: Only search in these types of programmes: tv,radio,all (tv is default)
 
 <a id="display-options"></a>
 
@@ -235,20 +235,20 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--hash**
 : Show recording progress as hashes
 
+**--include-https**
+: Allow HTTPS playlist/manifest/segment URLs for media streams.
+
 **--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
 : Comma-separated list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
 
 **--log-progress**
 : Force HLS/DASH download progress display to be captured when screen output is redirected to file.  Progress display is normally omitted unless writing to terminal.
 
-**--metadata-only**
-: Create specified metadata info file without any recording or streaming (can also be used with thumbnail option).
-
 **--modes &lt;mode&gt;,&lt;mode&gt;,...**
 : Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvworst,tvworse,tvgood,tvvgood,tvbetter,tvbest,radioworst,radioworse,radiogood,radiovgood,radiobetter,radiobest (default=default for programme type).
 
 **--no-proxy**
-: Ignore --proxy setting in preferences
+: Ignore --proxy setting in preferences and/or http_proxy environment variable.
 
 **--no-resume**
 : Do not resume partial HLS/DASH downloads.
@@ -260,7 +260,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Overwrite recordings if they already exist
 
 **--partial-proxy**
-: Only uses web proxy where absolutely required (try this extra option if your proxy fails).  If specified, value of http_proxy environment variable (if any) in parent process is retained and passed to child processes.
+: Only uses web proxy where absolutely required (try this extra option if your proxy fails).
 
 **--pid &lt;pid&gt;,&lt;pid&gt;,...**
 : Record arbitrary PIDs that do not necessarily appear in the index.
@@ -269,13 +269,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
 
 **--proxy, -p &lt;url&gt;**
-: Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;.  Sets http_proxy environment variable for child processes (e.g., ffmpeg) unless --partial-proxy is specified.
+: Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 
 **--radiomode &lt;mode&gt;,&lt;mode&gt;,...**
 : Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
-
-**--raw**
-: Don&#39;t remux or change the recording in any way.  Saves output file in native container format (HLS-&gt;MPEG-TS, DASH-&gt;MP4)
 
 **--start &lt;secs|hh:mm:ss&gt;**
 : Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
@@ -283,38 +280,11 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--stop &lt;secs|hh:mm:ss&gt;**
 : Recording/streaming stop offset (actual stop may be several seconds later for HLS and DASH streams)
 
-**--suboffset &lt;offset&gt;**
-: Offset the subtitle timestamps by the specified number of milliseconds
-
-**--subs-mono**
-: Create monochrome titles, with leading hyphen used to denote change of speaker.
-
-**--subsraw**
-: Additionally save the raw subtitles file
-
-**--subtitles**
-: Download subtitles into srt/SubRip format if available and supported
-
-**--subtitles-only**
-: Only download the subtitles, not the programme
-
 **--subtitles-required**
 : Do not download TV programme if subtitles are not available.
 
-**--tag-only**
-: Only update the programme metadata tag and not download the programme (can also be used with --history)
-
-**--tag-only-filename &lt;filename&gt;**
-: Add metadata tags to specified file (ignored unless used with --tag-only)
-
 **--test, -t**
 : Test only - no recording (will show programme type)
-
-**--thumb**
-: Download Thumbnail image if available
-
-**--thumbnail-only**
-: Only Download Thumbnail image if available, not the programme
 
 **--tvmode &lt;mode&gt;,&lt;mode&gt;,...**
 : TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hlsvhigh,hlsstd,hlsxstd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: worst,worse,vgood,better,best,dvf,hls,hvf (default=hlshd,hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow).
@@ -345,8 +315,11 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--limitprefixlength &lt;length&gt;**
 : The maximum length for a file prefix.  Defaults to 240 to allow space within standard 256 limit.
 
-**--metadata &lt;format&gt;**
-: Create metadata info file after recording.  Valid formats are: &#39;generic&#39;
+**--metadata**
+: Create metadata info file after recording.
+
+**--metadata-only**
+: Create specified metadata info file without any recording or streaming.
 
 **--output, -o &lt;dir&gt;**
 : Recording output directory
@@ -357,17 +330,50 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--outputtv &lt;dir&gt;**
 : Output directory for tv recordings (overrides --output)
 
+**--raw**
+: Don&#39;t remux or change the recording in any way.  Saves output file in native container format (HLS-&gt;MPEG-TS, DASH-&gt;MP4)
+
 **--subdir, -s**
 : Save recorded files into subdirectory.  Default: same name as programme.
 
 **--subdir-format &lt;format&gt;**
 : The format to be used for subdirectory naming.  Use substitution parameters, e.g., &#39;&lt;nameshort&gt;-&lt;seriesnum&gt;&#39;
 
+**--suboffset &lt;offset&gt;**
+: Offset the subtitle timestamps by the specified number of milliseconds
+
+**--subs-mono**
+: Create monochrome titles, with leading hyphen used to denote change of speaker.
+
+**--subsraw**
+: Additionally save the raw subtitles file
+
+**--subtitles**
+: Download subtitles into srt/SubRip format if available and supported
+
+**--subtitles-only**
+: Only download the subtitles, not the programme
+
+**--tag-only**
+: Only update the programme metadata tag and not download the programme (can also be used with --history)
+
+**--tag-only-filename &lt;filename&gt;**
+: Add metadata tags to specified file (ignored unless used with --tag-only)
+
+**--thumb**
+: Download Thumbnail image if available
+
 **--thumb-ext &lt;ext&gt;**
 : Thumbnail filename extension to use
 
-**--thumbsize &lt;index|width&gt;**
-: Default thumbnail size/index to use for the current recording and metadata. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
+**--thumbnail-only**
+: Only Download Thumbnail image if available, not the programme
+
+**--thumbnail-series**
+: Force use of series/brand thumbnail (series preferred) instead of episode thumbnail
+
+**--thumbsize &lt;width&gt;**
+: Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Default: 192
 
 **--whitespace, -w**
 : Keep whitespace in file and directory names.  Default behaviour is to replace whitespace with underscores.
@@ -513,11 +519,11 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--ffmpeg-force**
 : Bypass version checks and assume ffmpeg is version 3.0 or higher
 
+**--ffmpeg-loglevel &lt;level&gt;**
+: Set logging level for ffmpeg. Overridden by --quiet and --silent. Default: &#39;fatal&#39;
+
 **--ffmpeg-obsolete**
 : Indicates you are using an obsolete version of ffmpeg (&lt;1.0) that may not support certain options. Without this option, MP4 conversion may fail with obsolete versions of ffmpeg.
-
-**--ffmpeg-verbose**
-: Show verbose (-loglevel verbose) output from ffmpeg
 
 <a id="tagging-options"></a>
 
@@ -571,6 +577,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--index-maxconn &lt;number&gt;**
 : Maximum number of connections to use for concurrent programme indexing.  Default: 5 Min: 1 Max: 10
 
+**--throttle &lt;Mibit/s&gt;**
+: Bandwidth limit (in Mibit/s) for media file download. Default: unlimited. Synonym: --bw
+
 **--trim-history &lt;# days to retain&gt;**
 : Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history
 
@@ -581,15 +590,6 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 **--no-index-concurrent**
 : Do not use concurrent indexing to update programme cache.  Cache updates will be very slow.
-
-**--no-scrape-versions**
-: Do not scrape episode web pages as extra measure to find audiodescribed/signed versions.
-
-**--subsfmt &lt;format&gt;**
-: Subtitles format.  One of: default, compact.  Default: &#39;default&#39;
-
-**--thumbsizecache &lt;index|width&gt;**
-: Default thumbnail size/index to use when building cache. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
 
 <a id="author"></a>
 
@@ -603,8 +603,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 # COPYRIGHT NOTICE
 
-get_iplayer v3.01, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.02, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.
-  NOTE: A UK TV licence is required to legally access BBC iPlayer TV content

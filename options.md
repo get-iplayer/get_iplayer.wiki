@@ -42,7 +42,7 @@
 |--long, -l|long 1|Additionally search in programme descriptions and episode names (same as --fields=name,episode,desc )
 |--search &lt;search term&gt;|search &lt;search term&gt;|GetOpt compliant way of specifying search args
 |--since &lt;hours&gt;|since &lt;hours&gt;|Limit search to programmes added to the cache in the last &lt;hours&gt; hours
-|--type &lt;type&gt;,&lt;type&gt;,...|type &lt;type&gt;,&lt;type&gt;,...|Only search in these types of programmes: radio,tv,all (tv is default)
+|--type &lt;type&gt;,&lt;type&gt;,...|type &lt;type&gt;,&lt;type&gt;,...|Only search in these types of programmes: tv,radio,all (tv is default)
 
 <a id="display-options"></a>
 
@@ -91,33 +91,23 @@
 |--fps50|fps50|Prefer 50 fps streams for TV programmes (not available for all video sizes).
 |--get, -g||Start recording matching programmes.  Search terms required unless --pid specified.  Use  --search=.* to force download of all available programmes.
 |--hash|hash 1|Show recording progress as hashes
+|--include-https|includehttps 1|Allow HTTPS playlist/manifest/segment URLs for media streams.
 |--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|includesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
 |--log-progress|logprogress 1|Force HLS/DASH download progress display to be captured when screen output is redirected to file.  Progress display is normally omitted unless writing to terminal.
-|--metadata-only|metadataonly 1|Create specified metadata info file without any recording or streaming (can also be used with thumbnail option).
 |--modes &lt;mode&gt;,&lt;mode&gt;,...|modes &lt;mode&gt;,&lt;mode&gt;,...|Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvworst,tvworse,tvgood,tvvgood,tvbetter,tvbest,radioworst,radioworse,radiogood,radiovgood,radiobetter,radiobest (default=default for programme type).
-|--no-proxy|noproxy 1|Ignore --proxy setting in preferences
+|--no-proxy|noproxy 1|Ignore --proxy setting in preferences and/or http_proxy environment variable.
 |--no-resume|noresume 1|Do not resume partial HLS/DASH downloads.
 |--no-verify|noverify 1|Do not verify size of downloaded HLS/DASH file segments or file resize upon resume.
 |--overwrite|overwrite 1|Overwrite recordings if they already exist
-|--partial-proxy|partialproxy 1|Only uses web proxy where absolutely required (try this extra option if your proxy fails).  If specified, value of http_proxy environment variable (if any) in parent process is retained and passed to child processes.
+|--partial-proxy|partialproxy 1|Only uses web proxy where absolutely required (try this extra option if your proxy fails).
 |--pid &lt;pid&gt;,&lt;pid&gt;,...|pid &lt;pid&gt;,&lt;pid&gt;,...|Record arbitrary PIDs that do not necessarily appear in the index.
 |--pid-recursive|pidrecursive 1|Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
-|--proxy, -p &lt;url&gt;|proxy &lt;url&gt;|Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;.  Sets http_proxy environment variable for child processes (e.g., ffmpeg) unless --partial-proxy is specified.
+|--proxy, -p &lt;url&gt;|proxy &lt;url&gt;|Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 |--radiomode &lt;mode&gt;,&lt;mode&gt;,...|radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
-|--raw|raw 1|Don&#39;t remux or change the recording in any way.  Saves output file in native container format (HLS-&gt;MPEG-TS, DASH-&gt;MP4)
 |--start &lt;secs&#124;hh:mm:ss&gt;|start &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
 |--stop &lt;secs&#124;hh:mm:ss&gt;|stop &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming stop offset (actual stop may be several seconds later for HLS and DASH streams)
-|--suboffset &lt;offset&gt;|suboffset &lt;offset&gt;|Offset the subtitle timestamps by the specified number of milliseconds
-|--subs-mono|subsmono 1|Create monochrome titles, with leading hyphen used to denote change of speaker.
-|--subsraw|subsraw 1|Additionally save the raw subtitles file
-|--subtitles|subtitles 1|Download subtitles into srt/SubRip format if available and supported
-|--subtitles-only|subsonly 1|Only download the subtitles, not the programme
 |--subtitles-required|subsrequired 1|Do not download TV programme if subtitles are not available.
-|--tag-only|tagonly 1|Only update the programme metadata tag and not download the programme (can also be used with --history)
-|--tag-only-filename &lt;filename&gt;|tagonlyfilename &lt;filename&gt;|Add metadata tags to specified file (ignored unless used with --tag-only)
 |--test, -t|test 1|Test only - no recording (will show programme type)
-|--thumb|thumb 1|Download Thumbnail image if available
-|--thumbnail-only|thumbonly 1|Only Download Thumbnail image if available, not the programme
 |--tvmode &lt;mode&gt;,&lt;mode&gt;,...|tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hlsvhigh,hlsstd,hlsxstd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: worst,worse,vgood,better,best,dvf,hls,hvf (default=hlshd,hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow).
 |--url &lt;url&gt;,&lt;url&gt;,...|url &lt;url&gt;,&lt;url&gt;,...|Record the embedded media in the specified iPlayer episode URLs.  Use with --type.
 |--versions &lt;versions&gt;|versionlist &lt;versions&gt;|Version of programme to record.  List is processed from left to right and first version found is downloaded.  Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
@@ -133,14 +123,26 @@
 |--command-tv &lt;command&gt;|commandtv &lt;command&gt;|Run user command after successful recording of tv programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc. Overrides --command.
 |--file-prefix &lt;format&gt;|fileprefix &lt;format&gt;|The filename prefix (excluding dir and extension) using formatting fields. e.g. &#39;&lt;name&gt;-&lt;episode&gt;-&lt;pid&gt;&#39;
 |--limitprefixlength &lt;length&gt;|limitprefixlength &lt;length&gt;|The maximum length for a file prefix.  Defaults to 240 to allow space within standard 256 limit.
-|--metadata &lt;format&gt;|metadata &lt;format&gt;|Create metadata info file after recording.  Valid formats are: &#39;generic&#39;
+|--metadata|metadata|Create metadata info file after recording.
+|--metadata-only|metadataonly 1|Create specified metadata info file without any recording or streaming.
 |--output, -o &lt;dir&gt;|output &lt;dir&gt;|Recording output directory
 |--outputradio &lt;dir&gt;|outputradio &lt;dir&gt;|Output directory for radio recordings (overrides --output)
 |--outputtv &lt;dir&gt;|outputtv &lt;dir&gt;|Output directory for tv recordings (overrides --output)
+|--raw|raw 1|Don&#39;t remux or change the recording in any way.  Saves output file in native container format (HLS-&gt;MPEG-TS, DASH-&gt;MP4)
 |--subdir, -s|subdir 1|Save recorded files into subdirectory.  Default: same name as programme.
 |--subdir-format &lt;format&gt;|subdirformat &lt;format&gt;|The format to be used for subdirectory naming.  Use substitution parameters, e.g., &#39;&lt;nameshort&gt;-&lt;seriesnum&gt;&#39;
+|--suboffset &lt;offset&gt;|suboffset &lt;offset&gt;|Offset the subtitle timestamps by the specified number of milliseconds
+|--subs-mono|subsmono 1|Create monochrome titles, with leading hyphen used to denote change of speaker.
+|--subsraw|subsraw 1|Additionally save the raw subtitles file
+|--subtitles|subtitles 1|Download subtitles into srt/SubRip format if available and supported
+|--subtitles-only|subsonly 1|Only download the subtitles, not the programme
+|--tag-only|tagonly 1|Only update the programme metadata tag and not download the programme (can also be used with --history)
+|--tag-only-filename &lt;filename&gt;|tagonlyfilename &lt;filename&gt;|Add metadata tags to specified file (ignored unless used with --tag-only)
+|--thumb|thumb 1|Download Thumbnail image if available
 |--thumb-ext &lt;ext&gt;|thumbext &lt;ext&gt;|Thumbnail filename extension to use
-|--thumbsize &lt;index&#124;width&gt;|thumbsize &lt;index&#124;width&gt;|Default thumbnail size/index to use for the current recording and metadata. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
+|--thumbnail-only|thumbonly 1|Only Download Thumbnail image if available, not the programme
+|--thumbnail-series|thumbseries 1|Force use of series/brand thumbnail (series preferred) instead of episode thumbnail
+|--thumbsize &lt;width&gt;|thumbsize &lt;width&gt;|Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Default: 192
 |--whitespace, -w|whitespace 1|Keep whitespace in file and directory names.  Default behaviour is to replace whitespace with underscores.
 
 <a id="pvr-options"></a>
@@ -205,8 +207,8 @@
 |--atomicparsley &lt;path&gt;|atomicparsley &lt;path&gt;|Location of AtomicParsley binary
 |--ffmpeg &lt;path&gt;|ffmpeg &lt;path&gt;|Location of ffmpeg binary. Assumed to be ffmpeg 3.0 or higher unless --ffmpeg-obsolete is specified.
 |--ffmpeg-force|ffmpegforce 1|Bypass version checks and assume ffmpeg is version 3.0 or higher
+|--ffmpeg-loglevel &lt;level&gt;|ffmpegloglevel &lt;level&gt;|Set logging level for ffmpeg. Overridden by --quiet and --silent. Default: &#39;fatal&#39;
 |--ffmpeg-obsolete|ffmpegobsolete 1|Indicates you are using an obsolete version of ffmpeg (&lt;1.0) that may not support certain options. Without this option, MP4 conversion may fail with obsolete versions of ffmpeg.
-|--ffmpeg-verbose|ffmpegverbose 1|Show verbose (-loglevel verbose) output from ffmpeg
 
 <a id="tagging-options"></a>
 
@@ -235,6 +237,7 @@
 |--encoding-locale &lt;name&gt;||Character encoding used to decode command-line arguments.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
 |--encoding-locale-fs &lt;name&gt;||Character encoding used to encode file and directory names.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
 |--index-maxconn &lt;number&gt;|indexmaxconn &lt;number&gt;|Maximum number of connections to use for concurrent programme indexing.  Default: 5 Min: 1 Max: 10
+|--throttle &lt;Mibit/s&gt;|throttle &lt;Mibit/s&gt;|Bandwidth limit (in Mibit/s) for media file download. Default: unlimited. Synonym: --bw
 |--trim-history &lt;# days to retain&gt;|trimhistory &lt;# days to retain&gt;|Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history
 
 <a id="deprecated-options"></a>
@@ -244,6 +247,3 @@
 |Command line|Options file|Description|
 |------------|------------|-----------|
 |--no-index-concurrent|noindexconcurrent 1|Do not use concurrent indexing to update programme cache.  Cache updates will be very slow.
-|--no-scrape-versions|noscrapeversions 1|Do not scrape episode web pages as extra measure to find audiodescribed/signed versions.
-|--subsfmt &lt;format&gt;|subsfmt &lt;format&gt;|Subtitles format.  One of: default, compact.  Default: &#39;default&#39;
-|--thumbsizecache &lt;index&#124;width&gt;|thumbsizecache &lt;index&#124;width&gt;|Default thumbnail size/index to use when building cache. index: 1-11 or width: 86,150,178,512,528,640,832,1024,1280,1600,1920
