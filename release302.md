@@ -3,7 +3,7 @@
 ## Changes in 3.02
 
 - **Packagers**: get_iplayer no longer uses the XML::Simple Perl module, so you may remove it from your package dependencies.
-- Added support for World Service programme PIDs beginning with "w".
+- Added support for World Service programme PIDs beginning with "w". These WS programmes released since 11 Aug could not be downloaded because their PIDs were not recognised by get_iplayer.
 - Added `--throttle=N` option (where N is in Mibit/s) to restrict bandwith usage during media file downloaded. Value may be < 1.0.
 - HTTPS media URLs are no longer used by default. They are duplicates of HTTP URLs and thus may unnecessarily slow download initialisation. Use `--include-https` to bring them back.
 - It is no longer necessary to specify "general" as the value of the `--metadata` option. You only need to use `--metadata`. Since "general" is the only valid value, get_iplayer now fills it in for you.
