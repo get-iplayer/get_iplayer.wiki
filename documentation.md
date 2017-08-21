@@ -357,8 +357,6 @@ Recursive recording of a brand/series will first print a list of the enclosed se
 
 Type Ctrl+C to stop get_iplayer after the list of series and episodes has been printed. You can then pick out the PID for the desired series and use it with `--pid-recursive`
 
-**NOTE**: Recursive recording is crude and often unreliable. The metadata that get_iplayer relies upon for recursive recording may be incomplete or incorrect or absent, so not all brands/series can be recorded with `--pid-recursive`. You may also find many episodes listed in a brand/series are no longer available, but get_iplayer will attempt to process them anyway.
-
 <a name="recording-modes"></a>
 
 ### Recording specific media streams or configuring maximum recording quality
