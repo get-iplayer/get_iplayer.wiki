@@ -70,6 +70,6 @@ If you wish to make a custom version of get_iplayer on Windows, don't make chang
 
 You can run your customised copy of the CLI or WPM by invoking the appropriate batch script directly (e.g., `C:\gip\get_iplayer.cmd` or `start cmd /c C:\gip\pvr_manager.cmd`), or you can add the new directory `C:\gip` to `%PATH%` and run `get_iplayer` or `start cmd /c pvr_manager` at a command prompt.
 
-If you wish to use your own version of Perl, remove or rename the `perl` subdirectory and get_iplayer should pick it up (perl.exe should be in `%PATH%`). Remember that the LWP, LWP::Protocol::https, XML::Simple and XML::LibXML modules must be installed in your version of Perl.
+If you wish to use your own version of Perl, remove or rename the `perl` subdirectory and get_iplayer should pick it up (perl.exe should be in `%PATH%`). Remember that the LWP, LWP::Protocol::https, Mojolicious and XML::LibXML modules must be installed in your version of Perl.
 
 If you wish to use your own versions of AtomicParsley and ffmpeg, remove or rename the `utils` subdirectory (location of the embedded utilities) and get_iplayer should pick up your versions if they are in `%PATH%`. If your utilities are not in `%PATH%`, use the `--atomicparsley` and `--ffmpeg` options to configure get_iplayer to use them.
