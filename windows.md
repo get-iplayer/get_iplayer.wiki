@@ -1,6 +1,9 @@
 ## Windows Installation
 
-**NOTE: Windows XP and Vista are not supported**
+**NOTE:** 
+- Windows 7 is the minimum version supported by the get_iplayer developer - **Windows XP and Vista are not supported**
+- The bundled version of ffmpeg does not work on earlier Windows versions
+- You must replace the bundled version of ffmpeg in order to convert output files to MP4 and add metadata tags
 
 <a name="installer"></a>
 Windows users should install get_iplayer with the provided installer.  Download the latest version from:
