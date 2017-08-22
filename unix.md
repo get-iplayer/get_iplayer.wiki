@@ -15,11 +15,11 @@ Perl is part of the base system for most Linux/BSD distros.  If not, it will alm
 <a name="perl-packaged"></a>
 #### Packaged Modules
 
-Perl modules required by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distros.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case. The package names for the `LWP`, `LWP::Protocol::https`,   `Mojolicious`, `XML::Simple` and `XML::LibXML` modules in some different distros are:
+Perl modules required by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distros.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case. The package names for the `LWP`, `LWP::Protocol::https`,   `Mojolicious` and `XML::LibXML` modules in some different distros are:
 
-* DEB-based (e.g., Ubuntu): **libwww-perl** **liblwp-protocol-https-perl**  **libmojolicious-perl** **libxml-simple-perl** **libxml-libxml-perl**
-* RPM-based (e.g., Fedora): **perl-libwww-perl** **perl-LWP-Protocol-https** **perl-Mojolicious** **perl-XML-Simple** **perl-XML-LibXML**
-* Ports-based (e.g, OpenBSD): **p5-libwww** **p5-LWP-Protocol-https** **p5-Mojolicious** **p5-XML-Simple** **p5-XML-LibXML**
+* DEB-based (e.g., Ubuntu): **libwww-perl** **liblwp-protocol-https-perl** **libmojolicious-perl** **libxml-libxml-perl**
+* RPM-based (e.g., Fedora): **perl-libwww-perl** **perl-LWP-Protocol-https** **perl-Mojolicious** **perl-XML-LibXML**
+* Ports-based (e.g, OpenBSD): **p5-libwww** **p5-LWP-Protocol-https** **p5-Mojolicious** **p5-XML-LibXML**
 
 Users of Perl 5.22 and higher will also need to install the `CGI` module to use the Web PVR Manager. 
 
@@ -29,7 +29,7 @@ Users of Perl 5.22 and higher will also need to install the `CGI` module to use 
 
 For example, to install the Perl modules for get_iplayer in Arch Linux with Perl 5.24:
 
-    pacman -S perl-libwww perl-libwww-protocol-https perl-mojolicious perl-xml-simple perl-xml-libxml perl-cgi
+    pacman -S perl-libwww perl-libwww-protocol-https perl-mojolicious perl-xml-libxml perl-cgi
 
 Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `dnf install`, `pkg install`).  If you are not logged in as root, you will need to run your installation commands with `sudo`.
 
@@ -54,7 +54,7 @@ This example is for the bash shell. You may also prefer to initialise your envir
 
 After your local library is set up, you can install modules with `cpanm Module::Name [Module::Name ...]`. For example, to install the Perl modules for get_iplayer on a platform with Perl 5.24:
 
-    cpanm LWP LWP::Protocol::https Mojolicious XML::Simple XML::LibXML CGI
+    cpanm LWP LWP::Protocol::https Mojolicious XML::LibXML CGI
 
 <a name="external-programs"></a>
 ### External Programs
