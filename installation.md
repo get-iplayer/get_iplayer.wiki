@@ -37,7 +37,6 @@ Perl modules (with dependencies) required for get_iplayer:
 * LWP - HTTP access to BBC servers
 * LWP::Protocol::https - HTTPS support for LWP
 * Mojolicious - Web toolkit
-* XML::Simple - Extraction of XML programme metadata
 * XML::LibXML - HTML parsing for page scraping
 
 Users of Perl 5.22 and higher must install the CGI module separately to use the Web PVR Manager.
