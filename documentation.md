@@ -22,7 +22,6 @@
 * [Setting Preferences](#setting-preferences)
 * [Option Presets and Shortcuts](#option-presets-and-shortcuts)
 * [Subtitles](#subtitles)
-	* [When subtitles fail](#subtitles-fail)
 * [More Programme Information](#more-programme-information)
 * [Filenames and Directories](#filenames-and-directories)
 * [PVR Usage](#pvr-usage)
@@ -681,14 +680,6 @@ The TTML file will have a `.ttxt` extension.
 get_iplayer places `<font>` tags in SRT output to retain the subtitle colours in the TTML original. If your media player cannot use `<font>` tags in SRT files, or you don't like colour subtitles, you can configure get_iplayer to always produce monochrome subtitles with:
 
     get_iplayer --prefs-add --subs-mono
-
-<a name="subtitles-fail"></a>
-
-### When subtitles fail
-
-If you receive error messages begining with "XPath error", or other similarly cryptic errors, it means the XML processing of subtitle files has failed due to some unanticipated XML content. If that happens, configure get_iplayer to revert to its old subtitle processing code (which is not reliant on XML processing):
-
-    get_iplayer --prefs-add --subsfmt=default
 
 <a name="more-programme-information"></a>
 
