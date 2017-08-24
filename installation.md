@@ -44,7 +44,7 @@ Users of Perl 5.22 and higher must install the CGI module separately to use the 
 <a name="external-programs"></a>
 ### External Programs
 
-get_iplayer employs external programs to download some streams and manipulate media files:
+get_iplayer employs external programs to convert and tag media files:
 
 - [AtomicParsley](http://atomicparsley.sourceforge.net) - Metadata tagging for MP4 and M4A files.
 - [ffmpeg](http://ffmpeg.org) - Converts DASH audio/video, MPEG-TS, FLV files to MP4 and M4A.
