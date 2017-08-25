@@ -1,6 +1,6 @@
 ## Recording programmes
 
-**[Click here for all recording options](manpage#recording-options)** ([return to ToC](documentation))
+**[Click here for all recording options](options#recording-options)** ([return to ToC](documentation))
 
 * [Recording basics](#basics)
 * [Recording with episode URL](#url)
