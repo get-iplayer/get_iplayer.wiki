@@ -2,11 +2,11 @@
 
 **[Click here for all metadata tagging options](manpage#tagging-options)** ([return to ToC](documentation))
 
-* [Tag scheme](#tag-scheme)
-* [Re-tagging files](#tag-retag)
-* [Tagging notes](#tag-notes)
+* [Tag scheme](#scheme)
+* [Re-tagging files](#retag)
+* [Tagging notes](#notes)
 
-<a name="tag-scheme"></a>
+<a name="scheme"></a>
 
 ### Tag Scheme
 
@@ -77,7 +77,7 @@ The TV* and hdvideo tags are written to video files only. The iTunes podcast-rel
 
 16. Uses same rules as genre [7]
 
-<a name="tag-retag"></a>
+<a name="retag"></a>
 
 ### Re-tagging files
 
@@ -85,7 +85,7 @@ Metadata tags can be added (or re-added) to existing files with the `--tag-only`
 
     get_iplayer --pid=b08h31x5 --tag-only --tag-only-filename="Weather_for_the_Week_Ahead_-_2017-03-13_b08h31x5_original.mp4"
 
-<a name="tag-notes"></a>
+<a name="notes"></a>
 
 ### Notes
 
