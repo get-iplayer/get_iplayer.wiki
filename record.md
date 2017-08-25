@@ -2,15 +2,15 @@
 
 **[Click here for all recording options](manpage#recording-options)** ([return to ToC](documentation))
 
-* [Recording basics](#recording-basics)
-* [Recording with episode URL](#recording-url)
-* [Recording with episode PID](#recording-pid)
-* [Re-recording a programme](#recording-force)
-* [Recording alternate versions (audio described, signed)](#recording-versions)
-* [Recursive (series/brand) recording](#recording-recursive)
-* [Configuring recording quality](#recording-modes)
+* [Recording basics](#basics)
+* [Recording with episode URL](#url)
+* [Recording with episode PID](#pid)
+* [Re-recording a programme](#force)
+* [Recording alternate versions (audio described, signed)](#versions)
+* [Recursive (series/brand) recording](#recursive)
+* [Configuring recording quality](#quality)
 
-<a name="recording-basics"></a>
+<a name="basics"></a>
 
 ### Recording basics
 
@@ -50,7 +50,7 @@ Record all programmes with 'hello' in the name, episode or description:
 
     get_iplayer --long --get hello
 
-<a name="recording-url"></a>
+<a name="url"></a>
 
 ### Recording with episode URL
  
@@ -72,7 +72,7 @@ You can record multiple URLs:
 
     get_iplayer --url="http://www.bbc.co.uk/programmes/b07hfwrr" --url="http://www.bbc.co.uk/programmes/b07hfwxx"
 
-<a name="recording-pid"></a>
+<a name="pid"></a>
 
 ### Recording with episode PID
 
@@ -103,7 +103,7 @@ Multiple `--pid` options
 
     get_iplayer --pid=b012h9yn --pid=b012hbg5
 
-<a name="recording-force"></a>
+<a name="force"></a>
 
 ### Re-recording a programme
  
@@ -117,7 +117,7 @@ If an output file with exactly the same name already exists, `--force` will not 
 
 Exercise caution when overwriting files.
 
-<a name="recording-versions"></a>
+<a name="versions"></a>
 
 ### Recording alternate versions
  
@@ -153,7 +153,7 @@ You can discover what versions of a programme are available by using the `--info
 
     get_iplayer --info 123 
 
-<a name="recording-recursive"></a>
+<a name="recursive"></a>
 
 ### Recursive (series/brand) recording
 
@@ -175,10 +175,10 @@ Recursive recording of a brand/series will first print a list of the enclosed se
 
 Type Ctrl+C to stop get_iplayer after the list of series and episodes has been printed. You can then pick out the PID for the desired series and use it with `--pid-recursive`
 
-<a name="recording-modes"></a>
+<a name="quality"></a>
 
-### Recording specific media streams or configuring maximum recording quality
+### Configuring recording quality
 
-iPlayer programmes are streamed in several formats and quality levels.  However, you can also pick specific media streams or maximum quality levels for recording. See [Recording Quality](modes) for details.
+iPlayer programmes are streamed in several formats and quality levels.  However, you can also pick specific media streams or maximum quality levels for recording. See [Recording quality](modes) for details.
 
-With default settings, get_iplayer will download the best quality stream for your programme. "Best" means "largest video size" for TV programmes and "highest audio bit rate" for radio programmes. However, you may prefer to use lower quality streams to save bandwidth and disk space. For example, HD TV downloaded with default settings requires 1GB+ per hour of video, so if that is too much for your needs you may wish to configure get_iplayer to restrict the maximum quality of downloads. See [Configuring maximum recording quality](modes#config-quality) in [Recording Quality](modes) for information. 
+With default settings, get_iplayer will download the best quality stream for your programme. "Best" means "largest video size" for TV programmes and "highest audio bit rate" for radio programmes. However, you may prefer to use lower quality streams to save bandwidth and disk space. For example, HD TV downloaded with default settings requires 1GB+ per hour of video, so if that is too much for your needs you may wish to configure get_iplayer to restrict the maximum quality of downloads. See [Configuring maximum recording quality](modes#config-quality) for information. 
