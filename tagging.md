@@ -1,32 +1,16 @@
-## get_iplayer Metadata Tagging
+## Metadata Tagging
 
-## Usage
+**[Click here for all metadata tagging options](manpage#tagging-options)** ([return to ToC](documentation))
 
-### Options
+* [Tag scheme](#scheme)
+* [Re-tagging files](#retag)
+* [Tagging notes](#notes)
 
-|Command&#160;Line|Option&#160;File|Description
-|-----------------|----------------|-----------
-|`--no-artwork`|noartwork&#160;(0/1)|Do not embed thumbnail image in output file.  All other metadata values will be written.
-|`--no-tag`|notag&#160;(0/1)|Do not tag downloaded programmes
-|`--tag-format-show`|tag_formatshow (string)|Format template for programme name in metadata (use [substitution parameters](documentation#substitution-parameters)). Default: `<name>`
-|`--tag-format-title`|tag_formattitle (string)|Format template for episode title in metadata (use [substitution parameters](documentation#substitution-parameters)). Default: `<episodeshort>`
-|`--tag-isodate`|tag_isodate&#160;(0/1)|Use ISO8601 dates (YYYY-MM-DD) in programme names and episode titles
-|`--tag-podcast`|tag_podcast&#160;(0/1)|Tag downloaded radio and tv programmes as iTunes podcasts
-|`--tag-podcast-radio`|tag_podcast_radio&#160;(0/1)|Tag only downloaded radio programmes as iTunes podcasts
-|`--tag-podcast-tv`|tag_podcast_tv&#160;(0/1)|Tag only downloaded tv programmes as iTunes podcasts
-|`--tag-utf8`|tag_utf8&#160;(0/1)|Use UTF-8 encoding for non-ASCII characters in AtomicParsley parameter values (Linux/Unix/macOS only). Use only if auto-detect fails.
+<a name="scheme"></a>
 
-#### Obsolete AtomicParsley
+### Tag Scheme
 
-Some Linux/BSD distros ship obsolete versions of AtomicParsley. Tagging will likely fail on large files (>4GB) if you are using AtomicParsley < 0.94. See the [AtomicParsley Bitbucket repository](https://bitbucket.org/wez/atomicparsley) for instructions on building an up-to-date version. If you use Windows or macOS and follow the [installation instructions](installation), you will have an up-to-date build of AtomicParsley.
-
-#### Content Encoding
-
-The get_iplayer metadata is assumed to be encoded as UTF-8 and is then re-encoded as necessary for the different tagging applications.  This doesn't always hold true, so substitution characters may sometimes appear in the tags, particularly _lyrics_ or _longDescription_.
-
-## Tag Scheme
-
-The table below describes the scheme used to convert get_iplayer metadata into tags for downloaded programmes. The tag names were selected to match AtomicParsley parameter names.  Each tag is mapped, where possible, to the corresponding get_iplayer substitution parameter, AtomicParsley arg, MP4 atom.  The list of iTunes fields indicate where each tag will appear in the iTunes *Get Info* dialog.  Conversion rules specific to particular fields are indicated in the footnotes.  If you wish to experiment with variations, the conversion of get_iplayer metadata to tag values is encapsulated in the *Tagger::tags_from_metadata* subroutine.
+get_iplayer uses the AtomicParsley utility to add metadata tags to output files in MP4 and M4A format. The table below describes the scheme used to convert get_iplayer metadata into tags for downloaded programmes. The tag names were selected to match AtomicParsley parameter names.  Each tag is mapped, where possible, to the corresponding get_iplayer substitution parameter, AtomicParsley arg, MP4 atom.  The list of iTunes fields indicate where each tag will appear in the iTunes *Get Info* dialog.  Conversion rules specific to particular fields are indicated in the footnotes.  If you wish to experiment with variations, the conversion of get_iplayer metadata to tag values is encapsulated in the *Tagger::tags_from_metadata* subroutine.
 
 The TV* and hdvideo tags are written to video files only. The iTunes podcast-related tags are written when a `--tag-podcast` option is specified. All other tags are written to all files.
 
@@ -61,7 +45,7 @@ The TV* and hdvideo tags are written to video files only. The iTunes podcast-rel
 |keyword<sup>15</sup>|`<categories>`|`--keyword`|keyw|(Hidden):Podcast&#160;Keywords
 |podcastGUID<sup>15</sup>|`<player>`|`--podcastGUID`|egid|(Hidden):Podcast&#160;GUID
 
-1. Full list of substitution parameters may be found [here](documentation#substitution-parameters).
+1. Full list of substitution parameters may be found [here](subparams).
 
 2. *TV Show* if MP4/M4V, *Movie* if MP4/M4V and `<categories>` contains "Film", *Normal* otherwise
 
@@ -92,3 +76,24 @@ The TV* and hdvideo tags are written to video files only. The iTunes podcast-rel
 15. `--tag-podcast` required
 
 16. Uses same rules as genre [7]
+
+<a name="retag"></a>
+
+### Re-tagging files
+
+Metadata tags can be added (or re-added) to existing files with the `--tag-only` option. Use `--pid` to identify the programme whose metadata is to be used and `--tag-only-filename` to identify the file to modify.
+
+    get_iplayer --pid=b08h31x5 --tag-only --tag-only-filename="Weather_for_the_Week_Ahead_-_2017-03-13_b08h31x5_original.mp4"
+
+<a name="notes"></a>
+
+### Notes
+
+#### Obsolete AtomicParsley
+
+Some Linux/BSD distros ship obsolete versions of AtomicParsley. Tagging will likely fail on large files (>4GB) if you are using AtomicParsley < 0.94. See the [AtomicParsley Bitbucket repository](https://bitbucket.org/wez/atomicparsley) for instructions on building an up-to-date version. If you use Windows or macOS and follow the [installation instructions](installation), you will have an up-to-date build of AtomicParsley.
+
+#### Content Encoding
+
+The get_iplayer metadata is assumed to be encoded as UTF-8 and is then re-encoded as necessary for the different tagging applications.  This doesn't always hold true, so substitution characters may sometimes appear in the tags, particularly _lyrics_ or _longDescription_.
+
