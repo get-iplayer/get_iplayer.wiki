@@ -1,0 +1,42 @@
+## Subtitles
+
+**[Click here for all recording options](manpage#recording-options)** ([return to ToC](documentation))
+
+* [Examples](#subs-examples)
+* [Raw subtitles](#subs-raw)
+* [Subtitle colours](#subs-colours)
+
+<a name="subs-examples"></a>
+
+### Examples
+
+Record programme number 123 with subtitles (if available):
+
+    get_iplayer --subtitles --get 123
+
+A subtitle delay can be inserted (specified in milliseconds, here 5 secs):
+
+    get_iplayer --subtitles --suboffset 5000 --get 123
+
+(Re)download subtitles only (if available):
+
+    get_iplayer --subtitles-only --get 123
+
+<a name="subs-raw"></a>
+
+### Raw subtitles
+
+get_iplayer automatically converts subtitles to [SRT (SubRip text)](https://en.wikipedia.org/wiki/SubRip) format. You can retain the raw [TTML (Timed Text Markup Language)](https://en.wikipedia.org/wiki/Timed_Text_Markup_Language) file with `--subsraw`:
+
+    get_iplayer --subtitles --subsraw --get 123
+
+The TTML file will have a `.ttxt` extension.
+
+<a name="subs-colours"></a>
+
+### Subtitle colours
+
+get_iplayer places `<font>` tags in SRT output to retain the subtitle colours in the TTML original. If your media player cannot use `<font>` tags in SRT files, or you don't like colour subtitles, you can configure get_iplayer to always produce monochrome subtitles with:
+
+    get_iplayer --prefs-add --subs-mono
+
