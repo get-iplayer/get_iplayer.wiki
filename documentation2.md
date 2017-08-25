@@ -10,7 +10,7 @@
 * [Filenames and directories](filenames)
 * [PVR usage](pvr)
 * [External programs](utils)
-* [Metadata tagging](tagging2)
+* [Metadata tagging](tagging)
 * [Custom commands](custcmd)
 * Reference information
     * [Unix man page](manpage)
