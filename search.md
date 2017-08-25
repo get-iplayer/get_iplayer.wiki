@@ -2,10 +2,15 @@
 
 **[Click here for all search options](manpage#search-options)** ([return to ToC](documentation))
 
-* [Search examples](#search-examples) 
-* [Search strings as regular expressions](#search-strings-regex)
-* [Searching the Future Programme Schedule](#searching-the-future-programme-schedule)
-* [Searching the Recording History](#searching-the-recording-history)
+* [Search basics](#basics) 
+* [Search examples](#examples) 
+* [Search strings as regular expressions](#regex)
+* [Searching the Future Programme Schedule](#future)
+* [Searching the Recording History](#history)
+
+<a name="basics"></a>
+
+### Basics
 
 **NOTE: get_iplayer can only search for programmes that were broadcast on BBC linear services within the previous 30 days, even if some are available for more than 30 days on the iPlayer site. BBC Three programmes are not searchable. Old programmes that are still available after 30 days must be located on the iPlayer site and downloaded directly via PID or URL (see below).**
  
@@ -31,7 +36,7 @@ Format = index: name - episode, channel, pid
 
 The index number is intended as an easy-to-type way to indicate a programme to download (see [Recording](doc-record)). However, index numbers are not persistent. They are regenerated every time the cache is updated. You can also use `<pid>` for recording. The `<pid>` value is persistent across cache refreshes.
 
-<a name="search-examples"></a>
+<a name="examples"></a>
 
 ### Search examples
  
@@ -103,7 +108,7 @@ List all programme metadata and available recording modes for programme with ind
 
     get_iplayer --info 123
 
-<a name="search-strings-regex"></a>
+<a name="regex"></a>
 
 ### Search strings as regular expressions
 
@@ -127,7 +132,7 @@ To search for a programme whose complete name is a number, use a regular express
 
 On the command line, always quote search strings containing regular expressions.
 
-<a name="searching-the-future-programme-schedule"></a>
+<a name="future"></a>
 
 ### Searching the Future Programme Schedule
 
@@ -149,7 +154,7 @@ You cannot record a programme in the future but you can queue it in the PVR for 
 
     get_iplayer --pvr-queue 123
 
-<a name="searching-the-recording-history"></a>
+<a name="history"></a>
 
 ### Searching the Recording History
 
