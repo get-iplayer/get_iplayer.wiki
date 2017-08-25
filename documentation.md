@@ -6,7 +6,7 @@
 
 * [Searching](#searching)
 	* [Search examples](#search-examples) 
-	* [Search strings as regular expressions](#search-strings-regex")
+	* [Search strings as regular expressions](#search-strings-regex)
 * [Recording](#recording)
 	* [Recording with episode URL](#recording-url)
 	* [Recording with episode PID](#recording-pid)
