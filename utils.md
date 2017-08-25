@@ -2,7 +2,7 @@
 
 **[Click here for all external program options](manpage#external-program-options)** ([return to ToC](documentation))
 
-get_iplayer uses the ffmpeg and atomicparsley utilities to convert and tag output files as detailed **[here](modes#external-programs)**. The following options are used to specify the exact path so that get_iplayer knows where they are. If they are already in $PATH then there is no need to specify them:
+get_iplayer uses the ffmpeg and atomicparsley utilities to convert and tag output files as detailed **[here](modesref#external-programs)**. The following options are used to specify the exact path so that get_iplayer knows where they are. If they are already in $PATH then there is no need to specify them:
 
     --atomicparsley
     --ffmpeg
