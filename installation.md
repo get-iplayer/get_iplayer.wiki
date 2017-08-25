@@ -1,6 +1,6 @@
 ## get_iplayer Installation
 
-## Table of Contents
+# Table of Contents
 
 - [Source Code](#source-code)
 - Requirements
