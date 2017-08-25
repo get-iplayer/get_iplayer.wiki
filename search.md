@@ -14,7 +14,7 @@
 
 **NOTE: get_iplayer can only search for programmes that were broadcast on BBC linear services within the previous 30 days, even if some are available for more than 30 days on the iPlayer site. BBC Three programmes are not searchable. Old programmes that are still available after 30 days must be located on the iPlayer site and downloaded directly via PID or URL (see below).**
  
-get_iplayer performs searches against a local cache of the programme index it creates with data retrieved from BBC sites (see [Indexing and Caching](doc-cache)). After your first installation of get_iplayer, you must refresh the programme index cache each calendar week for a month in order to build up 30 days of listings. Once that is done, the 30-day buffer will be maintained as long as you refresh once per calendar week.
+get_iplayer performs searches against a local cache of the programme index it creates with data retrieved from BBC sites (see [Indexing and caching features](cache)). After your first installation of get_iplayer, you must refresh the programme index cache each calendar week for a month in order to build up 30 days of listings. Once that is done, the 30-day buffer will be maintained as long as you refresh once per calendar week.
 
 BBC schedule data is used for indexing TV programmes, which means:
 
@@ -34,7 +34,7 @@ Search output appears in this format:
 
 Format = index: name - episode, channel, pid 
 
-The index number is intended as an easy-to-type way to indicate a programme to download (see [Recording](doc-record)). However, index numbers are not persistent. They are regenerated every time the cache is updated. You can also use `<pid>` for recording. The `<pid>` value is persistent across cache refreshes.
+The index number is intended as an easy-to-type way to indicate a programme to download (see [Recording](record)). However, index numbers are not persistent. They are regenerated every time the cache is updated. You can also use `<pid>` for recording. The `<pid>` value is persistent across cache refreshes.
 
 <a name="examples"></a>
 
