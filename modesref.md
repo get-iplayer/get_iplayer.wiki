@@ -1,10 +1,24 @@
-## get_iplayer Recording Modes Reference
+## Recording modes reference
 
 **STOP**: You almost certainly do not need the reference information contained in this document. Most users only need to configure maximum recording quality, and then only if the defaults are not acceptable. Read the [Recording quality](modes) document instead and configure your maximum recording quality as described there. Only refer to this document if you need to know specifics for a particular recording mode or shortcut.
 
-### Modes
+**[Click here for all recording options](manpage#recording-options)** ([return to ToC](documentation))
+
+* [Recording modes](#modes)
+* [Shortcuts](#shortcuts)
+* [Recording mode options](#options)
+* [Recording mode details](#details)
+* [Shortcut expansions](#shortcut-expansions)
+* [Recording modes and CDNs](#cdns)
+* [External programs](#external-programs)
+
+<a name="modes"></a>
+
+### Recording modes
 
 BBC iPlayer makes programmes available in different streaming formats at multiple levels of video and audio quality. get_iplayer represents each combination of format and quality with an alphanumeric code, referred to as a "mode". The mode value is a combination of a stream type prefix and bit rate/video size suffix. You may have seen references to these: "hvf" + "hd" = "hvfhd", "dash" + "high" = "dafhigh", etc. You can find details of available recording modes [below](#mode-details), though in general you will not need to use them directly. Use shortcuts instead.
+
+<a name="shortcuts"></a>
 
 ### Shortcuts
 
@@ -40,8 +54,9 @@ The quality level is treated as a maximum. If a stream at the specified level is
 
 The mode shortcuts are used for the `--modes`, `--tvmode` and `--radiomode` options of the get_iplayer CLI (command-line interface), the **modes**, **tvmode** and **radiomode** options in your preferences or the **Recording Modes** field in the get_iplayer WPM (Web PVR Manager). Multiple shortcuts can be specified as a comma-delimited list, with multiple values being processed from left to right. NOTE: Do not insert spaces between mode values.
 
-<a name="mode-options"></a>
-## Recording Mode Options
+<a name="options"></a>
+
+### Recording mode options
 
 The recording quality for programmes is set by one of the mode options shown in the following table.  It is recommended that you set separate modes for radio and TV if you do not use the default values. If no type-specific mode (`--tvmode`, `--radiomode`) is defined, the `--modes` option (if supplied) will be used.  If you use the `--modes` option, take care to supply recording modes appropriate to the  type(s) of programmes you are downloading.  For example, using `--modes=hvfhd` in a command to download a radio programme will prevent the download from succeeding.
 
@@ -63,13 +78,15 @@ Recording modes are configured using the options below.
 |radiomode|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
 |tvmode|--tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hlsvhigh,hlsstd,hlsxstd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: worst,worse,vgood,better,best,dvf,hls,hvf (default=hlshd,hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow).
 
-<a name="mode-details"></a>
-## Recording Mode Details
+<a name="details"></a>
+
+### Recording mode details
 
 The characteristics for all recording modes are shown below for reference: [TV Modes](#tv-modes), [Radio Modes](#radio-modes)
 
 <a name="tv-modes"></a>
-### TV Modes
+
+#### TV Modes
 
 Below are representative values for recordings made with each of the TV recording modes. Streams are 25fps unless indicated otherwise.
 
@@ -93,7 +110,8 @@ Below are representative values for recordings made with each of the TV recordin
 |**hlsxstd**|HLS|H.264|640 x 360|25|416 kbps|AAC|96 kbps|516 kbps
 
 <a name="radio-modes"></a>
-### Radio Modes
+
+#### Radio Modes
 
 Below are representative values for recordings made with each of the radio recording modes.
 
@@ -111,11 +129,12 @@ Below are representative values for recordings made with each of the radio recor
 |**hlsaaclow**|HLS|AAC|48 kbps|UK and Intl
 
 <a name="shortcut-expansions"></a>
-## Shortcut Expansions
+
+### Shortcut Expansions
 
 The tables below detail how recording mode shortcuts (see [Recording quality](modes)) are expanded into lists of mode values.
 
-### TV Shortcuts
+#### TV Shortcuts
 
 TV shortcut expansions depend on whether or not you use the `--fps50` option, which includes 50fps streams where available.
 
@@ -178,7 +197,7 @@ TV shortcut expansions depend on whether or not you use the `--fps50` option, wh
 |**hlsworse**|hlsstd,hlsxstd
 |**hlsworst**|hlsxstd
 
-### Radio Shortcuts
+#### Radio Shortcuts
 
 |Shortcut|Modes
 |--------|-----
@@ -216,7 +235,9 @@ TV shortcut expansions depend on whether or not you use the `--fps50` option, wh
 |**hlsaacworse**|hlsaaclow
 |**hlsaacworst**|hlsaaclow
 
-## Modes and CDNs
+<a name="cdns"></a>
+
+### Recording modes and CDNs
 
 BBC iPlayer programmes may be available from more than one content distribution network (CDN).  A CDN is an external provider of media streaming services and infrastructure.  get_iplayer internally differentiates between available CDNs with a number appended to recording modes.  The metadata for a radio programme might show the following:
 
@@ -239,7 +260,8 @@ If one of the iPlayer CDNs is unavailable or performing poorly, you can exclude 
 **NOTE:** If a CDN serves both HTTPS and HTTP stream URLs, each will receive a different number appended to the mode. For example, dvfhd1 would refer to an HTTPS URL and dvfhd2 may refer to an HTTP URL, but both point to the same media stream from the same CDN. Similar streams from an additional CDN would dvfhd3 and dvfhd4, etc. In general, you do not need to worry about this since get_iplayer will try all available streams from all CDNs in turn.
 
 <a name="external-programs"></a>
-## External Programs
+
+### External programs
 
 The table below shows the external programmes required to convert and tag files produced from each combination of recording mode and output format used by get_iplayer.
 
