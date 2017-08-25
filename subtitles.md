@@ -2,11 +2,11 @@
 
 **[Click here for all recording options](manpage#recording-options)** ([return to ToC](documentation))
 
-* [Examples](#subs-examples)
-* [Raw subtitles](#subs-raw)
-* [Subtitle colours](#subs-colours)
+* [Examples](#examples)
+* [Raw subtitles](#raw)
+* [Subtitle colours](#colours)
 
-<a name="subs-examples"></a>
+<a name="examples"></a>
 
 ### Examples
 
@@ -22,7 +22,7 @@ A subtitle delay can be inserted (specified in milliseconds, here 5 secs):
 
     get_iplayer --subtitles-only --get 123
 
-<a name="subs-raw"></a>
+<a name="raw"></a>
 
 ### Raw subtitles
 
@@ -32,7 +32,7 @@ get_iplayer automatically converts subtitles to [SRT (SubRip text)](https://en.w
 
 The TTML file will have a `.ttxt` extension.
 
-<a name="subs-colours"></a>
+<a name="colours"></a>
 
 ### Subtitle colours
 
