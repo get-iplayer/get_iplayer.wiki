@@ -1,4 +1,6 @@
-## Metadata tagging
+## Metadata Tagging
+
+**[Click here for all metadata tagging options](manpage#tagging-options)** ([return to ToC](documentation))
 
 * [Tag scheme](#scheme)
 * [Re-tagging files](#retag)
