@@ -2,10 +2,10 @@
 
 **[Click here for all config options](manpage#config-options)** ([return to ToC](documentation))
 
-* [Saving options](#prefs-options)
-* [Option presets](#prefs-presets)
+* [Saving options](#options)
+* [Option presets](#presets)
 
-<a name="prefs-options"></a>
+<a name="options"></a>
 
 ### Saving options
 
@@ -67,7 +67,7 @@ The key and value are separated by a space. The option key is the option name wi
     fileprefix <name>-<episode>
     raw 1
 
-<a name="prefs-presets"></a>
+<a name="presets"></a>
 
 ### Option presets
 
