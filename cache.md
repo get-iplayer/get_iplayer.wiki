@@ -1,4 +1,4 @@
-## Indexing and caching features
+## Indexing and caching
 
 **[Click here for all config options](manpage#config-options)** ([return to ToC](documentation))
 
@@ -87,7 +87,7 @@ Index only Radio 4 (assumes `--type` in preferences includes "radio"). The regul
 
     get_iplayer --prefs-add --refresh-include="Radio 4$"
 
-You can also exclude/include channels by group. There are three groups for both TV and radio: "national", "regional" and "local". The contents of the groups can be found [here](doc-channels). Examples:
+You can also exclude/include channels by group. There are three groups for both TV and radio: "national", "regional" and "local". The contents of the groups can be found **[here](channels)**. Examples:
 
 Except for short-lived local news bulletins, there are very few unique programmes on local BBC One variants. They can be ignored with:
 
