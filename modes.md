@@ -1,6 +1,14 @@
 ## Recording quality
 
-### Modes
+**[Click here for all recording options](manpage#recording-options)** ([return to ToC](documentation))
+
+* [Recording modes](#modes)
+* [Configuring maximum recording quality](#config)
+* [Overriding configured maximum quality](#override)
+
+<a name="modes"></a>
+
+### Recording modes
 
 BBC iPlayer makes programmes available in different streaming formats at multiple levels of video and audio quality. get_iplayer represents each combination of format and quality with an alphanumeric code, referred to as a "mode".  You can find details of available recording modes in the [modes reference](modesref), though in general you will not need to use them directly. Most users will only need to configure the maximum recording quality for TV and radio programmes.
 
@@ -19,7 +27,8 @@ The quality is treated as a maximum. If a stream at the specified quality is not
 
 The quality levels are used for the `--modes`, `--tvmode` and `--radiomode` options of the get_iplayer CLI (command-line interface), the **modes**, **tvmode** and **radiomode** options in your preferences or the **Recording Modes** field in the get_iplayer WPM (Web PVR Manager).
 
-<a name="config-quality"></a>
+<a name="config"></a>
+
 ### Configuring maximum recording quality
 
 By default, get_iplayer will download the best quality available from the default mode list for the given programme type (TV or radio). If you are using the Web PVR Manager, you should remove any previous setting in the **Recording Modes** field in order to record with the default settings.
@@ -112,6 +121,8 @@ The `--fps50` option cannot be specified in the Web PVR Manager, but you can con
 |704x396|50|1.7 Mbps|`tvgood,radiobest`|50fps not available for all programmes at this size
 
 NOTE: Do not insert spaces between mode values
+
+<a name="override"></a>
 
 ### Overriding configured maximum quality
 
