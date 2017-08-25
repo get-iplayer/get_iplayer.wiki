@@ -2,13 +2,13 @@
 
 **[Click here for all display options](manpage#display-options)** ([return to ToC](documentation))
 
-* [Programme metadata](#info-metashow)
-* [Metadata files](#info-metafile)
-* [Thumbnail images](#info-thumb)
-* [Update multiple files](#info-multiple)
-* [Media stream info](#info-stream)
+* [Programme metadata](#metadata)
+* [Metadata files](#metafile)
+* [Thumbnail images](#thumb)
+* [Update multiple files](#multiple)
+* [Media stream info](#stream)
 
-<a name="info-metashow"></a>
+<a name="metadata"></a>
 
 ### Programme metadata
 
@@ -20,7 +20,7 @@ Display the programme metadata for PID b012hbg5:
 
     get_iplayer --info --pid=b012hbg5
 
-<a name="info-metafile"></a>
+<a name="metafile"></a>
 
 ### Metadata files
 
@@ -34,7 +34,7 @@ Save **only** the metadata for a programme into an XML file (but don't record th
 
     get_iplayer --metadata-only --metadata 123
 
-<a name="info-thumb"></a>
+<a name="thumb"></a>
 
 ### Thumbnail images
 
@@ -46,7 +46,7 @@ Save **only** the thumbnail(s) for a programme (but don't record the programme).
 
     get_iplayer --thumbnail-only 123
 
-<a name="info-multiple"></a>
+<a name="multiple"></a>
 
 ### Update multiple files
 
@@ -64,7 +64,7 @@ Get all subtitles for files that still exist (Note that you can only get subs if
 
     get_iplayer --subtitles-only --history --skipdeleted
 
-<a name="info-stream"></a>
+<a name="stream"></a>
 
 ### Media stream information
 
