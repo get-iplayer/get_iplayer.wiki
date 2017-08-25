@@ -1,4 +1,4 @@
-## get_iplayer Recording Quality
+## Recording quality
 
 ### Modes
 
