@@ -181,7 +181,11 @@ If you are attempting to install get_iplayer on a obsolete and unsupported versi
 
     cpanm HTML::Parser
 
-It must be version 3.71 or higher or else it will break on many BBC pages.
+It must be version 3.71 or higher or else it will break cache refresh. On 10.8 and lower you will need to install the latest version of the XML::LibXML module:
+
+    cpanm XML::LibXML
+
+It must be version 1.91 or higher or else it will break DASH media stream processing.
 
 <a name="external-programs"></a>
 #### External Programs
