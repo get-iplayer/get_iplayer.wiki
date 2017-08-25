@@ -2,6 +2,7 @@
 
 * [Searching for programmes](search)
 * [Recording programmes](record)
+* [Recording quality](modes)
 * [Indexing and caching](cache)
 * [Setting preferences](prefs)
 * [Using a web proxy](proxy)
