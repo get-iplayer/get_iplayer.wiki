@@ -2,11 +2,11 @@
 
 **[Click here for all output options](manpage#output-options)** ([return to ToC](documentation))
 
-* [Recording to specific directories](#file-output)
-* [Subdirectories](#file-subdir)
-* [Filenames](#file-names)
+* [Recording to specific directories](#output)
+* [Subdirectories](#subdir)
+* [Filenames](#prefix)
 
-<a name="file-output"></a>
+<a name="output"></a>
 
 ### Recording to Specific Directories
 
@@ -19,7 +19,7 @@ Override the above for all radio (or TV) programmes recorded:
     get_iplayer --get 12345 --outputradio="/home/user/recordings-radio/"
     get_iplayer --get 123 --outputtv="/home/user/recordings-tv/"
 
-<a name="file-subdir"></a>
+<a name="subdir"></a>
 
 ### Subdirectories
 
@@ -31,7 +31,7 @@ Create a custom subdirectory format with [substitution parameters](subparams):
 
     get_iplayer --get 123 --subdir --subdir-format="<nameshort>-<seriesnum>"
 
-<a name="file-names"></a>
+<a name="prefix"></a>
 
 ### Filenames
 
