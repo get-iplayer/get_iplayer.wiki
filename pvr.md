@@ -2,10 +2,10 @@
 
 **[Click here for all PVR options](manpage#pvr-options)** ([return to ToC](documentation))
 
-* [PVR basics](#pvr-basics)
-* [Scheduling the PVR](#pvr-sched)
+* [PVR basics](#basics)
+* [Scheduling the PVR](#schedule)
 
-<a name="pvr-basics"></a>
+<a name="basics"></a>
 
 ### PVR Basics
 
@@ -53,9 +53,7 @@ Run the PVR (this really should be added to a scheduler such as cron):
 
     get_iplayer --pvr
 
-<a name="scheduling-the-pvr"></a>
-
-<a name="pvr-sched"></a>
+<a name="schedule"></a>
 
 ### Scheduling the PVR
 
