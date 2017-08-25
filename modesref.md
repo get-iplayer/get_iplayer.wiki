@@ -1,6 +1,6 @@
 ## get_iplayer Recording Modes Reference
 
-**STOP**: You almost certainly do not need the reference information contained in this document. Most users only need to configure maximum recording quality, and then only if the defaults are not acceptable. Read the [Recording Quality](modes) documentation instead and configure your maximum recording quality as described there. Only refer to this document if you need to know specifics for a particular recording mode or shortcut.
+**STOP**: You almost certainly do not need the reference information contained in this document. Most users only need to configure maximum recording quality, and then only if the defaults are not acceptable. Read the [Recording quality](modes) document instead and configure your maximum recording quality as described there. Only refer to this document if you need to know specifics for a particular recording mode or shortcut.
 
 ### Modes
 
@@ -113,7 +113,7 @@ Below are representative values for recordings made with each of the radio recor
 <a name="shortcut-expansions"></a>
 ## Shortcut Expansions
 
-The tables below detail how recording mode shortcuts (see [Recording Quality](modes)) are expanded into lists of mode values.
+The tables below detail how recording mode shortcuts (see [Recording quality](modes)) are expanded into lists of mode values.
 
 ### TV Shortcuts
 
