@@ -2,12 +2,17 @@
 
 **[Click here for all recording options](manpage#recording-options)** ([return to ToC](documentation))
 
+* [Recording basics](#recording-basics)
 * [Recording with episode URL](#recording-url)
 * [Recording with episode PID](#recording-pid)
 * [Re-recording a programme](#recording-force)
 * [Recording alternate versions (audio described, signed)](#recording-versions)
 * [Recursive (series/brand) recording](#recording-recursive)
 * [Configuring recording quality](#recording-modes)
+
+<a name="recording-basics"></a>
+
+### Recording basics
 
 **NOTE: get_iplayer does not support downloading news/sport videos, other embedded media, archive sites, special collections, educational material, programme clips or any content other than whole episodes of programmes broadcast on BBC linear services within the previous 30 days, plus episodes of BBC Three programmes posted within the same period. It may be possible to download other content directly via PID or URL (see below), but such use is not supported.**
 
