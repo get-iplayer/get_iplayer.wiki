@@ -2,15 +2,17 @@
 
 **[Click Here for all output options](manpage#output-options)** ([return to ToC](documentation))
 
-* [Custom command basics](#custcmd-basics)
-* [Radio examples](#custcmd-radio)
-* [TV examples](#custcmd-tv)
-* [Metadata examples](#custcmd-metadata)
+* [Custom command basics](#basics)
+* [Radio examples](#radio)
+* [TV examples](#tv)
+* [Metadata examples](#metadata)
 
 ### get_iplayer NO LONGER SUPPORTS CONVERTING FILES TO CUSTOM FORMATS
 ### THE EXAMPLES GIVEN BELOW ARE NOT SUPPORTED IN ANY WAY
 ### DO NOT ASK FOR HELP IF YOU DO NOT UNDERSTAND THEM
 ### YOU ARE RESPONSIBLE FOR YOUR OWN FILE CONVERSIONS AND OTHER CUSTOM COMMANDS
+
+<a name="basics"></a>
 
 ### Basics
 
@@ -20,7 +22,7 @@ Use `--command` to run a custom user command using [substitution parameters](#su
 * Custom commands may be added to preferences, presets and pvr jobs for ease of reuse. 
 * You will find it helpful to first work out the syntax of your custom commands at a command prompt before using `--command{-tv,-radio}`. 
 
-<a name="custcmd-radio"></a>
+<a name="radio"></a>
 
 ### Radio examples
 
@@ -30,7 +32,7 @@ Use `--command` to run a custom user command using [substitution parameters](#su
 
 Examples of using custom commands to convert radio programmes to MP3 can be found **[here](aactomp3)**.
 
-<a name="custcmd-tv"></a>
+<a name="tv"></a>
 
 ### TV examples
 
@@ -105,7 +107,7 @@ Windows:
 
 	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -bsf:v h264_mp4toannexb -y \""<dir>/<fileprefix>.avi"\""
 
-<a name="custcmd-metadata"></a>
+<a name="metadata"></a>
 
 ### Metadata examples
 
