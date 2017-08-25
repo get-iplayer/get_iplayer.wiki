@@ -241,7 +241,7 @@ If one of the iPlayer CDNs is unavailable or performing poorly, you can exclude 
 <a name="external-programs"></a>
 ## External Programs
 
-The table below shows the external programmes required to download and - if applicable - convert and tag files produced from each combination of recording mode and output format used by get_iplayer.
+The table below shows the external programmes required to convert and tag files produced from each combination of recording mode and output format used by get_iplayer.
 
 **NOTE:** ffmpeg 3.0 or higher is required to remux **dvf** downloads. avconv and earlier versions of ffmpeg will not work.
 
