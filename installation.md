@@ -48,5 +48,3 @@ get_iplayer employs external programs to convert and tag media files:
 
 - [AtomicParsley](http://atomicparsley.sourceforge.net) - Metadata tagging for MP4 and M4A files.
 - [ffmpeg](http://ffmpeg.org) - Converts DASH audio/video, MPEG-TS, FLV files to MP4 and M4A.
-
-Details of how external programs are used can be found [here](modesref#external-programs).
