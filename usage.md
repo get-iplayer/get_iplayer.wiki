@@ -13,3 +13,6 @@ Linux/BSD/macOS users who installed a packaged version of get_iplayer may have a
 The full get_iplayer UNIX manual page listing all available options can be viewed **[here](manpage)**.
 
 A full list of all available options in command line and options file formats can be viewed **[here](options)**.
+
+Web PVR Manager users should click the **Help** button at the top right of the page to go **[here](webpvr)**.
+
