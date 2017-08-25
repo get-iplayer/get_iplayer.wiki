@@ -2,7 +2,7 @@
 
 * [Searching for programmes](search)
 * [Recording programmes](record)
-* [Indexing and caching features](cache)
+* [Indexing and caching](cache)
 * [Setting preferences](prefs)
 * [Using a web proxy](proxy)
 * [Subtitles](subtitles)
