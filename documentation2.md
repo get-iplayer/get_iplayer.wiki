@@ -17,8 +17,8 @@
 * [Metadata tagging](tagging)
 * [Custom commands](custcmd)
 * Reference information
-    * [Unix man page](manpage)
-    * [Options list](options)
     * [Substitution parameters](subparams)
     * [Channel groups](channels)
     * [Recording modes](modesref)
+    * [Unix man page](manpage)
+    * [Options list](options)
