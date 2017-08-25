@@ -1,0 +1,15 @@
+## Usage
+
+The full get_iplayer UNIX manual page listing all available options can be viewed **[here](manpage)**.
+
+A full list of all available options in command line and options file formats can be viewed **[here](options)**.
+
+get_iplayer itself can provide brief usage examples and descriptions of available options.  Because there are quite a few options, help listings are available at three levels of detail:
+
+	get_iplayer --help
+	get_iplayer --basic-help
+	get_iplayer --long-help
+
+Linux/BSD/macOS users who installed a packaged version of get_iplayer may have access to a manual page:
+
+	man get_iplayer
