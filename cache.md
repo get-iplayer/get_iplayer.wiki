@@ -2,12 +2,12 @@
 
 **[Click here for all config options](manpage#config-options)** ([return to ToC](documentation))
 
-* [Cache basics](#cache-basics)
-* [Programme types](#cache-progtype)
-* [Refreshing the cache](#cache-refresh)
-* [Filtering channels for indexing](#cache-filter)
+* [Cache basics](#basics)
+* [Programme types](#progtype)
+* [Refreshing the cache](#refresh)
+* [Filtering channels for indexing](#filter)
 
-<a name="cache-basics"></a>
+<a name="basics"></a>
 
 ### Cache basics
 
@@ -19,7 +19,7 @@ get_iplayer maintains a local cache of programme data indexed from BBC schedules
 - No programme is retained in the cache for longer than 30 days, regardless of how long it is available from the iPlayer site.
 - Whenever a cache file is updated, the previous version is now saved in your profile directory with `.old` appended to the file name. If you encounter any problems, you can restore the previous cache file by copying the `.old` backup over the current version.
 
-<a name="cache-progtype"></a>
+<a name="progtype"></a>
 
 ### Programme types
 
@@ -31,7 +31,7 @@ Or just radio programmes:
 
     get_iplayer --prefs-add --type=radio
 
-<a name="cache-refresh"></a>
+<a name="refresh"></a>
 
 ### Refreshing the cache
 
@@ -65,9 +65,7 @@ You can completely rebuild a new cache with:
 
 Omit the `--type` option to cache only TV programmes. Rebuilding your cache is a slow process.
 
-<a name="indexing-filtering-channels"></a>
-
-<a name="cache-filter"></a>
+<a name="filter"></a>
 
 ### Filtering channels for indexing
 
