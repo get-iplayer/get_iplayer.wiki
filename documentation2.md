@@ -11,7 +11,7 @@
 * [PVR usage](pvr)
 * [External programs](utils)
 * [Metadata tagging](tagging2)
-* [Custom Commands](custcmd)
+* [Custom commands](custcmd)
 * Reference information
     * [Unix man page](manpage)
     * [Options list](options)
