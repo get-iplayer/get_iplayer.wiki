@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Usage and invocation](usage)
+* [Usage](usage)
 * [Searching for programmes](search)
 * [Recording programmes](record)
 * [Recording quality](modes)
