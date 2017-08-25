@@ -45,7 +45,7 @@ The TV* and hdvideo tags are written to video files only. The iTunes podcast-rel
 |keyword<sup>15</sup>|`<categories>`|`--keyword`|keyw|(Hidden):Podcast&#160;Keywords
 |podcastGUID<sup>15</sup>|`<player>`|`--podcastGUID`|egid|(Hidden):Podcast&#160;GUID
 
-1. Full list of substitution parameters may be found [here](documentation#substitution-parameters).
+1. Full list of substitution parameters may be found [here](subparams).
 
 2. *TV Show* if MP4/M4V, *Movie* if MP4/M4V and `<categories>` contains "Film", *Normal* otherwise
 
