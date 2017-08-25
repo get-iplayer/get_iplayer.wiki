@@ -1,0 +1,179 @@
+## Recording programmes
+
+**[Click here for all recording options](manpage#recording-options)** ([return to ToC](documentation))
+
+* [Recording with episode URL](#recording-url)
+* [Recording with episode PID](#recording-pid)
+* [Re-recording a programme](#recording-force)
+* [Recording alternate versions (audio described, signed)](#recording-versions)
+* [Recursive (series/brand) recording](#recording-recursive)
+* [Configuring recording quality](#recording-modes)
+
+**NOTE: get_iplayer does not support downloading news/sport videos, other embedded media, archive sites, special collections, educational material, programme clips or any content other than whole episodes of programmes broadcast on BBC linear services within the previous 30 days, plus episodes of BBC Three programmes posted within the same period. It may be possible to download other content directly via PID or URL (see below), but such use is not supported.**
+
+In its simplest form, recording only requires you to add `--get` to your search command searches to record the matching programmes. You can also record single programs by PID or URL (see below).
+
+Record TV programme number 123 (index number from search results):
+
+    get_iplayer --get 123
+
+Record radio programme number 10123 (index number from search results):
+
+    get_iplayer --get 10123
+
+Record TV programme number 123 and save in `/home/user/TV-files/`:
+
+    get_iplayer --get 123 --output "/home/user/TV-files/"
+
+Record radio programme number 10123 and TV programme number 324:
+
+    get_iplayer --get 10123 324
+
+Record all radio programmes with  "Bells on Sunday" in name:
+
+    get_iplayer --type=radio --get "Bells on Sunday"
+
+Record all TV programmes with "blue peter" in name:
+
+    get_iplayer --get "blue peter"
+
+Record all TV programmes with "blue peter" in the title, plus programme index 123:
+
+    get_iplayer --get "blue peter" 123
+
+Record all programmes with 'hello' in the name, episode or description:
+
+    get_iplayer --long --get hello
+
+<a name="recording-url"></a>
+
+### Recording with episode URL
+ 
+If you cannot find a programme in get_iplayer search results, but it is available on the iPlayer site or iPlayer Radio site, you can download it directly using its episode URL (or episode PID - see below). The episode URL is the URL of the web page containing the media player for the specific episode of interest. In other words, it is the web page where you can actually play your programme.
+
+Record a radio programme using its episode URL on the iPlayer Radio site:
+
+    get_iplayer "http://www.bbc.co.uk/programmes/b07hfwrr"
+
+Record a TV programme using its episode URL on the iPlayer site:
+
+    get_iplayer "http://www.bbc.co.uk/iplayer/episode/b01sc0wf/Doctors_Series_15_Perfect/"
+
+get_iplayer detects that you have provided a URL, but you may also use the more explicit form with `--url`:
+
+    get_iplayer --url="http://www.bbc.co.uk/programmes/b07hfwrr"
+
+You can record multiple URLs:
+
+    get_iplayer --url="http://www.bbc.co.uk/programmes/b07hfwrr" --url="http://www.bbc.co.uk/programmes/b07hfwxx"
+
+<a name="recording-pid"></a>
+
+### Recording with episode PID
+
+See [BBC Programme Identifier](https://en.wikipedia.org/wiki/BBC_Programme_Identifier) for a description of PIDs.
+    
+You simply extract the PID from a programme's episode URL (see above):
+
+	get_iplayer --pid=b07hfwrr
+	get_iplayer --pid=b01sc0wf
+
+You do not need to use `--get` with `--pid`.
+
+There are several ways to download multiple PIDs.  For programmes from the last 30 days catalogued in the local index cache, you can explicitly match against the `pid` field (ignored by default) in the cache:
+
+    get_iplayer --get --fields=pid b012h9yn b012hbg5
+
+or you can use the `pid:` prefix to denote that your search terms are PIDs:
+
+    get_iplayer --get pid:b012h9yn pid:b012hbg5
+
+You can also bypass the index cache and record multiple PIDs with the `--pid` option:
+
+Comma-separated list
+
+    get_iplayer --pid=012h9yn,b012hbg5
+
+Multiple `--pid` options
+
+    get_iplayer --pid=b012h9yn --pid=b012hbg5
+
+<a name="recording-force"></a>
+
+### Re-recording a programme
+ 
+When a programme is successfully recorded, it is logged in the `download_history` file in get_iplayer's profile directory (`$HOME/.get_iplayer/options` or `%USERPROFILE%\.get_iplayer\options` in Windows). If a programme is in the download history it cannot be re-downloaded unless you explicitly use the `--force` option, e.g.:
+
+    get_iplayer --pid=b01sc0wf --force
+
+If an output file with exactly the same name already exists, `--force` will not overwrite it. You must also add the `--overwrite` option:
+
+    get_iplayer --pid b01sc0wf --force --overwrite
+
+Exercise caution when overwriting files.
+
+<a name="recording-versions"></a>
+
+### Recording alternate versions
+ 
+A single iPlayer programme episode may be available in several versions. For example, some TV programmes may be available with and without signing or audio description. Some programmes may be available in "original" and "editorial" versions, with the latter being edited after transmission. Some radio programmes may be available in "original" and "podcast" versions, with the latter having music clips removed or other edits made for podcast distribution. Use the `--versions` options to indicate the version you wish to download.
+
+Download a TV programme with audio description, with no download if a version with audio description is not available:
+
+    get_iplayer --get 123 --versions=audiodescribed
+
+Download a TV programme with signing, with no download if a version with signing is not available:
+
+    get_iplayer --get 123 --versions=signed
+
+Multiple versions may be specified as a comma-delimited list, with values being processed from left to right. get_iplayer will attempt to download the first version found.  
+
+Download a TV programme without audio description if a version *with* audio description is not available
+
+    get_iplayer --get 123 --versions=audiodescribed,default
+
+where "default" is used to indicate the first available version without audio description.
+
+Download the "original" version of a radio programme, but use the "editorial" version if the "original" version is not available:
+
+    get_iplayer --get 12345 --versions=original,editorial
+
+Download the "podcast" version of a radio programme, but use the "original" version if the "podcast" version is not available:
+
+    get_iplayer --get 12345 --versions=podcast,original
+
+Unless you require TV programmes with audio description or signing, you are unlikely to need `--versions`. The default version determined by get_iplayer is nearly always what you want.
+
+You can discover what versions of a programme are available by using the `--info` option:
+
+    get_iplayer --info 123 
+
+<a name="recording-recursive"></a>
+
+### Recursive (series/brand) recording
+
+PIDs can also reference brands or series as well as individual programme episodes. You can find the relevant PID in the brand/series home page URL. For example, the brand home page for Casualty is:
+
+<http://www.bbc.co.uk/programmes/b006m8wd>
+
+so the brand PID is 'b006m8wd'. The brand home page can usually be accessed via the "Programme website" link on iPlayer episode pages for TV programmes or the "Home" link on iPlayer Radio episode pages for radio programmes.
+
+get_iplayer can use brand/series PIDs to recursively download all episodes in the brand or series: 
+
+    get_iplayer --pid=b006m8wd --pid-recursive
+
+The value for `--pid` is the brand/series PID and `--pid-recursive` instructs get_iplayer to examine the brand/series metadata to pick out the associated episode PIDs and download them. If you are using a brand PID, be aware that programme clips will not be downloaded.
+
+Recursive recording of a brand/series will first print a list of the enclosed series/episodes. If you don't want to record the entire brand and cannot find a home page for a particular series, run the recursive recording in test mode:
+
+    get_iplayer --pid=b006m8wd --pid-recursive --test
+
+Type Ctrl+C to stop get_iplayer after the list of series and episodes has been printed. You can then pick out the PID for the desired series and use it with `--pid-recursive`
+
+<a name="recording-modes"></a>
+
+### Recording specific media streams or configuring maximum recording quality
+
+iPlayer programmes are streamed in several formats and quality levels.  However, you can also pick specific media streams or maximum quality levels for recording. See [Recording Quality](modes) for details.
+
+With default settings, get_iplayer will download the best quality stream for your programme. "Best" means "largest video size" for TV programmes and "highest audio bit rate" for radio programmes. However, you may prefer to use lower quality streams to save bandwidth and disk space. For example, HD TV downloaded with default settings requires 1GB+ per hour of video, so if that is too much for your needs you may wish to configure get_iplayer to restrict the maximum quality of downloads. See [Configuring maximum recording quality](modes#config-quality) in [Recording Quality](modes) for information. 
