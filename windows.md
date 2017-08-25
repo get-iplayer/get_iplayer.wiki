@@ -16,7 +16,7 @@ Before installation, close all running instances of get_iplayer, including any W
 
 ### Upgrading
 
-There is generally no need to uninstall the previous version of get_iplayer before uninstalling a new version. You can simply install over the previous version. However, if you prefer to uninstall and re-install, that should work just as well
+There is generally no need to uninstall the previous version of get_iplayer before installing a new version. You can simply install over the previous version. However, if you prefer to uninstall and re-install, that should work just as well
 
 ### Command-line Interface (CLI)
 
