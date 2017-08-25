@@ -1,6 +1,6 @@
 ## get_iplayer Documentation
 
-### Table of Contents
+# Table of Contents
 
 * [Usage](usage)
 * [Searching for programmes](search)
