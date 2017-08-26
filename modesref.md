@@ -2,7 +2,7 @@
 
 **STOP**: You almost certainly do not need the reference information contained in this document. Most users only need to configure maximum recording quality, and then only if the defaults are not acceptable. Read the [Recording quality](modes) document instead and configure your maximum recording quality as described there. Only refer to this document if you need to know specifics for a particular recording mode or shortcut.
 
-**[Click here for all recording options](manpage#recording-options)** ([return to ToC](documentation))
+**[Click here for all recording options](manpage#recording-options)** ([Return to ToC](documentation))
 
 * [Recording modes](#modes)
 * [Shortcuts](#shortcuts)
