@@ -1,4 +1,4 @@
-## macOS Installation
+## macOS installation
 
 ([Return to ToC](installation))
 
@@ -17,6 +17,7 @@
 - Do not mix Homebrew installation and manual installation. Pick one.
 
 <a name="upgrading"></a>
+
 ### Upgrading
 
 Special care must be taken if you are upgrading from a previous manual installation of get_iplayer to a Homebrew installation, or vice versa.
@@ -44,7 +45,8 @@ Special care must be taken if you are upgrading from a previous manual installat
 If upgrading like-for-like, see the upgrade notes below for Homebrew and manual installation.
 
 <a name="homebrew"></a>
-### Homebrew
+
+### Homebrew installation
 
 - **macOS 10.10 (Yosemite) or higher is now required for get_iplayer installation via Homebrew.**
 
@@ -68,7 +70,7 @@ With Homebrew itself installed, install get_iplayer with:
 
 Note that the get_iplayer Homebrew formula will install a private copy of the Mojolicious Perl module.
 
-#### Command-line Interface (CLI)
+#### Command-line interface (CLI)
 
 1. Run CLI at a command prompt with:
 
@@ -88,7 +90,7 @@ Note that the get_iplayer Homebrew formula will install a private copy of the Mo
 
 4. Stop the WPM by typing Ctrl-C.
 
-#### WPM Launcher script
+#### WPM launcher script
 
 You can use a shell script to launch the WPM server and your web browser together.
 
@@ -191,7 +193,8 @@ It must be version 3.71 or higher or else it will break cache refresh. On 10.8 a
 It must be version 1.91 or higher or else it will break DASH media stream processing.
 
 <a name="external-programs"></a>
-#### External Programs
+
+#### External programs
 
 1. Download AtomicParsley at: 
     
@@ -206,7 +209,7 @@ It must be version 1.91 or higher or else it will break DASH media stream proces
         sudo install -m 755 AtomicParsley ffmpeg /usr/local/bin
 
 <a name="cli"></a>
-#### Command-line Interface (CLI)
+#### Command-line interface (CLI)
 
 1. Download the latest release to working directory
 
@@ -243,7 +246,7 @@ It must be version 1.91 or higher or else it will break DASH media stream proces
 
 6. Stop the WPM by typing Ctrl-C.
 
-#### WPM Launcher script
+#### WPM launcher script
 
 You can use a shell script to launch the WPM server and your web browser together, as described above for Homebrew installation.
 
