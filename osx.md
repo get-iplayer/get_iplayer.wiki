@@ -4,8 +4,8 @@
 
 - [Before you begin](#before)
 - [Upgrading](#upgrading)
-- [Homebrew](#homebrew)
-- [Manual Installation](#manual)
+- [Homebrew installation](#homebrew)
+- [Manual installation](#manual)
 
 <a name="before"></a>
 
