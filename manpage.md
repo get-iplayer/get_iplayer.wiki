@@ -269,7 +269,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
 
 **--proxy, -p &lt;url&gt;**
-: Web proxy URL e.g. 'http://USERNAME:PASSWORD@SERVER:PORT&#39; or 'http://SERVER:PORT'.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
+: Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT &#39; or &#39;http://SERVER:PORT &#39;.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 
 **--radiomode &lt;mode&gt;,&lt;mode&gt;,...**
 : Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
@@ -595,7 +595,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 # AUTHOR
 
-get_iplayer was written by Phil Lewis &lt;iplayer2 (at sign) linuxcentre.net&gt; and is now maintained by the contributors at http://www.infradead.org/get_iplayer/html/get_iplayer.html
+get_iplayer was written by Phil Lewis &lt;iplayer2 (at sign) linuxcentre.net&gt; and is now maintained by the contributors at https://github.com/get-iplayer/get_iplayer
 
 This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org&gt; for the Debian project (but may be used by others).
 
