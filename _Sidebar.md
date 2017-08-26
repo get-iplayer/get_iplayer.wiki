@@ -1,29 +1,17 @@
 [Release Notes](releasenotes)
 
+[Known Issues](issues)
+
 [Installation](installation)
 
-[Usage and Examples](documentation)
+[Documentation](documentation)
 
 [FAQ List](faq)
 
-[Getting Help](help)
+[Tutorials](http://squarepenguin.co.uk/guides)
 
-[Support Forums and User Guides](http://squarepenguin.co.uk/forums)
+[Support Forums](http://squarepenguin.co.uk/forums)
 
-[Unix Manual Page](manpage)
+* All bug reports and feature requests should go to the support forums
 
-[Options List](options)
-
-[Recording Quality](modes)
-
-[Metadata Tagging](tagging)
-
-[Output File Naming](documentation#filenames-and-directories)
-
-[Using the PVR with cron](pvrcron)
-
-[Web PVR Manager Help](webpvr)
-
-[Contribute to get_iplayer](contribute)
-
-[Known Issues](issues)
+[Contribute](contribute)
