@@ -86,7 +86,7 @@ The characteristics for all recording modes are shown below for reference: [TV M
 
 <a name="tv-modes"></a>
 
-#### TV Modes
+#### TV modes
 
 Below are representative values for recordings made with each of the TV recording modes. Streams are 25fps unless indicated otherwise.
 
@@ -111,7 +111,7 @@ Below are representative values for recordings made with each of the TV recordin
 
 <a name="radio-modes"></a>
 
-#### Radio Modes
+#### Radio modes
 
 Below are representative values for recordings made with each of the radio recording modes.
 
@@ -130,11 +130,11 @@ Below are representative values for recordings made with each of the radio recor
 
 <a name="shortcut-expansions"></a>
 
-### Shortcut Expansions
+### Shortcut expansions
 
 The tables below detail how recording mode shortcuts (see [Recording quality](modes)) are expanded into lists of mode values.
 
-#### TV Shortcuts
+#### TV shortcuts
 
 TV shortcut expansions depend on whether or not you use the `--fps50` option, which includes 50fps streams where available.
 
@@ -197,7 +197,7 @@ TV shortcut expansions depend on whether or not you use the `--fps50` option, wh
 |**hlsworse**|hlsstd,hlsxstd
 |**hlsworst**|hlsxstd
 
-#### Radio Shortcuts
+#### Radio shortcuts
 
 |Shortcut|Modes
 |--------|-----

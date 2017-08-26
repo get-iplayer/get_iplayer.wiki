@@ -8,7 +8,7 @@
 
 <a name="output"></a>
 
-### Recording to Specific Directories
+### Recording to specific directories
 
 Use a specific directory for all programmes recorded:
 
@@ -49,7 +49,7 @@ Use an abbreviated format with first broadcast date instead of episode name:
 
     get_iplayer --get 123 --file-prefix="<name> - <firstbcastdate>"
 
-#### Valid Characters
+#### Valid characters
 
 All filenames and subdirectories are converted to ASCII-only with most punctuation removed. However, you can specify that whitespace be allowed (by default it is converted to '\_'):
 
@@ -73,7 +73,7 @@ This would produce a file prefix like "Dancing on the Edge.s01e01.Episode 1" for
 
 **NOTE:** This separator syntax is only useful with `<senum>` and `<episodeshort>` since all other metadata fields will almost always be populated.  The new syntax was implemented primarily to make it easier (along with the `--whitespace` option, if desired) to create output file names compatible with Kodi scrapers.
 
-#### Dates in Episode Names
+#### Dates in episode names
 
 Some programmes (EastEnders, for example) have episode names that contain only the date of broadcast in UK short format: dd/mm/yyyy.  The date will be interpolated into the name of the output file as yyyy-mm-dd.
 

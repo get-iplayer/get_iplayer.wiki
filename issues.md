@@ -1,4 +1,4 @@
-## Known Issues
+## get_iplayer Known Issues
 
 **2017-08-25:** With v3.02, XML::LibXML 1.91 is now the minimum version required for get_iplayer. Earlier versions will break DASH media stream processing, producing an error similar to "Not a HASH reference at /usr/local/bin/get_iplayer line 5354.". However, get_iplayer only checks for 1.70 or higher. That shouldn't be a problem unless you are using a Linux/OSX release that is end-of-life or is otherwise obsolete. If that is the case, create a local module library as described in install docs and install an updated version of XML::LibXML to override the system-supplied module.
 

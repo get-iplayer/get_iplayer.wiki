@@ -16,5 +16,5 @@ The get_iplayer UNIX manual page listing all available options can be viewed **[
 
 A full list of all available options in both command line and options file formats can be viewed **[here](options)**.
 
-Web PVR Manager users should click the **Help** button at the top right of the page to go **[here](webpvr)**.
+Web PVR Manager users should click the **Help** button at the top right of the user interface to go **[here](webpvr)**.
 

@@ -1,4 +1,4 @@
-## Channel Groups
+## Channel groups
 
 ([Return to ToC](documentation))
 

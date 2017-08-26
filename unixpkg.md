@@ -1,4 +1,4 @@
-## Linux/BSD Package Installation
+## Linux/BSD package installation
 
 ([Return to ToC](installation))
 

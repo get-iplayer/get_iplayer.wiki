@@ -2,18 +2,18 @@
 
 ## Table of Contents
 
-* [Basic Functions](#basic)
+* [Basic functions](#basic)
 * [Troubleshooting - Searching](#searching)
 * [Troubleshooting - Recording](#recording)
 * [Troubleshooting - Installation](#installation)
 * [Troubleshooting - Web PVR Manager](#wpm)
 * [Using outside UK or with VPN/proxy](#nonuk)
-* [Converting Files](#convert)
-* [Advanced Topics](#advanced)
+* [Converting files](#convert)
+* [Advanced topics](#advanced)
 
 <a name="basic"/>
 
-### Basic Functions
+### Basic functions
 
 #### How do I install get_iplayer on Linux/BSD/macOS/Windows?
 
@@ -147,15 +147,15 @@ get_iplayer supports downloading whole episodes of TV and radio programmes broad
     
 #### How do I record HD video for TV programmes?
 
-get_iplayer records HD video by default if it is available for a TV programme. See [Recording Quality](modes) for examples and more information on recording quality settings.
+get_iplayer records HD video by default if it is available for a TV programme. See [Recording quality](modes) for examples and more information on recording quality settings.
     
 #### I have a poor internet connection and I can't record HD video. How can I record lower-quality video?
 
-Specify lower-quality recording mode(s). See [Recording Quality](modes) for examples and more information on recording quality settings. For example, to limit TV programmes to the best available non-HD quality, use `--tvmode=better`.
+Specify lower-quality recording mode(s). See [Recording quality](modes) for examples and more information on recording quality settings. For example, to limit TV programmes to the best available non-HD quality, use `--tvmode=better`.
 
 #### I only listen to speech radio programmes and I don't like 320kbps audio. How can I record lower-quality audio?
 
-Specify lower-quality recording mode(s). See [Recording Quality](modes) for examples and more information on recording quality settings. For example, to limit radio programmes to no more than 128kbps, use `--radiomode=better`.
+Specify lower-quality recording mode(s). See [Recording quality](modes) for examples and more information on recording quality settings. For example, to limit radio programmes to no more than 128kbps, use `--radiomode=better`.
 
 #### What does it mean when I see the message "WARNING: No media streams found for requested programme versions and recording modes."?
 
@@ -233,7 +233,7 @@ Use of get_iplayer with any VPN/VPS/proxy - even if you are in the UK - is not s
  
 <a name="convert"/>
 
-### Converting Files
+### Converting files
 
 #### How do I convert a radio programme into an MP3 file?
 
@@ -249,7 +249,7 @@ The best solution is to use a separate media converter utility on your downloade
 
 <a name="advanced"/>
 
-### Advanced Topics
+### Advanced topics
 
 #### Why does it take so long to update the programme index cache?
 

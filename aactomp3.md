@@ -1,9 +1,11 @@
-### get_iplayer NO LONGER SUPPORTS CONVERTING FILES TO MP3
-### THE EXAMPLES GIVEN BELOW ARE NOT SUPPORTED IN ANY WAY
-### DO NOT ASK FOR HELP IF YOU DO NOT UNDERSTAND THEM
-### YOU ARE RESPONSIBLE FOR YOUR OWN MP3 FILE CONVERSIONS
-
 ## Convert radio programmes to MP3
+
+```
+get_iplayer NO LONGER SUPPORTS CONVERTING FILES TO MP3
+THE EXAMPLES GIVEN BELOW ARE NOT SUPPORTED IN ANY WAY
+DO NOT ASK FOR HELP IF YOU DO NOT UNDERSTAND THEM
+YOU ARE RESPONSIBLE FOR YOUR OWN MP3 FILE CONVERSIONS
+```
 
 Use `--command-radio` to run a [custom user command](documentation#custom-commands) using [substitution parameters](documentation#substitution-parameters) after a successful recording of a radio programme. This facility can be used to convert radio programmes to MP3, replacing the functionality formerly supplied by the `--aactomp3` and `--mp3vbr` options. This requires a version of ffmpeg built with libmp3lame.
 

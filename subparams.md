@@ -1,4 +1,4 @@
-## Substitution Parameters
+## Substitution parameters
 
 ([Return to ToC](documentation))
 

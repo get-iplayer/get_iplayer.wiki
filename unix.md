@@ -1,12 +1,12 @@
-## Linux/BSD Installation
+## Linux/BSD installation
 
 ([Return to ToC](installation))
 
 - [Perl](#perl)
-	- [Packaged Modules](#perl-packaged)
+	- [Packaged modules](#perl-packaged)
 	- [local::lib](#perl-locallib)
-- [External Programs](#external-programs)
-- [Command-line Interface (CLI)](#cli)
+- [External programs](#external-programs)
+- [Command-line interface (CLI)](#cli)
 - [Web PVR Manager (WPM)](#wpm)
 
 <a name="perl"></a>
@@ -15,7 +15,7 @@
 Perl is part of the base system for most Linux/BSD distros.  If not, it will almost certainly be available in your system's package repositories.
 
 <a name="perl-packaged"></a>
-#### Packaged Modules
+#### Packaged modules
 
 Perl modules required by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distros.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case. The package names for the `LWP`, `LWP::Protocol::https`,   `Mojolicious` and `XML::LibXML` modules in some different distros are:
 
@@ -59,7 +59,7 @@ After your local library is set up, you can install modules with `cpanm Module::
     cpanm LWP LWP::Protocol::https Mojolicious XML::LibXML CGI
 
 <a name="external-programs"></a>
-### External Programs
+### External programs
 
 The external programs used by get_iplayer should be available in the package repositories for your system. The package name will usually be the same as the program itself, though not always. For example, to install the external programs for get_iplayer in Arch Linux:
 
@@ -87,7 +87,7 @@ A few distros do not have packaged versions of all the necessary external progra
 **NOTE**: Raspbian users should **NOT** install AtomicParsley from default repositories. Use the  [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk) instead.
 
 <a name="cli"></a>
-### Command-line Interface (CLI)
+### Command-line interface (CLI)
 
 1. Download the latest release to working directory
 

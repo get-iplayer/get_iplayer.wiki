@@ -134,7 +134,7 @@ On the command line, always quote search strings containing regular expressions.
 
 <a name="future"></a>
 
-### Searching the Future Programme Schedule
+### Searching the future programme schedule
 
 It is possible to index, search and queue recordings for specific programmes that have not yet been made available. This is currently only available for BBC TV and radio programmes up to 14 days in advance. Note that some of the programmes in the BBC schedules are never released on iPlayer and therefore will never get recorded even if you can find them in the search results. Note that indexing can take quite a bit longer with `--refresh-future` specified.
 
@@ -156,9 +156,9 @@ You cannot record a programme in the future but you can queue it in the PVR for 
 
 <a name="history"></a>
 
-### Searching the Recording History
+### Searching the recording history
 
-The recording history is a text database of the programmes you have recorded since you started using get_iplayer. Its primary purpose is to prevent get_iplayer from downloading the same programme more than once. You can search the recordings history much like the normal programme types.
+The recording history is a text database of the programmes you have recorded since you started using get_iplayer. Its primary purpose is to prevent get_iplayer from downloading the same programme more than once. You can search the recordings history much like the normal programme types. The history is stored in a file named `download_history` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\<username>\.get_iplayer` for Windows.
 
 Search for "Doctor Who" in the history
 

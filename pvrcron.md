@@ -4,7 +4,7 @@ Now is the time to set up get\_iplayer to act as a PVR (you know Sky+, TiVo, ser
 
 Here is a quick guide to setting it up. I'm assuming you have downloaded and installed get\_iplayer as described **[here](installation)**.
 
-### Setting up a PVR Search
+### Setting up a PVR search
 
 Use get\_iplayer to search for the programme you wish to have downloaded. You can search based on the programme name (and can also limit to specific channels and categories etc). In my example I want to get the upcoming TV episodes of *Doctor Who* so I just type this:
 
@@ -43,7 +43,7 @@ If you want to list all the searches that you have saved just run:
 
 If you want to do some more advanced searches you might want to read [this guide](documentation) for examples.
 
-### Getting the PVR to run Automatically
+### Getting the PVR to run automatically
 
 There is one more thing you need to do to get the downloads to happen automatically. You only need to set this up once. You must ensure that this command runs on your PC on a regular basis:
 

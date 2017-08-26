@@ -1,16 +1,16 @@
-[Release Notes](releasenotes)
+[Release notes](releasenotes)
 
-[Known Issues](issues)
+[Known issues](issues)
 
 [Installation](installation)
 
 [Documentation](documentation)
 
-[FAQ List](faq)
+[FAQ list](faq)
 
 [Tutorials](http://squarepenguin.co.uk/guides)
 
-[Support Forums](http://squarepenguin.co.uk/forums)
+[Support forums](http://squarepenguin.co.uk/forums)
 
 * All bug reports and feature requests should go to the support forums
 
