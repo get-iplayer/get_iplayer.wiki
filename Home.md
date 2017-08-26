@@ -1,4 +1,4 @@
-## get_iplayer Documentation
+## get_iplayer Wiki
 
 [Release Notes](releasenotes)
 
