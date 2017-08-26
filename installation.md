@@ -5,7 +5,7 @@
 - [Source code](#source-code)
 - Requirements
 	- [Perl](#perl)
-	- [External Programs](#external-programs)
+	- [External programs](#external-programs)
 - Linux/BSD
     - [Manual installation](unix)
     - [Package installation](unixpkg)
@@ -44,7 +44,7 @@ Users of Perl 5.22 and higher must install the CGI module separately to use the 
 
 <a name="external-programs"></a>
 
-#### External Programs
+#### External programs
 
 get_iplayer employs external programs to convert and tag media files:
 
