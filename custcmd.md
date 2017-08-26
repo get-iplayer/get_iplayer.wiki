@@ -5,7 +5,7 @@
 ### DO NOT ASK FOR HELP IF YOU DO NOT UNDERSTAND THEM
 ### YOU ARE RESPONSIBLE FOR YOUR OWN FILE CONVERSIONS AND OTHER CUSTOM COMMANDS
 
-**[Click Here for all output options](manpage#output-options)** ([return to ToC](documentation))
+**[Click Here for all output options](manpage#output-options)** ([Return to ToC](documentation))
 
 * [Custom command basics](#basics)
 * [Radio examples](#radio)
