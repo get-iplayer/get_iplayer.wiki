@@ -1,4 +1,4 @@
-## Windows Installation
+## Windows installation
 
 ([Return to ToC](installation))
 
