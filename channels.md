@@ -1,6 +1,6 @@
 ## Channel Groups
 
-([return to ToC](documentation))
+([Return to ToC](documentation))
 
 The contents of the "national", "regional" and "local" channel groups for TV and radio (used for [filtering channels in the programme index cache](cache#cache-filter)) are shown below.
 
