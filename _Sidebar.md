@@ -1,7 +1,5 @@
 [Release notes](releasenotes)
 
-[Known issues](issues)
-
 [Installation](installation)
 
 [Documentation](documentation)
@@ -15,3 +13,5 @@
 * All bug reports and feature requests should go to the support forums
 
 [Contribute](contribute)
+
+[Known issues](issues)
