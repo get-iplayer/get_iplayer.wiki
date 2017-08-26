@@ -11,10 +11,9 @@
     - [Package Installation](unixpkg)
 - [macOS](osx)
 - [Windows](windows)
-- [Development Version](gipdev)
-
 
 <a name="source-code"></a>
+
 ## Source Code
 
 The source code for the latest get_iplayer release can be downloaded as a tarball or zip archive from:
@@ -22,11 +21,13 @@ The source code for the latest get_iplayer release can be downloaded as a tarbal
 <https://github.com/get-iplayer/get_iplayer/releases/latest>
 
 <a name="requirements"></a>
+
 ## Requirements
 
 get_iplayer runs on Linux/BSD (numerous distros supported), macOS (10.10+) and Windows (7/8/10 - XP/Vista not supported).
 
 <a name="perl"></a>
+
 ### Perl
 
 * Perl 5.10.1+ is required
@@ -42,6 +43,7 @@ Perl modules (with dependencies) required for get_iplayer:
 Users of Perl 5.22 and higher must install the CGI module separately to use the Web PVR Manager.
 
 <a name="external-programs"></a>
+
 ### External Programs
 
 get_iplayer employs external programs to convert and tag media files:
