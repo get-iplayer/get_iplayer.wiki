@@ -1,11 +1,26 @@
 ## Windows Installation
 
-**NOTE:** 
+([Return to ToC](installation))
+
+* [Before you begin](#before)
+* [Installing](#installer)
+* [Upgrading](#upgrade)
+* [Command line interface](#cli)
+* [Web PVR Manager](#wpm)
+* [Installation notes](#notes)
+
+<a name="before"></a>
+
+### Before you begin
+
 - Windows 7 is the minimum version supported by the get_iplayer developer - **Windows XP and Vista are not supported**
 - The bundled version of ffmpeg does not work on earlier Windows versions
 - You must replace the bundled version of ffmpeg in order to convert output files to MP4 and add metadata tags
 
 <a name="installer"></a>
+
+### Installing
+
 Windows users should install get_iplayer with the provided installer.  Download the latest version from:
 
 <https://github.com/get-iplayer/get_iplayer_win32/releases/latest>
@@ -14,11 +29,15 @@ The installer includes all necessary dependencies: AtomicParsley, ffmpeg and a c
 
 Before installation, close all running instances of get_iplayer, including any Web PVR Manager server window that is open.
 
+<a name="upgrade"></a>
+
 ### Upgrading
 
 There is generally no need to uninstall the previous version of get_iplayer before installing a new version. You can simply install over the previous version. However, if you prefer to uninstall and re-install, that should work just as well
 
-### Command-line Interface (CLI)
+<a name="cli"></a>
+
+### Command-line interface (CLI)
 
 1. Start the installer and follow the wizard steps in the usual manner. There are no user-selectable options in the installer. Once you agree to the licence, an "All Users" installation will be performed, with get_iplayer installed into `C:\Program Files\get_iplayer` (`C:\Program Files (x86)\get_iplayer` on 64-bit Windows).
 
@@ -32,6 +51,8 @@ run get_iplayer commands there.
 4. The default location for recorded programmes is the `iPlayer Recordings` folder on your Windows desktop. If get_iplayer cannot locate your desktop folder, it will download into your working directory. If you wish to use a custom location, set it in your get_iplayer preferences. For example:
 
 		get_iplayer --prefs-add --output "D:\iplayer"
+
+<a name="wpm"></a>
 
 ### Web PVR Manager (WPM)
 
@@ -48,6 +69,8 @@ The WPM is installed along with the CLI.
 3. After the WPM has opened in your browser, select the programme types you wish to index (e.g., BBC TV, BBC Radio), then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed.
 
 4. Stop the WPM by closing the console window where it is running.
+
+<a name="notes"></a>
 
 ### Notes
 
