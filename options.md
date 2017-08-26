@@ -1,5 +1,7 @@
 ## get_iplayer Options
 
+([Return to ToC](documentation))
+
 ## Table of Contents
 
 * [Search Options](#search-options)
@@ -24,7 +26,7 @@
 
 <a id="search-options"></a>
 
-## Search Options
+### Search Options
 
 |Command line|Options file|Description|
 |------------|------------|-----------|
@@ -46,7 +48,7 @@
 
 <a id="display-options"></a>
 
-## Display Options
+### Display Options
 
 |Command line|Options file|Description|
 |------------|------------|-----------|
@@ -81,7 +83,7 @@
 
 <a id="recording-options"></a>
 
-## Recording Options
+### Recording Options
 
 |Command line|Options file|Description|
 |------------|------------|-----------|
@@ -114,7 +116,7 @@
 
 <a id="output-options"></a>
 
-## Output Options
+### Output Options
 
 |Command line|Options file|Description|
 |------------|------------|-----------|
@@ -147,7 +149,7 @@
 
 <a id="pvr-options"></a>
 
-## PVR Options
+### PVR Options
 
 |Command line|Options file|Description|
 |------------|------------|-----------|
@@ -165,7 +167,7 @@
 
 <a id="config-options"></a>
 
-## Config Options
+### Config Options
 
 |Command line|Options file|Description|
 |------------|------------|-----------|
@@ -200,7 +202,7 @@
 
 <a id="external-program-options"></a>
 
-## External Program Options
+### External Program Options
 
 |Command line|Options file|Description|
 |------------|------------|-----------|
@@ -212,7 +214,7 @@
 
 <a id="tagging-options"></a>
 
-## Tagging Options
+### Tagging Options
 
 |Command line|Options file|Description|
 |------------|------------|-----------|
@@ -228,7 +230,7 @@
 
 <a id="misc-options"></a>
 
-## Misc Options
+### Misc Options
 
 |Command line|Options file|Description|
 |------------|------------|-----------|
@@ -242,7 +244,7 @@
 
 <a id="deprecated-options"></a>
 
-## Deprecated Options
+### Deprecated Options
 
 |Command line|Options file|Description|
 |------------|------------|-----------|

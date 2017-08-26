@@ -1,6 +1,8 @@
 ## get_iplayer Unix Manual Page
 
-# Table of Contents
+([Return to ToC](documentation))
+
+## Table of Contents
 
 * [NAME](#name)
 
@@ -36,13 +38,13 @@
 
 <a id="name"></a>
 
-# NAME
+### NAME
 
 get_iplayer - Stream Recording tool and PVR for BBC iPlayer
 
 <a id="synopsis"></a>
 
-# SYNOPSIS
+### SYNOPSIS
 
 get_iplayer [&lt;options&gt;] [&lt;regex|index&gt; ...]
 
@@ -56,7 +58,7 @@ get_iplayer --refresh [--type=&lt;type&gt; &lt;options&gt;]
 
 <a id="description"></a>
 
-# DESCRIPTION
+### DESCRIPTION
 
 get_iplayer lists, searches and records BBC iPlayer TV and radio programmes.
 
@@ -70,12 +72,12 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 <a id="options"></a>
 
-# OPTIONS
+### OPTIONS
 
 
 <a id="search-options"></a>
 
-## Search Options
+#### Search Options
 
 
 **--available-since &lt;hours&gt;**
@@ -125,7 +127,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 <a id="display-options"></a>
 
-## Display Options
+#### Display Options
 
 
 **--conditions**
@@ -214,7 +216,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 <a id="recording-options"></a>
 
-## Recording Options
+#### Recording Options
 
 
 **--attempts &lt;number&gt;**
@@ -269,7 +271,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
 
 **--proxy, -p &lt;url&gt;**
-: Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT &#39; or &#39;http://SERVER:PORT &#39;.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
+: Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 
 **--radiomode &lt;mode&gt;,&lt;mode&gt;,...**
 : Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
@@ -297,7 +299,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 <a id="output-options"></a>
 
-## Output Options
+#### Output Options
 
 
 **--command, -c &lt;command&gt;**
@@ -380,7 +382,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 <a id="pvr-options"></a>
 
-## PVR Options
+#### PVR Options
 
 
 **--comment &lt;string&gt;**
@@ -418,7 +420,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 <a id="config-options"></a>
 
-## Config Options
+#### Config Options
 
 
 **--cache-rebuild**
@@ -507,7 +509,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 <a id="external-program-options"></a>
 
-## External Program Options
+#### External Program Options
 
 
 **--atomicparsley &lt;path&gt;**
@@ -527,7 +529,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 <a id="tagging-options"></a>
 
-## Tagging Options
+#### Tagging Options
 
 
 **--no-artwork**
@@ -559,7 +561,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 <a id="misc-options"></a>
 
-## Misc Options
+#### Misc Options
 
 
 **--encoding-console-in &lt;name&gt;**
@@ -585,7 +587,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 <a id="deprecated-options"></a>
 
-## Deprecated Options
+#### Deprecated Options
 
 
 **--no-index-concurrent**
@@ -593,15 +595,15 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 <a id="author"></a>
 
-# AUTHOR
+### AUTHOR
 
-get_iplayer was written by Phil Lewis &lt;iplayer2 (at sign) linuxcentre.net&gt; and is now maintained by the contributors at https://github.com/get-iplayer/get_iplayer
+get_iplayer was written by Phil Lewis &lt;iplayer2 (at sign) linuxcentre.net&gt; and is now maintained by the contributors at http://www.infradead.org/get_iplayer/html/get_iplayer.html
 
 This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org&gt; for the Debian project (but may be used by others).
 
 <a id="copyright-notice"></a>
 
-# COPYRIGHT NOTICE
+### COPYRIGHT NOTICE
 
 get_iplayer v3.02, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
