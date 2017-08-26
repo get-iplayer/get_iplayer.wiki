@@ -1,6 +1,6 @@
 ## Subtitles
 
-**[Click here for all recording options](manpage#recording-options)** ([return to ToC](documentation))
+**[Click here for all recording options](manpage#recording-options)** ([Return to ToC](documentation))
 
 * [Examples](#examples)
 * [Raw subtitles](#raw)
