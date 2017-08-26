@@ -1,4 +1,4 @@
-## Usage
+## Usage and getting help
 
 get_iplayer itself can provide brief usage examples and descriptions of available options.  Because there are quite a few options, help listings are available at three levels of detail:
 
@@ -10,9 +10,9 @@ Linux/BSD/macOS users who installed a packaged version of get_iplayer may have a
 
 	man get_iplayer
 
-The full get_iplayer UNIX manual page listing all available options can be viewed **[here](manpage)**.
+The get_iplayer UNIX manual page listing all available options can be viewed **[here](manpage)**.
 
-A full list of all available options in command line and options file formats can be viewed **[here](options)**.
+A full list of all available options in both command line and options file formats can be viewed **[here](options)**.
 
 Web PVR Manager users should click the **Help** button at the top right of the page to go **[here](webpvr)**.
 
