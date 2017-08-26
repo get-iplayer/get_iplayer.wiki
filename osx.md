@@ -1,17 +1,20 @@
 ## macOS Installation
 
+([Return to ToC](installation))
+
+- [Before you begin](#before)
+- [Upgrading](#upgrading)
+- [Homebrew](#homebrew)
+- [Manual Installation](#manual)
+
+<a name="before"></a>
+
 ### Before you begin
 
 - Only macOS 10.10 (Yosemite) or higher is supported
 - If you are upgrading from a previous version, read the "Upgrading" section before installing.
 - Only macOS system Perl is supported for use with get_iplayer. If you use perlbrew, plenv, ActivePerl, MacPorts Perl, Homebrew Perl, etc., you are responsible for configuring it correctly and installing the modules required by get_iplayer.
 - Do not mix Homebrew installation and manual installation. Pick one.
-
-### Installation options
-
-- [Upgrading](#upgrading)
-- [Homebrew](#homebrew)
-- [Manual Installation](#manual)
 
 <a name="upgrading"></a>
 ### Upgrading
