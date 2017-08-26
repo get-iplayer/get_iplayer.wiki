@@ -1,6 +1,6 @@
 ## Indexing and caching
 
-**[Click here for all config options](manpage#config-options)** ([return to ToC](documentation))
+**[Click here for all config options](manpage#config-options)** ([Return to ToC](documentation))
 
 * [Cache basics](#basics)
 * [Programme types](#progtype)
