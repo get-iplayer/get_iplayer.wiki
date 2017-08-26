@@ -1,6 +1,6 @@
 ## Substitution Parameters
 
-([return to ToC](documentation))
+([Return to ToC](documentation))
 
 The following substitution parameters are available to certain options such as `--command` and `--fileprefix`. They are expanded into the corresponding values for the current programme begin recorded. Preview the values for a specific programme with `--info`.
 
