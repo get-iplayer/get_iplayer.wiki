@@ -1,6 +1,6 @@
 ## Using a proxy
 
-**[Click here for all recording options](manpage#recording-options)** ([return to ToC](documentation))
+**[Click here for all recording options](manpage#recording-options)** ([Return to ToC](documentation))
 
 If you are behind a proxy server you can use the following to specify it for use with get_iplayer:
 
