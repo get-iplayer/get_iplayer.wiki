@@ -1,6 +1,6 @@
 ## PVR usage
 
-**[Click here for all PVR options](manpage#pvr-options)** ([return to ToC](documentation))
+**[Click here for all PVR options](manpage#pvr-options)** ([Return to ToC](documentation))
 
 * [PVR basics](#basics)
 * [Scheduling the PVR](#schedule)
