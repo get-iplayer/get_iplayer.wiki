@@ -4,7 +4,7 @@
 
 - **Packagers**: get_iplayer no longer uses the XML::Simple Perl module, so you may remove it from your package dependencies.
 - Added support for World Service programme PIDs beginning with "w". These WS programmes released since 11 Aug could not be downloaded because their PIDs were not recognised by get_iplayer.
-- Added `--throttle=N` option (where N is in Mibit/s) to restrict bandwith usage during media file downloaded. Value may be < 1.0.
+- Added `--throttle=N` option (where N is in Mibit/s) to restrict bandwith usage during media file download. Value may be < 1.0.
 - HTTPS media URLs are no longer used by default. They are duplicates of HTTP URLs and thus may unnecessarily slow download initialisation. Use `--include-https` to bring them back.
 - It is no longer necessary to specify "general" as the value of the `--metadata` option. You only need to use `--metadata`. Since "general" is the only valid value, get_iplayer now fills it in for you.
 - Removed `--ffmpeg-verbose` option in favour of more general-purpose `--ffmpeg-loglevel` option, which allows setting the logging level for ffmpeg during conversion of downloaded files to MP4, e.g., `--ffmpeg-loglevel=verbose`. See ffmpeg documentation for permissible values. Default level is "fatal". This option is only useful for debugging problems with ffmpeg, so you almost certainly will never need to use it.
