@@ -1,5 +1,7 @@
 ## Linux/BSD Installation
 
+([Return to ToC](installation))
+
 - [Perl](#perl)
 	- [Packaged Modules](#perl-packaged)
 	- [local::lib](#perl-locallib)
