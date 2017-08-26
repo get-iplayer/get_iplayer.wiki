@@ -1,5 +1,7 @@
 ## Usage and getting help
 
+([return to ToC](documentation))
+
 get_iplayer itself can provide brief usage examples and descriptions of available options.  Because there are quite a few options, help listings are available at three levels of detail:
 
 	get_iplayer --help
