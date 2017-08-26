@@ -7,6 +7,7 @@
 * [Troubleshooting - Recording](#recording)
 * [Troubleshooting - Installation](#installation)
 * [Troubleshooting - Web PVR Manager](#wpm)
+* [Using outside UK or with VPN/proxy](#nonuk)
 * [Converting Files](#convert)
 * [Advanced Topics](#advanced)
 
@@ -156,14 +157,6 @@ Specify lower-quality recording mode(s). See [Recording Quality](modes) for exam
 
 Specify lower-quality recording mode(s). See [Recording Quality](modes) for examples and more information on recording quality settings. For example, to limit radio programmes to no more than 128kbps, use `--radiomode=better`.
 
-#### I am outside the UK and I can't record a programme. What can I do?
-
-Use of get_iplayer outside the UK is not supported, with the exception of downloading lower-quality (96k and 48k) radio programmes that are available to international users. Do not ask for help downloading TV programmes or higher-quality (320k and 128k) radio programmes from outside the UK. Do not discuss methods to circumvent BBC geoblocking in get_iplayer forums. It doesn't matter what VPN/VPS/proxy you use - you may find yourself blocked by the BBC, and get_iplayer can do nothing about it.
-
-#### I am in the UK, but I am using a VPN, VPS, HTTP proxy or DNS proxy and I can't record a programme. What can I do?
-
-Use of get_iplayer with any VPN/VPS/proxy - even if you are in the UK - is not supported. If the BBC has blocked your VPN/VPS/proxy even though you are in the UK, there is nothing get_iplayer can do about it. If your VPN/VPS/proxy is causing download problems, there is nothing get_iplayer can do to work around them.
- 
 #### What does it mean when I see the message "WARNING: No media streams found for requested programme versions and recording modes."?
 
 - Are you outside the UK? get_iplayer attempts to detect when the BBC is blocking you, but it doesn't always work. If not, get_iplayer will see that no streams are available, but it cannot know the reason, so only the above message will be displayed.
@@ -226,6 +219,18 @@ Upgrade to get_iplayer 2.96 or higher.
 
 The Recordings contains your download history. When you select entries in the Recordings tab and click "Delete", the associated media files are deleted from disk and the entries are greyed out. However, the entries are not removed from your download history. This prevents you from re-downloading a programme you already downloaded. There is generally no need to remove entries from your download history. If you wish to force a deleted programme to be re-downloaded, use the "Force Recording" option. If you really can't abide the presence of old entries in the Recordings tab, you must edit the download history file directly to remove them. The file is typically located at `$HOME/.get_iplayer/download_history` (Unix/macOS) or `C:\Users\<username>\.get_iplayer\download_history` (Windows).
 
+<a name="nonuk"/>
+
+### Using outside UK or with VPN/proxy
+
+#### I am outside the UK and I can't record a programme. What can I do?
+
+Use of get_iplayer outside the UK is not supported, with the exception of downloading lower-quality (96k and 48k) radio programmes that are available to international users. Do not ask for help downloading TV programmes or higher-quality (320k and 128k) radio programmes from outside the UK. Do not discuss methods to circumvent BBC geoblocking in get_iplayer forums. It doesn't matter what VPN/VPS/proxy you use - you may find yourself blocked by the BBC, and get_iplayer can do nothing about it.
+
+#### I am in the UK, but I am using a VPN, VPS, HTTP proxy or DNS proxy and I can't record a programme. What can I do?
+
+Use of get_iplayer with any VPN/VPS/proxy - even if you are in the UK - is not supported. If the BBC has blocked your VPN/VPS/proxy even though you are in the UK, there is nothing get_iplayer can do about it. If your VPN/VPS/proxy is causing download problems, there is nothing get_iplayer can do to work around them.
+ 
 <a name="convert"/>
 
 ### Converting Files
