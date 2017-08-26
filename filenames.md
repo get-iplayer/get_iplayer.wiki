@@ -1,6 +1,6 @@
 ## Filenames and Directories
 
-**[Click here for all output options](manpage#output-options)** ([return to ToC](documentation))
+**[Click here for all output options](manpage#output-options)** ([Return to ToC](documentation))
 
 * [Recording to specific directories](#output)
 * [Subdirectories](#subdir)
