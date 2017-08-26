@@ -1,6 +1,6 @@
 ## Programme information
 
-**[Click here for all display options](manpage#display-options)** ([return to ToC](documentation))
+**[Click here for all display options](manpage#display-options)** ([Return to ToC](documentation))
 
 * [Programme metadata](#metadata)
 * [Metadata files](#metafile)
