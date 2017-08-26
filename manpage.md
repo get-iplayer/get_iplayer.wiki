@@ -597,7 +597,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 ### AUTHOR
 
-get_iplayer was written by Phil Lewis &lt;iplayer2 (at sign) linuxcentre.net&gt; and is now maintained by the contributors at http://www.infradead.org/get_iplayer/html/get_iplayer.html
+get_iplayer was written by Phil Lewis &lt;iplayer2 (at sign) linuxcentre.net&gt; and is now maintained by the contributors at https://github.com/get-iplayer/get_iplayer
 
 This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org&gt; for the Debian project (but may be used by others).
 
