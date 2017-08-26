@@ -2,7 +2,7 @@
 
 # Table of Contents
 
-* [Usage](usage)
+* [Usage and getting help](usage)
 * [Searching for programmes](search)
 * [Recording programmes](record)
 * [Recording quality](modes)
