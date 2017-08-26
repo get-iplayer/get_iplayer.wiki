@@ -9,9 +9,7 @@
 
 ### PVR Basics
 
-The PVR functionality allows you to record any number of iPlayer programmes using any combination of search terms that you would normally run on the command line. The PVR searches are saved in `$HOME/.get_iplayer/pvr/` or `%USERPROFILE%\.get_iplayer\pvr\` in Windows.
-
-You can add, delete and list the PVR searches. This feature allows you to run multiple batch recordings from a scheduler such as Unix cron (and possibly the Windows scheduler). A tutorial is on how to set up and use the PVR with cron is **[here](pvrcron)**.
+The PVR functionality allows you to record any number of iPlayer programmes using any combination of search terms that you would normally run on the command line. This feature allows you to run multiple batch recordings from a scheduler such as Unix cron (and possibly the Windows scheduler). The PVR searches are saved in `$HOME/.get_iplayer/pvr/` or `%USERPROFILE%\.get_iplayer\pvr\` in Windows. You can add, delete and list the PVR searches:
 
 Add a new PVR search for a specific programme (i.e. 'series link'):
 
@@ -58,6 +56,8 @@ Run the PVR (this really should be added to a scheduler such as cron):
 ### Scheduling the PVR
 
 #### Unix/macOS
+
+A tutorial is on how to set up and use the PVR with cron is **[here](pvrcron)**. Basic steps:
 
 Add this line to add to user's crontab (use `crontab -e` to edit) - this will run all of the PVR jobs every hour:
 
