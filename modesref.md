@@ -103,7 +103,7 @@ Below are representative values for recordings made with each of the TV recordin
 |**hvfxsd**|HLS|H.264|960 x 540|25|1542 kbps|AAC|320 or 96 kbps|1646 kbps
 |**hvfhigh**|HLS|H.264|704 x 396|**50**|1481 kbps|AAC|320 or 128 kbps|1604 kbps
 |**hvfxhigh**|HLS|H.264|704 x 396|25|810 kbps|AAC|320 or 96 kbps|914 kbps
-|**hvflow**|HLS|H.264|512 x 288|25|413 kbps|AAC|96 kbps|518 kbps
+|**hvflow**|HLS|H.264|512 x 288|25|413 kbps|AAC|320 or 96 kbps|518 kbps
 |**hlshd**|HLS|H.264|1280 x 720|25|2280 kbps|AAC|96 kbps|2379 kbps
 |**hlsvhigh**|HLS|H.264|832 x 468|25|1404 kbps|AAC|96 kbps|1496 kbps
 |**hlsstd**|HLS|H.264|640 x 360|25|700 kbps|AAC|96 kbps|801 kbps
