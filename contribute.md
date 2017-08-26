@@ -1,18 +1,16 @@
-## Contribute to get_iplayer
+## Contribute
 
 ### Support
 
-You are encouraged to help answer queries in the support forums:
+Help answer queries in the support forums:
 
 <https://squarepenguin.co.uk/forums/>
 
 ### Documentation
 
-If you would like to contribute new documentation or make changes in existing documentation, you can edit the project wiki  (GitHub account required). The get_iplayer project wiki is:
+If you would like to contribute documentation, you can edit the project wiki (GitHub account required):
 
 <https://github.com/get-iplayer/get_iplayer/wiki>
-
-Markdown content is required.
 
 ### Code
 
@@ -37,3 +35,8 @@ Follow a few basic guidelines for pull requests:
 - Make sure your patches apply cleanly to the current **contribute** branch in the get_iplayer repo, otherwise they may be rejected. Don't expect committers to fix your code.
 - If you are not able to test your code on at least one version each of Linux/BSD, macOS and Windows, say so in your pull request description. If that is the case, your pull request is less likely to be accepted, but it is necessary for committers to know what testing may be required.
 
+### Mailing List
+
+There is a mailing list for get_iplayer:
+
+<http://lists.infradead.org/mailman/listinfo/get_iplayer>
