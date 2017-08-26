@@ -40,3 +40,7 @@ Follow a few basic guidelines for pull requests:
 There is a mailing list for get_iplayer:
 
 <http://lists.infradead.org/mailman/listinfo/get_iplayer>
+
+### Money
+
+The developer does not accept financial contributions of any kind. Give generously to your favourite charity or another open source project.
