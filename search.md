@@ -1,6 +1,6 @@
 ## Searching for programmes
 
-**[Click here for all search options](manpage#search-options)** ([return to ToC](documentation))
+**[Click here for all search options](manpage#search-options)** ([Return to ToC](documentation))
 
 * [Search basics](#basics) 
 * [Search examples](#examples) 
