@@ -1,6 +1,6 @@
 ## Recording quality
 
-**[Click here for all recording options](manpage#recording-options)** ([return to ToC](documentation))
+**[Click here for all recording options](manpage#recording-options)** ([Return to ToC](documentation))
 
 * [Recording modes](#modes)
 * [Configuring maximum recording quality](#config)
