@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-- [Source Code](#source-code)
+- [Source code](#source-code)
 - Requirements
 	- [Perl](#perl)
 	- [External Programs](#external-programs)
@@ -14,7 +14,7 @@
 
 <a name="source-code"></a>
 
-### Source Code
+### Source code
 
 The source code for the latest get_iplayer release can be downloaded as a tarball or zip archive from:
 
