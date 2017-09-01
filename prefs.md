@@ -67,6 +67,8 @@ The key and value are separated by a space. The option key is the option name wi
     fileprefix <name>-<episode>
     raw 1
 
+See [Options list](options) for a full list of available options.
+
 <a name="presets"></a>
 
 ### Option presets
