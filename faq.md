@@ -37,65 +37,65 @@ See: [Windows instructions](windows)
 
 #### How do I search for TV programmes with get_iplayer?
 
-See: [Usage and Examples](documentation#searching)
+See: [Usage and Examples](search)
 
 Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/)
 
 #### How do I record TV programmes with get_iplayer?
 
-See: [Usage and Examples](documentation#recording)
+See: [Usage and Examples](record)
 
 Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/)
 
 #### How do I search for radio programmes with get_iplayer?
 
-See: [Usage and Examples](documentation#searching)
+See: [Usage and Examples](search)
 
 Also see: [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
 
 #### How do I record radio programmes with get_iplayer?
 
-See: [Usage and Examples](documentation#recording)
+See: [Usage and Examples](record)
 
 Also see: [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
 
 #### How do I change the output directory for get_iplayer recordings?
 
-See: [Usage and Examples](documentation#filenames-and-directories)
+See: [Usage and Examples](filenames)
 
 Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/), [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
 
 #### How do I record TV programmes with audio description?
 
-See: [Usage and Examples](documentation#recording-versions)
+See: [Usage and Examples](record#versions)
 
 Also see: [Audio Described Programmes Guide](https://squarepenguin.co.uk/guides/downloading-audio-described-version-programmes/)
 
 #### How do I record TV programmes with signing?
 
-See: [Usage and Examples](documentation#recording-versions)
+See: [Usage and Examples](record#versions)
 
 Also see: [Signed Programmes Guide](https://squarepenguin.co.uk/guides/download-signed-programmes-get_iplayer/)
 
 #### How do I record a programme using its episode URL?
 
-See: [Usage and Examples](documentation#recording-url)
+See: [Usage and Examples](record#url)
 
 Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/), [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
 
 #### How do I record a programme using its episode PID?
 
-See: [Usage and Examples](documentation#recording-pid)
+See: [Usage and Examples](record#pid)
 
 Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/), [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
 
 #### What is a PID?
 
-See: [Usage and Examples](documentation#recording-pid)
+See: [Usage and Examples](record#pid)
 
 #### How do I use the PVR functionality in get_iplayer?
 
-See: [Usage and Examples](documentation#pvr-usage)
+See: [Usage and Examples](pvr)
 
 Also see: [PVR Guide](https://squarepenguin.co.uk/guides/get_iplayer-pvr-guide/)
 
@@ -241,11 +241,11 @@ The best solution is to use a separate media converter utility on your downloade
 
 #### How do I repackage audio and video from a TV programme into an MKV file?
 
-The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](documentation#custom-commands) in documentation.
+The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](custcmd) in documentation.
 
 #### How do I repackage audio and video from a TV programme into an AVI file?
 
-The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](documentation#custom-commands) in documentation.
+The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](custcmd) in documentation.
 
 <a name="advanced"/>
 
@@ -257,11 +257,11 @@ From v3.00, programme indexing may be somewhat slower because it relies on BBC s
 
 #### How do I create .nfo files for Kodi?
 
-See [custom command examples](documentation#custom-commands) in documentation.
+See [custom command examples](custcmd) in documentation.
     
 #### How do I record an entire series?
 
-If the series is still ongoing and episodes are available in get_iplayer search results, then catch up by downloading episodes normally. You can also use the PVR functionality to record an ongoing series. You can download episodes individually via PID or URL if they do not appear in search results. If the series is still available on iPlayer but the episodes have expired from the get_iplayer index cache, see [recursive recording examples](documentation#recording-recursive) for information on using `--pid-recursive` to download all episodes in a series.
+If the series is still ongoing and episodes are available in get_iplayer search results, then catch up by downloading episodes normally. You can also use the PVR functionality to record an ongoing series. You can download episodes individually via PID or URL if they do not appear in search results. If the series is still available on iPlayer but the episodes have expired from the get_iplayer index cache, see [recursive recording examples](record#recursive) for information on using `--pid-recursive` to download all episodes in a series.
 
 #### Where are preferences stored?
 
