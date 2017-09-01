@@ -253,7 +253,7 @@ The best solution is to use a separate media converter utility on your downloade
 
 #### Why does it take so long to update the programme index cache?
 
-From v3.00, programme indexing may be somewhat slower because it relies on BBC schedule pages.
+From v3.00, programme indexing relies on BBC schedule pages, and get_iplayer employs the Mojolicious Perl module to speed up indexing. If you do not install that module, indexing will be noticeably slower.
 
 #### How do I create .nfo files for Kodi?
 
