@@ -81,7 +81,7 @@ Additionally save programme type for preset named 'my\_preset' (this will only u
 
     get_iplayer --preset=my_preset --prefs-add --type=radio,tv
 
-[Custom commands](custom) can be saved in presets:
+[Custom commands](custcmd) can be saved in presets:
 
 Unix/macOS
 
