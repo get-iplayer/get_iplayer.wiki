@@ -61,37 +61,37 @@ Also see: [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/
 
 #### How do I change the output directory for get_iplayer recordings?
 
-See: [Usage and Examples](filenames)
+See: [Filenames and directories](filenames)
 
 Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/), [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
 
-#### How do I record TV programmes with audio description?
-
-See: [Recording programmes](record#versions)
-
-Also see: [Audio Described Programmes Guide](https://squarepenguin.co.uk/guides/downloading-audio-described-version-programmes/)
-
-#### How do I record TV programmes with signing?
-
-See: [Recording programmes](record#versions)
-
-Also see: [Signed Programmes Guide](https://squarepenguin.co.uk/guides/download-signed-programmes-get_iplayer/)
-
 #### How do I record a programme using its episode URL?
 
-See: [Usage and Examples](record#url)
+See: [Recording with episode URL](record#url)
 
 Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/), [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
 
 #### How do I record a programme using its episode PID?
 
-See: [Recording programmes](record#pid)
+See: [Recording with episode PID](record#pid)
 
 Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/), [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
 
 #### What is a PID?
 
-See: [Recording programmes](record#pid)
+See: [Recording with episode PID](record#pid)
+
+#### How do I record TV programmes with audio description?
+
+See: [Recording alternate versions](record#versions)
+
+Also see: [Audio Described Programmes Guide](https://squarepenguin.co.uk/guides/downloading-audio-described-version-programmes/)
+
+#### How do I record TV programmes with signing?
+
+See: [Recording alternate versions](record#versions)
+
+Also see: [Signed Programmes Guide](https://squarepenguin.co.uk/guides/download-signed-programmes-get_iplayer/)
 
 #### How do I use the PVR functionality in get_iplayer?
 
