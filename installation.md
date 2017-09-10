@@ -2,15 +2,15 @@
 
 ## Table of Contents
 
+- Linux/BSD
+    - [Package installation](unixpkg)
+    - [Manual installation](unix)
+- [macOS](osx)
+- [Windows](windows)
 - [Source code](#source-code)
 - Requirements
 	- [Perl](#perl)
 	- [External programs](#external-programs)
-- Linux/BSD
-    - [Manual installation](unix)
-    - [Package installation](unixpkg)
-- [macOS](osx)
-- [Windows](windows)
 
 <a name="source-code"></a>
 
