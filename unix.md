@@ -1,6 +1,6 @@
 ## Linux/BSD manual installation
 
-([Return to ToC](installation))
+([Return to Installation ToC](installation))
 
 - [Perl](#perl)
 	- [Packaged modules](#perl-packaged)
