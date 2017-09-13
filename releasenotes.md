@@ -1,6 +1,6 @@
 ## get_iplayer Release Notes
 
-([Return to TOC](documentation))
+([Return to ToC](documentation))
 
 [get_iplayer 3.02](release302) - 2017-08-20
 
