@@ -1,6 +1,6 @@
 ## get_iplayer Installation
 
-([Return to TOC](documentation))
+([Return to ToC](documentation))
 
 ## Table of Contents
 
