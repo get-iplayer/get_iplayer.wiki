@@ -2,6 +2,8 @@
 
 ## Table of Contents
 
+* [Release notes](releasenotes)
+* [Installation](installation)
 * [Usage and getting help](usage)
 * [Searching for programmes](search)
 * [Recording programmes](record)
