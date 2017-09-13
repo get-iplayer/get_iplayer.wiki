@@ -1,6 +1,6 @@
 ## macOS installation
 
-([Return to ToC](installation))
+([Return to Installation ToC](installation))
 
 - [Before you begin](#before)
 - [Upgrading](#upgrading)
