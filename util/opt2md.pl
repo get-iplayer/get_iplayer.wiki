@@ -1,6 +1,6 @@
 #!/usr/bin/env perl
 
-# ./get_iplayer --dump-options | ../get_iplayer.wiki/util/opt2md.pl > ../get_iplayer.wiki/options.md
+# ./get_iplayer --nocopyright --dump-options | ../get_iplayer.wiki/util/opt2md.pl > ../get_iplayer.wiki/options.md
 
 use HTML::Entities;
 
