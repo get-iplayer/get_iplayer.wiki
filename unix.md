@@ -33,7 +33,7 @@ For example, to install the Perl modules for get_iplayer in Ubuntu with Perl 5.2
 
     apt-get install libwww-perl liblwp-protocol-https-perl libmojolicious-perl libxml-libxml-perl libcgi-pm-perl
 
-Replace the command above with the appropriate package names and installation command for your system (e.g., `dnf install`, `pkg install`, `pacman -S`).  If you are not logged in as root, you will need to run your installation commands with `sudo`.
+Replace the command above with the appropriate package names and installation command for your system (e.g., `dnf install`, `pkg install`).  If you are not logged in as root, you will need to run your installation commands with `sudo`.
 
 Note that the package for `LWP::Protocol::https` may be automatically installed with the package for `LWP`, but that varies by distro. To be safe you should specify it separately in your install command.
 
