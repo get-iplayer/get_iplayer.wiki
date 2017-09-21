@@ -29,11 +29,11 @@ Users of Perl 5.22 and higher will also need to install the `CGI` module to use 
 * RPM-based (e.g., Fedora): **perl-CGI**
 * Ports-based (e.g, OpenBSD): **p5-CGI**
 
-For example, to install the Perl modules for get_iplayer in Arch Linux with Perl 5.24:
+For example, to install the Perl modules for get_iplayer in Ubuntu with Perl 5.24:
 
-    pacman -S perl-libwww perl-libwww-protocol-https perl-mojolicious perl-xml-libxml perl-cgi
+    apt-get install libwww-perl liblwp-protocol-https-perl libmojolicious-perl libxml-libxml-perl libcgi-pm-perl
 
-Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `dnf install`, `pkg install`).  If you are not logged in as root, you will need to run your installation commands with `sudo`.
+Replace the command above with the appropriate package names and installation command for your system (e.g., `dnf install`, `pkg install`, `pacman -S`).  If you are not logged in as root, you will need to run your installation commands with `sudo`.
 
 Note that the package for `LWP::Protocol::https` may be automatically installed with the package for `LWP`, but that varies by distro. To be safe you should specify it separately in your install command.
 
