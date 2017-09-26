@@ -58,11 +58,11 @@ List all TV programmes with names containing 'news', but hide programmes already
 
     get_iplayer --hide news
 
-List all TV programmes with names containing 'bad news':
+List all TV programmes with names containing 'Lost & Found':
 
-    get_iplayer "bad news"
+    get_iplayer "Lost & Found"
 
-Search terms containing white space must be enclosed in quotes.
+Search terms containing white space and shell metacharacters must be enclosed in quotes.
 
 List all TV programmes showing only `pid`, `name` and `episode` fields and using a custom format:
 
