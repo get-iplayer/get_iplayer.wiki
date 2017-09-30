@@ -105,10 +105,10 @@ Below are representative values for recordings made with each of the TV recordin
 |**hvfxhigh**|HLS|H.264|704 x 396|25|810 kbps|AAC|320 or 96 kbps|914 kbps
 |**hvfstd**|HLS|H.264|640 x 360|25|700 kbps|AAC|320 or 96 kbps|801 kbps
 |**hvflow**|HLS|H.264|512 x 288|25|413 kbps|AAC|320 or 96 kbps|518 kbps
-|**hlshd**|HLS|H.264|1280 x 720|25|2280 kbps|AAC|96 kbps|2379 kbps
-|**hlsvhigh**|HLS|H.264|832 x 468|25|1404 kbps|AAC|96 kbps|1496 kbps
-|**hlsstd**|HLS|H.264|640 x 360|25|700 kbps|AAC|96 kbps|801 kbps
-|**hlsxstd**|HLS|H.264|640 x 360|25|416 kbps|AAC|96 kbps|516 kbps
+|**hlshd**|HLS|H.264|1280 x 720|25|2280 kbps|AAC|320, 128 or 96 kbps|2379 kbps
+|**hlsvhigh**|HLS|H.264|832 x 468|25|1404 kbps|AAC|320, 128 or 96 kbps|1496 kbps
+|**hlsstd**|HLS|H.264|640 x 360|25|700 kbps|AAC|320, 128 or 96 kbps|801 kbps
+|**hlsxstd**|HLS|H.264|640 x 360|25|416 kbps|AAC|320, 128 or 96 kbps|516 kbps
 
 <a name="radio-modes"></a>
 
