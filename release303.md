@@ -2,7 +2,7 @@
 
 ## Changes in 3.03
 
-- get_iplayer now attempts to download higher-quality audio for **hls** modes, including the default 1280x720@25fps streams. It attempts to download 320k audio streams to replace the default 96k audio. Higher-quality audio may not be available for some programmes. This functionality can be disabled with `--no-hq-audio` (see below), in which case the default audio will be retained.
+- get_iplayer now attempts to download higher-quality audio for **hls** modes, including the default 1280x720@25fps streams. It attempts to download 320k or 128k audio streams to replace the default 96k audio. Higher-quality audio may not be available for some programmes. This functionality can be disabled with `--no-hq-audio` (see below), in which case the default audio will be retained.
 - Added `--no-hq-audio` option to prevent get_iplayer from using 320k audio for HLS TV streams. Use this if you have a device that cannot handle 320k AAC audio.
 - The default logging output has been reduced. Some unnecessary output has been removed, and some is now only visible with `--verbose`.
 - Web PVR: added `--baseurl` option to set base URL for generation of links. For use with reverse proxy. Set `--baseurl` to the full reverse proxy URL used for the Web PVR. Thanks to C Watson and J Kirkpatrick for suggestions.
