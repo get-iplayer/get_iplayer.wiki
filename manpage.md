@@ -249,6 +249,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--modes &lt;mode&gt;,&lt;mode&gt;,...**
 : Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvworst,tvworse,tvgood,tvvgood,tvbetter,tvbest,radioworst,radioworse,radiogood,radiovgood,radiobetter,radiobest (default=default for programme type).
 
+**--no-hq-audio**
+: Do not attempt to use higher-quality audio with HLS TV streams (&#39;hvf&#39; and &#39;hls&#39; modes).
+
 **--no-proxy**
 : Ignore --proxy setting in preferences and/or http_proxy environment variable.
 
@@ -436,7 +439,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Limits the number of matching results for any search (and for every PVR search)
 
 **--nopurge**
-: Don&#39;t ask to delete programmes recorded over 30 days ago
+: Don&#39;t show warning about programmes recorded over 30 days ago
 
 **--prefs-add**
 : Add/Change specified saved user or preset options
@@ -579,6 +582,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--index-maxconn &lt;number&gt;**
 : Maximum number of connections to use for concurrent programme indexing.  Default: 5 Min: 1 Max: 10
 
+**--purge-files**
+: Delete downloaded programmes more than 30 days old
+
 **--throttle &lt;Mibit/s&gt;**
 : Bandwidth limit (in Mibit/s) for media file download. Default: unlimited. Synonym: --bw
 
@@ -605,7 +611,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.02, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.03, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

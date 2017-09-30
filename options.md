@@ -97,6 +97,7 @@
 |--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|includesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
 |--log-progress|logprogress 1|Force HLS/DASH download progress display to be captured when screen output is redirected to file.  Progress display is normally omitted unless writing to terminal.
 |--modes &lt;mode&gt;,&lt;mode&gt;,...|modes &lt;mode&gt;,&lt;mode&gt;,...|Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvworst,tvworse,tvgood,tvvgood,tvbetter,tvbest,radioworst,radioworse,radiogood,radiovgood,radiobetter,radiobest (default=default for programme type).
+|--no-hq-audio|nohqaudio 1|Do not attempt to use higher-quality audio with HLS TV streams (&#39;hvf&#39; and &#39;hls&#39; modes).
 |--no-proxy|noproxy 1|Ignore --proxy setting in preferences and/or http_proxy environment variable.
 |--no-resume|noresume 1|Do not resume partial HLS/DASH downloads.
 |--no-verify|noverify 1|Do not verify size of downloaded HLS/DASH file segments or file resize upon resume.
@@ -104,7 +105,7 @@
 |--partial-proxy|partialproxy 1|Only uses web proxy where absolutely required (try this extra option if your proxy fails).
 |--pid &lt;pid&gt;,&lt;pid&gt;,...|pid &lt;pid&gt;,&lt;pid&gt;,...|Record arbitrary PIDs that do not necessarily appear in the index.
 |--pid-recursive|pidrecursive 1|Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
-|--proxy, -p &lt;url&gt;|proxy &lt;url&gt;|Web proxy URL e.g. &#39;http://USERNAME:PASSWORD@SERVER:PORT&#39; or &#39;http://SERVER:PORT&#39;.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
+|--proxy, -p &lt;url&gt;|proxy &lt;url&gt;|Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 |--radiomode &lt;mode&gt;,&lt;mode&gt;,...|radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
 |--start &lt;secs&#124;hh:mm:ss&gt;|start &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
 |--stop &lt;secs&#124;hh:mm:ss&gt;|stop &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming stop offset (actual stop may be several seconds later for HLS and DASH streams)
@@ -175,7 +176,7 @@
 |--cache-reset||Reset cache to retain only latest update and discard previous contents.
 |--expiry, -e &lt;secs&gt;|expiry &lt;secs&gt;|Cache expiry in seconds (default 4hrs)
 |--limit-matches &lt;number&gt;|limitmatches &lt;number&gt;|Limits the number of matching results for any search (and for every PVR search)
-|--nopurge|nopurge 1|Don&#39;t ask to delete programmes recorded over 30 days ago
+|--nopurge|nopurge 1|Don&#39;t show warning about programmes recorded over 30 days ago
 |--prefs-add||Add/Change specified saved user or preset options
 |--prefs-clear||Remove *ALL* saved user or preset options
 |--prefs-del||Remove specified saved user or preset options
@@ -239,6 +240,7 @@
 |--encoding-locale &lt;name&gt;||Character encoding used to decode command-line arguments.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
 |--encoding-locale-fs &lt;name&gt;||Character encoding used to encode file and directory names.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
 |--index-maxconn &lt;number&gt;|indexmaxconn &lt;number&gt;|Maximum number of connections to use for concurrent programme indexing.  Default: 5 Min: 1 Max: 10
+|--purge-files||Delete downloaded programmes more than 30 days old
 |--throttle &lt;Mibit/s&gt;|throttle &lt;Mibit/s&gt;|Bandwidth limit (in Mibit/s) for media file download. Default: unlimited. Synonym: --bw
 |--trim-history &lt;# days to retain&gt;|trimhistory &lt;# days to retain&gt;|Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history
 
