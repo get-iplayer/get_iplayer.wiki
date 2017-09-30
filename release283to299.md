@@ -31,6 +31,7 @@ get_iplayer 2.88 - withdrawn - 2014-11-02
 [get_iplayer 2.83](#release283) - 2013-06-22
 
 <a name="release299"/>
+
 ## get_iplayer 2.99 Release Notes
 
 ## Read First
@@ -63,7 +64,10 @@ Installation information can be found here:
 
 ## More Information
 
-See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)<a name="release298"/>
+See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
+
+<a name="release298"/>
+
 ## get_iplayer 2.98 Release Notes
 
 ## Read First
@@ -306,7 +310,10 @@ Installation information can be found here:
 
 ## More Information
 
-See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)<a name="release297"/>
+See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
+
+<a name="release297"/>
+
 ## get_iplayer 2.97 Release Notes
 
 ## Read First
@@ -336,7 +343,10 @@ Installation information can be found here:
 
 ## More Information
 
-See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)<a name="release296"/>
+See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
+
+<a name="release296"/>
+
 ## get_iplayer 2.96 Release Notes
 
 ## Read First
@@ -455,7 +465,10 @@ Installation information can be found here:
 
 ## More Information
 
-See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)<a name="release295"/>
+See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
+
+<a name="release295"/>
+
 ## get_iplayer 2.95 Release Notes
 
 ## Read First
@@ -707,7 +720,10 @@ See the [options documentation](options) for a list of deprecated options. The p
 
 ## More Information
 
-See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)<a name="release293"/>
+See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
+
+<a name="release293"/>
+
 ## get_iplayer 2.93-2.94  Release Notes
 
 ## Read this first
@@ -825,7 +841,9 @@ For the Web PVR, select the equivalent "Programme type" options and click "Refre
 ## More Information
 
 See [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
+
 <a name="release292"/>
+
 ## get_iplayer 2.92 Release Notes
 
 ## New/Changed
@@ -934,7 +952,9 @@ For the Web PVR, select the equivalent "Programme type" options and click "Refre
 ## More Information
 
 See [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
+
 <a name="release291"/>
+
 ## get_iplayer 2.91 Release Notes
 
 ## Read This First
@@ -1197,7 +1217,9 @@ Do not use apostrophes or quotes in your options file as shown above.  They are 
 The full log of changes since v2.90 can be viewed here:
 
 <https://github.com/get-iplayer/get_iplayer/compare/v2.90...v2.91>
+
 <a name="release289"/>
+
 ## get_iplayer 2.89-2.90 Release Notes
 
 **NOTE:** get_iplayer v2.88 was withdrawn before general release. get_iplayer v2.90 was a quick repair to 2.89.  v2.90 is the successor to v2.87.
@@ -1329,7 +1351,9 @@ Prefer `--pid` to `--url` where possible - it is slightly quicker and more relia
 The full log of changes since v2.87 can be viewed here:
 
 <https://github.com/get-iplayer/get_iplayer/compare/v2.87...v2.90>
+
 <a name="release287"/>
+
 ## get_iplayer 2.87 Release Notes
 
 ## Read This First
@@ -1489,7 +1513,9 @@ This should be transparent to users, though there are some edge cases to be awar
 The full log of changes since v2.86 can be viewed here:
 
 <https://github.com/get-iplayer/get_iplayer/compare/v2.86...v2.87>
+
 <a name="release286"/>
+
 ## get_iplayer 2.86 Release Notes
 
 ## Installation/Upgrade
@@ -1559,7 +1585,9 @@ N is an integer value &gt;= 1 that represents the number of days to retain in yo
 The full log of changes since v2.85 can be viewed here:
 
 <https://github.com/get-iplayer/get_iplayer/compare/v2.85...v2.86>
+
 <a name="release285"/>
+
 ## get_iplayer 2.85 Release Notes
 
 ## Installation
@@ -1597,7 +1625,9 @@ The primary purpose of this release is to propagate a change in the Windows inst
 The full log of changes since v2.84 can be viewed here:
 
 <https://github.com/get-iplayer/get_iplayer/compare/v2.84...v2.85>
+
 <a name="release284"/>
+
 ## get_iplayer 2.84 Release Notes
 
 ## Installation
@@ -1677,7 +1707,9 @@ The new metadata fields may be used as substitution parameters for `--file-prefi
 The full log of changes since v2.83 can be viewed here:
 
 <https://github.com/get-iplayer/get_iplayer/compare/v2.83...v2.84>
+
 <a name="release283to294"/>
+
 ## get_iplayer 2.83-2.94  Release Notes
 
 [get_iplayer 2.93-2.94](#release293) - 2015-06-03
@@ -1701,6 +1733,7 @@ get_iplayer 2.88 - withdrawn - 2014-11-02
 [get_iplayer 2.83](#release283) - 2013-06-22
 
 <a name="release293"/>
+
 ## get_iplayer 2.93-2.94  Release Notes
 
 ## Read this first
@@ -1818,7 +1851,9 @@ For the Web PVR, select the equivalent "Programme type" options and click "Refre
 ## More Information
 
 See [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
+
 <a name="release292"/>
+
 ## get_iplayer 2.92 Release Notes
 
 ## New/Changed
@@ -1927,7 +1962,9 @@ For the Web PVR, select the equivalent "Programme type" options and click "Refre
 ## More Information
 
 See [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
+
 <a name="release291"/>
+
 ## get_iplayer 2.91 Release Notes
 
 ## Read This First
@@ -2190,7 +2227,9 @@ Do not use apostrophes or quotes in your options file as shown above.  They are 
 The full log of changes since v2.90 can be viewed here:
 
 <https://github.com/get-iplayer/get_iplayer/compare/v2.90...v2.91>
+
 <a name="release289"/>
+
 ## get_iplayer 2.89-2.90 Release Notes
 
 **NOTE:** get_iplayer v2.88 was withdrawn before general release. get_iplayer v2.90 was a quick repair to 2.89.  v2.90 is the successor to v2.87.
@@ -2322,7 +2361,9 @@ Prefer `--pid` to `--url` where possible - it is slightly quicker and more relia
 The full log of changes since v2.87 can be viewed here:
 
 <https://github.com/get-iplayer/get_iplayer/compare/v2.87...v2.90>
+
 <a name="release287"/>
+
 ## get_iplayer 2.87 Release Notes
 
 ## Read This First
@@ -2482,7 +2523,9 @@ This should be transparent to users, though there are some edge cases to be awar
 The full log of changes since v2.86 can be viewed here:
 
 <https://github.com/get-iplayer/get_iplayer/compare/v2.86...v2.87>
+
 <a name="release286"/>
+
 ## get_iplayer 2.86 Release Notes
 
 ## Installation/Upgrade
@@ -2552,7 +2595,9 @@ N is an integer value &gt;= 1 that represents the number of days to retain in yo
 The full log of changes since v2.85 can be viewed here:
 
 <https://github.com/get-iplayer/get_iplayer/compare/v2.85...v2.86>
+
 <a name="release285"/>
+
 ## get_iplayer 2.85 Release Notes
 
 ## Installation
@@ -2590,7 +2635,9 @@ The primary purpose of this release is to propagate a change in the Windows inst
 The full log of changes since v2.84 can be viewed here:
 
 <https://github.com/get-iplayer/get_iplayer/compare/v2.84...v2.85>
+
 <a name="release284"/>
+
 ## get_iplayer 2.84 Release Notes
 
 ## Installation
@@ -2670,7 +2717,9 @@ The new metadata fields may be used as substitution parameters for `--file-prefi
 The full log of changes since v2.83 can be viewed here:
 
 <https://github.com/get-iplayer/get_iplayer/compare/v2.83...v2.84>
+
 <a name="release283"/>
+
 ## get_iplayer 2.83 Release Notes
 
 ## Installation
@@ -2767,7 +2816,9 @@ An example:
 The full log of changes since v2.82 can be viewed here:
 
 <https://github.com/get-iplayer/get_iplayer/compare/v2.82...v2.83>
+
 <a name="release283"/>
+
 ## get_iplayer 2.83 Release Notes
 
 ## Installation
