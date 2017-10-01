@@ -38,11 +38,6 @@ get_iplayer 2.88 - withdrawn - 2014-11-02
 
 - get_iplayer 2.99 is a bug fix release.  No deprecated features have been removed. The primary purpose of this release is to restore downloading of DASH media streams that was broken by BBC changes.
 
-- If you haven't already read the release notes for get_iplayer 2.98, [read them now](release298).
-- If you haven't already read the release notes for get_iplayer 2.97, [read them now](release297).
-- If you haven't already read the release notes for get_iplayer 2.96, [read them now](release296).
-- If you haven't already read the release notes for get_iplayer 2.95, [read them now](release295).
-
 ## Fixed
 
 - Implemented a fix for a BBC change in DASH stream manifests. That change broke downloading of all DASH streams (**dvf** and **daf** recording modes) for programmes broadcast on or after 8 Feb. The problem manifested as an initial warning: 
@@ -96,10 +91,6 @@ See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
 		- LWP (incl. LWP::Protocol::https)
 		- XML::LibXML
 		- XML::Simple
-
-- If you haven't already read the release notes for get_iplayer 2.97, [read them now](release297).
-- If you haven't already read the release notes for get_iplayer 2.96, [read them now](release296).
-- If you haven't already read the release notes for get_iplayer 2.95, [read them now](release295).
 
 ## New/Changed
 
@@ -320,9 +311,6 @@ See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
 
 - get_iplayer 2.97 is a bug fix release.  No deprecated features have been removed. The purpose of this release is to restore functionality in the Web PVR Manager that was broken by recent browser upgrades and Windows updates.
 
-- If you haven't already read the release notes for get_iplayer 2.96, [read them now](release296).
-- If you haven't already read the release notes for get_iplayer 2.95, [read them now](release295).
-
 ## Fixed
 
 - Google Chrome 53, Opera 40 and Firefox 49 implemented a change in the WHATWG HTML specification for the `<label>` element that broke most links in the Web PVR Mananger, rendering it useless. The WPM has been amended to work around this problem. The new code should still work in older versions of those browsers.
@@ -352,8 +340,6 @@ See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
 ## Read First
 
 - get_iplayer 2.96 is a bug fix release. No deprecated features have been removed.
-
-- If you haven't already read the release notes for get_iplayer 2.95, [read them now](release295).
 
 ## New/Changed
 
