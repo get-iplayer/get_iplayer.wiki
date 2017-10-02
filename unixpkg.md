@@ -6,6 +6,7 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
 
 ### Available Packages
 
+- **Arch** (from [ArchLinux User Repository](https://aur.archlinux.org), [multiple packages](https://aur.archlinux.org/packages/?K=get_iplayer))
 - **Fedora** (from [RPMFusion](http://rpmfusion.org), [package info](https://pkgs.org/download/get_iplayer))
 - **OpenBSD** (in -current repo, [package info](http://openports.se/multimedia/get_iplayer))
 - **openSUSE** (from [openSUSE Build Service](http://software.opensuse.org), [multiple packages](https://software.opensuse.org/search?q=get_iplayer))
