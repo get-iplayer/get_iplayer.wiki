@@ -2,8 +2,8 @@
 
 ## Changes in 3.04
 
-- Fixed a serious bug introduced in v3.03 that could cause MP4 conversions to be skipped when using the PVR function. **If you are using v3.03, you are urged to upgrade to v3.04 immediately**.
-- `--force` no longer short-circuits `--history`. The previous behaviour would result in empty Recording tabs in the Web PVR.
+- Fixed a serious bug introduced in v3.03 that could cause MP4 conversions to be skipped when using the PVR function. **If you are using v3.03, you are strongly urged to upgrade to v3.04 immediately**.
+- `--force` no longer short-circuits `--history`. The previous behaviour would result in an empty Recordings tab in the Web PVR Manager.
 - Suppressed unnecessary warnings about future programmes when running PVR searches.
 
 ## Future changes
