@@ -109,10 +109,10 @@ Use the preset named 'my\_preset' to search for programmes with names containing
 
     get_iplayer --preset=my_preset news
 
-Here is a more useful example: a preset that shows me the BBC iPlayer TV programmes added to my cache in the last 24hrs, hides ones I've already downloaded, and exclude some channels.
+Here is a more useful example: a preset that shows the BBC iPlayer TV programmes that have become available in the last 24hrs, hides ones I've already downloaded, and exclude some channels.
 
-    get_iplayer --prefs-add --preset=last24 --type=tv --since=24 --hide --versionlist=default --exclude-channel=alba,cbbc,cbeebies,parliament
+    get_iplayer --prefs-add --preset=last24 --type=tv --available-since=24 --hide --exclude-channel=alba,cbbc,cbeebies,parliament
 
-Now, to run the preset at any time simply type:
+To run the preset at any time simply type:
 
     get_iplayer --preset=last24
