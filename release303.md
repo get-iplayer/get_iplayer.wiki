@@ -10,7 +10,7 @@
 - `--info` now short-circuits `--get`, consistent with how it short-circuits `--pid` and `--url`. No programmes are downloaded when `--info` is specified.
 - `--sort` and `--sortreverse` are now applied before `--limit-matches`. This allows searching for only the most recent N eoisodes of a series with `--sort=available --sortreverse --limit-matches=N`. In the unlikely event you are using that combination of options, be aware of this change in behaviour.
 - The `--thumbsize` option no longer accepts integer index values (1-11), and a warning will be printed if you use one. Use thumbnail width instead.
-- After a cache update, get_iplayer no longer displays a list of all programmes added to the cache. It now only displays the total number of programmes added. The full list is available with `--verbose`.
+- After a cache update, get_iplayer no longer displays a list of all programmes added to the cache. It now only displays the total number of programmes added. The "Added: ..." messages will appear with `--verbose`. Use `--since` ("Added Since (hours)" in Web PVR) to constrain search results to recently-added programmes.
 - Adjusted cache update to avoid possible overlap between TV and radio index numbers when `--refresh-future` is used.
 - get_iplayer no longer looks for a system options file at /var/lib/get_iplayer/options (a long-dead setting) on Linux. In the extremely unlikely event you use that location, set in the `GETIPLAYERSYSPREFS` environment variable or move the system options file to the default location (/etc/get_iplayer/options).
 - get_iplayer now checks for required v1.91 of XML::LibXML. It previously only checked for v1.70, which lead to fatal errors in obsolete Linux/OSX releases with obsolete versions of XML::LibXML.
