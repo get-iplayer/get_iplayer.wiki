@@ -121,15 +121,6 @@ See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 ## get_iplayer 3.01 Release Notes
 
-## Read First
-
-- [Read the release notes for get_iplayer 3.00](release300)
-- [Read the release notes for get_iplayer 2.99](release299)
-- [Read the release notes for get_iplayer 2.98](release298)
-- [Read the release notes for get_iplayer 2.97](release297)
-- [Read the release notes for get_iplayer 2.96](release296)
-- [Read the release notes for get_iplayer 2.95](release295)
-
 This is primarily a bug-fix release to address problems in get_iplayer 3.00. There are other changes, however - see below.
 
 ## New/Changed
@@ -215,12 +206,6 @@ See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
 		- Mojolicious
 		- XML::LibXML
 		- XML::Simple
-
-- If you haven't read the release notes for get_iplayer 2.99, [read them now](release299).
-- If you haven't read the release notes for get_iplayer 2.98, [read them now](release298).
-- If you haven't read the release notes for get_iplayer 2.97, [read them now](release297).
-- If you haven't read the release notes for get_iplayer 2.96, [read them now](release296).
-- If you haven't read the release notes for get_iplayer 2.95, [read them now](release295).
 
 ## New/Changed
 
