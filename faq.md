@@ -21,7 +21,7 @@ See: [get_iplayer Installation](installation)
 
 #### How do I get help with using get_iplayer?
 
-See: [Usage and getting help](usage)
+See: [Documentation](documentation)
 
 #### I'm a complete noob. Is there a step-by-step guide to using get_iplayer?
 
