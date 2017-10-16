@@ -99,6 +99,20 @@ See: [PVR usage](pvr)
 
 Also see: [PVR Guide](https://squarepenguin.co.uk/guides/get_iplayer-pvr-guide/)
 
+#### How do I find out which version of get_iplayer I have?
+
+For the CLI, user `get_iplayer -V`. For the Web PVR Manager, the version is printed at the bottom of the page in the user interface.
+
+#### How do I find out if a new version of get_iplayer is available?
+
+Check your current version as described above, then check for new releases:
+
+Windows: https://github.com/get-iplayer/get_iplayer_win32/releases
+
+Other: <https://github.com/get-iplayer/get_iplayer/releases>
+
+You can subscribe to the lists of releases with a feed reader by appending `.atom` to the URLs above.
+
 <a name="searching"/>
 
 ### Troubleshooting - Searching
