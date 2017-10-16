@@ -106,6 +106,8 @@ Also see: [PVR Guide](https://squarepenguin.co.uk/guides/get_iplayer-pvr-guide/)
 #### I can't find a programme with a get_iplayer search.  What am I doing wrong?
 
 - Did you correctly spell the programme name (or partial name) in your search string?
+
+- Are you searching for a string in the episode title? By default, get_iplayer only searches the programme (series) name. To search both, use `--fields=name,episode`.
     
 - Are you searching for a radio programme? If so, did you use `--type=radio` in your get_iplayer command? It is required for searching radio programmes.
     
