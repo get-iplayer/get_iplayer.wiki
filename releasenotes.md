@@ -2,6 +2,8 @@
 
 ([Return to ToC](documentation))
 
+[get_iplayer 3.06](release300to309#release306) - 2017-10-26
+
 [get_iplayer 3.05](release300to309#release305) - 2017-10-12
 
 [get_iplayer 3.04](release300to309#release304) - 2017-10-04

@@ -1,4 +1,6 @@
-## get_iplayer 3.00 - 3.05 Release Notes
+## get_iplayer 3.00 - 3.06 Release Notes
+
+[get_iplayer 3.06](#release306) - 2017-10-26
 
 [get_iplayer 3.05](#release305) - 2017-10-12
 
@@ -11,6 +13,27 @@
 [get_iplayer 3.01](#release301) - 2017-05-06
 
 [get_iplayer 3.00](#release300) - 2017-04-30
+
+<a name="release306"/>
+
+## get_iplayer 3.06 Release Notes
+
+## Changes in 3.06
+
+- Adjusted parsing of TV schedule pages to accommodate a format change that broke TV cache updating. The change resulting in no new programmes being added to TV cache during update.
+- Windows only: The batch files that launch the Web PVR Manager and the PVR Scheduler have been renamed to `get_iplayer_web_pvr.cmd` and `get_iplayer_pvr.cmd`, respectively. You only need to know this if you launch those batch files directly from the command prompt. The start menu shortcuts work as before.
+
+## Future changes
+
+In the next release of get_iplayer, a full wildcard search (i.e., listing the entire cache contents) will not be performed when get_iplayer is invoked without a search string. In the unlikely event you rely on that behaviour, begin using `get_iplayer ".*"` instead (note the quotes). The Web PVR Manager already does so by default.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release305"/>
 
