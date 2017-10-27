@@ -20,7 +20,7 @@
 
 ## Changes in 3.06
 
-- Adjusted parsing of TV schedule pages to accommodate a format change that broke TV cache updating. The change resulting in no new programmes being added to TV cache during update.
+- Adjusted parsing of TV schedule pages to accommodate a format change that broke TV cache updating. The change resulted in no new programmes being added to TV cache during update.
 - Windows only: The batch files that launch the Web PVR Manager and the PVR Scheduler have been renamed to `get_iplayer_web_pvr.cmd` and `get_iplayer_pvr.cmd`, respectively. You only need to know this if you launch those batch files directly from the command prompt. The start menu shortcuts work as before.
 
 ## Future changes
