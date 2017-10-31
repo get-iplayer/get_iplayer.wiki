@@ -3,8 +3,8 @@
 ([Return to Installation ToC](installation))
 
 * [Before you begin](#before)
-* [Installing](#installer)
 * [Upgrading](#upgrade)
+* [Installing](#installer)
 * [Command line interface](#cli)
 * [Web PVR Manager](#wpm)
 * [Installation notes](#notes)
@@ -16,6 +16,12 @@
 - Windows 7 is the minimum version supported by the get_iplayer developer - **Windows XP and Vista are not supported**
 - The bundled version of ffmpeg does not work on earlier Windows versions
 - You must replace the bundled version of ffmpeg in order to convert output files to MP4 and add metadata tags
+
+<a name="upgrade"></a>
+
+### Upgrading
+
+There is generally no need to uninstall the previous version of get_iplayer before installing a new version. You can simply install over the previous version. However, if you prefer to uninstall and re-install, that should work just as well
 
 <a name="installer"></a>
 
@@ -29,24 +35,18 @@ The installer includes all necessary dependencies: AtomicParsley, ffmpeg and a c
 
 Before installation, close all running instances of get_iplayer, including any Web PVR Manager server window that is open.
 
-<a name="upgrade"></a>
-
-### Upgrading
-
-There is generally no need to uninstall the previous version of get_iplayer before installing a new version. You can simply install over the previous version. However, if you prefer to uninstall and re-install, that should work just as well
-
 <a name="cli"></a>
 
 ### Command-line interface (CLI)
 
-1. Start the installer and follow the wizard steps in the usual manner. There are no user-selectable options in the installer. Once you agree to the licence, an "All Users" installation will be performed, with get_iplayer installed into `C:\Program Files\get_iplayer` (`C:\Program Files (x86)\get_iplayer` on 64-bit Windows).
+1. Launch the installer and follow the wizard steps in the usual manner. The installer is not signed, so you will first be presented with the Windows UAC prompt to allow it to make changes to your system. An "All Users" installation will be performed, with get_iplayer installed into `C:\Program Files\get_iplayer` (`C:\Program Files (x86)\get_iplayer` on 64-bit Windows) and Start Menu shortcuts created for all users.
 
-2. To start the CLI go to `get_iplayer -> get_iplayer` on the Start menu. In the Windows 8 Start screen, click the `get_iplayer` tile. The CLI will launch in a console window.  The working directory of the console window will be your home directory (`%HOMEDRIVE%%HOMEPATH%`). You may also open a normal command prompt (cmd.exe) and 
+2. To start the CLI go to `get_iplayer -> get_iplayer` on the Start Menu. In the Windows 8 Start screen, click the `get_iplayer` tile. The CLI will launch in a console window.  The working directory of the console window will be your home directory (`%HOMEDRIVE%%HOMEPATH%`). You may also open a normal command prompt (cmd.exe) and 
 run get_iplayer commands there.
 
-    **NOTE**: Do not launch get_iplayer.cmd (in the installation directory) directly from Windows Explorer. The batch file will quit immediately after updating the programme cache. You must run get_iplayer from the Start menu or in a command prompt window for it to work properly.
+    **NOTE**: Do not launch get_iplayer.cmd (in the installation directory) directly from Windows Explorer. The batch file will quit immediately after updating the programme cache. You must run get_iplayer from the Start Menu or in a command prompt window for it to work properly.
 
-3. Upon launch, get_iplayer will update its programme index cache if necessary. When updating has completed, you will see a cursor waiting at a command prompt. The prompt will look something like `C:\Users\jbloggs>`. Type your get_iplayer commands at the prompt, then hit `Return` after each one to run it. See [Usage and Examples](documentation) for examples of get_iplayer commands.
+3. Upon launch, get_iplayer will update its programme index cache if necessary. When updating has completed, you will see a cursor waiting at a command prompt. The prompt will look something like `C:\Users\jbloggs>`. Type your get_iplayer commands at the prompt, then hit `Return` after each one to run it. See the [documentation](documentation) for examples of get_iplayer commands.
 
 4. The default location for recorded programmes is the `iPlayer Recordings` folder on your Windows desktop. If get_iplayer cannot locate your desktop folder, it will download into your working directory. If you wish to use a custom location, set it in your get_iplayer preferences. For example:
 
@@ -58,7 +58,7 @@ run get_iplayer commands there.
 
 The WPM is installed along with the CLI.
 
-1. To start the WPM go to `get_iplayer -> Web PVR Manager` on the Start menu.  In the Windows 8 Start screen, click the `Web PVR Manager` tile.
+1. To start the WPM go to `get_iplayer -> Web PVR Manager` on the Start Menu.  In the Windows 8 Start screen, click the `Web PVR Manager` tile.
 
 2. The WPM server will launch in a console window and your default browser will be opened to this URL:
 
@@ -76,7 +76,7 @@ The WPM is installed along with the CLI.
 
 - The installer will append the installation directory to the value of your system PATH environment variable. You can thus invoke the CLI from any command prompt (e.g., one launched from the taskbar) with any working directory by entering your get_iplayer command at the prompt and hitting `Return`. The Start Menu shortcut described above is installed for convenience.
 
-- The path for the embedded Perl distribution (`perl` subdirectory) and the path to the included atomicparsley and ffmpeg utilities (`utils` subdirectory) are not permanently added to `%PATH%`. They are temporarily prepended to `%PATH%` only when get_iplayer batch scripts are running. If `%PATH%` is already quite large (>=2048 chars), e.g., because of other software packages that did not properly update `%PATH%` on install or uninstall, you may experience problems launching get_iplayer, perl or external programs. You may encounter error messages similar to "get_iplayer.cmd is not recognized as an internal or external command". You may also encounter similar problems if your PATH environment variables contain invalid or corrupted file paths or mismatched quotes. First, try rebooting your machine. If that does not help, you will need to clean obsolete and invalid entries from your PATH environment variable settings. Run `echo %PATH%` from a command prompt to check the value. This should affect few users.
+- The path for the embedded Perl distribution (`perl` subdirectory in installation directory) and the path to the included atomicparsley and ffmpeg utilities (`utils` subdirectory in installation directory) are not permanently added to `%PATH%`. They are temporarily prepended to `%PATH%` only when get_iplayer batch scripts are running. If `%PATH%` is already quite large (>=2048 chars), e.g., because of other software packages that did not properly update `%PATH%` on install or uninstall, you may experience problems launching get_iplayer, perl or external programs. You may encounter error messages similar to "get_iplayer.cmd is not recognized as an internal or external command". You may also encounter similar problems if your PATH environment variables contain invalid or corrupted file paths or mismatched quotes. First, try rebooting your machine. If that does not help, you will need to clean obsolete and invalid entries from your PATH environment variable settings. Run `echo %PATH%` from a command prompt to check the value. This should affect few users.
 
 - When you launch get_iplayer or the Web PVR Manager, you are actually invoking a batch script (`.cmd` file) that wraps the Perl script that comprises the application. The batch script is required to set up the runtime environment for the associated Perl script. **Any other method of launching get_iplayer or the Web PVR Manager is NOT SUPPORTED**.
 
