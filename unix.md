@@ -8,6 +8,7 @@
 - [External programs](#external-programs)
 - [Command-line interface (CLI)](#cli)
 - [Web PVR Manager (WPM)](#wpm)
+- [Upgrading](#upgrade)
 
 <a name="perl"></a>
 ### Perl
@@ -137,3 +138,9 @@ A few distros do not have packaged versions of all the necessary external progra
 6. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed.
 
 7. Stop the WPM by typing Ctrl-C.
+
+<a name="upgrade"></a>
+
+### Upgrading
+
+There is generally no need to uninstall the previous version of get_iplayer before installing a new version. You can simply install get_iplayer over the previous version.  However, if you prefer to uninstall and re-install, that should work as well. The system package manager will handle upgrades to any packaged dependencies.
