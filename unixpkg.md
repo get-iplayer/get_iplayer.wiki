@@ -34,3 +34,7 @@ You can install a static build of the latest ffmpeg from <https://johnvansickle.
     get_iplayer --prefs-add --ffmpeg=/usr/local/bin/ffmpeg
 
 These instructions should work for any Linux distro that lacks ffmpeg 3.0+. By installing a separate static build of ffmpeg, you can support get_iplayer without interfering with your system's ffmpeg or libav packages and their dependencies.
+
+### Upgrading
+
+The system package manager will handle upgrades to get_iplayer and its dependencies. If you have installed a separate version of ffmpeg on an old distro, you will need to update it manually if necessary. 
