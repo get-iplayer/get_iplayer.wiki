@@ -3,11 +3,11 @@
 ([Return to Installation ToC](installation))
 
 * [Before you begin](#before)
-* [Upgrading](#upgrade)
 * [Installing](#installer)
 * [Command line interface](#cli)
 * [Web PVR Manager](#wpm)
 * [Installation notes](#notes)
+* [Upgrading](#upgrade)
 
 <a name="before"></a>
 
@@ -15,12 +15,6 @@
 
 - Windows 7 is the minimum version supported by the get_iplayer developer - **Windows XP and Vista are not supported**
 - Windows 7 is the minimum version required by the bundled version of ffmpeg. ffmpeg is required to convert downloaded files to MP4 and to add metadata tags. You must install a compatible version of ffmpeg in order to use get_iplayer on Windows XP or Vista.
-
-<a name="upgrade"></a>
-
-### Upgrading
-
-There is generally no need to uninstall the previous version of get_iplayer before installing a new version. You can simply install over the previous version. However, if you prefer to uninstall and re-install, that should work just as well
 
 <a name="installer"></a>
 
@@ -80,3 +74,9 @@ The WPM is installed along with the CLI.
 - When you launch get_iplayer or the Web PVR Manager, you are actually invoking a batch script (`.cmd` file) that wraps the Perl script that comprises the application. The batch script is required to set up the runtime environment for the associated Perl script. **Any other method of launching get_iplayer or the Web PVR Manager is NOT SUPPORTED**.
 
 - **Do not launch get_iplayer or the Web PVR Manager with 'Run as administrator'**. It will open the get_iplayer console window in `C:\WINDOWS\system32`, which is a system directory where you should not be working. It should not be necessary to run the CLI or WPM as an administrator.
+
+<a name="upgrade"></a>
+
+### Upgrading
+
+There is generally no need to uninstall the previous version of get_iplayer before installing a new version. You can simply install over the previous version. However, if you prefer to uninstall and re-install, that should work as well.
