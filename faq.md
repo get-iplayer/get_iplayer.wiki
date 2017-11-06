@@ -141,7 +141,7 @@ You can subscribe to the lists of releases with a feed reader by appending `.ato
 
 - Some programmes lack the metadata get_iplayer needs for indexing. These programmes cannot be searched.
     
-- When in doubt, use the programme PID or URL to download a programme directly (see above).  All available programmes can be downloaded via PID or URL regardless of whether or not they are in the get_iplayer index cache.
+- When in doubt, use the programme episode PID or URL to download a programme directly (see above).  All available programmes can be downloaded via PID or URL regardless of whether or not they are in the get_iplayer index cache. In the Web PVR, paste the URL in the Quick URL box and click "Record".
 
 <a name="recording"/>
 
