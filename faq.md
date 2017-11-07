@@ -143,6 +143,10 @@ You can subscribe to the lists of releases with a feed reader by appending `.ato
     
 - When in doubt, use the programme episode PID or URL to download a programme directly (see above).  All available programmes can be downloaded via PID or URL regardless of whether or not they are in the get_iplayer index cache. In the Web PVR, paste the URL in the Quick URL box and click "Record".
 
+#### My programme index caches don't appear to be updating.  What can I do?
+
+If your programme index caches don't appear to be updating, and thus searches for recent programmes fail, rebuild it with `get_iplayer --cache-rebuild`. Add `--type=tv,radio` to rebuild both TV and radio caches.
+
 <a name="recording"/>
 
 ### Troubleshooting - Recording
