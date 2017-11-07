@@ -109,6 +109,7 @@ echo "Showing Web PVR Manager output..."
 
 Upgrade to future releases via Homebrew with:
 
+    brew update
     brew upgrade get_iplayer
 
 <a name="manual"></a>
