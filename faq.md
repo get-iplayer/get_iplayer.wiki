@@ -111,7 +111,9 @@ Windows: <https://github.com/get-iplayer/get_iplayer_win32/releases>
 
 Other: <https://github.com/get-iplayer/get_iplayer/releases>
 
-You can subscribe to the lists of releases with a feed reader by appending `.atom` to the URLs above.
+You can subscribe to the lists of releases with a feed reader by appending `.atom` to the URLs above. 
+
+If you use a version of get_iplayer packaged for your system, use its package management tools to check for updates.
 
 <a name="searching"/>
 
