@@ -267,7 +267,7 @@ The best solution is to use a separate media converter utility on your downloade
 
 ### Advanced topics
 
-#### My programme index caches don't appear to be updating, so searches for recent programmes do no return any results.  What can I do?
+#### My programme index caches don't appear to be updating, so searches for recent programmes do not return any results.  What can I do?
 
 If your programme index caches don't appear to be updating, and thus searches for recent programmes fail, rebuild it with `get_iplayer --cache-rebuild`. Add `--type=tv,radio` to rebuild both TV and radio caches.
 
