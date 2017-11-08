@@ -267,6 +267,10 @@ The best solution is to use a separate media converter utility on your downloade
 
 ### Advanced topics
 
+#### My programme index caches don't appear to be updating, so searches for recent programmes do no return any results.  What can I do?
+
+If your programme index caches don't appear to be updating, and thus searches for recent programmes fail, rebuild it with `get_iplayer --cache-rebuild`. Add `--type=tv,radio` to rebuild both TV and radio caches.
+
 #### Why does it take so long to update the programme index cache?
 
 From v3.00, programme indexing relies on BBC schedule pages, and get_iplayer employs the Mojolicious Perl module to speed up indexing. If you do not install that module, indexing will be noticeably slower. If Mojolicious is installed, you will see the message `INFO: Indexing tv programmes (concurrent)`. If not, you will see `INFO: Indexing tv programmes (sequential)`. Similar messages appear when indexing radio programmes.
@@ -302,7 +306,3 @@ Yes. You can open multiple command prompts and run get_iplayer in each one. This
 #### How do I suppress the warning about downloaded files more than 30 days old?
 
 Use `--nopurge`. Use `get_iplayer --prefs-add --nopurge` to add it permanently in your settings. You cannot change this setting in the Web PVR - it must set from the command line.
-
-#### My programme index caches don't appear to be updating.  What can I do?
-
-If your programme index caches don't appear to be updating, and thus searches for recent programmes fail, rebuild it with `get_iplayer --cache-rebuild`. Add `--type=tv,radio` to rebuild both TV and radio caches.
