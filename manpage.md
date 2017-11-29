@@ -222,6 +222,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--attempts &lt;number&gt;**
 : Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  Many modes have two or more streams available.
 
+**--audio-only**
+: Only download audio stream for TV programme. &#39;hls&#39; recording modes are not supported and ignored. Produces .m4a file. Implies --force.
+
 **--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
 : Comma-separated list of media stream suppliers to skip.  Possible values: akamai,limelight,bidi
 
@@ -237,6 +240,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--hash**
 : Show recording progress as hashes
 
+**--hls-hq-audio**
+: Attempt to download higher-quality audio for &#39;hls&#39; modes (TV only). Output file may require editing to sync audio and video.
+
 **--include-https**
 : Allow HTTPS playlist/manifest/segment URLs for media streams.
 
@@ -248,9 +254,6 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 **--modes &lt;mode&gt;,&lt;mode&gt;,...**
 : Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvworst,tvworse,tvgood,tvvgood,tvbetter,tvbest,radioworst,radioworse,radiogood,radiovgood,radiobetter,radiobest (default=default for programme type).
-
-**--no-hq-audio**
-: Do not attempt to use higher-quality audio with HLS TV streams (&#39;hvf&#39; and &#39;hls&#39; modes).
 
 **--no-proxy**
 : Ignore --proxy setting in preferences and/or http_proxy environment variable.
@@ -277,7 +280,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 
 **--radiomode &lt;mode&gt;,&lt;mode&gt;,...**
-: Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
+: Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaachigh,hlsaacstd,hlsaacmed,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,hlsaachigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,hlsaacmed,daflow,haflow,hlsaaclow).
 
 **--start &lt;secs|hh:mm:ss&gt;**
 : Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
@@ -295,10 +298,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hlsvhigh,hlsstd,hlsxstd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: worst,worse,vgood,better,best,dvf,hls,hvf (default=hlshd,hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow).
 
 **--url &lt;url&gt;,&lt;url&gt;,...**
-: Record the embedded media in the specified iPlayer episode URLs.  Use with --type.
+: Record the embedded media in the specified iPlayer episode URLs.
 
 **--versions &lt;versions&gt;**
-: Version of programme to record.  List is processed from left to right and first version found is downloaded.  Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
+: Version of programme to record. List is processed from left to right and first version found is downloaded.  Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
 
 <a id="output-options"></a>
 
@@ -325,6 +328,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 **--metadata-only**
 : Create specified metadata info file without any recording or streaming.
+
+**--no-sanitise**
+: Do not sanitise output file and directory names. Implies --whitespace. Invalid characters for Windows (&#39;&quot;*:&lt;&gt;?|&#39;) and macOS (&#39;:&#39;) will be removed.
 
 **--output, -o &lt;dir&gt;**
 : Recording output directory
@@ -585,8 +591,8 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--purge-files**
 : Delete downloaded programmes more than 30 days old
 
-**--throttle &lt;Mibit/s&gt;**
-: Bandwidth limit (in Mibit/s) for media file download. Default: unlimited. Synonym: --bw
+**--throttle &lt;Mb/s&gt;**
+: Bandwidth limit (in Mb/s) for media file download. Default: unlimited. Synonym: --bw
 
 **--trim-history &lt;# days to retain&gt;**
 : Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history
@@ -611,7 +617,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.06, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.07, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

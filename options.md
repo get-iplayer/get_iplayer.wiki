@@ -88,16 +88,17 @@
 |Command line|Options file|Description|
 |------------|------------|-----------|
 |--attempts &lt;number&gt;|attempts &lt;number&gt;|Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  Many modes have two or more streams available.
+|--audio-only|audioonly 1|Only download audio stream for TV programme. &#39;hls&#39; recording modes are not supported and ignored. Produces .m4a file. Implies --force.
 |--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|excludesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to skip.  Possible values: akamai,limelight,bidi
 |--force|force 1|Ignore programme history (unsets --hide option also).
 |--fps50|fps50 1|Prefer 50 fps streams for TV programmes (not available for all video sizes).
 |--get, -g||Start recording matching programmes.  Search terms required unless --pid specified.  Use  --search=.* to force download of all available programmes.
 |--hash|hash 1|Show recording progress as hashes
+|--hls-hq-audio|hlshqaudio 1|Attempt to download higher-quality audio for &#39;hls&#39; modes (TV only). Output file may require editing to sync audio and video.
 |--include-https|includehttps 1|Allow HTTPS playlist/manifest/segment URLs for media streams.
 |--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|includesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
 |--log-progress|logprogress 1|Force HLS/DASH download progress display to be captured when screen output is redirected to file.  Progress display is normally omitted unless writing to terminal.
 |--modes &lt;mode&gt;,&lt;mode&gt;,...|modes &lt;mode&gt;,&lt;mode&gt;,...|Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvworst,tvworse,tvgood,tvvgood,tvbetter,tvbest,radioworst,radioworse,radiogood,radiovgood,radiobetter,radiobest (default=default for programme type).
-|--no-hq-audio|nohqaudio 1|Do not attempt to use higher-quality audio with HLS TV streams (&#39;hvf&#39; and &#39;hls&#39; modes).
 |--no-proxy|noproxy 1|Ignore --proxy setting in preferences and/or http_proxy environment variable.
 |--no-resume|noresume 1|Do not resume partial HLS/DASH downloads.
 |--no-verify|noverify 1|Do not verify size of downloaded HLS/DASH file segments or file resize upon resume.
@@ -106,14 +107,14 @@
 |--pid &lt;pid&gt;,&lt;pid&gt;,...|pid &lt;pid&gt;,&lt;pid&gt;,...|Record arbitrary PIDs that do not necessarily appear in the index.
 |--pid-recursive|pidrecursive 1|Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
 |--proxy, -p &lt;url&gt;|proxy &lt;url&gt;|Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
-|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaacstd,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,daflow,haflow,hlsaaclow).
+|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaachigh,hlsaacstd,hlsaacmed,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,hlsaachigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,hlsaacmed,daflow,haflow,hlsaaclow).
 |--start &lt;secs&#124;hh:mm:ss&gt;|start &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
 |--stop &lt;secs&#124;hh:mm:ss&gt;|stop &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming stop offset (actual stop may be several seconds later for HLS and DASH streams)
 |--subtitles-required|subsrequired 1|Do not download TV programme if subtitles are not available.
 |--test, -t|test 1|Test only - no recording (will show programme type)
 |--tvmode &lt;mode&gt;,&lt;mode&gt;,...|tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hlsvhigh,hlsstd,hlsxstd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: worst,worse,vgood,better,best,dvf,hls,hvf (default=hlshd,hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow).
-|--url &lt;url&gt;,&lt;url&gt;,...|url &lt;url&gt;,&lt;url&gt;,...|Record the embedded media in the specified iPlayer episode URLs.  Use with --type.
-|--versions &lt;versions&gt;|versionlist &lt;versions&gt;|Version of programme to record.  List is processed from left to right and first version found is downloaded.  Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
+|--url &lt;url&gt;,&lt;url&gt;,...|url &lt;url&gt;,&lt;url&gt;,...|Record the embedded media in the specified iPlayer episode URLs.
+|--versions &lt;versions&gt;|versionlist &lt;versions&gt;|Version of programme to record. List is processed from left to right and first version found is downloaded.  Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
 
 <a id="output-options"></a>
 
@@ -128,6 +129,7 @@
 |--limitprefixlength &lt;length&gt;|limitprefixlength &lt;length&gt;|The maximum length for a file prefix.  Defaults to 240 to allow space within standard 256 limit.
 |--metadata|metadata|Create metadata info file after recording.
 |--metadata-only|metadataonly 1|Create specified metadata info file without any recording or streaming.
+|--no-sanitise|nosanitise 1|Do not sanitise output file and directory names. Implies --whitespace. Invalid characters for Windows (&#39;&quot;*:&lt;&gt;?&#124;&#39;) and macOS (&#39;:&#39;) will be removed.
 |--output, -o &lt;dir&gt;|output &lt;dir&gt;|Recording output directory
 |--outputradio &lt;dir&gt;|outputradio &lt;dir&gt;|Output directory for radio recordings (overrides --output)
 |--outputtv &lt;dir&gt;|outputtv &lt;dir&gt;|Output directory for tv recordings (overrides --output)
@@ -241,7 +243,7 @@
 |--encoding-locale-fs &lt;name&gt;||Character encoding used to encode file and directory names.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
 |--index-maxconn &lt;number&gt;|indexmaxconn &lt;number&gt;|Maximum number of connections to use for concurrent programme indexing.  Default: 5 Min: 1 Max: 10
 |--purge-files||Delete downloaded programmes more than 30 days old
-|--throttle &lt;Mibit/s&gt;|throttle &lt;Mibit/s&gt;|Bandwidth limit (in Mibit/s) for media file download. Default: unlimited. Synonym: --bw
+|--throttle &lt;Mb/s&gt;|throttle &lt;Mb/s&gt;|Bandwidth limit (in Mb/s) for media file download. Default: unlimited. Synonym: --bw
 |--trim-history &lt;# days to retain&gt;|trimhistory &lt;# days to retain&gt;|Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history
 
 <a id="deprecated-options"></a>

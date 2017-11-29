@@ -1,4 +1,6 @@
-## get_iplayer 3.00 - 3.06 Release Notes
+## get_iplayer 3.00 - 3.07 Release Notes
+
+[get_iplayer 3.07](#release307) - 2017-11-29
 
 [get_iplayer 3.06](#release306) - 2017-10-26
 
@@ -13,6 +15,42 @@
 [get_iplayer 3.01](#release301) - 2017-05-06
 
 [get_iplayer 3.00](#release300) - 2017-04-30
+
+<a name="release307"/>
+
+## get_iplayer 3.07 Release Notes
+
+## Changes in 3.07
+
+- get_iplayer no longer dumps the entire contents of your cache when invoked without a search argument. If you wish to list the entire contents of your cache, you must now explicitly specify a wildcard search: `get_iplayer ".*"` - **note the quotes**. The Web PVR Manager does that by default. Also remember to use `--refresh` for ad hoc cache updates.
+- get_iplayer no longer automatically attempts to add higher-quality audio to "hls" mode downloads (functionality introduced in v3.03). Some output files were being produced with audio and video out of sync. get_iplayer should never produce output worse that what is offered by iPlayer, so that functionality is now optional. Use the new `--hls-hq-audio` option to enable it, and heed the warning that you may need to edit your output files to sync audio and video. The `--no-hq-audio` option is now ignored and will be removed in the next release. If you added it to your preferences, remove it now with `get_iplayer --prefs-del --no-hq-audio`. (@notnac) 
+- Added `--audio-only` option to download only the audio stream for a TV programme. It is intended to enable users with visual impairments to skip downloading the video stream for programmes with audio description, but it can be used for any programme. It does not work with "hls" modes, however, so do not try to use it with `--tvmode=hlshd`, for example. Use of `--audio-only` also enables `--force` so that you can re-download a different audio track for a previously-downloaded TV programme. That will also produce an additional entry in your download history for the audio file. Audio-only downloads produce .m4a files.
+- Subtitles are now trimmed according to `--start` and `--stop`, if specified. The actual subtitles start and/or stop times are calculated to the nearest chunk boundary in the HLS or DASH stream. The value of `--suboffset` is still applied. This trimming is not supported for `--subtitles-only`. You can use `--subtitles-only` to re-download the full subtitles for a programme if desired. (@notnac)
+- Reinstated the `--no-sanitise` option to minimise the sanitising of output file names. With this option, the characters `\"*:<>?|` are removed on Windows and `:` is removed on macOS. All other characters are retained. Use of `--no-sanitise` also enables `--whitespace`. get_iplayer may fail with `--no-sanitise` if iPlayer metadata used to construct file names is incorrectly encoded. (@notnac)
+- The time that a programme is considered available for download is now determined by the end time of its scheduled broadcast slot, if possible. This should make it less likely to see "No media streams" errors when a PVR search attempts to download a programme while it is still being transmitted. This will only affect cache entries created after you install v3.07. (@notnac)
+- Reverted to text-only progress display, with data sizes now shown with SI prefixes instead of binary prefixes.
+- [Windows] During installation, you now have the option to create desktop shortcuts (for all users)
+- [Windows] The installer no longer attempts to perform an item-by-item cleanup of previous installations. Instead, it looks for an uninstaller registered by an older edition of the installer and, if found, executes it to remove the previous version before proceeding with installation of the new version. You have the opportunity to cancel before the previous version is removed. 
+- [Windows] Because of the change in how the installer cleans up old versions, there is an edge case to be aware of. If all of the conditions below apply to you:
+	- You installed get_iplayer before v2.95 (July 2016)
+	- You selected a custom output directory in the installer
+	- You never uninstalled get_iplayer
+	- You never upgraded to v2.95 - v3.06
+    
+    then you will likely need to add your custom output directory to your preferences after installing v3.07 or higher, e.g., `get_iplayer --prefs-add --output=D:\get_iplayer`
+- Fixed a bug that caused get_iplayer to exit (and skip metadata tagging) when corrupt subtitles were provided by the BBC. Corrupt subtitles will now generate an error message, but get_iplayer will not exit. As an extra precaution, subtitles download now occurs after tagging is complete.
+- Fixed a bug that prevented previously-unknown programme versions from being used when `--versionlist` contained "default". (@notnac)
+- Fixed a bug that caused slashes in programme names to be retained, thus creating unnecessary subdirectories in output file paths with `--subdir`. Slashes are now replaced with underscores. (@notnac) 
+- Fixed a bug that caused some streams to be omitted for some World Service programmes. (@notnac)
+- [Fedora] Fixed a bug in parsing iPlayer download links for URI handler. (@mavit)
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release306"/>
 
