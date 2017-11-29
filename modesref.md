@@ -110,6 +110,8 @@ Below are representative values for recordings made with each of the TV recordin
 |**hlsstd**|HLS|H.264|640 x 360|25|700 kbps|AAC|320, 128 or 96 kbps|801 kbps
 |**hlsxstd**|HLS|H.264|640 x 360|25|416 kbps|AAC|320, 128 or 96 kbps|516 kbps
 
+Audio bit rate for **hls** modes depends on whether or not `--hls-hq-audio` option is used.
+
 <a name="radio-modes"></a>
 
 #### Radio modes
