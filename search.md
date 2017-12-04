@@ -42,7 +42,13 @@ The index number is intended as an easy-to-type way to indicate a programme to d
  
 List all TV programmes (`--type=tv` is default):
 
-    get_iplayer
+    get_iplayer ".*"
+
+You must supply a search string. If you wish to list all programmes, explicitly specify a wildcard search as shown above - **note the quotes**.
+
+List all TV and radio programmes:
+
+    get_iplayer --type=tv,radio ".*"
 
 By default, searching uses substring matches. For example, to list all TV programmes with names containing 'news':
 
