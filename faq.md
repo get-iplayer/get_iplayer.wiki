@@ -121,7 +121,7 @@ If you use a version of get_iplayer packaged for your system, use your package m
 
 #### I can't find a programme with a get_iplayer search.  What am I doing wrong?
 
-- Did you supply a search string? From v3.07, get_iplayer will no longer dump the contents of its cache when invoked without a search string. You must supply something to search for. To dump the entire cache contents, you must now explicitly specify a wildcard search: `get_iplayer ".*"` - **note the quotes**.
+- Did you supply a search string? From v3.07, get_iplayer will no longer list all programmes when invoked without a search string. You must supply something to search for. To list all programmes, you must now explicitly specify a wildcard search: `get_iplayer ".*"` - **note the quotes**.
 
 - Did you correctly spell the programme name (or partial name) in your search string?
 
