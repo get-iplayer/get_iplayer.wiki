@@ -72,7 +72,7 @@ Search terms containing white space and shell metacharacters must be enclosed in
 
 List all TV programmes showing only `pid`, `name` and `episode` fields and using a custom format:
 
-    get_iplayer --listformat="<pid>: <name>-<episode>"
+    get_iplayer --listformat="<pid>: <name>-<episode>" ".*"
 
 Search all TV programmes for the word 'hello' in the `name` or `episode` fields:
 
@@ -104,7 +104,7 @@ can be used in lieu of:
 
 List all TV programmes added to the cache since 24 hours ago:
 
-    get_iplayer --since=24
+    get_iplayer --since=24 ".*"
 
 List all available radio channels:
 
@@ -128,9 +128,9 @@ whereas this search would only find TV programmes with 'east' at the beginning o
 
     get_iplayer "^east\s"
 
-Search strings for other fields are also interpreted as regular expressions. To search for programmes on Radio 4 but not on Radio 4 Extra, use a regular expression to anchor a match for the channel name to the end of the string:
+Search strings for other fields are also interpreted as regular expressions. To search for all radio programmes on Radio 4 but not on Radio 4 Extra, use a regular expression to anchor a match for the channel name to the end of the string:
 
-    get_iplayer --type=radio --channel="Radio 4$"
+    get_iplayer --type=radio --channel="Radio 4$" ".*"
 
 To search for a programme whose complete name is a number, use a regular expression to anchor a match at the beginning of the string.  The regular expression differentiates the search string from an index number:
 
