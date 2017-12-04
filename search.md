@@ -88,19 +88,19 @@ The `--long` option implicitly sets `--fields=name,episode,desc`.
 
 Results can be filtered by channel/station. To list all TV programmes from channel 'BBC One':
 
-    get_iplayer --channel="BBC One"
+    get_iplayer --channel="BBC One" ".*"
 
 To exclude all TV programmes from CBBC and CBeebies:
 
-    get_iplayer --exclude-channel="CBBC,CBeebies"
+    get_iplayer --exclude-channel="CBBC,CBeebies" ".*"
 
 Channel filters also employ substring matching by default. For example:
 
-    get_iplayer --type=radio --channel="6 Music"
+    get_iplayer --type=radio --channel="6 Music" ".*"
 
 can be used in lieu of:
 
-    get_iplayer --type=radio --channel="BBC Radio 6 Music"
+    get_iplayer --type=radio --channel="BBC Radio 6 Music" ".*"
 
 List all TV programmes added to the cache since 24 hours ago:
 
@@ -108,7 +108,7 @@ List all TV programmes added to the cache since 24 hours ago:
 
 List all available radio channels:
 
-    get_iplayer --list=channel --type=radio
+    get_iplayer --list=channel --type=radio ".*"
 
 List all programme metadata and available recording modes for programme with index number 123:
 
