@@ -30,9 +30,9 @@ Record TV programme number 123 and save in `/home/user/TV-files/`:
 
     get_iplayer --get 123 --output "/home/user/TV-files/"
 
-Record radio programme number 10123 and TV programme number 324:
+Record radio programme number 30123 and TV programme number 324:
 
-    get_iplayer --get 10123 324
+    get_iplayer --get 30123 324
 
 Record all radio programmes with  "Bells on Sunday" in name:
 
