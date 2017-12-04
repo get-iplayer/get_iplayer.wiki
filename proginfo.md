@@ -62,7 +62,7 @@ Get all the metadata files (in generic format) for files that still exist:
 
 Get all subtitles for files that still exist (Note that you can only get subs if the programme is still available on iPlayer):
 
-    get_iplayer --subtitles-only --history --skipdeleted
+    get_iplayer --subtitles-only --history --skipdeleted ".*"
 
 <a name="stream"></a>
 
