@@ -237,7 +237,7 @@ Upgrade to get_iplayer 2.96 or higher.
 
 #### How do I delete entries from the Recordings tab?
 
-The Recordings contains your download history. When you select entries in the Recordings tab and click "Delete", the associated media files are deleted from disk and the entries are greyed out. However, the entries are not removed from your download history. This prevents you from re-downloading a programme you already downloaded. There is generally no need to remove entries from your download history. If you wish to force a deleted programme to be re-downloaded, use the "Force Recording" option. If you really can't abide the presence of old entries in the Recordings tab, you must edit the download history file directly to remove them. The file is typically located at `$HOME/.get_iplayer/download_history` (Unix/macOS) or `C:\Users\<username>\.get_iplayer\download_history` (Windows).
+The Recordings contains your download history. When you select entries in the Recordings tab and click "Delete", the associated media files are deleted from disk and the entries are greyed out. However, the entries are not removed from your download history. This prevents you from re-downloading a programme you already downloaded. There is generally no need to remove entries from your download history. If you wish to force a deleted programme to be re-downloaded, use the "Force Recording" option. If you really can't abide the presence of old entries in the Recordings tab, you must edit the download history file directly to remove them. The file is typically located at `$HOME/.get_iplayer/download_history` (Unix/macOS) or `C:\Users\%USERNAME%\.get_iplayer\download_history` (Windows).
 
 <a name="nonuk"/>
 
