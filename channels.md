@@ -11,7 +11,7 @@ Note that during indexing, channel name variants are merged as follows:
 * BBC Radio 4 variants (not Radio 4 Extra) are indexed with channel name "BBC Radio 4"
 * BBC Radio Scotland variants (incl. Orkney and Shetland) are indexed with channel name "BBC Radio Scotland"
 
-Used the merged names when specifying cache refresh constraints with `--refresh-include `or `--refresh-exclude` and when filtering search results with `--channel` or `--exclude-channel`.
+Use the merged names when specifying cache refresh constraints with `--refresh-include `or `--refresh-exclude` and when filtering search results with `--channel` or `--exclude-channel`.
 
 
 ```
