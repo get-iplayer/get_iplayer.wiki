@@ -102,11 +102,11 @@ can be used in lieu of:
 
     get_iplayer --type=radio --channel="BBC Radio 6 Music" ".*"
 
-List all TV programmes added to the cache since 24 hours ago:
+List all TV programmes added to the cache in the past 24 hours:
 
     get_iplayer --since=24 ".*"
 
-List all available radio channels:
+List all radio channels with programmes available (incl. counts):
 
     get_iplayer --list=channel --type=radio ".*"
 
