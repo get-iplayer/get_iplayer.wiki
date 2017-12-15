@@ -106,6 +106,10 @@ List all TV programmes added to the cache in the past 24 hours:
 
     get_iplayer --since=24 ".*"
 
+List all BBC Four programmes that have become available in the past week (168 hours):
+
+    get_iplayer --available-since=168 --channel="BBC Four" ".*"
+
 List all radio channels with programmes available (incl. counts):
 
     get_iplayer --list=channel --type=radio ".*"
