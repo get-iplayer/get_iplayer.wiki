@@ -545,7 +545,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Do not embed thumbnail image in output file. Also removes existing artwork. All other metadata values will be written.
 
 **--no-tag**
-: Do not tag downloaded programmes. Note that moov atom will be at end of output file if --no-tag used. Remuxing would be necessary to stream file.
+: Do not tag downloaded programmes.
 
 **--tag-format-show**
 : Format template for programme name in tag metadata (use substitution parameters). Default: &lt;name&gt;
