@@ -222,7 +222,7 @@
 |Command line|Options file|Description|
 |------------|------------|-----------|
 |--no-artwork|noartwork 1|Do not embed thumbnail image in output file. Also removes existing artwork. All other metadata values will be written.
-|--no-tag|notag 1|Do not tag downloaded programmes. Note that moov atom will be at end of output file if --no-tag used. Remuxing would be necessary to stream file.
+|--no-tag|notag 1|Do not tag downloaded programmes.
 |--tag-format-show|tag_formatshow|Format template for programme name in tag metadata (use substitution parameters). Default: &lt;name&gt;
 |--tag-format-title|tag_formattitle|Format template for episode title in tag metadata (use substitution parameters). Default: &lt;episodeshort&gt;
 |--tag-isodate|tag_isodate 1|Use ISO8601 dates (YYYY-MM-DD) in album/show names and track titles
