@@ -57,7 +57,7 @@ radio
 		BBC Radio 1Xtra
 		BBC Radio 2
 		BBC Radio 3
-		BBC Radio 4 (variants: FM, LW)
+		BBC Radio 4 (incl. FM, LW)
 		BBC Radio 4 Extra
 		BBC Radio 5 live sports extra
 		BBC Radio 5 live
@@ -67,7 +67,7 @@ radio
 		BBC Radio Cymru
 		BBC Radio Foyle
 		BBC Radio Nan Gaidheal
-		BBC Radio Scotland (variants: FM, MW, Orkney, Shetland, Highlands & Islands)
+		BBC Radio Scotland (incl. FM, MW, Orkney, Shetland, Highlands & Islands)
 		BBC Radio Ulster
 		BBC Radio Wales
 	local
