@@ -8,10 +8,10 @@ Note that during indexing, channel name variants are merged as follows:
 
 * BBC One variants are indexed with channel name "BBC One"
 * BBC Two variants are indexed with channel name "BBC Two"
-* BBC Radio 4 FM and BBC Radio 4 LW are indexed with channel name "BBC Radio 4"
-* BBC Radio Scotland variants (incl. Orkney and Shetland) are indexed with channel name "BBC Radio Scotland"
+* BBC Radio 4 variants are indexed with channel name "BBC Radio 4"
+* BBC Radio Scotland variants are indexed with channel name "BBC Radio Scotland"
 
-Use the merged names when specifying cache refresh constraints with `--refresh-include `or `--refresh-exclude` and when filtering search results with `--channel` or `--exclude-channel`. To distinguish Radio 4 from Radio 4 Extra, use a regular expression: "Radio 4$".
+Use the channel names below when specifying cache refresh constraints with `--refresh-include `or `--refresh-exclude`. Use the merged names when filtering search results with `--channel` or `--exclude-channel`. To distinguish Radio 4 from Radio 4 Extra, use a regular expression: "Radio 4$".
 
 
 ```
@@ -57,9 +57,8 @@ radio
 		BBC Radio 1Xtra
 		BBC Radio 2
 		BBC Radio 3
+		BBC Radio 4 (variants: FM, LW)
 		BBC Radio 4 Extra
-		BBC Radio 4 FM
-		BBC Radio 4 LW
 		BBC Radio 5 live sports extra
 		BBC Radio 5 live
 		BBC Radio 6 Music
@@ -68,11 +67,7 @@ radio
 		BBC Radio Cymru
 		BBC Radio Foyle
 		BBC Radio Nan Gaidheal
-		BBC Radio Orkney 
-		BBC Radio Scotland FM
-		BBC Radio Scotland Highlands and Islands 
-		BBC Radio Scotland MW
-		BBC Radio Shetland 
+		BBC Radio Scotland (variants: FM, MW, Orkney, Shetland, Highlands & Islands)
 		BBC Radio Ulster
 		BBC Radio Wales
 	local
