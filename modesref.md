@@ -258,7 +258,7 @@ There may be times when the #1 CDN is not responding properly or rejecting conne
 
 Be aware that the #2 CDN in your second attempt may correspond to the problematic #1 CDN from the previous download attempt, so a few retries may be required to get a connection to the working CDN.
 
-If one of the iPlayer CDNs is unavailable or performing poorly, you can exclude its streams using the `--exclude-supplier` option. This option currently supports two possible values: `akamai` and `limelight`.
+If one of the iPlayer CDNs is unavailable or performing poorly, you can exclude its streams using the `--exclude-supplier` option. This option currently supports three possible values: `akamai`, `limelight` and `bidi`. The `bidi` CDN is TV-only.
 
 **NOTE:** If a CDN serves both HTTPS and HTTP stream URLs, each will receive a different number appended to the mode. For example, dvfhd1 would refer to an HTTPS URL and dvfhd2 may refer to an HTTP URL, but both point to the same media stream from the same CDN. Similar streams from an additional CDN would dvfhd3 and dvfhd4, etc. In general, you do not need to worry about this since get_iplayer will try all available streams from all CDNs in turn.
 
