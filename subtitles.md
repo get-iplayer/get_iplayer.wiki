@@ -6,6 +6,8 @@
 * [Raw subtitles](#raw)
 * [Subtitle colours](#colours)
 
+get_iplayer automatically converts subtitles to [SRT (SubRip text)](https://en.wikipedia.org/wiki/SubRip) format. Subtitles will be saved in a file with a `.srt` extension.
+
 <a name="examples"></a>
 
 ### Examples
@@ -22,7 +24,7 @@ A subtitle delay can be inserted (specified in milliseconds, here 5 secs):
 
     get_iplayer --subtitles-only --get 123
 
-get_iplayer automatically converts subtitles to [SRT (SubRip text)](https://en.wikipedia.org/wiki/SubRip) format. Subtitles will be saved in a file with a `.srt` extension.
+There is a small chance that subtitles downloaded with `--subtitles-only` will have a slightly different filename to the associated video file downloaded previously. You may need to change it manually.
 
 <a name="raw"></a>
 
