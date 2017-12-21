@@ -26,6 +26,12 @@ A subtitle delay can be inserted (specified in milliseconds, here 5 secs):
 
 There is a small chance that subtitles downloaded with `--subtitles-only` will have a slightly different filename to the associated video file downloaded previously. You may need to change it manually.
 
+Require that subtitles are available in order to download a programme:
+
+    get_iplayer --subtitles --subtitles-required --get 123
+
+If multiple programme versions are available, those without subtitles will be skipped.
+
 <a name="raw"></a>
 
 ### Raw subtitles
