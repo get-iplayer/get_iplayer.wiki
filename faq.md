@@ -133,7 +133,7 @@ If you use a version of get_iplayer packaged for your system, use your package m
     
 - Are you searching for programmes by category? That search functionality is no longer available in get_iplayer, though category information is still included in the metadata added to programmes after download.
     
-- Was the programme actually broadcast on a BBC linear service? iPlayer Exclusives, archive programmes, red button programmes and BBC Three programmes are not indexed by get_iplayer and thus cannot be searched.
+- Was the programme actually broadcast on a BBC linear service? iPlayer Exclusives, archive programmes, red button programmes, BBC Three programmes and BBC podcasts are not indexed by get_iplayer and thus cannot be searched.
     
 - Was the programme broadcast within the past 30 days? get_iplayer only caches programme index entries for a maximum of 30 days.
     
