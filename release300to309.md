@@ -1,4 +1,4 @@
-## get_iplayer 3.00 - 3.08 Release Notes
+## get_iplayer 3.00 - 3.09 Release Notes
 
 [get_iplayer 3.09](#release309) - 2017-12-31
 
