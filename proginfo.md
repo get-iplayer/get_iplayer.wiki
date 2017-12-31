@@ -58,7 +58,7 @@ Get all thumbnails for files that still exist (in this case for programmes match
 
 Get all the metadata files (in generic format) for files that still exist:
 
-    get_iplayer --metadata-only --metadata=generic --history --skipdeleted
+    get_iplayer --metadata-only --metadata=generic --history --skipdeleted ".*"
 
 Get all subtitles for files that still exist (Note that you can only get subs if the programme is still available on iPlayer):
 
