@@ -1,5 +1,7 @@
 ## get_iplayer 3.00 - 3.08 Release Notes
 
+[get_iplayer 3.09](#release309) - 2017-12-31
+
 [get_iplayer 3.08](#release308) - 2017-12-31
 
 [get_iplayer 3.07](#release307) - 2017-11-29
@@ -18,11 +20,11 @@
 
 [get_iplayer 3.00](#release300) - 2017-04-30
 
-<a name="release308"/>
+<a name="release309"/>
 
-## get_iplayer 3.08 Release Notes
+## get_iplayer 3.09 Release Notes
 
-## Changes in 3.08
+## Changes in 3.09
 
 - Search terms can no longer be saved in your default options file. Many users have shot themselves in the foot over the years by mistyping a command and accidentally saving search terms, which then break future searches because they are applied globally. If this has happened to you, delete the offending option with `get_iplayer --prefs-del --search="xyz"` (that is a literal "xyz" - the exact value is not required).
 - Enabled colour subtitles for S4C programmes. Revert to mono subtitles with `--subs-mono` if you prefer.
@@ -41,6 +43,12 @@ See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
 ## Documentation
 
 See: <https://github.com/get-iplayer/get_iplayer/wiki>
+
+<a name="release308"/>
+
+## get_iplayer 3.08 Release Notes
+
+get_iplayer 3.08 was withdrawn shortly after release. Update to 3.09 or higher.
 
 <a name="release307"/>
 

@@ -2,7 +2,9 @@
 
 ([Return to ToC](documentation))
 
-[get_iplayer 3.08](release300to309#release308) - 2017-12-31
+[get_iplayer 3.09](release300to309#release309) - 2017-12-31
+
+[get_iplayer 3.08](release300to309#release308) - 2017-12-31 (_WITHDRAWN_)
 
 [get_iplayer 3.07](release300to309#release307) - 2017-11-29
 
