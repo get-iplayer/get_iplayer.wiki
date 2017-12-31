@@ -22,7 +22,7 @@ A subtitle delay can be inserted (specified in milliseconds, here 5 secs):
 
 (Re)download subtitles only (if available):
 
-    get_iplayer --subtitles-only --get 123
+    get_iplayer --subtitles-only 123
 
 There is a small chance that subtitles downloaded with `--subtitles-only` will have a slightly different filename to the associated video file downloaded previously. You may need to change it manually.
 
