@@ -1,4 +1,6 @@
-## get_iplayer 3.00 - 3.07 Release Notes
+## get_iplayer 3.00 - 3.08 Release Notes
+
+[get_iplayer 3.08](#release308) - 2017-12-31
 
 [get_iplayer 3.07](#release307) - 2017-11-29
 
@@ -15,6 +17,30 @@
 [get_iplayer 3.01](#release301) - 2017-05-06
 
 [get_iplayer 3.00](#release300) - 2017-04-30
+
+<a name="release308"/>
+
+## get_iplayer 3.08 Release Notes
+
+## Changes in 3.08
+
+- Search terms can no longer be saved in your default options file. Many users have shot themselves in the foot over the years by mistyping a command and accidentally saving search terms, which then break future searches because they are applied globally. If this has happened to you, delete the offending option with `get_iplayer --prefs-del --search="xyz"` (that is a literal "xyz" - the exact value is not required).
+- Enabled colour subtitles for S4C programmes. Revert to mono subtitles with `--subs-mono` if you prefer.
+- Added substitution parameters `<subsfile>` and `<subsraw>` for SRT and TTML subtitle files, respective. Use with `--command` for post-processing subtitles. The `<subsraw>` file is only present when `--subsraw` is specified.
+- Null characters are now removed from subtitles before processsing. This should prevent at least some problems caused by corrupt subtitle files. (@notnac)
+- The `--streaminfo` option now short-circuits downloading with `--pid` in the same way as `--info`.
+- Removed obsolete thumbnail sizes (86, 150, 178, 528, 1024, 1600). Unsupported sizes are now mapped to nearest supported size.
+- Added `--download-abortonfail` option to force get_iplayer to exit the first time any mode fails to download due to error (e.g., failure to download a media file segment). You may wish to use this option if you have a very unreliable upstream connection in order to prevent download attempts likely to be wasted. (@notnac)
+- Added `--no-metadata` option to enable ad hoc override of `--metadata` value stored in preferences.
+- [Windows] Fixed an installer bug that would create a desktop shortcut to get_iplayer documentation even if desktop shortcuts were not selected during installation. The unwanted desktop shortcut can safely be deleted.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release307"/>
 

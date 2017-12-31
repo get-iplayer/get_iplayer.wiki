@@ -134,7 +134,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Shows GPLv3 conditions
 
 **--debug**
-: Debug output
+: Debug output (very verbose and rarely useful)
 
 **--dump-options**
 : Dumps all options with their internal option key names
@@ -224,6 +224,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 **--audio-only**
 : Only download audio stream for TV programme. &#39;hls&#39; recording modes are not supported and ignored. Produces .m4a file. Implies --force.
+
+**--download-abortonfail**
+: Exit immediately if stream for any recording mode fails to download. Use to avoid repeated failed download attempts if connection is dropped or access is blocked.
 
 **--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
 : Comma-separated list of media stream suppliers to skip.  Possible values: akamai,limelight,bidi
@@ -329,6 +332,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--metadata-only**
 : Create specified metadata info file without any recording or streaming.
 
+**--no-metadata**
+: Do not create metadata info file after recording (overrides --metadata).
+
 **--no-sanitise**
 : Do not sanitise output file and directory names. Implies --whitespace. Invalid characters for Windows (&#39;&quot;*:&lt;&gt;?|&#39;) and macOS (&#39;:&#39;) will be removed.
 
@@ -345,7 +351,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Don&#39;t remux or change the recording in any way.  Saves output file in native container format (HLS-&gt;MPEG-TS, DASH-&gt;MP4)
 
 **--subdir, -s**
-: Save recorded files into subdirectory.  Default: same name as programme.
+: Save recorded files into subdirectory of output directory.  Default: same name as programme (see --subdir-format).
 
 **--subdir-format &lt;format&gt;**
 : The format to be used for subdirectory naming.  Use substitution parameters, e.g., &#39;&lt;nameshort&gt;-&lt;seriesnum&gt;&#39;
@@ -366,25 +372,25 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Only download the subtitles, not the programme
 
 **--tag-only**
-: Only update the programme metadata tag and not download the programme (can also be used with --history)
+: Only update the programme metadata tag and not download the programme. Use with --history or --tag-only-filename.
 
 **--tag-only-filename &lt;filename&gt;**
 : Add metadata tags to specified file (ignored unless used with --tag-only)
 
 **--thumb**
-: Download Thumbnail image if available
+: Download thumbnail image if available
 
 **--thumb-ext &lt;ext&gt;**
 : Thumbnail filename extension to use
 
 **--thumbnail-only**
-: Only Download Thumbnail image if available, not the programme
+: Only download thumbnail image if available, not the programme
 
 **--thumbnail-series**
 : Force use of series/brand thumbnail (series preferred) instead of episode thumbnail
 
 **--thumbsize &lt;width&gt;**
-: Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Default: 192
+: Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Invalid values will be mapped to nearest available. Default: 192
 
 **--whitespace, -w**
 : Keep whitespace in file and directory names.  Default behaviour is to replace whitespace with underscores.
@@ -617,7 +623,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.07, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.08, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

@@ -53,7 +53,7 @@
 |Command line|Options file|Description|
 |------------|------------|-----------|
 |--conditions||Shows GPLv3 conditions
-|--debug||Debug output
+|--debug||Debug output (very verbose and rarely useful)
 |--dump-options||Dumps all options with their internal option key names
 |--help, -h||Intermediate help text
 |--helpbasic, --usage||Basic help text
@@ -89,6 +89,7 @@
 |------------|------------|-----------|
 |--attempts &lt;number&gt;|attempts &lt;number&gt;|Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  Many modes have two or more streams available.
 |--audio-only|audioonly 1|Only download audio stream for TV programme. &#39;hls&#39; recording modes are not supported and ignored. Produces .m4a file. Implies --force.
+|--download-abortonfail|downloadabortonfail 1|Exit immediately if stream for any recording mode fails to download. Use to avoid repeated failed download attempts if connection is dropped or access is blocked.
 |--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|excludesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to skip.  Possible values: akamai,limelight,bidi
 |--force|force 1|Ignore programme history (unsets --hide option also).
 |--fps50|fps50 1|Prefer 50 fps streams for TV programmes (not available for all video sizes).
@@ -129,25 +130,26 @@
 |--limitprefixlength &lt;length&gt;|limitprefixlength &lt;length&gt;|The maximum length for a file prefix.  Defaults to 240 to allow space within standard 256 limit.
 |--metadata|metadata|Create metadata info file after recording.
 |--metadata-only|metadataonly 1|Create specified metadata info file without any recording or streaming.
+|--no-metadata|nometadata 1|Do not create metadata info file after recording (overrides --metadata).
 |--no-sanitise|nosanitise 1|Do not sanitise output file and directory names. Implies --whitespace. Invalid characters for Windows (&#39;&quot;*:&lt;&gt;?&#124;&#39;) and macOS (&#39;:&#39;) will be removed.
 |--output, -o &lt;dir&gt;|output &lt;dir&gt;|Recording output directory
 |--outputradio &lt;dir&gt;|outputradio &lt;dir&gt;|Output directory for radio recordings (overrides --output)
 |--outputtv &lt;dir&gt;|outputtv &lt;dir&gt;|Output directory for tv recordings (overrides --output)
 |--raw|raw 1|Don&#39;t remux or change the recording in any way.  Saves output file in native container format (HLS-&gt;MPEG-TS, DASH-&gt;MP4)
-|--subdir, -s|subdir 1|Save recorded files into subdirectory.  Default: same name as programme.
+|--subdir, -s|subdir 1|Save recorded files into subdirectory of output directory.  Default: same name as programme (see --subdir-format).
 |--subdir-format &lt;format&gt;|subdirformat &lt;format&gt;|The format to be used for subdirectory naming.  Use substitution parameters, e.g., &#39;&lt;nameshort&gt;-&lt;seriesnum&gt;&#39;
 |--suboffset &lt;offset&gt;|suboffset &lt;offset&gt;|Offset the subtitle timestamps by the specified number of milliseconds
 |--subs-mono|subsmono 1|Create monochrome titles, with leading hyphen used to denote change of speaker.
 |--subsraw|subsraw 1|Additionally save the raw subtitles file
 |--subtitles|subtitles 1|Download subtitles into srt/SubRip format if available and supported
 |--subtitles-only|subsonly 1|Only download the subtitles, not the programme
-|--tag-only|tagonly 1|Only update the programme metadata tag and not download the programme (can also be used with --history)
+|--tag-only|tagonly 1|Only update the programme metadata tag and not download the programme. Use with --history or --tag-only-filename.
 |--tag-only-filename &lt;filename&gt;|tagonlyfilename &lt;filename&gt;|Add metadata tags to specified file (ignored unless used with --tag-only)
-|--thumb|thumb 1|Download Thumbnail image if available
+|--thumb|thumb 1|Download thumbnail image if available
 |--thumb-ext &lt;ext&gt;|thumbext &lt;ext&gt;|Thumbnail filename extension to use
-|--thumbnail-only|thumbonly 1|Only Download Thumbnail image if available, not the programme
+|--thumbnail-only|thumbonly 1|Only download thumbnail image if available, not the programme
 |--thumbnail-series|thumbseries 1|Force use of series/brand thumbnail (series preferred) instead of episode thumbnail
-|--thumbsize &lt;width&gt;|thumbsize &lt;width&gt;|Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Default: 192
+|--thumbsize &lt;width&gt;|thumbsize &lt;width&gt;|Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Invalid values will be mapped to nearest available. Default: 192
 |--whitespace, -w|whitespace 1|Keep whitespace in file and directory names.  Default behaviour is to replace whitespace with underscores.
 
 <a id="pvr-options"></a>
