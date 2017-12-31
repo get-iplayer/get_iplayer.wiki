@@ -7,7 +7,6 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
 ### Available Packages
 
 - **Arch** (from [ArchLinux User Repository](https://aur.archlinux.org), [multiple packages](https://aur.archlinux.org/packages/?K=get_iplayer))
-- **Fedora** (from [RPMFusion](http://rpmfusion.org), [package info](https://pkgs.org/download/get_iplayer))
 - **OpenBSD** (in -current repo, [package info](http://openports.se/multimedia/get_iplayer))
 - **Raspbian Stretch/Raspberry Pi** (from [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk))
     - Raspbian Stretch users will find that dependencies are installed automatically when using the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk)
