@@ -48,7 +48,7 @@ See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 ## get_iplayer 3.08 Release Notes
 
-get_iplayer 3.08 was withdrawn shortly after release. Update to 3.09 or higher.
+#### get_iplayer 3.08 was withdrawn shortly after release. Update to 3.09 or higher.
 
 <a name="release307"/>
 
