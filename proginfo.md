@@ -56,9 +56,9 @@ Get all thumbnails for files that still exist (in this case for programmes match
 
     get_iplayer --thumbnail-only --history --skipdeleted "Doctor Who"
 
-Get all the metadata files (in generic format) for files that still exist:
+Get all the metadata for files that still exist:
 
-    get_iplayer --metadata-only --metadata=generic --history --skipdeleted ".*"
+    get_iplayer --metadata-only --metadata --history --skipdeleted ".*"
 
 Get all subtitles for files that still exist (Note that you can only get subs if the programme is still available on iPlayer):
 
