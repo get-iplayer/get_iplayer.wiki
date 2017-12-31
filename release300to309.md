@@ -28,7 +28,7 @@
 
 - Search terms can no longer be saved in your default options file. Many users have shot themselves in the foot over the years by mistyping a command and accidentally saving search terms, which then break future searches because they are applied globally. If this has happened to you, delete the offending option with `get_iplayer --prefs-del --search="xyz"` (that is a literal "xyz" - the exact value is not required).
 - Enabled colour subtitles for S4C programmes. Revert to mono subtitles with `--subs-mono` if you prefer.
-- Added substitution parameters `<subsfile>` and `<subsraw>` for SRT and TTML subtitle files, respective. Use with `--command` for post-processing subtitles. The `<subsraw>` file is only present when `--subsraw` is specified.
+- Added substitution parameters `<subsfile>` and `<subsraw>` for SRT and TTML subtitle files, respectively. Use with `--command` for post-processing subtitles. The `<subsraw>` file is only present when `--subsraw` is specified.
 - Null characters are now removed from subtitles before processsing. This should prevent at least some problems caused by corrupt subtitle files. (@notnac)
 - The `--streaminfo` option now short-circuits downloading with `--pid` in the same way as `--info`.
 - Removed obsolete thumbnail sizes (86, 150, 178, 528, 1024, 1600). Unsupported sizes are now mapped to nearest supported size.
