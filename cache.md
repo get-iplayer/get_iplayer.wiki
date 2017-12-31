@@ -53,7 +53,7 @@ Alternative syntax to refresh the TV and radio caches:
 
 Don't automatically update cache until it is at least a day old:
 
-    get_iplayer --get 123 --expiry=99999999
+    get_iplayer --get 123 --expiry=86400
 
 Effectively suppress automatic cache update by setting `--expiry` to a huge number:
 
