@@ -32,7 +32,7 @@ Save the metadata after a successful download into an XML file in the output dir
 
 Save **only** the metadata for a programme into an XML file (but don't record the programme). This is useful if you forgot to download the metadata when recording.
 
-    get_iplayer --metadata-only --metadata 123
+    get_iplayer --metadata-only 123
 
 <a name="thumb"></a>
 
