@@ -40,6 +40,9 @@ The following substitution parameters are available to certain options such as `
     <senum>          = series and episode numbers in s##e## format (may be absent)
     <series>         = series title (may be absent)
     <seriesnum>      = series number
+    <subsfile>       = downloaded subtitles file [SRT] (if requested)
+    <subsraw>        = downloaded raw subtitles file [TTML] (if requested)
+    <thumbfile>      = downloaded thumbnail file (if requested)
     <thumbnail>      = programme thumbnail URL
     <timeadded>      = time when programme was added to cache (epoch format)
     <title>          = programme full title
