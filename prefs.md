@@ -9,7 +9,7 @@
 
 ### Saving options
 
-Default user preferences can be added, removed or changed as shown in the following examples:
+Default user preferences can be added, removed or changed as shown in the following examples. **Note that preferences will be applied when running get_iplayer from the command line AND when running it from the Web PVR Manager.**
 
 Save or update proxy settings and verbose mode as user defaults in get_iplayer profile directory (`$HOME/.get_iplayer/options` or `%USERPROFILE%\.get_iplayer\options` in Windows):
 
