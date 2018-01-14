@@ -7,6 +7,7 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
 ### Available Packages
 
 - **Arch** (from [ArchLinux User Repository](https://aur.archlinux.org), [multiple packages](https://aur.archlinux.org/packages/?K=get_iplayer))
+- **NetBSD** (in default repos, [package info](http://pkgsrc.se/net/get_iplayer))
 - **OpenBSD** (in -current repo, [package info](http://openports.se/multimedia/get_iplayer))
 - **openSUSE** (from [openSUSE Build Service](http://software.opensuse.org), [multiple packages](https://software.opensuse.org/search?q=get_iplayer))
     - If you have dependency errors or other problems with the ffmpeg builds from the openSUSE and PackMan repos, see the ffmpeg instructions below to install a working build.
