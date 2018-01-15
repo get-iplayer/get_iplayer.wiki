@@ -13,7 +13,7 @@
 ## Changes in 3.12
 
 - Fixed a bug introduced in v3.11 that prevented programme version names from being shortened to one word, as in previous releases. With default file naming in force, this could cause duplicate downloads with `--force` even if previous download was in the same directory since the original file would have a slightly different name. For example, a file name may contain "originalversion" instead of just "original".
-	- If you rename any files downloaded with v3.11, you also may wish to change the names in your download history (see [FAQ list](https://github.com/get-iplayer/get_iplayer/wiki/faq#where-is-the-download-history-stored) for location). However, this is only useful if you delete files via the web PVR `Recordings` tab. The file path in the history is not used for the normal overwrite check during downloading.
+	- If you rename any files downloaded with v3.11, you also may wish to change the names in your download history (see [FAQ list](https://github.com/get-iplayer/get_iplayer/wiki/faq#where-is-the-download-history-stored) for location). However, this is only useful if you delete or play files via the web PVR `Recordings` tab. The file path in the history is not used for the normal overwrite check during downloading.
 
 See [get_iplayer 3.09 release notes](release300to309#release309) for other recent changes.
 
