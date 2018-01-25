@@ -18,3 +18,11 @@ A full list of all available options in both command line and options file forma
 
 Web PVR Manager users should click the **Help** button at the top right of the user interface to go **[here](webpvr)**.
 
+A list of frequently asked questions can be found **[here](faq)**.
+
+Other resources:
+
+[Tutorials](https://squarepenguin.co.uk/guides)
+
+[Support forums](http://squarepenguin.co.uk/forums)
+
