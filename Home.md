@@ -8,7 +8,7 @@
 
 [FAQ list](faq)
 
-[Tutorials](http://squarepenguin.co.uk/guides)
+[Tutorials](https://squarepenguin.co.uk/guides)
 
 [Support forums](http://squarepenguin.co.uk/forums)
 
