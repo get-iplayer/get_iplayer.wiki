@@ -24,5 +24,5 @@ Other resources:
 
 [Tutorials](https://squarepenguin.co.uk/guides)
 
-[Support forums](http://squarepenguin.co.uk/forums)
+[Support forums](https://squarepenguin.co.uk/forums)
 
