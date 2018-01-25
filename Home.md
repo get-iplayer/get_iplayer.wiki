@@ -10,7 +10,7 @@
 
 [Tutorials](https://squarepenguin.co.uk/guides)
 
-[Support forums](http://squarepenguin.co.uk/forums)
+[Support forums](https://squarepenguin.co.uk/forums)
 
 * All bug reports and feature requests should go to the support forums
 
