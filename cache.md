@@ -6,6 +6,7 @@
 * [Programme types](#progtype)
 * [Refreshing the cache](#refresh)
 * [Filtering channels for indexing](#filter)
+* [Rebuilding the cache](#rebuild)
 
 <a name="basics"></a>
 
@@ -58,12 +59,6 @@ Don't automatically update cache until it is at least a day old:
 Effectively suppress automatic cache update by setting `--expiry` to a huge number:
 
     get_iplayer --get 123 --expiry=99999999
-
-You can completely rebuild a new cache with:
-
-    get_iplayer --cache-rebuild --type=tv,radio
-
-Omit the `--type` option to cache only TV programmes. Rebuilding your cache is a slow process.
 
 <a name="filter"></a>
 
@@ -118,3 +113,14 @@ To exclude all regional and local TV channels except BBC Two England and BBC One
 To exclude all regional and local radio stations except Radio Scotland and Radio Kent:
 
     get_iplayer --prefs-add --refresh-exclude-groups-radio="regional,local" --refresh-include="Radio Scotland,Radio Kent"
+
+<a name="rebuild"></a>
+
+### Rebuilding the cache
+
+If your cache should ever become corrupted, you can rebuild it with:
+
+    get_iplayer --cache-rebuild --type=tv,radio
+
+Omit the `--type` option to cache only TV programmes. You can also apply `--refresh-exclude[-groups]` and `--refresh-include[-groups]` options as you can with `--refresh`.  Rebuilding your cache can be a slow process since it restores a full 30 days of programme listings.
+
