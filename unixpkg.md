@@ -7,7 +7,7 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
 ### Available Packages
 
 - **Arch** (from [ArchLinux User Repository](https://aur.archlinux.org), [multiple packages](https://aur.archlinux.org/packages/?K=get_iplayer))
-- **Fedora** (from [RPMFusion](http://rpmfusion.org), [package info](https://pkgs.org/download/get_iplayer))
+- **Fedora** (from [RPMFusion](http://rpmfusion.org) Rawhide repo, [package info](https://pkgs.org/download/get_iplayer))
 - **Mageia** (in core repos, [package info](https://madb.mageia.org/package/show/application/0/name/get_iplayer))
 - **NetBSD** (in default repos, [package info](http://pkgsrc.se/net/get_iplayer))
 - **OpenBSD** (in -current repo, [package info](http://openports.se/multimedia/get_iplayer))
