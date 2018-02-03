@@ -46,7 +46,7 @@ The TTML file will have a `.ttxt` extension.
 
 ### Subtitle colours
 
-get_iplayer places `<font>` tags in SRT output to retain the subtitle colours in the TTML original. If your media player cannot use `<font>` tags in SRT files, or you don't like colour subtitles, you can configure get_iplayer to always produce monochrome subtitles with:
+get_iplayer places `<font>` tags in SRT output to retain the subtitle colours in the TTML original. If your media player cannot use `<font>` tags in SRT files, or you don't like colour subtitles, use `--subs-mono` to produce monochrome subtitles. You can configure get_iplayer to always produce monochrome subtitles with:
 
     get_iplayer --prefs-add --subs-mono
 
