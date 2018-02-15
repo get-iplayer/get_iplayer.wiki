@@ -8,8 +8,6 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
 
 - **Arch** (from [ArchLinux User Repository](https://aur.archlinux.org), [multiple packages](https://aur.archlinux.org/packages/?K=get_iplayer))
 - **Fedora** (from [RPMFusion](http://rpmfusion.org) Rawhide repo, [package info](http://download1.rpmfusion.org/free/fedora/development/rawhide/Everything/x86_64/os/repoview/get_iplayer.html))
-- **Mageia** (in core repos, [package info](https://madb.mageia.org/package/show/application/0/name/get_iplayer))
-- **NetBSD** (in default repos, [package info](http://pkgsrc.se/net/get_iplayer))
 - **OpenBSD** (in -current repo, [package info](http://openports.se/multimedia/get_iplayer))
 - **openSUSE** (from [openSUSE Build Service](http://software.opensuse.org), [multiple packages](https://software.opensuse.org/search?q=get_iplayer))
     - If you have dependency errors or other problems with the ffmpeg builds from the openSUSE and PackMan repos, see the ffmpeg instructions below to install a working build.
@@ -17,7 +15,6 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
 - **Raspbian Stretch/Raspberry Pi** (from [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk))
     - Raspbian Stretch users will find that dependencies are installed automatically when using the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk)
     - Raspbian users should **NOT** install the get_iplayer package from the default Raspbian repositories. It is obsolete and broken. Use the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk).
-- **Slackware** (from [Slackbuilds](https://slackbuilds.org), [package info](https://slackbuilds.org/repository/14.2/multimedia/get_iplayer/?search=get_iplayer))
 - **Ubuntu/Mint** (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
     - Ubuntu/Mint users will find that ffmpeg, AtomicParsley, and other dependencies are installed automatically when using the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer).
 
