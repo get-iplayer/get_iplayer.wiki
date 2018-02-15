@@ -178,7 +178,7 @@ It must be version 1.91 or higher or else it will break DASH media stream proces
     
     <https://bitbucket.org/dinkypumpkin/atomicparsley/downloads/AtomicParsley-0.9.6-macos-bin.zip>
 
-2. Download the latest release of ffmpeg from <https://evermeet.cx/pub/ffmpeg> or <http://www.ffmpegmac.net> or <https://ffmpeg.zeranoe.com>
+2. Download the latest release of ffmpeg from <https://ffmpeg.zeranoe.com> or <https://evermeet.cx/pub/ffmpeg> or <http://www.osxexperts.net/ffmpeg/ffmpegexperts.html>.
 
 3. Extract the `AtomicParsley` and `ffmpeg` binaries from their respective archives into your working directory.
 
