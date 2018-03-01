@@ -10,7 +10,7 @@
 
 ### Profile directory
 
-All preferences and application data (download history, cache files, PVR searches) are stored in your profile directory (`$HOME/.get_iplayer` or `%USERPROFILE%\.get_iplayer` in Windows). You can specify an alternate profile directory at runtime with the `--profile-dir` option. However, the `--profile-dir` option itself cannot be saved in your preferences. In order to permanently configure an alternate profile directory, use the `GETIPLAYERUSERPREFS` environment variable in your shell to specify its full path.
+All preferences and application data (download history, cache files, PVR searches, presets) are stored in your profile directory (`$HOME/.get_iplayer` or `%USERPROFILE%\.get_iplayer` in Windows). You can specify an alternate profile directory at runtime with the `--profile-dir` option. However, the `--profile-dir` option itself cannot be saved in your preferences. In order to permanently configure an alternate profile directory, use the `GETIPLAYERUSERPREFS` environment variable in your shell to specify its full path.
 
 <a name="options"></a>
 
