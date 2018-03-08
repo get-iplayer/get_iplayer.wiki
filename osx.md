@@ -152,13 +152,13 @@ This example is for the bash shell. You may also prefer to initialise your envir
 
 After your local library is set up, it is strongly recommended that you install up-to-date local versions of the Perl modules used by get_iplayer, and their dependencies:
 
-    cpanm LWP LWP::Protocol::https Mojolicious XML::LibXML CGI
+    cpanm LWP LWP::Protocol::https Mojolicious XML::LibXML CGI IO::Socket::SSL
 
 If you insist on using only the modules provided by the macOS system Perl, you will still need to install some updated or missing versions in the local library you set up:
 
     cpanm Mojolicious IO::Socket::SSL Mozilla::CA
 
-This will override the version of IO::Socket::SSL in macOS system Perl.
+The above will override the version of IO::Socket::SSL in macOS system Perl.
 
 If you are attempting to install get_iplayer on a obsolete and unsupported version of macOS, you may find it necessary to install other modules if the versions in system Perl are too old to support get_iplayer. Install them the same way, using cpanm to install in your local module library. For example, on 10.9 and lower you will need to install the latest version of the HTML::Parser module:
 
