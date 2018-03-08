@@ -154,7 +154,7 @@ After your local library is set up, it is strongly recommended that you install 
 
     cpanm LWP LWP::Protocol::https Mojolicious XML::LibXML CGI IO::Socket::SSL
 
-If you insist on using only the modules provided by the macOS system Perl, you will still need to install some updated or missing versions in the local library you set up:
+If it is necessary for you to use only the modules provided by the macOS system Perl, you will still need to install some updated or missing versions in the local library you set up:
 
     cpanm Mojolicious IO::Socket::SSL Mozilla::CA
 
