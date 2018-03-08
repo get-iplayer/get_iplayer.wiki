@@ -26,7 +26,7 @@
 
 - **get_iplayer installed via Homebrew requires using the system Perl.** These instructions assume you are using the system Perl on macOS 10.10+.
 
-- **The get_iplayer Homebrew package is no longer maintained as part of get_iplayer. If you have problems installing get_iplayer via Homebrew, do NOT report them in the get_iplayer forums.** Go to the Homebrew forum: <https://discourse.brew.sh/>
+- **The get_iplayer Homebrew package is no longer maintained as part of get_iplayer. If you have problems installing or running get_iplayer via Homebrew, do NOT report them in the get_iplayer forums.** Go to the Homebrew forum: <https://discourse.brew.sh/>
 
 - **If the get_iplayer Homebrew package has not been updated to the latest version of get_iplayer, do NOT report that in the get_iplayer forums.** Go to the Homebrew forum: <https://discourse.brew.sh/> Or better yet, submit a pull request to Homebrew with the necessary updates.
 
@@ -150,13 +150,13 @@ To install cpanminus and local::lib and set up your local library in ~/perl5, ru
 
 This example is for the bash shell. You may also prefer to initialise your environment in ~/.bashrc (for non-login shells) and source that file from ~/.bash_profile. The "eval" statement initialises environment variables necessary for local::lib to function. If you are not using bash, use the appropriate initialisation mechanism for your shell.
 
-Because the Mojolicious module is not installed with the system Perl on macOS, you will need to install it in the local library you just set up. Install Mojolicious with:
+After your local library is set up, it is strongly recommended that you install up-to-date local versions of the Perl modules used by get_iplayer, and their dependencies:
 
-    cpanm Mojolicious
+    cpanm LWP LWP::Protocol::https Mojolicious XML::LibXML CGI
 
-You will also need to install an up-to-date version of IO::Socket::SSL for Mojolicious:
+If you insist on using the macOS system Perl, you will still need to install up-to-date versions of some modules in the local library you set up:
 
-    cpanm IO::Socket::SSL
+    cpanm Mojolicious IO::Socket::SSL Mozilla::CA
 
 This will override the version of IO::Socket::SSL in macOS system Perl.
 
