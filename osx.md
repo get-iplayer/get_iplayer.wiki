@@ -40,8 +40,6 @@ With Homebrew itself installed, install get_iplayer with:
 
     brew install get_iplayer
 
-Note that the get_iplayer Homebrew formula will install a private copy of the Mojolicious Perl module.
-
 #### Command-line interface (CLI)
 
 1. Run CLI at a command prompt with:
