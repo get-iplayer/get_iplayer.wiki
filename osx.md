@@ -136,7 +136,7 @@ Download the latest release for your version of macOS and run the installer.
 
 Perl is part of the macOS base system, so no installation is necessary. Note also that the CGI, LWP, LWP::Protocol::https, and XML::LibXML modules are already installed with the system Perl. If you do not use the system Perl (e.g., you use Homebrew Perl or Perlbrew), you will need to install those modules, plus the IO::Socket::SSL and Mojolicious modules, from CPAN. On obsolete and unsupported versions of macOS, the JSON::PP module must be installed, but that should normally be pulled in by installing Mojolicious. These instructions assume you are using the system Perl on macOS 10.10+.
 
-You will first need to create a local libary for Perl modules. You can create a local module library with [cpanminus](http://search.cpan.org/~miyagawa/App-cpanminus/) and the Perl [local::lib](http://search.cpan.org/~ether/local-lib) module.  Your local library will contain just the additional Perl modules you need. The instructions below are taken from:
+You will first need to create a local libary for Perl modules. You can create a local module library with [cpanminus](http://search.cpan.org/~miyagawa/App-cpanminus/) and the [local::lib](https://metacpan.org/release/local-lib) module.  Your local library will contain just the additional Perl modules you need. The instructions below are taken from:
 
 <http://stackoverflow.com/questions/2980297/how-can-i-use-cpan-as-a-non-root-user>
 
@@ -148,7 +148,7 @@ To install cpanminus and local::lib and set up your local library in ~/perl5, ru
 
 This example is for the bash shell. You may also prefer to initialise your environment in ~/.bashrc (for non-login shells) and source that file from ~/.bash_profile. The "eval" statement initialises environment variables necessary for local::lib to function. If you are not using bash, use the appropriate initialisation mechanism for your shell.
 
-After your local library is set up, install the updated/missing modules required by get_iplayer into it:
+After your local library is set up, install the updated/additional modules required by get_iplayer into it:
 
     cpanm IO::Socket::SSL Mozilla::CA Mojolicious 
 
