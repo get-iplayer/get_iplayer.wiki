@@ -19,6 +19,12 @@ Override the above for all radio (or TV) programmes recorded:
     get_iplayer --get 12345 --outputradio="/home/user/recordings-radio/"
     get_iplayer --get 123 --outputtv="/home/user/recordings-tv/"
 
+To make options permanent, you can one or more of them to your preferences:
+
+    get_iplayer --prefs-add --output="/home/user/recordings/"
+    get_iplayer --prefs-add --outputradio="/home/user/recordings-radio/"
+    get_iplayer --prefs-add --outputtv="/home/user/recordings-tv/"
+
 <a name="subdir"></a>
 
 ### Subdirectories
