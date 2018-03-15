@@ -219,6 +219,10 @@ The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete an
 
 ### Troubleshooting - Web PVR Manager
 
+I can't find a programme with a Web PVR search. What am I doing wrong?
+
+See [Troubleshooting - Searching](#searching) above. Also note that you must click "Refresh Cache" after you open the Web PVR to update get_iplayer's cache with recent programmes. Programmes must be in the cache to be searchable.
+
 #### Why don't any of the links in the Web PVR Manager work in Google Chrome, Opera or Firefox?
 
 Google Chrome 53, Opera 40 and Firefox 49 implemented a change in the WHATWG HTML specification that broke most of the links in the Web PVR Manager interface. Upgrade to get_iplayer 2.97 or higher to restore functionality in those browser versions (or higher).
