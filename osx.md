@@ -150,7 +150,7 @@ This example is for the bash shell. You may also prefer to initialise your envir
 
 After your local library is set up, install the updated/additional modules required by get_iplayer into it:
 
-    cpanm IO::Socket::SSL Mozilla::CA Mojolicious 
+    cpanm Mozilla::CA IO::Socket::SSL Mojolicious 
 
 The above will override the version of IO::Socket::SSL in macOS system Perl.
 
