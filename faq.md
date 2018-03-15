@@ -219,7 +219,7 @@ The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete an
 
 ### Troubleshooting - Web PVR Manager
 
-I can't find a programme with a Web PVR search. What am I doing wrong?
+#### I can't find a programme with a Web PVR search. What am I doing wrong?
 
 See [Troubleshooting - Searching](#searching) above. Also note that you must click "Refresh Cache" after you open the Web PVR to update get_iplayer's cache with recent programmes. Programmes must be in the cache to be searchable.
 
