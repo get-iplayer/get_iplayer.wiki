@@ -246,7 +246,7 @@ Special care must be taken if you are upgrading from a previous manual installat
 
         brew uninstall --force get_iplayer
 
-    to remove get_iplayer before proceeding. If you elect to keep Homebrew on your system, retain the AtomicParsley and ffmpeg from your prior get_iplayer installation with Homebrew - don't try to download and install fresh copies as directed in the manual installation instructions below. 
+    to remove get_iplayer before proceeding. If you elect to keep Homebrew on your system, retain the AtomicParsley and ffmpeg from your prior get_iplayer installation with Homebrew - don't try to download and install fresh copies as directed in the manual installation instructions above. 
     
     However, if you previously installed Homebrew and only used it to install get_iplayer, you are strongly recommended to completely remove it along with all applications installed with it, including AtomicParsley and ffmpeg. See <http://docs.brew.sh/FAQ.html> for information on completely uninstalling Homebrew.
 
