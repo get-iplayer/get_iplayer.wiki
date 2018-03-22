@@ -30,9 +30,9 @@ Users of Perl 5.22 and higher will also need to install the `CGI` module to use 
 * RPM-based (e.g., Fedora): **perl-CGI**
 * Ports-based (e.g, OpenBSD): **p5-CGI**
 
-For example, to install the Perl modules for get_iplayer in Ubuntu with Perl 5.24:
+For example, to install the Perl modules for get_iplayer in Debian with Perl 5.24:
 
-    apt-get install libwww-perl liblwp-protocol-https-perl libmojolicious-perl libxml-libxml-perl libcgi-pm-perl
+    apt install libwww-perl liblwp-protocol-https-perl libmojolicious-perl libxml-libxml-perl libcgi-pm-perl
 
 Replace the command above with the appropriate package names and installation command for your system (e.g., `dnf install`, `pkg install`).  If you are not logged in as root, you will need to run your installation commands with `sudo`.
 
@@ -62,11 +62,11 @@ After your local library is set up, you can install modules with `cpanm Module::
 <a name="external-programs"></a>
 ### External programs
 
-The external programs used by get_iplayer should be available in the package repositories for your system. The package name will usually be the same as the program itself, though not always. For example, to install the external programs for get_iplayer in Arch Linux:
+The external programs used by get_iplayer should be available in the package repositories for your system. The package name will usually be the same as the program itself, though not always. For example, to install the external programs for get_iplayer in Debian:
 
-	pacman -S atomicparsley ffmpeg
+	apt install atomicparsley ffmpeg
 
-Replace the command above with the appropriate package names and installation command for your system (e.g., `apt-get install`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
+Replace the command above with the appropriate package names and installation command for your system (e.g., `pacman -S`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
 
 #### ffmpeg for old Linux distros
 
