@@ -80,6 +80,10 @@ Search all TV programmes for the word 'hello' in the `name` or `episode` fields:
 
 This applies your search term against a space-delimited concatenation of the indicated fields in the order given (`<name> <episode>`). The other field that may be useful for searching is `desc`, the episode description.
 
+Because the specified fields are concatenated with spaces, your search term can span fields. Imagine a programme with `name`="Hello There" and `episode`="My name is Dolly". The search below would find such a programme:
+
+    get_iplayer --fields=name,episode "hello.*dolly"
+
 Search all TV programmes for the word 'hello' in the `name`, `episode` or `desc` fields, with expanded output:
 
     get_iplayer --long hello
