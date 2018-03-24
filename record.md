@@ -6,6 +6,7 @@
 * [Recording with episode URL](#url)
 * [Recording with episode PID](#pid)
 * [Re-recording a programme](#force)
+* [Prevent recording a programme](#prevent)
 * [Recording alternate versions (audio described, signed)](#versions)
 * [Recursive (series/brand) recording](#recursive)
 * [Configuring recording quality](#quality)
@@ -116,6 +117,61 @@ If an output file with exactly the same name already exists, `--force` will not 
     get_iplayer --pid b01sc0wf --force --overwrite
 
 Exercise caution when overwriting files.
+
+<a name="prevent"></a>
+
+### Prevent recording a programme
+
+Use the `--mark-downloaded` option to prevent downloading programmes found in search results that you already have or do not want. This is done by inserting records for one or more programmes into the download history. These entries can still be overridden by `--force`. Examples:
+
+	$ get_iplayer troy
+	
+	Matches:
+	7575:	Troy: Fall of a City: Series 1 - Conditions, BBC One, b09tm9kv
+	7576:	Troy: Fall of a City: Series 1 - Siege, BBC One, b09vf7c0
+	7577:	Troy: Fall of a City: Series 1 - Spoils of War, BBC One, b09w375q
+	7578:	Troy: Fall of a City: Series 1 - Hunted, BBC One, b09wzybb
+	INFO: 4 matching programmes
+
+	# use cache index for one or more episodes
+	$ get_iplayer --mark-downloaded 7575 7576
+	
+	Matches:
+	7575:	Troy: Fall of a City: Series 1 - Conditions, BBC One, b09tm9kv
+	7576:	Troy: Fall of a City: Series 1 - Siege, BBC One, b09vf7c0
+	INFO: 2 matching programmes
+	INFO: Mark downloaded tv: 'Troy: Fall of a City: Series 1 - Conditions (b09tm9kv)'
+	INFO: Mark downloaded tv: 'Troy: Fall of a City: Series 1 - Siege (b09vf7c0)'
+	
+	# marked episodes can be excluded from search results
+	$ get_iplayer --hide troy
+
+	Matches:
+	7577:	Troy: Fall of a City: Series 1 - Spoils of War, BBC One, b09w375q
+	7578:	Troy: Fall of a City: Series 1 - Hunted, BBC One, b09wzybb
+	INFO: 2 matching programmes
+	
+	# can also use --pid or --url
+	$ get_iplayer --mark-downloaded --pid b09w375q
+	
+	Episodes:
+	Troy: Fall of a City: Series 1 - Spoils of War, BBC One, b09w375q
+	INFO: 1 total programmes
+	INFO: Mark downloaded tv: 'Troy: Fall of a City: Series 1 - Spoils of War (b09w375q)'
+	
+	# mark all matching episodes in search results
+	$ get_iplayer --mark-downloaded "Troy: Fall of a City: Series 1"
+
+	Matches:
+	7575:	Troy: Fall of a City: Series 1 - Conditions, BBC One, b09tm9kv
+	7576:	Troy: Fall of a City: Series 1 - Siege, BBC One, b09vf7c0
+	7577:	Troy: Fall of a City: Series 1 - Spoils of War, BBC One, b09w375q
+	7578:	Troy: Fall of a City: Series 1 - Hunted, BBC One, b09wzybb
+	INFO: 4 matching programmes
+	INFO: Mark downloaded tv: 'Troy: Fall of a City: Series 1 - Conditions (b09tm9kv)'
+	INFO: Mark downloaded tv: 'Troy: Fall of a City: Series 1 - Siege (b09vf7c0)'
+	INFO: Mark downloaded tv: 'Troy: Fall of a City: Series 1 - Spoils of War (b09w375q)'
+	INFO: Mark downloaded tv: 'Troy: Fall of a City: Series 1 - Hunted (b09wzybb)'
 
 <a name="versions"></a>
 

@@ -5,6 +5,7 @@
 * [Examples](#examples)
 * [Raw subtitles](#raw)
 * [Subtitle colours](#colours)
+* [Embedded soft subtitles](#embed)
 
 get_iplayer automatically converts subtitles to [SRT (SubRip text)](https://en.wikipedia.org/wiki/SubRip) format. Subtitles will be saved in a file with a `.srt` extension.
 
@@ -40,7 +41,7 @@ You can retain the raw [TTML (Timed Text Markup Language)](https://en.wikipedia.
 
     get_iplayer --subtitles --subsraw --get 123
 
-The TTML file will have a `.ttxt` extension.
+The TTML file will have a `.ttml` extension.
 
 <a name="colours"></a>
 
@@ -49,4 +50,13 @@ The TTML file will have a `.ttxt` extension.
 get_iplayer places `<font>` tags in SRT output to retain the subtitle colours in the TTML original. If your media player cannot use `<font>` tags in SRT files, or you don't like colour subtitles, use `--subs-mono` to produce monochrome subtitles. You can configure get_iplayer to always produce monochrome subtitles with:
 
     get_iplayer --prefs-add --subs-mono
+
+<a name="embed"></a>
+
+### Embedded soft subtitles
+
+Use the `--subs-embed` option to embed soft subtitles in the MP4 output file. Embedded subtitles can be used by iTunes, Apple TV, and some other media players that do not support external `.srt` files. The normal `.srt` files are still created.
+
+- Embedding is done by ffmpeg when converting the raw download to MP4, so there is a possibility that problems with the subtitles may prevent the MP4 conversion from completing. 
+- Colours likely will be ignored in embedded subtitles, so you may wish to use `--subs-mono`.
 

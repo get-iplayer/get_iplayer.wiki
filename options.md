@@ -38,7 +38,7 @@
 |--exclude-category &lt;string&gt;|excludecategory &lt;string&gt;|Narrow search to exclude matched categories (comma-separated regex list).  Defaults to substring match.  Only works with --history.
 |--exclude-channel &lt;string&gt;|excludechannel &lt;string&gt;|Narrow search to exclude matched channel(s) (comma-separated regex list).  Defaults to substring match.
 |--expires-before &lt;hours&gt;|expiresbefore &lt;hours&gt;|Limit search to programmes that will expire in the next &lt;hours&gt; hours
-|--fields &lt;field1&gt;,&lt;field2&gt;,...|fields &lt;field1&gt;,&lt;field2&gt;,...|Searches only in the specified comma separated fields
+|--fields &lt;field1&gt;,&lt;field2&gt;,...|fields &lt;field1&gt;,&lt;field2&gt;,...|Searches only in the specified fields. The fields are concatenated with spaces in the order specified and the search term is applied to the resulting string.
 |--future|future 1|Additionally search future programme schedule if it has been indexed (refresh cache with: --refresh --refresh-future).
 |--history|history 1|Search/show recordings history
 |--long, -l|long 1|Additionally search in programme descriptions and episode names (same as --fields=name,episode,desc )
@@ -99,6 +99,7 @@
 |--include-https|includehttps 1|Allow HTTPS playlist/manifest/segment URLs for media streams.
 |--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|includesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
 |--log-progress|logprogress 1|Force HLS/DASH download progress display to be captured when screen output is redirected to file.  Progress display is normally omitted unless writing to terminal.
+|--mark-downloaded||Mark programmes in search results or specified with --pid/--url as downloaded by inserting records in download history.
 |--modes &lt;mode&gt;,&lt;mode&gt;,...|modes &lt;mode&gt;,&lt;mode&gt;,...|Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvworst,tvworse,tvgood,tvvgood,tvbetter,tvbest,radioworst,radioworse,radiogood,radiovgood,radiobetter,radiobest (default=default for programme type).
 |--no-proxy|noproxy 1|Ignore --proxy setting in preferences and/or http_proxy environment variable.
 |--no-resume|noresume 1|Do not resume partial HLS/DASH downloads.
@@ -139,8 +140,9 @@
 |--subdir, -s|subdir 1|Save recorded files into subdirectory of output directory.  Default: same name as programme (see --subdir-format).
 |--subdir-format &lt;format&gt;|subdirformat &lt;format&gt;|The format to be used for subdirectory naming.  Use substitution parameters, e.g., &#39;&lt;nameshort&gt;-&lt;seriesnum&gt;&#39;
 |--suboffset &lt;offset&gt;|suboffset &lt;offset&gt;|Offset the subtitle timestamps by the specified number of milliseconds
+|--subs-embed|subsembed 1|Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete.
 |--subs-mono|subsmono 1|Create monochrome titles, with leading hyphen used to denote change of speaker.
-|--subsraw|subsraw 1|Additionally save the raw subtitles file
+|--subs-raw|subsraw 1|Additionally save the raw subtitles file
 |--subtitles|subtitles 1|Download subtitles into srt/SubRip format if available and supported
 |--subtitles-only|subsonly 1|Only download the subtitles, not the programme
 |--tag-only|tagonly 1|Only update the programme metadata tag and not download the programme. Use with --history or --tag-only-filename.
@@ -150,6 +152,8 @@
 |--thumbnail-only|thumbonly 1|Only download thumbnail image if available, not the programme
 |--thumbnail-series|thumbseries 1|Force use of series/brand thumbnail (series preferred) instead of episode thumbnail
 |--thumbsize &lt;width&gt;|thumbsize &lt;width&gt;|Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Invalid values will be mapped to nearest available. Default: 192
+|--tracklist|tracklist 1|Download track list of music played in programme, if available. Track times and durations may be missing or incorrect.
+|--tracklist-only|tracklistonly 1|Only download track list of music played in programme (if available), not programme.
 |--whitespace, -w|whitespace 1|Keep whitespace in file and directory names.  Default behaviour is to replace whitespace with underscores.
 
 <a id="pvr-options"></a>
@@ -168,6 +172,7 @@
 |--pvr-list||Show the PVR search list. Synonyms: --pvrlist
 |--pvr-queue||Add currently matched programmes to queue for later one-off recording using the --pvr option. Search terms required unless --pid specified. Synonyms: --pvrqueue
 |--pvr-scheduler &lt;seconds&gt;||Runs the PVR using all saved PVR searches every &lt;seconds&gt;. Synonyms: --pvrscheduler
+|--pvr-series||Create PVR search for each unique series name in search results. Search terms required. Synonyms: --pvrseries
 |--pvr-single &lt;search name&gt;||Runs a named PVR search. Synonyms: --pvrsingle
 
 <a id="config-options"></a>
@@ -231,6 +236,7 @@
 |--tag-podcast|tag_podcast 1|Tag downloaded radio and tv programmes as iTunes podcasts
 |--tag-podcast-radio|tag_podcast_radio 1|Tag only downloaded radio programmes as iTunes podcasts
 |--tag-podcast-tv|tag_podcast_tv 1|Tag only downloaded tv programmes as iTunes podcasts
+|--tag-tracklist|tag_tracklist 1|Add track list of music played in programme (if available) to long description (lyrics).
 |--tag-utf8|tag_utf8 1|Use UTF-8 encoding for non-ASCII characters in AtomicParsley parameter values (Linux/Unix/macOS only). Use only if auto-detect fails.
 
 <a id="misc-options"></a>

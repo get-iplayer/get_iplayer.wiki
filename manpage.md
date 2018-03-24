@@ -105,7 +105,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Limit search to programmes that will expire in the next &lt;hours&gt; hours
 
 **--fields &lt;field1&gt;,&lt;field2&gt;,...**
-: Searches only in the specified comma separated fields
+: Searches only in the specified fields. The fields are concatenated with spaces in the order specified and the search term is applied to the resulting string.
 
 **--future**
 : Additionally search future programme schedule if it has been indexed (refresh cache with: --refresh --refresh-future).
@@ -255,6 +255,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--log-progress**
 : Force HLS/DASH download progress display to be captured when screen output is redirected to file.  Progress display is normally omitted unless writing to terminal.
 
+**--mark-downloaded**
+: Mark programmes in search results or specified with --pid/--url as downloaded by inserting records in download history.
+
 **--modes &lt;mode&gt;,&lt;mode&gt;,...**
 : Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvworst,tvworse,tvgood,tvvgood,tvbetter,tvbest,radioworst,radioworse,radiogood,radiovgood,radiobetter,radiobest (default=default for programme type).
 
@@ -359,10 +362,13 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--suboffset &lt;offset&gt;**
 : Offset the subtitle timestamps by the specified number of milliseconds
 
+**--subs-embed**
+: Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete.
+
 **--subs-mono**
 : Create monochrome titles, with leading hyphen used to denote change of speaker.
 
-**--subsraw**
+**--subs-raw**
 : Additionally save the raw subtitles file
 
 **--subtitles**
@@ -391,6 +397,12 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 **--thumbsize &lt;width&gt;**
 : Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Invalid values will be mapped to nearest available. Default: 192
+
+**--tracklist**
+: Download track list of music played in programme, if available. Track times and durations may be missing or incorrect.
+
+**--tracklist-only**
+: Only download track list of music played in programme (if available), not programme.
 
 **--whitespace, -w**
 : Keep whitespace in file and directory names.  Default behaviour is to replace whitespace with underscores.
@@ -429,6 +441,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 **--pvr-scheduler &lt;seconds&gt;**
 : Runs the PVR using all saved PVR searches every &lt;seconds&gt;. Synonyms: --pvrscheduler
+
+**--pvr-series**
+: Create PVR search for each unique series name in search results. Search terms required. Synonyms: --pvrseries
 
 **--pvr-single &lt;search name&gt;**
 : Runs a named PVR search. Synonyms: --pvrsingle
@@ -571,6 +586,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--tag-podcast-tv**
 : Tag only downloaded tv programmes as iTunes podcasts
 
+**--tag-tracklist**
+: Add track list of music played in programme (if available) to long description (lyrics).
+
 **--tag-utf8**
 : Use UTF-8 encoding for non-ASCII characters in AtomicParsley parameter values (Linux/Unix/macOS only). Use only if auto-detect fails.
 
@@ -623,7 +641,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.12, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.13, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

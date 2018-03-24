@@ -5,6 +5,7 @@
 * [Programme metadata](#metadata)
 * [Metadata files](#metafile)
 * [Thumbnail images](#thumb)
+* [Track lists](#tracklist)
 * [Update multiple files](#multiple)
 * [Media stream info](#stream)
 
@@ -45,6 +46,21 @@ Save **only** the metadata for a programme into an XML file (but don't record th
 Save **only** the thumbnail(s) for a programme (but don't record the programme). This is useful if you forgot to get the thumbnail when recording.
 
     get_iplayer --thumbnail-only 123
+
+<a name="tracklist"></a>
+
+### Track lists
+
+Use the `--tracklist` or `--tracklist-only` option to download music track lists available for some programmes. 
+
+    get_iplayer --tracklist --get 123
+
+    get_iplayer --tracklist-only 123
+
+Track lists are generally available for radio music programmes, but may exist for some TV programmes, such as Top of the Pops. The track list is downloaded to a plain text `.trk` file in your output directory. 
+
+- Where available, track timings are included. Track timing data is usually only available for music programmes on national radio stations. The track timing data also may be incorrect at source. 
+- When track timing data is available and `--start` and `--stop` are used, all tracks are included in the list, but only tracks between `--start` and `--stop` will have timings.
 
 <a name="multiple"></a>
 

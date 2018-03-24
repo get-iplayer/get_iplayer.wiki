@@ -31,6 +31,48 @@ Add a new one-off recording PVR search for a specific PID:
 
     get_iplayer --pvr-queue --pid=b01a2b3c
 
+Use the `--pvr-series` option as a shortcut to create simple PVR searches to record specific series. This is analogous to an "Add Series" link in the Web PVR. Examples:
+
+	$ get_iplayer troy
+	
+	Matches:
+	7575:	Troy: Fall of a City: Series 1 - Conditions, BBC One, b09tm9kv
+	7576:	Troy: Fall of a City: Series 1 - Siege, BBC One, b09vf7c0
+	7577:	Troy: Fall of a City: Series 1 - Spoils of War, BBC One, b09w375q
+	7578:	Troy: Fall of a City: Series 1 - Hunted, BBC One, b09wzybb
+	INFO: 4 matching programmes
+	
+	# use cache index for any episode in series
+	# cannot use --pid or --url
+	$ get_iplayer --pvr-series 7575
+	
+	Matches:
+	7575:	Troy: Fall of a City: Series 1 - Conditions, BBC One, b09tm9kv
+	INFO: 1 matching programmes
+	INFO: Saving PVR search '_Troy_Fall_of_a_City_Series_1_name_tv':
+		type tv
+		search0 ^Troy: Fall of a City: Series 1$
+	
+	# add pvr search for all unique series in search results
+	$ get_iplayer --pvr-series "Arthur: Series 1(8|9)"
+
+	Matches:
+	...
+	419:	Arthur: Series 18 - Arthur Read: Super Saver, CBBC, b055tysm
+	420:	Arthur: Series 18 - Tibbles to the Rescue, CBBC, b055v0h6
+	421:	Arthur: Series 18 - Whip. Mix. Blend, CBBC, b055v113
+	422:	Arthur: Series 19 - Maria Speaks, CBBC, b05zhfxd
+	423:	Arthur: Series 19 - Carl's Concerto, CBBC, b05zhhpd
+	424:	Arthur: Series 19 - Too Much of a Good Thing, CBBC, b05zhjgl
+	...
+	INFO: 23 matching programmes
+	INFO: Saving PVR search '_Arthur_Series_18_name_tv':
+		type tv
+		search0 ^Arthur: Series 18$
+	INFO: Saving PVR search '_Arthur_Series_19_name_tv':
+		type tv
+		search0 ^Arthur: Series 19$
+
 List the PVR searches already added:
 
     get_iplayer --pvr-list
