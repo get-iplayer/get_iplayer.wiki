@@ -30,7 +30,7 @@
 - The raw subtitles file produced with `--subs-raw` now has a file extension of `.ttml` rather than `.ttxt`. This allows the file to be recognised as a subtitles file by VLC 3.0+.
 - Fixed a bug that prevented subtitles from being trimmed with `--start` and `--stop`.
 - Restored `--pid-recursive` functionality for CBBC and CBeebies, which was broken by changes to BBC web sites.
-- Restored cache updating, which was broken by changes to BBC web sites.
+- Restored cache updating, which was broken by changes to BBC web sites. If you find search results missing programmes from the week of 19 Feb, rebuild your cache to fill any holes.
 
 ## Installation
 
