@@ -127,5 +127,5 @@ Omit the `--type` option to cache only TV programmes. You can also apply `--refr
 
 You can rebuild only a portion of the cache by using `--refresh-limit` to specify the number of previous days to re-index:
 
-    get_iplayer --refresh-limit=15 --type=tv,radio
+    get_iplayer --refresh --refresh-limit=15 --type=tv,radio
 
