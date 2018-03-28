@@ -118,7 +118,7 @@ To exclude all regional and local radio stations except Radio Scotland and Radio
 
 ### Rebuilding the cache
 
-If your cache should ever become corrupted, you can rebuild it with:
+If your cache should ever become corrupted, or you find that it is missing some programmes, you can rebuild it with:
 
     get_iplayer --cache-rebuild --type=tv,radio
 
