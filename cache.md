@@ -16,6 +16,7 @@ get_iplayer maintains a local cache of programme data indexed from BBC schedules
 
 - Indexing only covers programmes scheduled for broadcast on BBC linear services. BBC Three, iPlayer exclusives and red button programmes are not indexed.
 - **get_iplayer does NOT index 30 days of programme listings every time the cache is updated** - it indexes no further back than the beginning of the previous calendar week. This means that you must update your cache each calendar week for a month after installation in order to build up a full 30 days of programme data. From then on, the 30-day buffer should be maintained as long as you update the cache at least once per calendar week.
+- Once the cache has been updated in the current week, the previous week is no longer indexed. If you should need to re-index programmes from a previous week, see [Rebuilding the cache](#rebuild).
 - All programmes will be retained in the cache for 30 days even if they should expire sooner (availability information is not available from schedule pages). This means that unavailable programmes will appear in search results. Many of these are ephemeral programmes such as newscasts and weather forecasts, but some unavailable entertainment programmes and films will also be returned in search results.
 - No programme is retained in the cache for longer than 30 days, regardless of how long it is available from the iPlayer site.
 - Whenever a cache file is updated, the previous version is now saved in your profile directory with `.old` appended to the file name. If you encounter any problems, you can restore the previous cache file by copying the `.old` backup over the current version.
@@ -123,4 +124,8 @@ If your cache should ever become corrupted, or you find that it is missing some 
     get_iplayer --cache-rebuild --type=tv,radio
 
 Omit the `--type` option to cache only TV programmes. You can also apply `--refresh-exclude[-groups]` and `--refresh-include[-groups]` options as you can with `--refresh`.  Rebuilding your cache can be a slow process since it restores a full 30 days of programme listings.
+
+You can rebuild only a portion of the cache by using `--refresh-limit` to specify the number of previous days to re-index:
+
+    get_iplayer --refresh-limit=15 --type=tv,radio
 
