@@ -119,13 +119,13 @@ To exclude all regional and local radio stations except Radio Scotland and Radio
 
 ### Rebuilding the cache
 
-If your cache should ever become corrupted, or you find that it is missing some programmes, you can rebuild it with:
+If your cache should ever become corrupted, or you find that it is missing some programmes broadcast on the BBC within the past 30 days, you can rebuild it with:
 
     get_iplayer --cache-rebuild --type=tv,radio
 
 Omit the `--type` option to cache only TV programmes. You can also apply `--refresh-exclude[-groups]` and `--refresh-include[-groups]` options as you can with `--refresh`.  Rebuilding your cache can be a slow process since it restores a full 30 days of programme listings.
 
-You can rebuild only a portion of the cache by using `--refresh-limit` to specify the number of previous days to re-index:
+You can rebuild only a portion of the cache by refreshing with `--refresh-limit` to specify the number of previous days to re-index:
 
     get_iplayer --refresh --refresh-limit=15 --type=tv,radio
 
