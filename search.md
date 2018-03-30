@@ -24,6 +24,8 @@ BBC schedule data is used for indexing TV programmes, which means:
 
 Some programmes that appear in the programme index will not be available via iPlayer, and thus will not be available with get_iplayer. Always check the iPlayer site for availability if a programme is not found by a get_iplayer search. 
 
+You may occasionally find that due to problems with get_iplayer or with the BBC web site, there may be a gap in the programmes indexed in your cache and thus search results may not include some recent programmes. In such cases, the solution is to rebuild your case. See [Rebuilding the cache](cache#rebuild).
+
 Search output appears in this format:
 
 	...
@@ -34,7 +36,7 @@ Search output appears in this format:
 
 Format = index: name - episode, channel, pid 
 
-The index number is intended as an easy-to-type way to indicate a programme to download (see [Recording](record)). However, index numbers are not persistent. They are regenerated every time the cache is updated. You can also use `<pid>` for recording. The `<pid>` value is persistent across cache refreshes.
+The index number is intended as an easy-to-type way to indicate a programme to download (see [Recording](record)). However, index numbers are not persistent. They are regenerated every time the cache is updated. You can also use `<pid>` for recording with the `--pid` option. The `<pid>` value is persistent across cache refreshes.
 
 <a name="examples"></a>
 
