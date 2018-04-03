@@ -142,6 +142,16 @@ Search strings for other fields are also interpreted as regular expressions. To 
 
     get_iplayer --type=radio --channel="Radio 4$" ".*"
 
+You can use (or remove) anchors to make matches more (or less) specific. For example:
+
+    get_iplayer "^Bargain Hunt: Series 49$"
+
+will match only episodes from series 49 of Bargain Hunt, while:
+
+    get_iplayer "^Bargain Hunt"
+
+will match episodes from any series of Bargain Hunt
+
 To search for a programme whose complete name is a number, use a regular expression to anchor a match at the beginning of the string.  The regular expression differentiates the search string from an index number:
 
     get_iplayer "^2012"
