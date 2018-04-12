@@ -23,7 +23,7 @@ The following substitution parameters are available to certain options such as `
     <ext>            = filename extension of recorded file
     <filename>       = filename of recorded file
     <filepart>       = filename of partially recorded file
-    <fileprefix>     = filename prefix of recorded file
+    <fileprefix>     = filename prefix for files associated with programme
     <firstbcast>     = date and time when programme was first broadcast
     <firstbcastdate> = date portion of <firstbcast> in YYYY-MM-DD format
     <firstbcastrel>  = relative time when programme was first broadcast
@@ -46,8 +46,10 @@ The following substitution parameters are available to certain options such as `
     <thumbnail>      = programme thumbnail URL
     <timeadded>      = time when programme was added to cache (epoch format)
     <title>          = programme full title
-    <type>           = programme type: tv, radio, etc.
-    <version>        = selected version e.g 'signed'
-    <versions>       = comma separated list of versions
+    <tracklist>      = downloaded tracklist file (if requested)
+    <type>           = programme type: tv, radio
+    <verpids>        = PID of selected version
+    <version>        = selected version, e.g, 'signed'
+    <versions>       = comma separated list of available versions
     <web>            = series URL
 
