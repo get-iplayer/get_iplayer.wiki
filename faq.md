@@ -191,7 +191,7 @@ Specify lower-quality recording mode(s). See [Recording quality](modes) for exam
 
 #### Should I be concerned when I see a message similar to "non-existing SPS 0 referenced in buffering period" or "SPS unavailable in decode_picture_timing" in get_iplayer output?
 
-These messages comes from the H.264 video decoder in ffmpeg and ar printed when re-muxing MPEG-TS files to MP4. As far as is known, the conditions flagged by ffmpeg do not have any effect on get_iplayer re-muxing, so you can ignore these messages.
+These messages comes from the H.264 video decoder in ffmpeg and are printed when re-muxing MPEG-TS files to MP4. As far as is known, the conditions flagged by ffmpeg do not have any effect on get_iplayer re-muxing, so you can ignore these messages.
 
 #### Why does the download progress display show a percentage complete noticeably less than 100% just before a download finishes?
 
