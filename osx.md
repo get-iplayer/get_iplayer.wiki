@@ -65,7 +65,9 @@ The above will override the version of IO::Socket::SSL in macOS system Perl.
     
     <https://bitbucket.org/dinkypumpkin/atomicparsley/downloads/AtomicParsley-0.9.6-macos-bin.zip>
 
-2. Download a static build of the latest release of ffmpeg from <https://evermeet.cx/pub/ffmpeg>.
+2. Download a static build of the latest release of ffmpeg from:
+
+    <https://evermeet.cx/pub/ffmpeg>
 
 3. Extract the `AtomicParsley` and `ffmpeg` binaries from their respective archives into your working directory.
 
