@@ -234,8 +234,8 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--force**
 : Ignore programme history (unsets --hide option also).
 
-**--fps50**
-: Prefer 50 fps streams for TV programmes (not available for all video sizes).
+**--fps25**
+: Use only 25fps streams for TV programmes (HD video not available).
 
 **--get, -g**
 : Start recording matching programmes.  Search terms required unless --pid specified.  Use  --search=.* to force download of all available programmes.
@@ -244,10 +244,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Show recording progress as hashes
 
 **--hls-hq-audio**
-: Attempt to download higher-quality audio for &#39;hls&#39; modes (TV only). Output file may require editing to sync audio and video.
-
-**--include-https**
-: Allow HTTPS playlist/manifest/segment URLs for media streams.
+: Attempt to download higher-quality audio for &#39;hlshd&#39; mode (TV only). Output file may require editing to sync audio and video.
 
 **--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
 : Comma-separated list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
@@ -259,7 +256,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Mark programmes in search results or specified with --pid/--url as downloaded by inserting records in download history.
 
 **--modes &lt;mode&gt;,&lt;mode&gt;,...**
-: Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvworst,tvworse,tvgood,tvvgood,tvbetter,tvbest,radioworst,radioworse,radiogood,radiovgood,radiobetter,radiobest (default=default for programme type).
+: Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvbest,tvbetter,tvgood,tvworst,radiobest,radiobetter,radiogood,radioworst (default=default for programme type).
+
+**--no-dash-remux**
+: Do not perform additional remux to ensure DASH downloads are compatible with iTunes, Windows Media Player, and some others.
 
 **--no-proxy**
 : Ignore --proxy setting in preferences and/or http_proxy environment variable.
@@ -286,13 +286,16 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 
 **--radiomode &lt;mode&gt;,&lt;mode&gt;,...**
-: Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaachigh,hlsaacstd,hlsaacmed,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,hlsaachigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,hlsaacmed,daflow,haflow,hlsaaclow).
+: Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow. Shortcuts: best,better,good,worst,haf,daf,hls,dash,high,std,med,low (default=hafhigh,dafhigh,hafstd,dafstd,hafmed,dafmed,haflow,daflow).
 
 **--start &lt;secs|hh:mm:ss&gt;**
 : Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
 
 **--stop &lt;secs|hh:mm:ss&gt;**
 : Recording/streaming stop offset (actual stop may be several seconds later for HLS and DASH streams)
+
+**--stream-http**
+: Use HTTP (instead of HTTPS) media stream playlist URLs.
 
 **--subtitles-required**
 : Do not download TV programme if subtitles are not available.
@@ -301,7 +304,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Test only - no recording (will show programme type)
 
 **--tvmode &lt;mode&gt;,&lt;mode&gt;,...**
-: TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hlsvhigh,hlsstd,hlsxstd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: worst,worse,vgood,better,best,dvf,hls,hvf (default=hlshd,hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow).
+: TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
 
 **--url &lt;url&gt;,&lt;url&gt;,...**
 : Record the embedded media in the specified iPlayer episode URLs.
@@ -322,6 +325,12 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 **--command-tv &lt;command&gt;**
 : Run user command after successful recording of tv programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc. Overrides --command.
+
+**--credits**
+: Download programme credits, if available.
+
+**--credits-only**
+: Only download programme credits (if available), not programme.
 
 **--file-prefix &lt;format&gt;**
 : The filename prefix (excluding dir and extension) using formatting fields. e.g. &#39;&lt;name&gt;-&lt;episode&gt;-&lt;pid&gt;&#39;
@@ -395,8 +404,11 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--thumbnail-series**
 : Force use of series/brand thumbnail (series preferred) instead of episode thumbnail
 
-**--thumbsize &lt;width&gt;**
+**--thumbnail-size &lt;width&gt;**
 : Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Invalid values will be mapped to nearest available. Default: 192
+
+**--thumbnail-square**
+: Download square version of thumbnail image.
 
 **--tracklist**
 : Download track list of music played in programme, if available. Track times and durations may be missing or incorrect.
@@ -455,9 +467,6 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 **--cache-rebuild**
 : Rebuild cache with full 30-day programme index. Use --refresh-limit to restrict cache window.
-
-**--cache-reset**
-: Reset cache to retain only latest update and discard previous contents.
 
 **--expiry, -e &lt;secs&gt;**
 : Cache expiry in seconds (default 4hrs)
@@ -568,6 +577,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--no-tag**
 : Do not tag downloaded programmes.
 
+**--tag-credits**
+: Add programme credits (if available) to lyrics field.
+
 **--tag-format-show**
 : Format template for programme name in tag metadata (use substitution parameters). Default: &lt;name&gt;
 
@@ -587,7 +599,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Tag only downloaded tv programmes as iTunes podcasts
 
 **--tag-tracklist**
-: Add track list of music played in programme (if available) to long description (lyrics).
+: Add track list of music played in programme (if available) to lyrics field.
 
 **--tag-utf8**
 : Use UTF-8 encoding for non-ASCII characters in AtomicParsley parameter values (Linux/Unix/macOS only). Use only if auto-detect fails.
@@ -641,7 +653,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.13, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.14, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

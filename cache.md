@@ -14,11 +14,12 @@
 
 get_iplayer maintains a local cache of programme data indexed from BBC schedules. This is used for searching and support of PVR functionality. Key points to remember:
 
-- Indexing only covers programmes scheduled for broadcast on BBC linear services. BBC Three, iPlayer exclusives and red button programmes are not indexed.
-- **get_iplayer does NOT index 30 days of programme listings every time the cache is updated** - it indexes no further back than the beginning of the previous calendar week. This means that you must update your cache each calendar week for a month after installation in order to build up a full 30 days of programme data. From then on, the 30-day buffer should be maintained as long as you update the cache at least once per calendar week.
-- Once the cache has been updated in the current week, the previous week is no longer indexed. If you should need to re-index programmes from a previous week, see [Rebuilding the cache](#rebuild).
-- All programmes will be retained in the cache for 30 days even if they should expire sooner (availability information is not available from schedule pages). This means that unavailable programmes will appear in search results. Many of these are ephemeral programmes such as newscasts and weather forecasts, but some unavailable entertainment programmes and films will also be returned in search results.
+- Indexing only covers programmes scheduled for broadcast on BBC linear services in the past 30 days. BBC Three, iPlayer exclusives and red button programmes are not indexed.
+- get_iplayer tops up its cache to 30 days of programme listings whenever the cache is updated. If you have not updated in several weeks, indexing will take longer. Initial updates after a fresh installation will also take much longer than normal.
+- Once the cache has been updated in the current week, the previous week(s) are no longer indexed. If you should need to re-index programmes from previous weeks, see [Rebuilding the cache](#rebuild).
+- All programmes will be retained in the cache for 30 days even if they should expire sooner (availability information is not available from schedule pages). This means that unavailable programmes will appear in search results. Many of these are ephemeral programmes such as newscasts and weather forecasts, but some unavailable entertainment programmes and films will also be returned in search results. Always check the iPlayer web site for availability.
 - No programme is retained in the cache for longer than 30 days, regardless of how long it is available from the iPlayer site.
+- Cache files are stored in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows. The files are named `tv.cache` and `radio.cache`.
 - Whenever a cache file is updated, the previous version is now saved in your profile directory with `.old` appended to the file name. If you encounter any problems, you can restore the previous cache file by copying the `.old` backup over the current version.
 
 <a name="progtype"></a>
@@ -37,9 +38,7 @@ Or just radio programmes:
 
 ### Refreshing the cache
 
-The programme index cache is automatically updated whenever its files haven't been updated for the period of time defined by `--expiry` (default 4 hours). You can use `--refresh` to force a cache update at any time.
-
-Normal cache updates will only incorporate programme schedules for the current calendar week unless you didn't update during the previous calendar week, in which case it will be included as well. There is typically never any value in re-indexing programme schedules from the previous week. However, you can use an appropriate value for the `--refresh-limit` option with `--refresh` to force programme indexing to include a previous week.
+The programme index cache is automatically updated whenever its files haven't been updated for the period of time defined by `--expiry` (default 4 hours). 
 
 Refresh the TV programme cache (or whatever you have defined for `--type` in preferences:
 
@@ -52,6 +51,10 @@ Refresh the TV and radio programme caches:
 Alternative syntax to refresh the TV and radio caches:
 
     get_iplayer --refresh --type=all
+
+You can also use `--refresh` to force a cache update at any time. If you haven't updated for several weeks and don't want to backfill your cache up to its full 30 days, use an appropriate value for the `--refresh-limit` option to constrain programme indexing.
+
+    get_iplayer --refresh --refresh-limit=15 --type=tv,radio
 
 Don't automatically update cache until it is at least a day old:
 
@@ -127,5 +130,5 @@ Omit the `--type` option to cache only TV programmes. You can also apply `--refr
 
 You can rebuild only a portion of the cache by refreshing with `--refresh-limit` to specify the number of previous days to re-index:
 
-    get_iplayer --refresh --refresh-limit=15 --type=tv,radio
+    get_iplayer --cache-rebuild --refresh-limit=15 --type=tv,radio
 

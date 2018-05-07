@@ -5,6 +5,7 @@
 * [Search basics](#basics) 
 * [Search examples](#examples) 
 * [Search strings as regular expressions](#regex)
+	* [Programmes whose name is a number](#number)
 * [Searching the Future Programme Schedule](#future)
 * [Searching the Recording History](#history)
 
@@ -12,11 +13,11 @@
 
 ### Basics
 
-**NOTE: get_iplayer can only search for programmes that were broadcast on BBC linear services within the previous 30 days, even if some are available for more than 30 days on the iPlayer site. BBC Three programmes and BBC podcasts are not searchable. Old programmes that are still available after 30 days must be located on the iPlayer site and downloaded directly via PID or URL (see below).**
+**NOTE: get_iplayer can only search for programmes that were scheduled for broadcast on BBC linear services within the previous 30 days, even if some are available for more than 30 days on the iPlayer site. BBC Three programmes, iPlayer exclusives, and BBC podcasts are not searchable. Old programmes that are still available after 30 days must be located on the iPlayer site and downloaded directly via PID or URL (see below).**
  
-get_iplayer performs searches against a local cache of the programme index it creates with data retrieved from BBC sites (see [Indexing and caching](cache)). After your first installation of get_iplayer, you must refresh the programme index cache each calendar week for a month in order to build up 30 days of listings. Once that is done, the 30-day buffer will be maintained as long as you refresh once per calendar week.
+get_iplayer performs searches against a local cache of the programme index it creates with data retrieved from BBC sites. (see [Indexing and caching](cache)). The cache will automatically be updated with programmes from the past 30 days.
 
-BBC schedule data is used for indexing TV programmes, which means:
+BBC schedule pages are used for indexing TV programmes, which means:
 
 - You cannot search for programmes by category
 - You cannot search for audio described or signed programmes
@@ -24,7 +25,7 @@ BBC schedule data is used for indexing TV programmes, which means:
 
 Some programmes that appear in the programme index will not be available via iPlayer, and thus will not be available with get_iplayer. Always check the iPlayer site for availability if a programme is not found by a get_iplayer search. 
 
-You may occasionally find that due to problems with get_iplayer or with the BBC web site, there may be a gap in the programmes indexed in your cache and thus search results may not include some recent programmes. In such cases, the solution is to rebuild your case. See [Rebuilding the cache](cache#rebuild).
+You may occasionally find that due to problems with get_iplayer or with the BBC web site, there may be a gap in the programmes indexed in your cache and thus search results may not include some recent programmes. In such cases, the solution is to rebuild your cache. See [Rebuilding the cache](cache#rebuild).
 
 Search output appears in this format:
 
@@ -116,6 +117,10 @@ List all BBC Four programmes that have become available in the past week (168 ho
 
     get_iplayer --available-since=168 --channel="BBC Four" ".*"
 
+List all BBC Four programmes that have become available in the past week (168 hours), but no later than 3 days ago (72 hours):
+
+    get_iplayer --available-since=168 --available-before=72 --channel="BBC Four" ".*"
+
 List all radio channels with programmes available (incl. counts):
 
     get_iplayer --list=channel --type=radio ".*"
@@ -152,6 +157,10 @@ will match only episodes from series 49 of Bargain Hunt, while:
 
 will match episodes from any series of Bargain Hunt
 
+<a name="number"></a>
+
+#### Programmes whose name is a number
+
 To search for a programme whose complete name is a number, use a regular expression to anchor a match at the beginning of the string.  The regular expression differentiates the search string from an index number:
 
     get_iplayer "^2012"
@@ -184,7 +193,7 @@ You cannot record a programme in the future but you can queue it in the PVR for 
 
 ### Searching the recording history
 
-The recording history is a text database of the programmes you have recorded since you started using get_iplayer. Its primary purpose is to prevent get_iplayer from downloading the same programme more than once. You can search the recordings history much like the normal programme types. The history is stored in a file named `download_history` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\<username>\.get_iplayer` for Windows.
+The recording history is a text database of the programmes you have recorded since you started using get_iplayer. Its primary purpose is to prevent get_iplayer from downloading the same programme more than once. You can search the recordings history much like the normal programme types. The history is stored in a file named `download_history` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows.
 
 Search for "Doctor Who" in the history
 
@@ -196,8 +205,8 @@ Show detailed programme metadata for all recorded programmes matching “Doctor 
 
 Download thumbnails for all recorded programmes matching “Doctor Who” in the history
 
-    get_iplayer --history "Doctor Who" --thumbnailonly
+    get_iplayer --history "Doctor Who" --thumbnail-only
 
 Download thumbnails for all recorded programmes matching “Doctor Who” in the history and where the media file hasn't been deleted.
 
-    get_iplayer --history "Doctor Who" --thumbnailonly --skipdeleted
+    get_iplayer --history "Doctor Who" --thumbnail-only --skipdeleted

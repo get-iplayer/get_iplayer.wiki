@@ -82,7 +82,7 @@ See [Options list](options) for a full list of available options.
 
 User-defined groups of options can be added, removed or changed as presets. Preset files have the same format as the user settings files (see above).
 
-Save or update several options in the preset named 'my\_preset' (saved in `~/.get_iplayer/presets/my_preset` or `%USERPROFILE%\.get_iplayer\presets\my_preset` in Windows):
+Save or update several options in the preset named 'my\_preset' (saved in `$HOME/.get_iplayer/presets/my_preset` or `C:\Users\%USERNAME%\.get_iplayer\presets\my_preset` in Windows):
 
     get_iplayer --preset=my_preset --prefs-add --hide --since=24
 

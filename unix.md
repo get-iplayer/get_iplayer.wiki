@@ -11,11 +11,13 @@
 - [Upgrading](#upgrade)
 
 <a name="perl"></a>
+
 ### Perl
 
 Perl is part of the base system for most Linux/BSD distros.  If not, it will almost certainly be available in your system's package repositories.
 
 <a name="perl-packaged"></a>
+
 #### Packaged modules
 
 Perl modules required by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distros.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case. The package names for the `LWP`, `LWP::Protocol::https`,   `Mojolicious` and `XML::LibXML` modules in some different distros are:
@@ -39,6 +41,7 @@ Replace the command above with the appropriate package names and installation co
 Note that the package for `LWP::Protocol::https` may be automatically installed with the package for `LWP`, but that varies by distro. To be safe you should specify it separately in your install command.
 
 <a name="perl-locallib"></a>
+
 #### local::lib
 
 If Perl modules utilised by get_iplayer are not available via the package manager for your system, it is generally unwise to employ superuser access to force additional modules into your system's Perl installation. As an alternative, you can create a local module library with [cpanminus](http://search.cpan.org/~miyagawa/App-cpanminus/) and the Perl [local::lib](http://search.cpan.org/~ether/local-lib) module.  Your local library will contain just the additional Perl modules you need. The instructions below are taken from:
@@ -47,8 +50,11 @@ If Perl modules utilised by get_iplayer are not available via the package manage
 
 To install cpanminus and local::lib and set up your local library in ~/perl5:
 
+	# bootstrap cpanminus and local::lib
 	curl -L "http://cpanmin.us" | perl - -l ~/perl5 App::cpanminus local::lib
+	# set configuration for current shell
 	eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`
+	# set configuration for future sessions
 	echo 'eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`' >> ~/.bash_profile
 
 **NOTE**: If your system does not have `curl` try `wget`.  Replace `curl -L` with `wget -O-`.
@@ -60,6 +66,7 @@ After your local library is set up, you can install modules with `cpanm Module::
     cpanm LWP LWP::Protocol::https Mojolicious XML::LibXML CGI
 
 <a name="external-programs"></a>
+
 ### External programs
 
 The external programs used by get_iplayer should be available in the package repositories for your system. The package name will usually be the same as the program itself, though not always. For example, to install the external programs for get_iplayer in Debian:
@@ -88,6 +95,7 @@ A few distros do not have packaged versions of all the necessary external progra
 **NOTE**: Raspbian users should **NOT** install AtomicParsley from default repositories. Use the  [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk) instead.
 
 <a name="cli"></a>
+
 ### Command-line interface (CLI)
 
 1. Download the latest release to working directory
@@ -110,7 +118,10 @@ A few distros do not have packaged versions of all the necessary external progra
 
     	get_iplayer [...]
 
+    Upon launch, get_iplayer will update its programme index cache if necessary. If yours is a new installation, the update will take longer than usual since get_iplayer will be building a full 30-day cache.
+
 <a name="wpm"></a>
+
 ### Web PVR Manager (WPM)
 
 1. Download the latest release to working directory
@@ -135,7 +146,7 @@ A few distros do not have packaged versions of all the necessary external progra
 
 5. Once the WPM server is running, connect to it by opening <http://127.0.0.1:1935> in your web browser.
 
-6. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed.
+6. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed. If yours is a new installation, the update will take longer than usual since get_iplayer will be building a full 30-day cache.
 
 7. Stop the WPM by typing Ctrl-C.
 

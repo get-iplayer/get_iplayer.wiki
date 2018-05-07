@@ -126,6 +126,8 @@ If you use a version of get_iplayer packaged for your system, use your package m
 - Did you correctly spell the programme name (or partial name) in your search string?
 
 - Are you searching for a string in the episode title? By default, get_iplayer only searches the programme (series) name. To search both, use `--fields=name,episode`.
+
+- Is the complete programme name a number (e.g., "2525")? You must use a regular expression for your search string. See: [Programmes whose name is a number](search#number)
     
 - Are you searching for a radio programme? If so, did you use `--type=radio` in your get_iplayer command? It is required for searching radio programmes.
     
@@ -137,7 +139,7 @@ If you use a version of get_iplayer packaged for your system, use your package m
     
 - Was the programme broadcast within the past 30 days? get_iplayer only caches programme index entries for a maximum of 30 days.
     
-- Have you just installed get_iplayer for the first time? After your first installation of get_iplayer, you much refresh the programme index cache each calendar week for a month in order to build up 30 days of listings. Once that is done, the 30-day buffer will be maintained as long as you refresh once per calendar week. You can use `--refresh` if you need to force indexing back to the beginning of the previous calendar week.
+- Have you just installed get_iplayer for the first time? After your first installation of get_iplayer, you much refresh the programme index cache before searching. This should happen automatically, but you can force a refresh. See [Indexing and caching](cache).
     
 - Is the programme a film, newscast or weather forecast? Such programmes, among others, expire in less than 30 days. Films may expire after 1 week and newscasts may expire after 1 day. From v3.00, get_iplayer can no longer track expiry dates for programmes, so unavailable programmes will appear in search results.
     
@@ -145,9 +147,9 @@ If you use a version of get_iplayer packaged for your system, use your package m
 
 - Some programmes lack the metadata get_iplayer needs for indexing. These programmes cannot be searched.
 
-- If there was a problem with get_iplayer or with the BBC web site, there may be a gap in the programmes indexed in your cache and thus you may need to rebuild it. See [advanced topics](#advanced).
+- If there was a problem with get_iplayer or with the BBC web site, there may be a gap in the programmes indexed in your cache and thus you may need to rebuild it. See: [Rebuilding the cache](cache#rebuild).
     
-- When in doubt, use the programme episode PID or URL to download a programme directly (see above).  All available programmes can be downloaded via PID or URL regardless of whether or not they are in the get_iplayer index cache. In the Web PVR, paste the URL in the Quick URL box and click "Record".
+- When in doubt, use the programme episode PID or URL to download a programme directly (see above).  All available programmes can be downloaded via PID or URL regardless of whether or not they are in the get_iplayer cache. In the Web PVR, paste the URL in the Quick URL box and click "Record".
 
 <a name="recording"/>
 
@@ -277,13 +279,13 @@ The best solution is to use a separate media converter utility on your downloade
 
 ### Advanced topics
 
-#### My programme index caches don't appear to be updating, so searches for recent programmes do not return any results.  What can I do?
+#### My programme index cache doesn't appear to be updating, so searches for recent programmes do not return any results.  How can I rebuild the cache?
 
-If your programme index caches don't appear to be updating, and thus searches for recent programmes fail, rebuild it with `get_iplayer --cache-rebuild`. Add `--type=tv,radio` to rebuild both TV and radio caches.
+Rebuild it with `get_iplayer --cache-rebuild`. Add `--type=tv,radio` to rebuild both TV and radio caches. See: [Rebuilding the cache](cache#rebuild)
 
 #### Why does it take so long to update the programme index cache?
 
-From v3.00, programme indexing relies on BBC schedule pages, and get_iplayer employs the Mojolicious Perl module to speed up indexing. If you do not install that module, indexing will be noticeably slower. If Mojolicious is installed, you will see the message `INFO: Indexing tv programmes (concurrent)`. If not, you will see `INFO: Indexing tv programmes (sequential)`. Similar messages appear when indexing radio programmes.
+From v3.00, programme indexing relies on BBC schedule pages, and get_iplayer employs the Mojolicious Perl module to speed up indexing. If you do not install that module, indexing will be very slow. If Mojolicious is installed, you will see the message `INFO: Indexing tv programmes (concurrent)`. If not, you will see `INFO: Indexing tv programmes (sequential)`. Similar messages appear when indexing radio programmes.
 
 #### How do I create .nfo files for Kodi?
 
@@ -295,19 +297,19 @@ If the series is still ongoing and episodes are available in get_iplayer search 
 
 #### Where are preferences stored?
 
-Preferences are stored in a file named `options` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\<username>\.get_iplayer` for Windows.
+Preferences are stored in a file named `options` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows.
 
 #### Where is the download history stored?
 
-The download history is stored in a file named `download_history` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\<username>\.get_iplayer` for Windows.
+The download history is stored in a file named `download_history` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows.
 
 #### Where are the programme index cache files stored?
 
-The are stored in the same location as the download history (above), in the files `tv.cache` and `radio.cache`. The previous versions of those files from before the most recent refresh are found in `tv.cache.old` and `radio.cache.old`.
+Cache files  are stored in in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows. The files are named `tv.cache` and `radio.cache`. The previous versions of those files from before the most recent refresh are found in `tv.cache.old` and `radio.cache.old`.
 
 #### Where are the pvr searches stored?
 
-The pvr searches are stored in a subdirectory named `pvr` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\<username>\.get_iplayer` for Windows. Each file in that `pvr` subdirectory contains a single pvr search. If you create pvr searches with the CLI, the files have the names you specified for `--pvr-add`. Filenames beginning with "ONCE" are for one-off downloads created with `--pvr-queue` in the CLI or "Queue" links in the Web PVR . Filenames for searches created from the Web PVR are auto-generated from search criteria and have names like `_eastenders_name_tv` or `musical_talent_desc_radio`. Filenames can be changed in the Web PVR by editing the value of the `pvrsearch` field.
+The pvr searches are stored in a subdirectory named `pvr` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows. Each file in that `pvr` subdirectory contains a single pvr search. If you create pvr searches with the CLI, the files have the names you specified for `--pvr-add`. Filenames beginning with "ONCE" are for one-off downloads created with `--pvr-queue` in the CLI or "Queue" links in the Web PVR . Filenames for searches created from the Web PVR are auto-generated from search criteria and have names like `_eastenders_name_tv` or `musical_talent_desc_radio`. Filenames can be changed in the Web PVR by editing the value of the `pvrsearch` field.
 
 #### Can I run multiple instances of get_iplayer?
 

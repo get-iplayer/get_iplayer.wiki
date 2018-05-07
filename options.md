@@ -92,15 +92,15 @@
 |--download-abortonfail|downloadabortonfail 1|Exit immediately if stream for any recording mode fails to download. Use to avoid repeated failed download attempts if connection is dropped or access is blocked.
 |--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|excludesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to skip.  Possible values: akamai,limelight,bidi
 |--force|force 1|Ignore programme history (unsets --hide option also).
-|--fps50|fps50 1|Prefer 50 fps streams for TV programmes (not available for all video sizes).
+|--fps25|fps25 1|Use only 25fps streams for TV programmes (HD video not available).
 |--get, -g||Start recording matching programmes.  Search terms required unless --pid specified.  Use  --search=.* to force download of all available programmes.
 |--hash|hash 1|Show recording progress as hashes
-|--hls-hq-audio|hlshqaudio 1|Attempt to download higher-quality audio for &#39;hls&#39; modes (TV only). Output file may require editing to sync audio and video.
-|--include-https|includehttps 1|Allow HTTPS playlist/manifest/segment URLs for media streams.
+|--hls-hq-audio|hlshqaudio 1|Attempt to download higher-quality audio for &#39;hlshd&#39; mode (TV only). Output file may require editing to sync audio and video.
 |--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|includesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
 |--log-progress|logprogress 1|Force HLS/DASH download progress display to be captured when screen output is redirected to file.  Progress display is normally omitted unless writing to terminal.
 |--mark-downloaded||Mark programmes in search results or specified with --pid/--url as downloaded by inserting records in download history.
-|--modes &lt;mode&gt;,&lt;mode&gt;,...|modes &lt;mode&gt;,&lt;mode&gt;,...|Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvworst,tvworse,tvgood,tvvgood,tvbetter,tvbest,radioworst,radioworse,radiogood,radiovgood,radiobetter,radiobest (default=default for programme type).
+|--modes &lt;mode&gt;,&lt;mode&gt;,...|modes &lt;mode&gt;,&lt;mode&gt;,...|Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvbest,tvbetter,tvgood,tvworst,radiobest,radiobetter,radiogood,radioworst (default=default for programme type).
+|--no-dash-remux|nodashremux 1|Do not perform additional remux to ensure DASH downloads are compatible with iTunes, Windows Media Player, and some others.
 |--no-proxy|noproxy 1|Ignore --proxy setting in preferences and/or http_proxy environment variable.
 |--no-resume|noresume 1|Do not resume partial HLS/DASH downloads.
 |--no-verify|noverify 1|Do not verify size of downloaded HLS/DASH file segments or file resize upon resume.
@@ -109,12 +109,13 @@
 |--pid &lt;pid&gt;,&lt;pid&gt;,...|pid &lt;pid&gt;,&lt;pid&gt;,...|Record arbitrary PIDs that do not necessarily appear in the index.
 |--pid-recursive|pidrecursive 1|Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
 |--proxy, -p &lt;url&gt;|proxy &lt;url&gt;|Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
-|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlsaachigh,hlsaacstd,hlsaacmed,hlsaaclow. Shortcuts: worst,worse,good,vgood,better,best,daf,haf,hlsaac (default=dafhigh,hafhigh,hlsaachigh,dafstd,hafstd,hlsaacstd,dafmed,hafmed,hlsaacmed,daflow,haflow,hlsaaclow).
+|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow. Shortcuts: best,better,good,worst,haf,daf,hls,dash,high,std,med,low (default=hafhigh,dafhigh,hafstd,dafstd,hafmed,dafmed,haflow,daflow).
 |--start &lt;secs&#124;hh:mm:ss&gt;|start &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
 |--stop &lt;secs&#124;hh:mm:ss&gt;|stop &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming stop offset (actual stop may be several seconds later for HLS and DASH streams)
+|--stream-http|streamhttp 1|Use HTTP (instead of HTTPS) media stream playlist URLs.
 |--subtitles-required|subsrequired 1|Do not download TV programme if subtitles are not available.
 |--test, -t|test 1|Test only - no recording (will show programme type)
-|--tvmode &lt;mode&gt;,&lt;mode&gt;,...|tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hlsvhigh,hlsstd,hlsxstd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: worst,worse,vgood,better,best,dvf,hls,hvf (default=hlshd,hvfxsd,hlsvhigh,hvfxhigh,hlsstd,hlsxstd,hvflow).
+|--tvmode &lt;mode&gt;,&lt;mode&gt;,...|tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
 |--url &lt;url&gt;,&lt;url&gt;,...|url &lt;url&gt;,&lt;url&gt;,...|Record the embedded media in the specified iPlayer episode URLs.
 |--versions &lt;versions&gt;|versionlist &lt;versions&gt;|Version of programme to record. List is processed from left to right and first version found is downloaded.  Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
 
@@ -127,6 +128,8 @@
 |--command, -c &lt;command&gt;|command &lt;command&gt;|Run user command after successful recording of programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc.
 |--command-radio &lt;command&gt;|commandradio &lt;command&gt;|Run user command after successful recording of radio programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc. Overrides --command.
 |--command-tv &lt;command&gt;|commandtv &lt;command&gt;|Run user command after successful recording of tv programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc. Overrides --command.
+|--credits|credits 1|Download programme credits, if available.
+|--credits-only|creditsonly 1|Only download programme credits (if available), not programme.
 |--file-prefix &lt;format&gt;|fileprefix &lt;format&gt;|The filename prefix (excluding dir and extension) using formatting fields. e.g. &#39;&lt;name&gt;-&lt;episode&gt;-&lt;pid&gt;&#39;
 |--limitprefixlength &lt;length&gt;|limitprefixlength &lt;length&gt;|The maximum length for a file prefix.  Defaults to 240 to allow space within standard 256 limit.
 |--metadata|metadata|Create metadata info file after recording.
@@ -151,7 +154,8 @@
 |--thumb-ext &lt;ext&gt;|thumbext &lt;ext&gt;|Thumbnail filename extension to use
 |--thumbnail-only|thumbonly 1|Only download thumbnail image if available, not the programme
 |--thumbnail-series|thumbseries 1|Force use of series/brand thumbnail (series preferred) instead of episode thumbnail
-|--thumbsize &lt;width&gt;|thumbsize &lt;width&gt;|Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Invalid values will be mapped to nearest available. Default: 192
+|--thumbnail-size &lt;width&gt;|thumbsize &lt;width&gt;|Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Invalid values will be mapped to nearest available. Default: 192
+|--thumbnail-square|thumbsquare 1|Download square version of thumbnail image.
 |--tracklist|tracklist 1|Download track list of music played in programme, if available. Track times and durations may be missing or incorrect.
 |--tracklist-only|tracklistonly 1|Only download track list of music played in programme (if available), not programme.
 |--whitespace, -w|whitespace 1|Keep whitespace in file and directory names.  Default behaviour is to replace whitespace with underscores.
@@ -182,7 +186,6 @@
 |Command line|Options file|Description|
 |------------|------------|-----------|
 |--cache-rebuild||Rebuild cache with full 30-day programme index. Use --refresh-limit to restrict cache window.
-|--cache-reset||Reset cache to retain only latest update and discard previous contents.
 |--expiry, -e &lt;secs&gt;|expiry &lt;secs&gt;|Cache expiry in seconds (default 4hrs)
 |--limit-matches &lt;number&gt;|limitmatches &lt;number&gt;|Limits the number of matching results for any search (and for every PVR search)
 |--nopurge|nopurge 1|Don&#39;t show warning about programmes recorded over 30 days ago
@@ -230,13 +233,14 @@
 |------------|------------|-----------|
 |--no-artwork|noartwork 1|Do not embed thumbnail image in output file. Also removes existing artwork. All other metadata values will be written.
 |--no-tag|notag 1|Do not tag downloaded programmes.
+|--tag-credits|tag_credits 1|Add programme credits (if available) to lyrics field.
 |--tag-format-show|tag_formatshow|Format template for programme name in tag metadata (use substitution parameters). Default: &lt;name&gt;
 |--tag-format-title|tag_formattitle|Format template for episode title in tag metadata (use substitution parameters). Default: &lt;episodeshort&gt;
 |--tag-isodate|tag_isodate 1|Use ISO8601 dates (YYYY-MM-DD) in album/show names and track titles
 |--tag-podcast|tag_podcast 1|Tag downloaded radio and tv programmes as iTunes podcasts
 |--tag-podcast-radio|tag_podcast_radio 1|Tag only downloaded radio programmes as iTunes podcasts
 |--tag-podcast-tv|tag_podcast_tv 1|Tag only downloaded tv programmes as iTunes podcasts
-|--tag-tracklist|tag_tracklist 1|Add track list of music played in programme (if available) to long description (lyrics).
+|--tag-tracklist|tag_tracklist 1|Add track list of music played in programme (if available) to lyrics field.
 |--tag-utf8|tag_utf8 1|Use UTF-8 encoding for non-ASCII characters in AtomicParsley parameter values (Linux/Unix/macOS only). Use only if auto-detect fails.
 
 <a id="misc-options"></a>
