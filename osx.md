@@ -61,6 +61,8 @@ The above will override the version of IO::Socket::SSL in macOS system Perl.
 
 #### External programs
 
+NOTE: Check /usr/local/bin before downloading. You may already have AtomicParsley and ffmpeg installed.
+
 1. Download a static build of AtomicParsley at: 
     
     <https://bitbucket.org/dinkypumpkin/atomicparsley/downloads/AtomicParsley-0.9.6-macos-bin.zip>
