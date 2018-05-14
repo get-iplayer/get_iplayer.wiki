@@ -29,22 +29,25 @@ The installer includes all necessary dependencies: AtomicParsley, ffmpeg and a c
 
 Before installation, close all running instances of get_iplayer, including any Web PVR Manager server window that is open.
 
+Double-click the installer to launch it and follow the wizard steps. The installer is not signed, so you will first be presented with the Windows UAC prompt to allow it to make changes to your system. An "All Users" installation will be performed, with get_iplayer installed into `C:\Program Files\get_iplayer` (`C:\Program Files (x86)\get_iplayer` on 64-bit Windows) and Start Menu shortcuts created for all users.
 <a name="cli"></a>
 
 ### Command-line interface (CLI)
 
-1. Double-click the installer to launch it and follow the wizard steps. The installer is not signed, so you will first be presented with the Windows UAC prompt to allow it to make changes to your system. An "All Users" installation will be performed, with get_iplayer installed into `C:\Program Files\get_iplayer` (`C:\Program Files (x86)\get_iplayer` on 64-bit Windows) and Start Menu shortcuts created for all users.
 
-2. To start the CLI go to `get_iplayer -> get_iplayer` on the Start Menu. In the Windows 8 Start screen, click the `get_iplayer` tile. The CLI will launch in a console window.  The working directory of the console window will be your home directory (`%HOMEDRIVE%%HOMEPATH%`). You may also open a normal command prompt (cmd.exe) and 
+1. To start the CLI go to `get_iplayer -> get_iplayer` on the Start Menu. In the Windows 8 Start screen, click the `get_iplayer` tile. The CLI will launch in a console window.  The working directory of the console window will be your home directory (`%HOMEDRIVE%%HOMEPATH%`). You may also open a normal command prompt (cmd.exe) and 
 run get_iplayer commands there.
 
     **NOTE**: Do not launch get_iplayer.cmd (in the installation directory) directly from Windows Explorer. The batch file will quit immediately after updating the programme cache. You must run get_iplayer from the Start Menu or in a command prompt window for it to work properly.
 
-3. Upon launch, get_iplayer will update its programme index cache if necessary. If yours is a new installation, the update will take longer than usual since get_iplayer will be building a full 30-day cache. When updating has completed, you will see a cursor waiting at a command prompt. The prompt will look something like `C:\Users\jbloggs>`. Type your get_iplayer commands at the prompt, then hit `Return` after each one to run it. See the [documentation](documentation) for examples of get_iplayer commands.
+2. Upon launch, get_iplayer will update its programme index cache if necessary. If yours is a new installation, the update will take longer than usual since get_iplayer will be building a full 30-day cache. When updating has completed, you will see a cursor waiting at a command prompt. The prompt will look something like `C:\Users\jbloggs>`. Type your get_iplayer commands at the prompt, then hit `Return` after each one to run it. See the [documentation](documentation) for examples of get_iplayer commands.
 
-4. The default location for recorded programmes is the `iPlayer Recordings` folder on your Windows desktop. If get_iplayer cannot locate your desktop folder, it will download into your working directory. If you wish to use a custom location, set it in your get_iplayer preferences. For example:
+3. The default location for recorded programmes is the `iPlayer Recordings` folder on your Windows desktop. If get_iplayer cannot locate your desktop folder, it will download into your working directory. If you wish to use a custom location, set it in your get_iplayer preferences. For example:
 
-		get_iplayer --prefs-add --output "D:\iplayer"
+        :: single directory for TV and radio
+        get_iplayer --prefs-add --output="D:\get_iplayer"
+        :: separate directories for TV and radio
+        get_iplayer --prefs-add --output-tv "D:\get_iplayer\tv" --output-radio "D:\get_iplayer\radio"        
 
 <a name="wpm"></a>
 
