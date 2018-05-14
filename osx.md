@@ -2,7 +2,7 @@
 
 ([Return to Installation ToC](installation))
 
-- [Before you begin](#before)
+* [Before you begin](#before)
 * [Installing](#installer)
 * [Command line interface](#cli)
 * [Web PVR Manager](#wpm)
@@ -30,12 +30,13 @@ The installer includes all necessary dependencies: AtomicParsley, ffmpeg and add
 
 Before installation, close all running instances of get_iplayer, including any Web PVR Manager server window that is open.
 
-Double-click the installer .pkg file to launch it and follow the wizard steps. Notes:
+The installer is not signed, so it will be necessary to bypass Gatekeeper by using `Right-Click` (or `Ctrl-Click`) on the .pkg file's icon and selecting "Open" to launch it. Once opened, follow the wizard steps.
+
+Notes:
 
 - There are no user-selectable options
 - get_iplayer is always installed on your system volume
 - You will be prompted for your password
-- The installer is not signed, so it may be necessary to bypass Gatekeeper by using `Right-Click` (or `Ctrl-Click`) on the .pkg file's icon and selecting "Open"
 
 <a name="cli"></a>
 
