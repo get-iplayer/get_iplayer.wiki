@@ -8,6 +8,7 @@
 * [Web PVR Manager](#wpm)
 * [Installation notes](#notes)
 * [Upgrading](#upgrade)
+* [Uninstalling](#uninstall)
 
 <a name="before"></a>
 
@@ -80,3 +81,9 @@ The WPM is installed along with the CLI.
 ### Upgrading
 
 There is generally no need to uninstall the previous version of get_iplayer before installing a new version. You can simply install over the previous version. However, if you prefer to uninstall and re-install, that should work as well.
+
+<a name="uninstall"></a>
+
+### Uninstalling
+
+To uninstall get_iplayer, go to `get_iplayer -> Uninstall` on the Start Menu. You can also uninstall get_iplayer from Control Panel.
