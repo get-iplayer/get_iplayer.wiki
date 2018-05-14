@@ -61,7 +61,7 @@ Notes:
 
         # single directory for TV and radio
         get_iplayer --prefs-add --output="$HOME/get_iplayer"
-        # separete directories for TV and radio
+        # separate directories for TV and radio
         get_iplayer --prefs-add --output-tv "$HOME/Movies/get_iplayer" --output-radio "$HOME/Music/get_iplayer"
 
 <a name="wpm"></a>
