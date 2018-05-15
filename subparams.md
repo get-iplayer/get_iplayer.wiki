@@ -7,6 +7,7 @@ The following substitution parameters are available to certain options such as `
     <available>      = date/time made available (ISO8601 format)
     <brand>          = programme brand title
     <channel>        = programme channel
+    <credits>        = downloaded programme credits (if requested)
     <desc>           = brief description
     <desclong>       = long description
     <descmedium>     = medium description
@@ -46,7 +47,7 @@ The following substitution parameters are available to certain options such as `
     <thumbnail>      = programme thumbnail URL
     <timeadded>      = time when programme was added to cache (epoch format)
     <title>          = programme full title
-    <tracklist>      = downloaded tracklist file (if requested)
+    <tracklist>      = downloaded track list (if requested)
     <type>           = programme type: tv, radio
     <verpids>        = PIDs of available versions
     <version>        = selected version, e.g, 'signed'
