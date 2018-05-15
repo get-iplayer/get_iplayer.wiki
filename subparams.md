@@ -48,7 +48,7 @@ The following substitution parameters are available to certain options such as `
     <title>          = programme full title
     <tracklist>      = downloaded tracklist file (if requested)
     <type>           = programme type: tv, radio
-    <verpids>        = PID of selected version
+    <verpids>        = PIDs of available versions
     <version>        = selected version, e.g, 'signed'
     <versions>       = comma separated list of available versions
     <web>            = series URL
