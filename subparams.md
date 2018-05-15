@@ -45,7 +45,7 @@ The following substitution parameters are available to certain options such as `
     <subsraw>        = downloaded raw subtitles file [TTML] (if requested)
     <thumbfile>      = downloaded thumbnail file (if requested)
     <thumbnail>      = programme thumbnail URL
-    <timeadded>      = time when programme was added to cache (epoch format)
+    <timeadded>(*)   = time when programme was added to cache (epoch format)
     <title>          = programme full title
     <tracklist>      = downloaded track list file (if requested)
     <type>(*)        = programme type: tv, radio
