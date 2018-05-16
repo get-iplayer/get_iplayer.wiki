@@ -34,7 +34,7 @@ The following substitution parameters are available to certain options such as `
     <name>(*)        = programme name
     <nameshort>      = programme name with series number stripped
     <pid>(*)         = programme ID
-    <player>         = programme URL
+    <player>         = programme player URL
     <rawaudio>       = audio file produced with --raw from DASH TV streams
     <rawvideo>       = video file produced with --raw from DASH TV streams
     <runtime>        = programme runtime in minutes
@@ -52,5 +52,5 @@ The following substitution parameters are available to certain options such as `
     <verpids>        = PIDs of available versions
     <version>        = selected version, e.g, 'signed'
     <versions>       = comma separated list of available versions
-    <web>            = series URL
+    <web>(*)         = programme info URL
 
