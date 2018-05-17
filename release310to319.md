@@ -52,6 +52,8 @@ If you plan to re-encode 50fps HD downloads to smaller 25fps files, you may wish
 - All non-core Perl modules used by get_iplayer (except those from Mojolicious) are now loaded when the get_iplayer script is compiled before execution. If you are missing some dependencies, you will see error messages similar to:
 
         Can't locate XML/LibXML.pm in @INC (you may need to install the XML::LibXML module)
+
+EDIT: LWP::Protocol::https is also not explicitly loaded before execution, but it will added in the next release.
     
 ## Installation
 
