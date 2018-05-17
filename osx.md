@@ -16,7 +16,7 @@
 
 - Only macOS 10.10 (Yosemite) or higher is supported
 - Only macOS system Perl is supported. If you use perlbrew, plenv, ActivePerl, MacPorts Perl, Homebrew Perl, etc., you are responsible for configuring it correctly.
-- The macOS get_iplayer package installs scripts in /usr/local/bin. These will overwrite any scripts installed manually or with a Homebrew package. **You are strongly advised to remove any previous installations not installed by the get_iplayer package installer**.
+- The macOS get_iplayer package installs scripts in /usr/local/bin. These will overwrite any scripts installed manually or with a Homebrew package. **You are strongly advised to remove any previous installations not provided by the get_iplayer package installer**.
 
 <a name="installer"></a>
 
@@ -26,17 +26,18 @@ macOS users should install get_iplayer with the provided package installer. Down
 
 <https://github.com/get-iplayer/get_iplayer_macos/releases/latest>
 
-The installer includes all necessary dependencies: AtomicParsley, ffmpeg and additional Perl modules needed by get_iplayer. This is the only supported configuration of get_iplayer on macOS. If you use any other version of these tools, your installation of get_iplayer is not supported.
+The installer includes all necessary dependencies: AtomicParsley, ffmpeg and additional Perl modules needed by get_iplayer. This is the only supported configuration of get_iplayer on macOS. If you use any other version of get_iplayer or these tools, your installation is not supported.
 
 Before installation, close all running instances of get_iplayer, including any Web PVR Manager server window that is open.
 
-The installer is not signed, so it will be necessary to bypass Gatekeeper by using `Right-Click` (or `Ctrl-Click`) on the .pkg file's icon and selecting "Open" to launch it. Once opened, follow the wizard steps.
+The installer is not signed, so it will be necessary to bypass Gatekeeper by using `Right-Click` (or `Ctrl-Click`) on the .pkg file's icon in Finder and selecting "Open" to launch it. Once opened, follow the wizard steps.
 
 Notes:
 
-- There are no user-selectable options
+- There are no user-selectable installation options
 - get_iplayer is always installed on your system volume
-- You will be prompted for your password
+- You will be prompted for your password during installation
+- Scripts installed will be owned by root
 
 <a name="cli"></a>
 
