@@ -53,7 +53,7 @@ If you plan to re-encode 50fps HD downloads to smaller 25fps files, you may wish
 
         Can't locate XML/LibXML.pm in @INC (you may need to install the XML::LibXML module)
 
-EDIT: LWP::Protocol::https is also not explicitly loaded before execution, but it will added in the next release.
+    EDIT: LWP::Protocol::https is also not explicitly loaded before execution, but it will added in the next release.
     
 ## Installation
 
