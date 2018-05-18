@@ -119,7 +119,7 @@ Below are representative values for recordings made with each of the TV recordin
 
 |Recording Mode|Stream Format|Video Codec|Video Size|Video FPS|Video Bit Rate|Audio Codec|Audio Bit Rate|Overall Bit Rate
 |--------------|-------------|-----------|----------------|----------------|-------------|-----------|-------------|---------------
-|**hlshd**|HLS|H.264|1280 x 720|25|2280 kbps|AAC|320, 128 or 96 kbps|2379 kbps
+|**hlshd**|HLS|H.264|1280 x 720|25|2280 kbps|AAC|320, 128 or 96 kbps(*)|2379 kbps
 |**hvfhd**|HLS|H.264|1280 x 720|**50**|4852 kbps|AAC|320 or 128 kbps|4991 kbps
 |**hvfsd**|HLS|H.264|960 x 540|**50**|2648 kbps|AAC|320 or 128 kbps|2787 kbps
 |**hvfxsd**|HLS|H.264|960 x 540|25|1542 kbps|AAC|320 or 96 kbps|1646 kbps
@@ -133,7 +133,7 @@ Below are representative values for recordings made with each of the TV recordin
 |**dvfxhigh**|MPEG-DASH|H.264|704 x 396|25|810 kbps|AAC|96 kbps|914 kbps
 |**dvflow**|MPEG-DASH|H.264|512 x 288|25|413 kbps|AAC|96 kbps|518 kbps
 
-Audio bit rate for **hlshd** mode depends on whether or not `--hls-hq-audio` option is used.
+(*)Audio bit rate for **hlshd** mode depends on whether or not `--hls-hq-audio` option is used.
 
 <a name="radio-modes"></a>
 
