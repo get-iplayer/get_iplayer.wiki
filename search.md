@@ -77,13 +77,19 @@ To list all TV programmes showing only `pid`, `name` and `episode` fields and us
 
     get_iplayer --listformat="<pid>: <name>-<episode>" ".*"
 
-Available fields: `<index> <pid> <name> <episode> <seriesnum> <episodenum> <desc> <channel> <available> <expires> <timeadded> <web>` (`<seriesnum>` and `<episodenum>` are often not available)
+Available substitution parameters: `<index> <pid> <name> <episode> <seriesnum> <episodenum> <desc> <channel> <available> <expires> <timeadded> <web>` (`<seriesnum>` and `<episodenum>` are often not available)
 
-Searches can span multiple fields. To search all TV programmes for the word 'hello' in the `name` or `episode` fields:
+Only the `name` field is searched by default, but searches can be applied to the `episode` and `desc` fields using the `--fields` option. 
+
+To search all TV programmes for the word 'hello' in the `episode` field:
+
+    get_iplayer --fields=episode hello
+
+To search all TV programmes for the word 'hello' in the `name` or `episode` fields:
 
     get_iplayer --fields=name,episode hello
 
-This applies your search term against a space-delimited concatenation of the indicated fields in the order given (`name` followed by `episode`). The other field that may be useful for searching is `desc`, the episode description.
+This applies your search term against a space-delimited concatenation of the indicated fields in the order given (`name` followed by `episode`).
 
 The `--long` option implicitly sets `--fields=name,episode,desc`. To search all TV programmes for the word 'hello' in the `name`, `episode` or `desc` fields, with expanded output:
 
