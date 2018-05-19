@@ -35,7 +35,7 @@ Search output appears in this format:
 	210:  Doctor Who: Series 7 Part 2 - 3. Cold War, BBC One, b01s1cz7
 	...
 
-Format = `<index>: <name> - <episode>, <channel>, <pid>` 
+default format = `<index>: <name> - <episode>, <channel>, <pid>` 
 
 The index number is intended as an easy-to-type way to indicate a programme to download (see [Recording](record)). However, index numbers are not persistent. They are regenerated every time the cache is updated. You can also use `<pid>` for recording with the `--pid` option. The `<pid>` value is persistent across cache refreshes.
 
@@ -67,31 +67,31 @@ List all TV programmes with names containing 'news', but hide programmes already
 
     get_iplayer --hide news
 
-List all TV programmes with names containing 'Lost & Found':
+Search terms containing white space and shell metacharacters must be enclosed in quotes. To list all TV programmes with names containing 'Lost & Found':
 
     get_iplayer "Lost & Found"
 
-Search terms containing white space and shell metacharacters must be enclosed in quotes.
+The formatting of search results can be customised with the `--listformat` option. The option value is a format string containing substitution parameters (denoted by angle brackets) that are filled with the corresponding cache field value for that programme. 
 
-List all TV programmes showing only `pid`, `name` and `episode` fields and using a custom format:
+To list all TV programmes showing only `pid`, `name` and `episode` fields and using a custom format:
 
     get_iplayer --listformat="<pid>: <name>-<episode>" ".*"
 
-Search all TV programmes for the word 'hello' in the `name` or `episode` fields:
+Available fields: `<index> <pid> <name> <episode> <seriesnum> <episodenum> <desc> <channel> <available> <expires> <timeadded> <web>`
+
+Searches can span multiple fields. To search all TV programmes for the word 'hello' in the `name` or `episode` fields:
 
     get_iplayer --fields=name,episode hello
 
-This applies your search term against a space-delimited concatenation of the indicated fields in the order given (`<name> <episode>`). The other field that may be useful for searching is `desc`, the episode description.
+This applies your search term against a space-delimited concatenation of the indicated fields in the order given (`name` followed by `episode`). The other field that may be useful for searching is `desc`, the episode description.
 
-Because the specified fields are concatenated with spaces, your search term can span fields. Imagine a programme with `name`="Hello There" and `episode`="My name is Dolly". The search below would find such a programme:
-
-    get_iplayer --fields=name,episode "hello.*dolly"
-
-Search all TV programmes for the word 'hello' in the `name`, `episode` or `desc` fields, with expanded output:
+The `--long` option implicitly sets `--fields=name,episode,desc`. To search all TV programmes for the word 'hello' in the `name`, `episode` or `desc` fields, with expanded output:
 
     get_iplayer --long hello
 
-The `--long` option implicitly sets `--fields=name,episode,desc`.
+Because the fields specified with `--fields` are concatenated with spaces, your search term itself can span fields. Imagine a programme with `name`="Hello There" and `episode`="My name is Dolly". The search below would find such a programme:
+
+    get_iplayer --fields=name,episode "hello.*dolly"
 
 Results can be filtered by channel/station. To list all TV programmes from channel 'BBC One':
 
@@ -108,6 +108,8 @@ Channel filters also employ substring matching by default. For example:
 can be used in lieu of:
 
     get_iplayer --type=radio --channel="BBC Radio 6 Music" ".*"
+
+Search results can be filtered according to when programmes were added to the cache, or according to when they became available via iPlayer. 
 
 List all TV programmes added to the cache in the past 24 hours:
 
