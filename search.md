@@ -35,7 +35,7 @@ Search output appears in this format:
 	210:  Doctor Who: Series 7 Part 2 - 3. Cold War, BBC One, b01s1cz7
 	...
 
-Format = index: name - episode, channel, pid 
+Format = `<index>: <name> - <episode>, <channel>, <pid>` 
 
 The index number is intended as an easy-to-type way to indicate a programme to download (see [Recording](record)). However, index numbers are not persistent. They are regenerated every time the cache is updated. You can also use `<pid>` for recording with the `--pid` option. The `<pid>` value is persistent across cache refreshes.
 
