@@ -77,7 +77,7 @@ To list all TV programmes showing only `pid`, `name` and `episode` fields and us
 
     get_iplayer --listformat="<pid>: <name>-<episode>" ".*"
 
-Available fields: `<index> <pid> <name> <episode> <seriesnum> <episodenum> <desc> <channel> <available> <expires> <timeadded> <web>`
+Available fields: `<index> <pid> <name> <episode> <seriesnum> <episodenum> <desc> <channel> <available> <expires> <timeadded> <web>` (`<seriesnum>` and `<episodenum>` are often not available)
 
 Searches can span multiple fields. To search all TV programmes for the word 'hello' in the `name` or `episode` fields:
 
