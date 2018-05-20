@@ -348,7 +348,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Do not create metadata info file after recording (overrides --metadata).
 
 **--no-sanitise**
-: Do not sanitise output file and directory names. Implies --whitespace. Invalid characters for Windows (&quot;*:&lt;&gt;?|&#39;) and macOS (:) will be removed.
+: Do not sanitise output file and directory names. Implies --whitespace. Invalid characters for Windows (&quot;*:&lt;&gt;?|&) and macOS (:) will be removed.
 
 **--output, -o &lt;dir&gt;**
 : Recording output directory
