@@ -135,7 +135,7 @@
 |--metadata|metadata|Create metadata info file after recording.
 |--metadata-only|metadataonly 1|Create specified metadata info file without any recording or streaming.
 |--no-metadata|nometadata 1|Do not create metadata info file after recording (overrides --metadata).
-|--no-sanitise|nosanitise 1|Do not sanitise output file and directory names. Implies --whitespace. Invalid characters for Windows (&#39;&quot;*:&lt;&gt;?&#124;&#39;) and macOS (&#39;:&#39;) will be removed.
+|--no-sanitise|nosanitise 1|Do not sanitise output file and directory names. Implies --whitespace. Invalid characters for Windows (&quot;*:&lt;&gt;?&#124;) and macOS (:) will be removed.
 |--output, -o &lt;dir&gt;|output &lt;dir&gt;|Recording output directory
 |--outputradio &lt;dir&gt;|outputradio &lt;dir&gt;|Output directory for radio recordings (overrides --output)
 |--outputtv &lt;dir&gt;|outputtv &lt;dir&gt;|Output directory for tv recordings (overrides --output)
