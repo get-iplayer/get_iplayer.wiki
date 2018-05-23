@@ -26,11 +26,11 @@ macOS users should install get_iplayer with the provided installer package. Down
 
 <https://github.com/get-iplayer/get_iplayer_macos/releases/latest>
 
-The installer includes all necessary dependencies: AtomicParsley, ffmpeg and additional Perl modules needed by get_iplayer. This is the only supported configuration of get_iplayer on macOS. If you use any other version of get_iplayer or these tools, your installation is not supported.
+The installer  packageincludes all necessary dependencies: AtomicParsley, ffmpeg and additional Perl modules needed by get_iplayer. This is the only supported configuration of get_iplayer on macOS. If you use any other version of get_iplayer or these tools, your installation is not supported.
 
 Before installation, close all running instances of get_iplayer, including any Web PVR Manager server window that is open.
 
-The installer is not signed, so it will be necessary to bypass Gatekeeper by using `Right-Click` (or `Ctrl-Click`) on the .pkg file's icon in Finder and selecting "Open" to launch it. Once opened, follow the wizard steps.
+The installer package is not signed, so it will be necessary to bypass Gatekeeper by using `Right-Click` (or `Ctrl-Click`) on the .pkg file's icon in Finder and selecting "Open" to launch it. Once opened, follow the wizard steps.
 
 Notes:
 
@@ -95,7 +95,7 @@ The provided versions of AtomicParsley and ffmpeg are only available while get_i
 
 ### Upgrading
 
-Upgrade to future releases by downloading the latest package installer and running it as described above. It will automatically replace your previous version.
+Upgrade to future releases by downloading the latest installer package and running it as described above. It will automatically replace your previous version.
 
 <a name="uninstall"></a>
 
