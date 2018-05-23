@@ -16,13 +16,13 @@
 
 - Only macOS 10.10 (Yosemite) or higher is supported
 - Only macOS system Perl is supported. If you use perlbrew, plenv, ActivePerl, MacPorts Perl, Homebrew Perl, etc., you are responsible for configuring it correctly.
-- The macOS get_iplayer package installs scripts in /usr/local/bin. These will overwrite any scripts installed manually or with a Homebrew package. **You are strongly advised to remove any previous installations not provided by the get_iplayer package installer**.
+- The macOS get_iplayer package installs scripts in /usr/local/bin. These will overwrite any scripts installed manually or from any other source. **You are strongly advised to remove any previous installations not provided by the get_iplayer installer package**.
 
 <a name="installer"></a>
 
 ### Installing
 
-macOS users should install get_iplayer with the provided package installer. Download the latest release from:
+macOS users should install get_iplayer with the provided installer package. Download the latest release from:
 
 <https://github.com/get-iplayer/get_iplayer_macos/releases/latest>
 
