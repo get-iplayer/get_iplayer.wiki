@@ -23,6 +23,12 @@ Add a new PVR search for a specific radio programme with lower recording quality
 
     get_iplayer --pvr-add=Doctor_Who_Radio "Doctor Who" --type=radio --radiomode=good
 
+Use recursive recording for BBC Three programmes that are posted over a period of time:
+
+    get_iplayer --pvr-add=Being_Human --pid=b00hqlc4 --pid-recursive
+
+This can also be used for iPlayer box sets or BBC Three programmes posted all at once. However, there is no need to use the PVR for that purpose since those would be one-off downloads.
+
 Add a new one-off recording PVR search. This will effectively queue the programmes for recording and delete the PVR search after completion:
 
     get_iplayer --pvr-queue 123 231 32 "Blue Peter"
