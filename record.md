@@ -221,7 +221,9 @@ so the brand PID is 'b006m8wd'. The brand home page can usually be accessed via 
 
 <https://www.bbc.co.uk/programmes/b092jkyg>
 
-so the series PID is 'b092jkyg'. The series home page can usually be accessed via the linked series name on an episode information page (`https://www.bbc.co.uk/programmes/b0b5ydb8/<PID>`) for both TV and radio programmes.
+so the series PID is 'b092jkyg'. The series home page can usually be accessed via the linked series name on an episode information page for both TV and radio programmes, e.g., "Series 32" on this page:
+
+<https://www.bbc.co.uk/programmes/b0b5ydb8>
 
 get_iplayer can use brand/series PIDs to recursively download all episodes in the brand or series: 
 
