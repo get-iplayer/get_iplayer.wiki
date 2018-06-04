@@ -217,19 +217,23 @@ PIDs can also reference brands or series as well as individual programme episode
 
 <http://www.bbc.co.uk/programmes/b006m8wd>
 
-so the brand PID is 'b006m8wd'. The brand home page can usually be accessed via the "Programme website" link on iPlayer episode pages for TV programmes or the "Home" link on iPlayer Radio episode pages for radio programmes.
+so the brand PID is 'b006m8wd'. The brand home page can usually be accessed via the "Programme website" link on iPlayer episode pages for TV programmes or the "Home" link on iPlayer Radio episode pages for radio programmes. The series home page for Casualty Series 32 is:
+
+<https://www.bbc.co.uk/programmes/b092jkyg>
+
+so the series PID is 'b092jkyg'. The series home page can usually be accessed via the linked series name on an episode information page (`https://www.bbc.co.uk/programmes/b0b5ydb8/<PID>`) for both TV and radio programmes.
 
 get_iplayer can use brand/series PIDs to recursively download all episodes in the brand or series: 
 
     get_iplayer --pid=b006m8wd --pid-recursive
 
-The value for `--pid` is the brand/series PID and `--pid-recursive` instructs get_iplayer to examine the brand/series metadata to pick out the associated episode PIDs and download them. If you are using a brand PID, be aware that programme clips will not be downloaded.
+The value for `--pid` is the brand/series PID and `--pid-recursive` instructs get_iplayer to examine the brand/series metadata to pick out the associated episode PIDs and download them. If you are using a brand/series PID, be aware that programme clips will not be downloaded.
 
-Recursive recording of a brand/series will first print a list of the enclosed series/episodes. If you don't want to record the entire brand and cannot find a home page for a particular series, run the recursive recording in test mode:
+Recursive recording of a brand/series will first print a list of the enclosed episodes. If you want to record specific episodes and not the entire brand/series, run the recursive recording in test mode:
 
     get_iplayer --pid=b006m8wd --pid-recursive --test
 
-Type Ctrl+C to stop get_iplayer after the list of series and episodes has been printed. You can then pick out the PID for the desired series and use it with `--pid-recursive`
+Type Ctrl+C to stop get_iplayer after the list of episodes has been printed. You can then pick out the PID(s) for the desired episodes and use them with `--pid`
 
 <a name="quality"></a>
 
