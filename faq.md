@@ -201,11 +201,15 @@ The file sizes and bit rates provided in media stream metadata may not match the
 
 #### What does it mean when I see a message similar to "WARNING: File segment not available from server (99) http://..."?
 
-This means that the server was unable to locate a chunk of the requested programme - it is not a get_iplayer problem. It does not mean get_iplayer failed to download that chunk - it is a server error. Chunks are typically missing from only one particular stream, so downloading with different recording modes may provide a workaround. You can also wait a few days to see if the missing chunks are restored.
+This means that the server was unable to locate a segment of the requested programme - it is not a get_iplayer problem. It does not mean get_iplayer failed to download that segment - it is a server error. Segments are typically missing from only one particular stream, so downloading with different recording modes may provide a workaround. You can also wait a few days to see if the missing segments are restored.
 
 #### What does it mean when I see a message similar to "ERROR: Failed to download file segment (99) http://..."?
 
-This means that get_iplayer, after several retries, was unable to download a chunk of the requested programme. This may be due to server problems or upstream connectivity problems - it is not a get_iplayer problem. These problems are usually transient, so delete any partial download and retry your download at a later time.
+This means that get_iplayer, after several retries, was unable to download a segment of the requested programme. This may be due to server problems or upstream connectivity problems - it is not a get_iplayer problem. These problems are usually transient, so delete any partial download and retry your download at a later time.
+
+#### What does it mean when I see a message similar to "WARNING: Unexpected size for file segment [99]"?
+
+This means a segment of the requested programme was incomplete. get_iplayer will make several attempts to re-download the segment. This may be due to server problems or upstream connectivity problems - it is not a get_iplayer problem. These problems are usually transient, so delete any partial download and retry your download at a later time.
 
 <a name="installation"/>
 
