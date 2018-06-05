@@ -135,7 +135,7 @@ If you use a version of get_iplayer packaged for your system, use your package m
     
 - Are you searching for programmes by category? That search functionality is no longer available in get_iplayer, though category information is still included in the metadata added to programmes after download.
     
-- Was the programme actually broadcast on a BBC linear service? iPlayer Exclusives, archive programmes, red button programmes, BBC Three programmes and BBC podcasts are not indexed by get_iplayer and thus cannot be searched.
+- Was the programme actually broadcast on a BBC linear service? Box sets, iPlayer exclusives, archive programmes, red button programmes, BBC Three programmes and BBC podcasts are not indexed by get_iplayer and thus cannot be searched.
     
 - Was the programme broadcast within the past 30 days? get_iplayer only caches programme index entries for a maximum of 30 days.
     
@@ -157,7 +157,7 @@ If you use a version of get_iplayer packaged for your system, use your package m
 
 #### What content can be recorded by get_iplayer?
 
-get_iplayer supports downloading whole episodes of TV and radio programmes broadcast on BBC linear services within the previous 30 days and made available on the iPlayer site, plus episodes of BBC Three programmes posted within the same period. get_iplayer does not support downloading news/sport videos, other embedded media, archive sites, special collections, educational material, programme clips or any other such content. It may be possible to download excluded content directly via PID or URL (see above), but such use is not supported.
+get_iplayer supports downloading whole episodes of TV and radio programmes broadcast on BBC linear services within the previous 30 days and made available on the iPlayer site, plus episodes of BBC Three programmes posted within the same period. get_iplayer does not support downloading news/sport videos, other embedded media, archive sites, special collections, educational material, programme clips or any other such content. It may be possible to download other content such as iPlayer box sets directly via PID or URL, but support is not guaranteed.
 
 #### I can't record a programme with get_iplayer. What am I doing wrong?
 
