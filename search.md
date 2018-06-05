@@ -22,6 +22,7 @@ BBC schedule pages are used for indexing TV programmes, which means:
 - You cannot search for programmes by category
 - You cannot search for audio described or signed programmes
 - You cannot search for web-only (e.g., BBC Three) and red button programmes
+- You cannot search for programmes that are part of iPlayer box sets
 
 Some programmes that appear in the programme index will not be available via iPlayer, and thus will not be available with get_iplayer. Always check the iPlayer site for availability if a programme is not found by a get_iplayer search. 
 
