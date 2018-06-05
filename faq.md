@@ -157,7 +157,7 @@ If you use a version of get_iplayer packaged for your system, use your package m
 
 #### What content can be recorded by get_iplayer?
 
-get_iplayer supports downloading whole episodes of TV and radio programmes broadcast on BBC linear services within the previous 30 days and made available on the iPlayer site, plus episodes of BBC Three programmes posted within the same period. get_iplayer does not support downloading news/sport videos, other embedded media, archive sites, special collections, educational material, programme clips or any other such content. It may be possible to download other content such as iPlayer box sets directly via PID or URL, but support is not guaranteed.
+get_iplayer supports downloading whole episodes of TV and radio programmes broadcast on BBC linear services within the previous 30 days and made available on the iPlayer site, plus episodes of BBC Three programmes posted within the same period. get_iplayer does not support downloading news/sport videos, other embedded media, archive sites, special collections, educational material, programme clips or any other such content. It may be possible to download other content such as iPlayer box sets directly via PID or URL, but such use is not supported.
 
 #### I can't record a programme with get_iplayer. What am I doing wrong?
 
