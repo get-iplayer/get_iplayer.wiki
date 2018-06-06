@@ -7,7 +7,6 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
 ### Available Packages
 
 - **Arch** (from [ArchLinux User Repository](https://aur.archlinux.org), [multiple packages](https://aur.archlinux.org/packages/?K=get_iplayer))
-- **Fedora** (from [RPMFusion](http://rpmfusion.org) Rawhide repo, [package info](http://download1.rpmfusion.org/free/fedora/development/rawhide/Everything/x86_64/os/repoview/get_iplayer.html))
 - **OpenBSD** (in -current repo, [package info](http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/multimedia/get_iplayer/))
 - **openSUSE** (from [openSUSE Build Service](http://software.opensuse.org), [multiple packages](https://software.opensuse.org/search?q=get_iplayer))
     - If you have dependency errors or other problems with the ffmpeg builds from the openSUSE and PackMan repos, see the ffmpeg instructions below to install a working build.
