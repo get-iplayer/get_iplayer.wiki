@@ -161,11 +161,13 @@ get_iplayer supports downloading whole episodes of TV and radio programmes broad
 
 #### I can't record a programme with get_iplayer. What am I doing wrong?
 
-- If you are recording programmes individually, did you enter the correct episode URL or episode PID?
+- If you are recording programmes individually, did you enter the correct episode URL or episode PID? 
 
 - Is the programme actually available on the iPlayer site? Not every programme will be available, or there may be a delay of several days before a programme is made available.
     
 - Can you actually play the programme on the iPlayer site? Sometimes a programme may be listed on the iPlayer site but cannot be played. If a programme is not playable on the iPlayer site, it is probably also not available to get_iplayer.
+
+- In some cases, attempting to download a programme using its name or PID displayed in search results may generate a "No media streams found" because the corresponding programme was posted to the iPlayer site using a different PID than the one listed in the channel schedules (the source for the programme index cache). Find the correct episode URL or episode PID on the iPlayer site and use that instead.
     
 - Are you outside the UK? Only lower-quality radio programmes are available to international users. Even if you have a VPS, VPN, HTTP proxy or DNS proxy, you may still be blocked by the BBC.
     
