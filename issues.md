@@ -8,7 +8,7 @@ https://forums.squarepenguin.co.uk/thread-1669.html
 
 https://forums.squarepenguin.co.uk/thread-1805.html
 
-**2018-06-27 (v3.14)**: --pid-recursive doesn't work for all TV and radio series
+**2018-06-27 (v3.14)**: --pid-recursive doesn't work for all non-CBBC/Cbeebies TV and radio series
 
 https://forums.squarepenguin.co.uk/thread-1822.html
 
