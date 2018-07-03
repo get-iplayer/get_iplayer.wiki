@@ -61,7 +61,7 @@
 |--hide|hide 1|Hide previously recorded programmes
 |--info, -i|info 1|Show full programme metadata and availability of modes and subtitles (max 40 matches)
 |--list &lt;element&gt;|list &lt;element&gt;|Show a list of distinct element values (with counts) for the selected programme type(s) and exit.  Valid elements are: &#39;channel&#39;
-|--listformat &lt;format&gt;|listformat &lt;format&gt;|Display programme data based on a user-defined format string containing substitution parameters for cache fields (e.g., &lt;index&gt;, &lt;pid&gt;, &lt;name&gt;, &lt;episode&gt;, &lt;desc&gt;, &lt;channel&gt;, &lt;duration&gt;, &lt;available&gt;, etc.)
+|--listformat &lt;format&gt;|listformat &lt;format&gt;|Display programme data based on a user-defined format string containing substitution parameters for cache fields (e.g., &lt;index&gt;, &lt;pid&gt;, &lt;name&gt;, &lt;episode&gt;, &lt;desc&gt;, &lt;channel&gt;, &lt;duration&gt;, &lt;available&gt;, &lt;seriesnum&gt;, &lt;episodenum&gt;, &lt;expires&gt;, &lt;timeadded&gt;, &lt;web&gt;, etc.)
 |--long, -l|long|Show extended programme info
 |--manpage &lt;file&gt;|manpage &lt;file&gt;|Create man page based on current help text
 |--nocopyright|nocopyright 1|Don&#39;t display copyright header
