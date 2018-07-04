@@ -61,7 +61,7 @@
 |--hide|hide 1|Hide previously recorded programmes
 |--info, -i|info 1|Show full programme metadata and availability of modes and subtitles (max 40 matches)
 |--list &lt;element&gt;|list &lt;element&gt;|Show a list of distinct element values (with counts) for the selected programme type(s) and exit.  Valid elements are: &#39;channel&#39;
-|--listformat &lt;format&gt;|listformat &lt;format&gt;|Display programme data based on a user-defined format string containing substitution parameters for cache fields (e.g., &lt;index&gt;, &lt;pid&gt;, &lt;name&gt;, &lt;episode&gt;, &lt;desc&gt;, &lt;channel&gt;, &lt;duration&gt;, &lt;available&gt;, &lt;seriesnum&gt;, &lt;episodenum&gt;, &lt;expires&gt;, &lt;timeadded&gt;, &lt;web&gt;, etc.)
+|--listformat &lt;format&gt;|listformat &lt;format&gt;|Display search results with a custom format. Use substitution parameters in format string (see docs for list).
 |--long, -l|long|Show extended programme info
 |--manpage &lt;file&gt;|manpage &lt;file&gt;|Create man page based on current help text
 |--nocopyright|nocopyright 1|Don&#39;t display copyright header
@@ -108,6 +108,7 @@
 |--partial-proxy|partialproxy 1|Only uses web proxy where absolutely required (try this extra option if your proxy fails).
 |--pid &lt;pid&gt;,&lt;pid&gt;,...|pid &lt;pid&gt;,&lt;pid&gt;,...|Record arbitrary PIDs that do not necessarily appear in the index.
 |--pid-recursive|pidrecursive 1|Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
+|--pid-recursive-list|pidrecursivelist 1|If value of --pid is a series or brand PID, list available episodes but do not download. Implies --pid-recursive. Requires --pid.
 |--proxy, -p &lt;url&gt;|proxy &lt;url&gt;|Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 |--radiomode &lt;mode&gt;,&lt;mode&gt;,...|radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow. Shortcuts: best,better,good,worst,haf,daf,hls,dash,high,std,med,low (default=hafhigh,dafhigh,hafstd,dafstd,hafmed,dafmed,haflow,daflow).
 |--start &lt;secs&#124;hh:mm:ss&gt;|start &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
@@ -116,7 +117,7 @@
 |--subtitles-required|subsrequired 1|Do not download TV programme if subtitles are not available.
 |--test, -t|test 1|Test only - no recording (will show programme type)
 |--tvmode &lt;mode&gt;,&lt;mode&gt;,...|tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
-|--url &lt;url&gt;,&lt;url&gt;,...|url &lt;url&gt;,&lt;url&gt;,...|Record the embedded media in the specified iPlayer episode URLs.
+|--url &lt;url&gt;,&lt;url&gt;,...|url &lt;url&gt;,&lt;url&gt;,...|Record the PIDs contained in the specified iPlayer episode URLs.
 |--versions &lt;versions&gt;|versionlist &lt;versions&gt;|Version of programme to record. List is processed from left to right and first version found is downloaded.  Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
 
 <a id="output-options"></a>
@@ -125,7 +126,7 @@
 
 |Command line|Options file|Description|
 |------------|------------|-----------|
-|--command, -c &lt;command&gt;|command &lt;command&gt;|Run user command after successful recording of programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc.
+|--command, -c &lt;command&gt;|command &lt;command&gt;|User command to run after successful recording of programme. Use substitution parameters in command string (see docs for list).
 |--command-radio &lt;command&gt;|commandradio &lt;command&gt;|Run user command after successful recording of radio programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc. Overrides --command.
 |--command-tv &lt;command&gt;|commandtv &lt;command&gt;|Run user command after successful recording of tv programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc. Overrides --command.
 |--credits|credits 1|Download programme credits, if available.
@@ -141,7 +142,7 @@
 |--outputtv &lt;dir&gt;|outputtv &lt;dir&gt;|Output directory for tv recordings (overrides --output)
 |--raw|raw 1|Don&#39;t remux or change the recording in any way.  Saves output file in native container format (HLS-&gt;MPEG-TS, DASH-&gt;MP4)
 |--subdir, -s|subdir 1|Save recorded files into subdirectory of output directory.  Default: same name as programme (see --subdir-format).
-|--subdir-format &lt;format&gt;|subdirformat &lt;format&gt;|The format to be used for subdirectory naming.  Use substitution parameters, e.g., &#39;&lt;nameshort&gt;-&lt;seriesnum&gt;&#39;
+|--subdir-format &lt;format&gt;|subdirformat &lt;format&gt;|The format to be used for subdirectory naming.  Use substitution parameters in format string (see docs for list).
 |--suboffset &lt;offset&gt;|suboffset &lt;offset&gt;|Offset the subtitle timestamps by the specified number of milliseconds
 |--subs-embed|subsembed 1|Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete.
 |--subs-mono|subsmono 1|Create monochrome titles, with leading hyphen used to denote change of speaker.

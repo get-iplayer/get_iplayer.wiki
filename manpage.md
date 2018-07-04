@@ -158,7 +158,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Show a list of distinct element values (with counts) for the selected programme type(s) and exit.  Valid elements are: &#39;channel&#39;
 
 **--listformat &lt;format&gt;**
-: Display programme data based on a user-defined format string containing substitution parameters for cache fields (e.g., &lt;index&gt;, &lt;pid&gt;, &lt;name&gt;, &lt;episode&gt;, &lt;desc&gt;, &lt;channel&gt;, &lt;duration&gt;, &lt;available&gt;, etc.)
+: Display search results with a custom format. Use substitution parameters in format string (see docs for list).
 
 **--long, -l**
 : Show extended programme info
@@ -282,6 +282,9 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--pid-recursive**
 : Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
 
+**--pid-recursive-list**
+: If value of --pid is a series or brand PID, list available episodes but do not download. Implies --pid-recursive. Requires --pid.
+
 **--proxy, -p &lt;url&gt;**
 : Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 
@@ -307,7 +310,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
 
 **--url &lt;url&gt;,&lt;url&gt;,...**
-: Record the embedded media in the specified iPlayer episode URLs.
+: Record the PIDs contained in the specified iPlayer episode URLs.
 
 **--versions &lt;versions&gt;**
 : Version of programme to record. List is processed from left to right and first version found is downloaded.  Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
@@ -318,7 +321,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 
 **--command, -c &lt;command&gt;**
-: Run user command after successful recording of programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc.
+: User command to run after successful recording of programme. Use substitution parameters in command string (see docs for list).
 
 **--command-radio &lt;command&gt;**
 : Run user command after successful recording of radio programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc. Overrides --command.
@@ -348,7 +351,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Do not create metadata info file after recording (overrides --metadata).
 
 **--no-sanitise**
-: Do not sanitise output file and directory names. Implies --whitespace. Invalid characters for Windows (&quot;*:&lt;&gt;?|&) and macOS (:) will be removed.
+: Do not sanitise output file and directory names. Implies --whitespace. Invalid characters for Windows (&quot;*:&lt;&gt;?|) and macOS (:) will be removed.
 
 **--output, -o &lt;dir&gt;**
 : Recording output directory
@@ -366,7 +369,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Save recorded files into subdirectory of output directory.  Default: same name as programme (see --subdir-format).
 
 **--subdir-format &lt;format&gt;**
-: The format to be used for subdirectory naming.  Use substitution parameters, e.g., &#39;&lt;nameshort&gt;-&lt;seriesnum&gt;&#39;
+: The format to be used for subdirectory naming.  Use substitution parameters in format string (see docs for list).
 
 **--suboffset &lt;offset&gt;**
 : Offset the subtitle timestamps by the specified number of milliseconds
@@ -653,7 +656,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.14, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.15, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

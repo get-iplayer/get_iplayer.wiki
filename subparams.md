@@ -2,10 +2,14 @@
 
 ([Return to ToC](documentation))
 
-The following substitution parameters are available to certain options such as `--command` and `--fileprefix`. They are expanded into the corresponding values for the current programme begin recorded. Preview the values for a specific programme with `--info`. Only items marked with an asterisk (*) are available for use with `--listformat`.
+The following substitution parameters are available to certain options such as `--command` and `--fileprefix`. They are expanded into the corresponding values for the current programme being recorded. Preview the values for a specific programme with `--info`. 
+
+A limited subset of substitution parameters (corresponding to fields in programme index cache) can be used to format search results with the `--list-format` option. Only items marked with an asterisk (*) below are available for use with `--list-format`.
 
     <available>(*)   = date/time programme available (ISO8601 format)
     <brand>          = programme brand title
+    <categories>     = all programme categories (comma-separated list)
+    <category>       = main programme category
     <channel>(*)     = programme channel
     <credits>        = downloaded programme credits file (if requested)
     <desc>(*)        = brief description
@@ -44,7 +48,7 @@ The following substitution parameters are available to certain options such as `
     <subsfile>       = downloaded subtitles file [SRT] (if requested)
     <subsraw>        = downloaded raw subtitles file [TTML] (if requested)
     <thumbfile>      = downloaded thumbnail file (if requested)
-    <thumbnail>      = programme thumbnail URL
+    <thumbnail>(*)   = programme thumbnail URL (default size only with `--list-format`)
     <timeadded>(*)   = time when programme was added to cache (epoch format)
     <title>          = programme full title
     <tracklist>      = downloaded track list file (if requested)
@@ -52,5 +56,5 @@ The following substitution parameters are available to certain options such as `
     <verpids>        = PIDs of available versions
     <version>        = selected version, e.g, 'signed'
     <versions>       = comma separated list of available versions
-    <web>(*)         = programme info URL
+    <web>(*)         = episode info URL
 

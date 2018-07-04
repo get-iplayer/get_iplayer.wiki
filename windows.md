@@ -6,6 +6,7 @@
 * [Installing](#installer)
 * [Command line interface](#cli)
 * [Web PVR Manager](#wpm)
+* [Run PVR Scheduler](#scheduler)
 * [Installation notes](#notes)
 * [Upgrading](#upgrade)
 * [Uninstalling](#uninstall)
@@ -66,6 +67,18 @@ The WPM is installed along with the CLI.
 3. After the WPM has opened in your browser, select the programme types you wish to index (e.g., BBC TV, BBC Radio), then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed. If yours is a new installation, the update will take longer than usual since get_iplayer will be building a full 30-day cache.
 
 4. Stop the WPM by closing the console window where it is running.
+
+<a name="scheduler"></a>
+
+### Run PVR Scheduler
+
+The scheduler is installed along with the CLI.
+
+1. To start the scheduler go to `get_iplayer -> Run PVR Scheduler` on the Start Menu.  In the Windows 8 Start screen, click the `Run PVR Scheduler` tile. The scheduler will launch in a console window.
+
+2. Upon launch, the scheduler will run your PVR list and then wait 4 hours before running it again. This will continue until you stop the scheduler.
+
+3. Stop the scheduler by closing the console window where it is running.
 
 <a name="notes"></a>
 

@@ -235,11 +235,11 @@ get_iplayer can use brand/series PIDs to recursively download all episodes in th
 
 The value for `--pid` is the brand/series PID and `--pid-recursive` instructs get_iplayer to examine the brand/series metadata to pick out the associated episode PIDs and download them. If you are using a brand/series PID, be aware that programme clips will not be downloaded. Recursive recording can be used for iPlayer box sets, stacked series, or BBC Three programmes that are made available all at once.
 
-Recursive recording of a brand/series will first print a list of the enclosed episodes. If you want to record specific episodes and not the entire brand/series, run the recursive recording in test mode:
+Recursive recording of a brand/series will first print a list of the enclosed episodes. If you want to record specific episodes and not the entire brand/series, use `--pid-recursive-list` to print the list of available episodes without attempting download:
 
-    get_iplayer --pid=b006m8wd --pid-recursive --test
+    get_iplayer --pid=b006m8wd --pid-recursive-list
 
-Type Ctrl+C to stop get_iplayer after the list of episodes has been printed. You can then pick out the PID(s) for the desired episodes and use them with `--pid`
+You can then pick out the PID(s) for the desired episode(s) and use them with `--pid`
 
 <a name="quality"></a>
 
