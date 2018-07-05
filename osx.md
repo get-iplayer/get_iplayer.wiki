@@ -41,7 +41,7 @@ Notes:
 - get_iplayer is always installed on your system volume
 - You will be prompted for your password during installation
 - Files installed will be owned by root
-- Files installed in /usr/local/bin and /usr/local/get_iplayer
+- Files installed in /usr/local/bin, /usr/local/get_iplayer and /Applications/get_iplayer
 
 <a name="cli"></a>
 
