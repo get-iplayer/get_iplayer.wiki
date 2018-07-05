@@ -127,8 +127,8 @@
 |Command line|Options file|Description|
 |------------|------------|-----------|
 |--command, -c &lt;command&gt;|command &lt;command&gt;|User command to run after successful recording of programme. Use substitution parameters in command string (see docs for list).
-|--command-radio &lt;command&gt;|commandradio &lt;command&gt;|Run user command after successful recording of radio programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc. Overrides --command.
-|--command-tv &lt;command&gt;|commandtv &lt;command&gt;|Run user command after successful recording of tv programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc. Overrides --command.
+|--command-radio &lt;command&gt;|commandradio &lt;command&gt;|User command to run after successful recording of radio programme. Use substitution parameters in command string (see docs for list). Overrides --command.
+|--command-tv &lt;command&gt;|commandtv &lt;command&gt;|User command to run after successful recording of TV programme. Use substitution parameters in command string (see docs for list).Overrides --command.
 |--credits|credits 1|Download programme credits, if available.
 |--credits-only|creditsonly 1|Only download programme credits (if available), not programme.
 |--file-prefix &lt;format&gt;|fileprefix &lt;format&gt;|The filename prefix (excluding dir and extension) using formatting fields. e.g. &#39;&lt;name&gt;-&lt;episode&gt;-&lt;pid&gt;&#39;
