@@ -1,5 +1,7 @@
 ## get_iplayer 3.10 - 3.19 Release Notes
 
+[get_iplayer 3.16](#release316) - 2018-07-05
+
 [get_iplayer 3.15](#release315) - 2018-07-04
 
 [get_iplayer 3.14](#release314) - 2018-05-07
@@ -11,6 +13,26 @@
 [get_iplayer 3.11](#release311) - 2018-01-14
 
 [get_iplayer 3.10](#release310) - 2018-01-07
+
+<a name="release316"/>
+
+## get_iplayer 3.16 Release Notes
+
+## Changes in 3.16
+
+- Fixed a regression in v3.15 that broke cache refresh on Ubuntu 16.04 and other distros with obsolete versions of Mojolicious. On Ubuntu 16.04, the problem produced a series of error messages during cache refresh similar to: 
+
+        Mojo::Reactor::EV: I/O watcher failed: Can't locate object method "is_success" via package "Mojo::Message::Response"
+
+- See v3.15 release notes for other recent changes.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release315"/>
 
