@@ -128,10 +128,10 @@
 |------------|------------|-----------|
 |--command, -c &lt;command&gt;|command &lt;command&gt;|User command to run after successful recording of programme. Use substitution parameters in command string (see docs for list).
 |--command-radio &lt;command&gt;|commandradio &lt;command&gt;|User command to run after successful recording of radio programme. Use substitution parameters in command string (see docs for list). Overrides --command.
-|--command-tv &lt;command&gt;|commandtv &lt;command&gt;|User command to run after successful recording of TV programme. Use substitution parameters in command string (see docs for list).Overrides --command.
+|--command-tv &lt;command&gt;|commandtv &lt;command&gt;|User command to run after successful recording of TV programme. Use substitution parameters in command string (see docs for list). Overrides --command.
 |--credits|credits 1|Download programme credits, if available.
 |--credits-only|creditsonly 1|Only download programme credits (if available), not programme.
-|--file-prefix &lt;format&gt;|fileprefix &lt;format&gt;|The filename prefix (excluding dir and extension) using formatting fields. e.g. &#39;&lt;name&gt;-&lt;episode&gt;-&lt;pid&gt;&#39;
+|--file-prefix &lt;format&gt;|fileprefix &lt;format&gt;|The filename prefix template (excluding dir and extension). Use substitution parameters in template (see docs for list). Default: &lt;name&gt; - &lt;episode&gt; &lt;pid&gt; &lt;version&gt;
 |--limitprefixlength &lt;length&gt;|limitprefixlength &lt;length&gt;|The maximum length for a file prefix.  Defaults to 240 to allow space within standard 256 limit.
 |--metadata|metadata|Create metadata info file after recording.
 |--metadata-only|metadataonly 1|Create specified metadata info file without any recording or streaming.
@@ -235,8 +235,8 @@
 |--no-artwork|noartwork 1|Do not embed thumbnail image in output file. Also removes existing artwork. All other metadata values will be written.
 |--no-tag|notag 1|Do not tag downloaded programmes.
 |--tag-credits|tag_credits 1|Add programme credits (if available) to lyrics field.
-|--tag-format-show|tag_formatshow|Format template for programme name in tag metadata (use substitution parameters). Default: &lt;name&gt;
-|--tag-format-title|tag_formattitle|Format template for episode title in tag metadata (use substitution parameters). Default: &lt;episodeshort&gt;
+|--tag-format-show|tag_formatshow|Format template for programme name in tag metadata. Use substitution parameters in template (see docs for list). Default: &lt;name&gt;
+|--tag-format-title|tag_formattitle|Format template for episode title in tag metadata. Use substitution parameters in template (see docs for list). Default: &lt;episodeshort&gt;
 |--tag-isodate|tag_isodate 1|Use ISO8601 dates (YYYY-MM-DD) in album/show names and track titles
 |--tag-podcast|tag_podcast 1|Tag downloaded radio and tv programmes as iTunes podcasts
 |--tag-podcast-radio|tag_podcast_radio 1|Tag only downloaded radio programmes as iTunes podcasts
