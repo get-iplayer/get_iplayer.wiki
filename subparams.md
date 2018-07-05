@@ -38,7 +38,7 @@ A limited subset of substitution parameters (corresponding to fields in programm
     <name>(*)        = programme name
     <nameshort>      = programme name with series number stripped
     <pid>(*)         = programme ID
-    <player>         = programme player URL
+    <player>         = episode player URL
     <rawaudio>       = audio file produced with --raw from DASH TV streams
     <rawvideo>       = video file produced with --raw from DASH TV streams
     <runtime>        = programme runtime in minutes
