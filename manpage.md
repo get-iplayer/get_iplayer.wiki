@@ -324,10 +324,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : User command to run after successful recording of programme. Use substitution parameters in command string (see docs for list).
 
 **--command-radio &lt;command&gt;**
-: Run user command after successful recording of radio programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc. Overrides --command.
+: User command to run after successful recording of radio programme. Use substitution parameters in command string (see docs for list). Overrides --command.
 
 **--command-tv &lt;command&gt;**
-: Run user command after successful recording of tv programme using substitution paramaters such as &lt;dir&gt;, &lt;fileprefix&gt;, &lt;filename&gt;, etc. Overrides --command.
+: User command to run after successful recording of TV programme. Use substitution parameters in command string (see docs for list). Overrides --command.
 
 **--credits**
 : Download programme credits, if available.
@@ -336,7 +336,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Only download programme credits (if available), not programme.
 
 **--file-prefix &lt;format&gt;**
-: The filename prefix (excluding dir and extension) using formatting fields. e.g. &#39;&lt;name&gt;-&lt;episode&gt;-&lt;pid&gt;&#39;
+: The filename prefix template (excluding dir and extension). Use substitution parameters in template (see docs for list). Default: &lt;name&gt; - &lt;episode&gt; &lt;pid&gt; &lt;version&gt;
 
 **--limitprefixlength &lt;length&gt;**
 : The maximum length for a file prefix.  Defaults to 240 to allow space within standard 256 limit.
@@ -584,10 +584,10 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Add programme credits (if available) to lyrics field.
 
 **--tag-format-show**
-: Format template for programme name in tag metadata (use substitution parameters). Default: &lt;name&gt;
+: Format template for programme name in tag metadata. Use substitution parameters in template (see docs for list). Default: &lt;name&gt;
 
 **--tag-format-title**
-: Format template for episode title in tag metadata (use substitution parameters). Default: &lt;episodeshort&gt;
+: Format template for episode title in tag metadata. Use substitution parameters in template (see docs for list). Default: &lt;episodeshort&gt;
 
 **--tag-isodate**
 : Use ISO8601 dates (YYYY-MM-DD) in album/show names and track titles
@@ -656,7 +656,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.15, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer 3.16-dev, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.
