@@ -24,6 +24,8 @@ Display the programme metadata for PID b012hbg5:
 
     get_iplayer --info --pid=b012hbg5
 
+Programme metadata includes the available [recording modes](modes) for a programme.
+
 <a name="metafile"></a>
 
 ### Metadata files
