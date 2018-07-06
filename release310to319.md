@@ -20,7 +20,7 @@
 
 ## Changes in 3.16
 
-- Fixed a regression in v3.15 that broke cache refresh on Ubuntu 16.04 and other distros with obsolete versions of Mojolicious. On Ubuntu 16.04, the problem produced a series of error messages during cache refresh similar to: 
+- Fixed a regression in v3.15 that broke cache refresh on Ubuntu 16.04 and other Linux/BSD distros with obsolete versions of Mojolicious (< 7.13). On Ubuntu 16.04, the problem produced a series of error messages during cache refresh similar to: 
 
         Mojo::Reactor::EV: I/O watcher failed: Can't locate object method "is_success" via package "Mojo::Message::Response"
 
