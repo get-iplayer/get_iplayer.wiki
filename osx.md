@@ -42,6 +42,7 @@ Notes:
 - You will be prompted for your password during installation
 - Files installed will be owned by root
 - Files installed in /usr/local/bin, /usr/local/get_iplayer and /Applications/get_iplayer
+- Man page installed in /usr/local/share/man/man1
 
 <a name="cli"></a>
 
