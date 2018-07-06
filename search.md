@@ -4,8 +4,10 @@
 
 * [Search basics](#basics) 
 * [Search examples](#examples) 
+    * [Searching alternate fields](#fields)
+    * [Filtering search results](#filter)
 * [Search strings as regular expressions](#regex)
-	* [Programmes whose name is a number](#number)
+    * [Programmes whose name is a number](#number)
 * [Searching the Future Programme Schedule](#future)
 * [Searching the Recording History](#history)
 
@@ -80,6 +82,10 @@ To list all TV programmes showing only `pid`, `name` and `episode` fields and us
 
 Available substitution parameters: `<index> <pid> <name> <episode> <seriesnum> <episodenum> <desc> <channel> <available> <expires> <timeadded> <web>` (`<seriesnum>` and `<episodenum>` are often not available)
 
+<a name="fields"></a>
+
+### Searching alternate fields
+
 Only the `name` field is searched by default, but searches can be applied to the `episode` and `desc` fields using the `--fields` option. 
 
 To search all TV programmes for the word 'hello' in the `episode` field:
@@ -99,6 +105,18 @@ The `--long` option implicitly sets `--fields=name,episode,desc`. To search all 
 Because the fields specified with `--fields` are concatenated with spaces, your search term itself can span fields. Imagine a programme with `name`="Hello There" and `episode`="My name is Dolly". The search below would find such a programme:
 
     get_iplayer --fields=name,episode "hello.*dolly"
+
+To search for a particular episode PID:
+
+    get_iplayer --fields=pid b0b8rp1k
+
+To search for a particular episode PID using alternative search term format:
+
+    get_iplayer pid:b0b8rp1k
+
+<a name="filter"></a>
+
+### Filtering search results
 
 Results can be filtered by channel/station. To list all TV programmes from channel 'BBC One':
 
@@ -133,10 +151,6 @@ List all BBC Four programmes that have become available in the past week (168 ho
 List all radio channels with programmes available (incl. counts):
 
     get_iplayer --list=channel --type=radio ".*"
-
-List all programme metadata and available recording modes for programme with index number 123:
-
-    get_iplayer --info 123
 
 <a name="regex"></a>
 
