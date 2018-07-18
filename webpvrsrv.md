@@ -31,16 +31,15 @@ The world's most insecure web-based PVR manager for get_iplayer
 
 Example uses Ubuntu 16.04. Adjust to suit your system.
 
-* Install Apache web server:
-
-        sudo apt-get update
-        sudo apt-get install apache2
-
 * Install get_iplayer from get_iplayer PPA:
 
         sudo apt-add-repository ppa:jon-hedgerows/get-iplayer
         sudo apt-get update
         sudo apt-get install get-iplayer
+
+* Install Apache web server:
+
+        sudo apt-get install apache2
 
 * Create dirs in `/var/www/webpvr`:
 
@@ -58,11 +57,11 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
         sudo -u www-data get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --refresh --type=all
 
-* Ensure Apache CGI module is enabled:
+* Enable Apache CGI module:
 
         sudo a2enmod cgi
 
-* Ensure you have the following lines in the relevant `<VirtualHost>` directive in Apache's configuration:
+* Create file /etc/apache2/conf-enabled/webpvr.conf with contents below:
 
         ScriptAlias /webpvr /usr/share/get_iplayer/get_iplayer.cgi
         SetEnv HOME /var/www/webpvr
@@ -70,7 +69,7 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
 * Restart Apache:
 
-        sudo service apache2 restart
+        sudo systemctl restart apache2
 
 * Access using `http://<virtualhost>/webpvr`
 
@@ -81,7 +80,7 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 * Example assumes Apache user/group is www-data/www-data
 * Add a line in /etc/crontab to run the pvr daily:
 
-        * 0 * * * www-data /var/www/webpvr/get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --pvr 2>/dev/null
+        * 0 * * * www-data /usr/bin/get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --pvr 2>/dev/null
 
 ### Usage
 
