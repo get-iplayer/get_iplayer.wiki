@@ -31,7 +31,12 @@ The world's most insecure web-based PVR manager for get_iplayer
 
 Example uses Ubuntu 16.04. Adjust to suit your system.
 
-* Install get_iplayer from get_iplayer PPA
+* Install Apache web server:
+
+        sudo apt-get update
+        sudo apt-get install apache2
+
+* Install get_iplayer from get_iplayer PPA:
 
         sudo apt-add-repository ppa:jon-hedgerows/get-iplayer
         sudo apt-get update
@@ -53,7 +58,7 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
         sudo -u www-data get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --refresh --type=all
 
-* Ensure Apache CGI module is enabled
+* Ensure Apache CGI module is enabled:
 
         sudo a2enmod cgi
 
@@ -63,7 +68,7 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
         SetEnv HOME /var/www/webpvr
         SetEnvIfNoCase Request_URI /webpvr no-gzip dont-vary
 
-* Restart Apache
+* Restart Apache:
 
         sudo service apache2 restart
 
