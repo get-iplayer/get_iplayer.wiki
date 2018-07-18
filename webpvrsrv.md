@@ -67,6 +67,17 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
         SetEnv HOME /var/www/webpvr
         SetEnvIfNoCase Request_URI /webpvr no-gzip dont-vary
 
+    To run on a different port (e.g., 1935) use:
+
+        Listen 1935
+        <VirtualHost *:1935>
+        ScriptAlias /webpvr /usr/share/get_iplayer/get_iplayer.cgi
+        SetEnv HOME /var/www/webpvr
+        SetEnvIfNoCase Request_URI /webpvr no-gzip dont-vary
+        </VirtualHost>
+    
+    Adjust to suit your Apache configuration.
+
 * Restart Apache:
 
         sudo systemctl restart apache2
