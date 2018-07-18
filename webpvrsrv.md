@@ -61,6 +61,7 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
         ScriptAlias /webpvr /usr/share/get_iplayer/get_iplayer.cgi
         SetEnv HOME /var/www/webpvr
+        SetEnvIfNoCase Request_URI /webpvr no-gzip dont-vary
 
 * Restart Apache
 
