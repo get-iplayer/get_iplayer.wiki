@@ -31,37 +31,43 @@ The world's most insecure web-based PVR manager for get_iplayer
 
 Example uses Ubuntu 16.04. Adjust to suit your system.
 
-* Run the commands below as root
 * Install get_iplayer from get_iplayer PPA
 
-        apt-add-repository ppa:jon-hedgerows/get-iplayer
-        apt-get update
-        apt-get install get-iplayer
+        sudo apt-add-repository ppa:jon-hedgerows/get-iplayer
+        sudo apt-get update
+        sudo apt-get install get-iplayer
 
-* Assume Apache virtual host configured with `/var/www/webpvr` as document root
 * Create dirs in `/var/www/webpvr`:
 
-        mkdir -p /var/www/webpvr/output /var/www/webpvr/.get_iplayer
+        sudo mkdir -p /var/www/webpvr/output /var/www/webpvr/.get_iplayer
 
-* Install get_iplayer.cgi and get_iplayer into `/var/www/webpvr`
+* Allow access to Apache user/group:
 
-        install -m 755 /usr/share/get_iplayer/get_iplayer.cgi /usr/bin/get_iplayer /var/www/webpvr
+        sudo chown -R www-data:www-data /var/www/webpvr
 
 * Perform one-off output directory configuration:
 
-        /var/www/webpvr/get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --prefs-add --output=/var/www/webpvr/output
+        sudo -u www-data get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --prefs-add --output=/var/www/webpvr/output
 
-* Ensure you have the following lines in the relevant `<VirtualHost>` directive in Apache's configuration:
+* Seed programme index cache:
 
-        ScriptAlias /iplayer /var/www/webpvr/get_iplayer.cgi
-        SetEnv HOME /var/www/webpvr
+        sudo -u www-data get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --refresh --type=all
 
-* Ensure Apache CGI module is installed
+* Ensure Apache CGI module is enabled
 
         sudo a2enmod cgi
 
+* Ensure you have the following lines in the relevant `<VirtualHost>` directive in Apache's configuration:
+
+        ScriptAlias /webpvr /usr/share/get_iplayer/get_iplayer.cgi
+        SetEnv HOME /var/www/webpvr
+
 * Restart Apache
-* Access using `http://<virtualhost>/iplayer`
+
+        sudo service apache2 restart
+
+* Access using `http://<virtualhost>/webpvr`
+
 * Recordings will be in `/var/www/webpvr/output`
 
 #### Set up crontab for PVR to run (optional)
@@ -73,7 +79,7 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
 ### Usage
 
-* Where examples below show Web PVR Manager running with CGI script at `http://localhost/iplayer`, you can also use embedded web server (assuming port 1935) at `http://localhost:1935/`
+* Where examples below show Web PVR Manager running with CGI script at `http://localhost/webpvr`, you can also use embedded web server (assuming port 1935) at `http://localhost:1935/`
 * You can open most of these URLs with `vlc <URL>` or `mplayer -cache=<kb> <URL>`
 * Note: Ensure you open the playlist window in VLC
 
@@ -81,7 +87,7 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
 * Stream pre-recorded `<TYPE>` programme with `<PID>` and `<MODE>` (and optional `OUTTYPE` format)
 
-        http://localhost/iplayer?ACTION=direct&PROGTYPES=<TYPE>&PID=<PID>&MODES=<MODE>[&OUTTYPE=<OUTTYPE>]
+        http://localhost/webpvr?ACTION=direct&PROGTYPES=<TYPE>&PID=<PID>&MODES=<MODE>[&OUTTYPE=<OUTTYPE>]
 
     OUTTYPE can be one of: aac, asf, avi, flac, flv, m4a, mov, mp3, mp4, rm, wav, none
 
@@ -89,15 +95,15 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
 * Example: TV programme with PID=b08c3kjz and MODE=hlshd1 (default OUTTYPE=flv)
 
-        http://localhost/iplayer?ACTION=direct&PROGTYPES=tv&PID=b08c3kjz&MODES=hlshd1
+        http://localhost/webpvr?ACTION=direct&PROGTYPES=tv&PID=b08c3kjz&MODES=hlshd1
 
 * Example: TV programme with PID= b08c3kjz and MODE=hlshd1 and OUTTYPE=none (use native format: mp4)
 
-        http://localhost/iplayer?ACTION=direct&PROGTYPES=tv&PID=b08c3kjz&MODES=hlshd1&OUTTYPE=none
+        http://localhost/webpvr?ACTION=direct&PROGTYPES=tv&PID=b08c3kjz&MODES=hlshd1&OUTTYPE=none
 
 * Example: Radio programme with PID=b00cb5k4 and MODE=dashhigh1 and transcoded to OUTTYPE=mp3
 
-        http://localhost/iplayer?ACTION=direct&PROGTYPES=radio&PID=b00cb5k4&MODES=dashhigh1&OUTTYPE=mp3
+        http://localhost/webpvr?ACTION=direct&PROGTYPES=radio&PID=b00cb5k4&MODES=dashhigh1&OUTTYPE=mp3
 
 
 ### Playlists of Recorded Content
@@ -108,18 +114,18 @@ Playlists can also be manually constructed in the **Recordings** tab.
 
 * Open an M3U playlist with pre-recorded `<TYPE>` programmes with `<SEARCH>` in the name (open this with `vlc`)
 
-        http://localhost/iplayer?ACTION=playlistfiles&SEARCHFIELDS=name&SEARCH=<SEARCH>&PROGTYPES=<TYPE>
+        http://localhost/webpvr?ACTION=playlistfiles&SEARCHFIELDS=name&SEARCH=<SEARCH>&PROGTYPES=<TYPE>
 
 * Example: Pre-recorded TV programmes with 'weather' in the `name` field:
 
-        http://localhost/iplayer?ACTION=playlistfiles&SEARCHFIELDS=name&SEARCH=weather&PROGTYPES=tv
+        http://localhost/webpvr?ACTION=playlistfiles&SEARCHFIELDS=name&SEARCH=weather&PROGTYPES=tv
 
 #### Remote streaming:
 
 * Open an M3U playlist with pre-recorded `<TYPE>` programmes with `<SEARCH>` in the name (open this with `vlc`)
 
-        http://remotehost/iplayer?ACTION=playlistdirect&SEARCHFIELDS=name&SEARCH=<SEARCH>&PROGTYPES=<TYPE>
+        http://remotehost/webpvr?ACTION=playlistdirect&SEARCHFIELDS=name&SEARCH=<SEARCH>&PROGTYPES=<TYPE>
 
 * Example: Pre-recorded radio programmes with 'quiz' in the `name` field:
 
-        http://remotehost/iplayer?ACTION=playlistdirect&SEARCHFIELDS=name&SEARCH=quiz&PROGTYPES=radio
+        http://remotehost/webpvr?ACTION=playlistdirect&SEARCHFIELDS=name&SEARCH=quiz&PROGTYPES=radio
