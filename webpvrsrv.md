@@ -45,23 +45,7 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
         sudo a2enmod cgi
 
-* Create dirs in `/var/www/webpvr`:
-
-        sudo mkdir -p /var/www/webpvr/output /var/www/webpvr/.get_iplayer
-
-* Allow access to Apache user/group:
-
-        sudo chown -R www-data:www-data /var/www/webpvr
-
-* Perform one-off output directory configuration:
-
-        sudo -u www-data get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --prefs-add --output=/var/www/webpvr/output
-
-* Seed programme index cache:
-
-        sudo -u www-data get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --refresh --type=all
-
-* Create file /etc/apache2/conf-enabled/webpvr.conf with contents below:
+* Create file /etc/apache2/conf-enabled/webpvr.conf with contents below (adjust as needed for your Apache configuration):
 
     To run at path /webpvr:
 
@@ -81,6 +65,23 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 * Restart Apache:
 
         sudo systemctl restart apache2
+
+* Create dirs in `/var/www/webpvr`:
+
+        sudo mkdir -p /var/www/webpvr/output /var/www/webpvr/.get_iplayer
+
+* Allow access to Apache user/group:
+
+        sudo chown -R www-data:www-data /var/www/webpvr
+
+* Perform one-off output directory configuration:
+
+        sudo -u www-data get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --prefs-add --output=/var/www/webpvr/output
+
+* Seed programme index cache:
+
+        sudo -u www-data get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --refresh --type=all
+
 
 * Access using `http://<hostname>/webpvr` or `http://<hostname>:1935`
 
