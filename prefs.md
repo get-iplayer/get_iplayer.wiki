@@ -80,7 +80,7 @@ See [Options list](options) for a full list of available options.
 
 ### Option presets
 
-User-defined groups of options can be added, removed or changed as presets. Preset files have the same format as the user settings files (see above).
+User-defined groups of options can be specified as presets. Preset files have the same format as the user settings files (see above). Options defined in presets override corresponding options in saved preferences. Options specified on the command line override corresponding options in both.
 
 Save or update several options in the preset named 'my\_preset' (saved in `$HOME/.get_iplayer/presets/my_preset` or `C:\Users\%USERNAME%\.get_iplayer\presets\my_preset` in Windows):
 
