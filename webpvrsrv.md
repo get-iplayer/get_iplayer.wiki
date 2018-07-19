@@ -12,7 +12,7 @@ The world's most insecure web-based PVR manager for get_iplayer
 * Construct playlists of recorded programmes
 * See web site: https://github.com/get-iplayer/get_iplayer/wiki
 
-### Run with embedded web server
+### Run with standalone web server
 
 * By default this will run as the user you start the script with
 * Start with:
@@ -96,7 +96,7 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
 ### Usage
 
-* Where examples below show Web PVR Manager running with CGI script at `http://localhost/webpvr`, you can also use embedded web server (assuming port 1935) at `http://localhost:1935/`
+* Where examples below show Web PVR Manager running with CGI script at `http://localhost/webpvr`, you can also use standalone web server (assuming port 1935) at `http://localhost:1935/`
 * You can open most of these URLs with `vlc <URL>` or `mplayer -cache=<kb> <URL>`
 * Note: Ensure you open the playlist window in VLC
 
