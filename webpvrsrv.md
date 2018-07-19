@@ -41,6 +41,10 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
         sudo apt-get install apache2
 
+* Enable Apache CGI module:
+
+        sudo a2enmod cgi
+
 * Create dirs in `/var/www/webpvr`:
 
         sudo mkdir -p /var/www/webpvr/output /var/www/webpvr/.get_iplayer
@@ -57,32 +61,28 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
         sudo -u www-data get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --refresh --type=all
 
-* Enable Apache CGI module:
-
-        sudo a2enmod cgi
-
 * Create file /etc/apache2/conf-enabled/webpvr.conf with contents below:
+
+    To run at path /webpvr:
 
         ScriptAlias /webpvr /usr/share/get_iplayer/get_iplayer.cgi
         SetEnv HOME /var/www/webpvr
         SetEnvIfNoCase Request_URI /webpvr no-gzip dont-vary
-
-    To run on a different port (e.g., 1935) use:
+    
+    To run on separate port (e.g., 1935) instead:
 
         Listen 1935
         <VirtualHost *:1935>
-        ScriptAlias /webpvr /usr/share/get_iplayer/get_iplayer.cgi
+        ScriptAlias / /usr/share/get_iplayer/get_iplayer.cgi
         SetEnv HOME /var/www/webpvr
-        SetEnvIfNoCase Request_URI /webpvr no-gzip dont-vary
+        SetEnv no-gzip dont-vary
         </VirtualHost>
     
-    Adjust to suit your Apache configuration.
-
 * Restart Apache:
 
         sudo systemctl restart apache2
 
-* Access using `http://<virtualhost>/webpvr`
+* Access using `http://<hostname>/webpvr` or `http://<hostname>:1935`
 
 * Recordings will be in `/var/www/webpvr/output`
 
