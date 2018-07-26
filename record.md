@@ -8,7 +8,7 @@
 * [Re-recording a programme](#force)
 * [Prevent recording a programme](#prevent)
 * [Recording alternate versions (audiodescribed, signed)](#versions)
-* [Recursive (series/brand) recording](#recursive)
+* [Recording an entire series/brand](#recursive)
 * [Configuring recording quality](#quality)
 
 <a name="basics"></a>
