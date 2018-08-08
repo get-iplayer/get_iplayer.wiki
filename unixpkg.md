@@ -20,6 +20,7 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
     
     - Ubuntu/Mint users should **NOT** install the get-iplayer, AtomicParsley or ffmpeg packages from the default Ubuntu/Mint repos. They are obsolete and at least partially broken.  Use the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer).
     - A script is provided to launch the Web PVR Manager server. Run `get_iplayer_web_pvr` from a command prompt and open <http://127.0.0.1:1935> in your browser.
+- **Distros with snap support** (from [Snapcraft Store](https://snapcraft.io/get-iplayer) or [uApp Explorer](https://uappexplorer.com/snap/ubuntu/get-iplayer))
 
 ### ffmpeg for old Linux distros
 
