@@ -73,13 +73,13 @@ The external programs used by get_iplayer should be available in the package rep
 
 Replace the command above with the appropriate package names and installation command for your system (e.g., `pacman -S`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
 
+A few distros do not have packaged versions of all the necessary external programs in their repositories.  You may need to acquire external programs from unofficial repositories or - in rare instances - be required to build your own.  Check your distro's repositories before installing.
+
 **NOTE**: Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg3"), use the `--ffmpeg` option to  configure get_iplayer to use the correct program executable.
 
 **NOTE**: Users of Ubuntu/Mint versions before 18.04/19 should **NOT** install ffmpeg or AtomicParsley from default repositories. Use the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) or the instructions below instead.
 
 **NOTE**: Raspbian users should **NOT** install ffmpeg or AtomicParsley from default repositories. Use the  [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk) instead.
-
-A few distros do not have packaged versions of all the necessary external programs in their repositories.  You may need to acquire external programs from unofficial repositories or - in rare instances - be required to build your own.  Check your distro's repositories before installing.
 
 #### ffmpeg for old Linux distros
 
