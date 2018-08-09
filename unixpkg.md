@@ -22,7 +22,9 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
     - A script is provided to launch the Web PVR Manager server. Run `get_iplayer_web_pvr` from a command prompt and open <http://127.0.0.1:1935> in your browser.
 - **Distros with snap support** (from [Snapcraft Store](https://snapcraft.io/get-iplayer) or [uApp Explorer](https://uappexplorer.com/snap/ubuntu/get-iplayer))
 
-### ffmpeg for old Linux distros
+### External programs
+
+#### ffmpeg for old Linux distros
 
 get_iplayer uses ffmpeg to convert raw downloads to MP4/M4A files. Old Linux distros and old long-term support releases do not provide a modern version of ffmpeg (3.0+) that can support all of the raw formats used. In particular, users of Debian 8 (jessie) and earlier, Ubuntu 14.04 and earlier, and Mint 17.x and earlier must install a modern version of ffmpeg (3.0+), which is not available from default repositories.
 
@@ -35,7 +37,7 @@ You can install a static build of the latest ffmpeg from <https://johnvansickle.
 
 These instructions should work for any Linux distro that lacks ffmpeg 3.0+. By installing a separate static build of ffmpeg, you can support get_iplayer without interfering with your system's ffmpeg or libav packages and their dependencies.
 
-### AtomicParsley for old Linux distros
+#### AtomicParsley for old Linux distros
 
 get_iplayer uses AtomicParsley to add metadata tags to downloaded media files, but some distros only provide an outdated version. If your version of AtomicParsley is <0.94, it is recommended that you install a modern version if possible. Check the version with `AtomicParsley --version`. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "64" to "32" for 32-bit systems.
 
@@ -43,6 +45,8 @@ get_iplayer uses AtomicParsley to add metadata tags to downloaded media files, b
     unzip AtomicParsley-0.9.6-linux64-bin.zip AtomicParsley
     sudo install -m 755 AtomicParsley /usr/local/bin
     get_iplayer --prefs-add --atomicparsley=/usr/local/bin/AtomicParsley
+
+Builds are for Linux on Intel only - no Raspberry Pi version available (use [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk)).
 
 ### Upgrading
 
