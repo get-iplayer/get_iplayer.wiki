@@ -94,7 +94,7 @@ These instructions should work for any Linux distro that lacks ffmpeg 3.0+ or w
 
 #### AtomicParsley for old Linux distros
 
-get_iplayer uses AtomicParsley to add metadata tags to downloaded media files, but some distros only provide an outdated version. If your version of AtomicParsley is <0.94, it is recommended that you install a modern version if possible. Check the version with `AtomicParsley --version`. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "64" to "32" for 32-bit systems.
+get_iplayer uses AtomicParsley to add metadata tags to downloaded media files, but some distros only provide an outdated version. If your version of AtomicParsley is <0.94, it is recommended that you install a modern version if possible. Check the version with `AtomicParsley --version`, or check version with package manager. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "64" to "32" for 32-bit systems.
 
     wget https://bitbucket.org/dinkypumpkin/atomicparsley/downloads/AtomicParsley-0.9.6-linux64-bin.zip
     unzip AtomicParsley-0.9.6-linux64-bin.zip AtomicParsley
