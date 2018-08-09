@@ -51,13 +51,11 @@ If Perl modules utilised by get_iplayer are not available via the package manage
 To install cpanminus and local::lib and set up your local library in ~/perl5:
 
 	# bootstrap cpanminus and local::lib
-	curl -L "http://cpanmin.us" | perl - -l ~/perl5 App::cpanminus local::lib
+	wget -O- "http://cpanmin.us" | perl - -l ~/perl5 App::cpanminus local::lib
 	# set configuration for current shell
 	eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`
 	# set configuration for future sessions
 	echo 'eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`' >> ~/.bash_profile
-
-**NOTE**: If your system does not have `curl` try `wget`.  Replace `curl -L` with `wget -O-`.
 
 This example is for the bash shell. You may also prefer to initialise your environment in ~/.bashrc (for non-login shells) and source that file from ~/.bash_profile. The "eval" statement initialises environment variables necessary for local::lib to function. If you are not using bash, use the appropriate initialisation mechanism for your shell.
 
@@ -75,6 +73,14 @@ The external programs used by get_iplayer should be available in the package rep
 
 Replace the command above with the appropriate package names and installation command for your system (e.g., `pacman -S`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
 
+**NOTE**: Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg3"), use the `--ffmpeg` option to  configure get_iplayer to use the correct program executable.
+
+**NOTE**: Users of Ubuntu/Mint versions before 18.04/19 should **NOT** install ffmpeg or AtomicParsley from default repositories. Use the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) or the instructions below instead.
+
+**NOTE**: Raspbian users should **NOT** install ffmpeg or AtomicParsley from default repositories. Use the  [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk) instead.
+
+A few distros do not have packaged versions of all the necessary external programs in their repositories.  You may need to acquire external programs from unofficial repositories or - in rare instances - be required to build your own.  Check your distro's repositories before installing.
+
 #### ffmpeg for old Linux distros
 
 get_iplayer uses ffmpeg to convert raw downloads to MP4/M4A files. Old Linux distros or long-term support releases do not provide a modern version of ffmpeg (3.0+) that can support all of the raw formats used. In particular, users of Debian/Raspbian 8 (jessie) and below, Ubuntu 16.04 and below, and Mint 18.x and below must install a modern version of ffmpeg (3.0+), which is not available from default repositories. However, you can install a static build of the latest ffmpeg from <https://johnvansickle.com/ffmpeg>. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "64bit" to "32bit" for 32-bit systems. For Raspberry Pi, change "64bit" to "armhf-32bit" or "armel-32bit" as appropriate.  If you're not sure which, try "armhf-32bit" first. Before installing, check the version of ffmpeg supplied with your system with `ffmpeg -version`.
@@ -86,13 +92,14 @@ get_iplayer uses ffmpeg to convert raw downloads to MP4/M4A files. Old Linux dis
 
 These instructions should work for any Linux distro that lacks ffmpeg 3.0+ or whose version of ffmpeg is either broken or lacks features required by get_iplayer. By installing a separate static build of ffmpeg, you can support get_iplayer without interfering with your system's ffmpeg or libav packages and their dependents.
 
-Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg3"), use the `--ffmpeg` option to  configure get_iplayer to use the correct program executable.
+#### AtomicParsley for old Linux distros
 
-A few distros do not have packaged versions of all the necessary external programs in their repositories.  You may need to acquire external programs from unofficial repositories or - in rare instances - be required to build your own.  Check your distro's repositories before installing.
+get_iplayer uses AtomicParsley to add metadata tags to downloaded media files. Some distros only provide outdated versions. If your version of AtomicParsley is <0.94, it is recommended that you install a modern version if possible. Check the version with `AtomicParsley --version`. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "64" to "32" for 32-bit systems.
 
-**NOTE**: Users of Ubuntu/Mint versions before 18.04/19 should **NOT** install the AtomicParsley package from default repositories. Use the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) instead.
-
-**NOTE**: Raspbian users should **NOT** install AtomicParsley from default repositories. Use the  [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk) instead.
+    wget https://bitbucket.org/dinkypumpkin/atomicparsley/downloads/AtomicParsley-0.9.6-linux64-bin.zip
+    unzip AtomicParsley-0.9.6-linux64-bin.zip AtomicParsley
+    sudo install -m 755 AtomicParsley /usr/local/bin
+    get_iplayer --prefs-add --atomicparsley=/usr/local/bin/AtomicParsley
 
 <a name="cli"></a>
 
@@ -100,9 +107,7 @@ A few distros do not have packaged versions of all the necessary external progra
 
 1. Download the latest release to working directory
 
-        curl -kLO https://raw.github.com/get-iplayer/get_iplayer/master/get_iplayer
-
-	NOTE: If your system does not have `curl` try `wget`.  Replace `curl -kLO` with `wget --no-check-certificate`.
+        wget https://raw.githubusercontent.com/get-iplayer/get_iplayer/master/get_iplayer
 
 2. Install get_iplayer CLI script
 
@@ -126,9 +131,7 @@ A few distros do not have packaged versions of all the necessary external progra
 
 1. Download the latest release to working directory
 
-		curl -kLO https://raw.github.com/get-iplayer/get_iplayer/master/get_iplayer.cgi
-
-	NOTE: If your system does not have `curl` try `wget`.  Replace `curl -kLO` with `wget --no-check-certificate`.
+        wget https://raw.githubusercontent.com/get-iplayer/get_iplayer/master/get_iplayer.cgi
 
 3. Install get_iplayer.cgi WPM script
 
