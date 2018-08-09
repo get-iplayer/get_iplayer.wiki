@@ -170,6 +170,14 @@ Download a 25fps SD stream with fallback to next lower-resolution 25fps stream:
 
     get_iplayer --tvmode=sd,high --fps25 [...]
 
+Download lowest-quality SD stream with fallback to next higher-resolution 50fps stream:
+
+    get_iplayer --tvmode=low,high [...]
+
+Download lowest-quality SD stream with fallback to next higher-resolution 25fps stream:
+
+    get_iplayer --tvmode=low,high --fps25 [...]
+
 Download a 128k audio stream for a radio programme without fallback to lower-bitrate streams:
 
     get_iplayer --radiomode=std [...]
