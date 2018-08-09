@@ -90,7 +90,7 @@ Some distros may offer multiple versions of ffmpeg. Install the most recent vers
 
 A few distros do not have packaged versions of all the necessary external programs in their repositories.  You may need to acquire external programs from unofficial repositories or - in rare instances - be required to build your own.  Check your distro's repositories before installing.
 
-**NOTE**: Ubuntu/Mint users should **NOT** install the AtomicParsley package from default repositories. Use the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) instead.
+**NOTE**: Users of Ubuntu/Mint versions before 18.04/19 should **NOT** install the AtomicParsley package from default repositories. Use the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) instead.
 
 **NOTE**: Raspbian users should **NOT** install AtomicParsley from default repositories. Use the  [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk) instead.
 
