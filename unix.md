@@ -101,6 +101,8 @@ get_iplayer uses AtomicParsley to add metadata tags to downloaded media files, b
     sudo install -m 755 AtomicParsley /usr/local/bin
     get_iplayer --prefs-add --atomicparsley=/usr/local/bin/AtomicParsley
 
+Builds are for Linux on Intel only - no Raspberry Pi version available (not needed).
+
 <a name="cli"></a>
 
 ### Command-line interface (CLI)
