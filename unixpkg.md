@@ -35,6 +35,15 @@ You can install a static build of the latest ffmpeg from <https://johnvansickle.
 
 These instructions should work for any Linux distro that lacks ffmpeg 3.0+. By installing a separate static build of ffmpeg, you can support get_iplayer without interfering with your system's ffmpeg or libav packages and their dependencies.
 
+### AtomicParsley for old Linux distros
+
+get_iplayer uses AtomicParsley to add metadata tags to downloaded media files, but some distros only provide an outdated version. If your version of AtomicParsley is <0.94, it is recommended that you install a modern version if possible. Check the version with `AtomicParsley --version`. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "64" to "32" for 32-bit systems.
+
+    wget https://bitbucket.org/dinkypumpkin/atomicparsley/downloads/AtomicParsley-0.9.6-linux64-bin.zip
+    unzip AtomicParsley-0.9.6-linux64-bin.zip AtomicParsley
+    sudo install -m 755 AtomicParsley /usr/local/bin
+    get_iplayer --prefs-add --atomicparsley=/usr/local/bin/AtomicParsley
+
 ### Upgrading
 
-The system package manager will handle upgrades to get_iplayer and its dependencies. If you have installed a separate version of ffmpeg on an old distro, you will need to update it manually if necessary. 
+The system package manager will handle upgrades to get_iplayer and its dependencies. If you have installed a separate version of ffmpeg or AtomicParsley on an old distro, you will need to update it manually if necessary. 
