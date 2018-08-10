@@ -24,7 +24,7 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
 
 ### External programs
 
-Old Linux distros or long-term support releases do not provide  modern versions of ffmpeg (3.0+) and AtomicParsley (0.94+) required to support some get_iplayer functionality. You may be able to install alternate versions of those applications. See [manual installation](unix#external-programs).
+Old Linux distros or long-term support releases do not provide  modern versions of ffmpeg (3.0+) and AtomicParsley (0.9.4+) required to support some get_iplayer functionality. You may be able to install alternate versions of those applications. See [manual installation](unix#external-programs).
 
 ### Upgrading
 
