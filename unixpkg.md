@@ -24,29 +24,7 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
 
 ### External programs
 
-#### ffmpeg for old Linux distros
-
-get_iplayer uses ffmpeg to convert raw downloads to MP4/M4A files. Old Linux distros and old long-term support releases do not provide a modern version of ffmpeg (3.0+) that can support all of the raw formats used. In particular, users of Debian 8 (jessie) and earlier, Ubuntu 14.04 and earlier, and Mint 17.x and earlier must install a modern version of ffmpeg (3.0+), which is not available from default repositories.
-
-You can install a static build of the latest ffmpeg from <https://johnvansickle.com/ffmpeg>. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "64bit" to "32bit" for 32-bit systems. For Raspbian Jessie or earlier, change "64bit" to "armhf-32bit" or "armel-32bit" as appropriate.  If you're not sure which, try "armhf-32bit" first. Before installing, check the version of ffmpeg supplied with your system with `ffmpeg -version`.
-
-    wget http://johnvansickle.com/ffmpeg/releases/ffmpeg-release-64bit-static.tar.xz
-    tar -xf ffmpeg-release-64bit-static.tar.xz
-    sudo install -m 755 ffmpeg-*-static/ffmpeg /usr/local/bin
-    get_iplayer --prefs-add --ffmpeg=/usr/local/bin/ffmpeg
-
-These instructions should work for any Linux distro that lacks ffmpeg 3.0+. By installing a separate static build of ffmpeg, you can support get_iplayer without interfering with your system's ffmpeg or libav packages and their dependencies.
-
-#### AtomicParsley for old Linux distros
-
-get_iplayer uses AtomicParsley to add metadata tags to downloaded media files, but some distros only provide an outdated version. If your version of AtomicParsley is <0.94, it is recommended that you install a modern version if possible. Check the version with `AtomicParsley --version`, or check version with package manager. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "64" to "32" for 32-bit systems.
-
-    wget https://bitbucket.org/dinkypumpkin/atomicparsley/downloads/AtomicParsley-0.9.6-linux64-bin.zip
-    unzip AtomicParsley-0.9.6-linux64-bin.zip AtomicParsley
-    sudo install -m 755 AtomicParsley /usr/local/bin
-    get_iplayer --prefs-add --atomicparsley=/usr/local/bin/AtomicParsley
-
-Builds are for Linux on Intel only - no Raspberry Pi version available (use [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk)).
+Old Linux distros or long-term support releases do not provide  modern versions of ffmpeg (3.0+) and AtomicParsley (0.94+) required to support some get_iplayer functionality. You may be able to install alternate versions of those applications. See [manual installation](unix#external-programs).
 
 ### Upgrading
 
