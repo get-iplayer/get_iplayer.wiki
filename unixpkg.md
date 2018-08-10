@@ -28,7 +28,7 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
 
 get_iplayer uses ffmpeg to convert raw downloads to MP4/M4A files. Old Linux distros and old long-term support releases do not provide a modern version of ffmpeg (3.0+) that can support all of the raw formats used. In particular, users of Debian 8 (jessie) and earlier, Ubuntu 14.04 and earlier, and Mint 17.x and earlier must install a modern version of ffmpeg (3.0+), which is not available from default repositories.
 
-You can install a static build of the latest ffmpeg from <https://johnvansickle.com/ffmpeg>. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "64bit" to "32bit" for 32-bit systems. For Raspbian, change "64bit" to "armhf-32bit" or "armel-32bit" as appropriate.  If you're not sure which, try "armhf-32bit" first. Before installing, check the version of ffmpeg supplied with your system with `ffmpeg -version`.
+You can install a static build of the latest ffmpeg from <https://johnvansickle.com/ffmpeg>. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "64bit" to "32bit" for 32-bit systems. For Raspbian Jessie or earlier, change "64bit" to "armhf-32bit" or "armel-32bit" as appropriate.  If you're not sure which, try "armhf-32bit" first. Before installing, check the version of ffmpeg supplied with your system with `ffmpeg -version`.
 
     wget http://johnvansickle.com/ffmpeg/releases/ffmpeg-release-64bit-static.tar.xz
     tar -xf ffmpeg-release-64bit-static.tar.xz
