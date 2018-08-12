@@ -10,15 +10,15 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
 - **Fedora** (from [RPMFusion](http://rpmfusion.org) Rawhide repo, [package info](http://download1.rpmfusion.org/free/fedora/development/rawhide/Everything/x86_64/os/repoview/get_iplayer.html))
 - **OpenBSD** (in snapshot repo, [package info](http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/multimedia/get_iplayer/))
 - **Raspbian Stretch/Raspberry Pi** (from [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk))
-    - Raspbian Stretch users will find that dependencies are installed automatically when using the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk)
-    - Raspbian users should **NOT** install the get_iplayer package from the default Raspbian repositories. It is obsolete and broken. Use the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk).
+    - Raspbian users should **NEVER** install get_iplayer from default repositories. It will be obsolete and broken. Use the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk).
+    - Appropriate versions of all dependencies (including ffmpeg and AtomicParsley) will be installed when using the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk).
 - **Slackware** (from [Slackbuilds](https://slackbuilds.org), [package info](https://slackbuilds.org/repository/14.2/multimedia/get_iplayer/?search=get_iplayer))
 - **Ubuntu/Mint** (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
-    - Ubuntu/Mint users will find that ffmpeg, AtomicParsley, and other dependencies are installed automatically when using the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer).
+    - Ubuntu/Mint users should **NEVER** install get_iplayer from default repositories. It will be obsolete and broken. get_iplayer is no longer offered in default repositories from Ubuntu/Mint 18.04/19 onwards. Use the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer).
+    - Users of Ubuntu/Mint versions before 18.04/19 should **NOT** install ffmpeg or AtomicParsley from default repositories. For earlier supported releases of Ubuntu/Mint, appropriate versions of those utilities will be installed when using the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer).
 
         **NOTE: the ffmpeg provided for Ubuntu 14.04 and Mint 17 via the get_iplayer PPA converts some, but not all, iPlayer formats. You are strongly encouraged to follow the instructions [here](unix#external-programs) to install a modern version of ffmpeg (3.0+).**
-    
-    - Ubuntu/Mint users should **NOT** install the get-iplayer, AtomicParsley or ffmpeg packages from the default Ubuntu/Mint repos. They are obsolete and at least partially broken.  Use the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer).
+
     - A script is provided to launch the Web PVR Manager server. Run `get_iplayer_web_pvr` from a command prompt and open <http://127.0.0.1:1935> in your browser.
 - **Distros with snap support** (from [Snapcraft Store](https://snapcraft.io/get-iplayer) or [uApp Explorer](https://uappexplorer.com/snap/ubuntu/get-iplayer))
 
