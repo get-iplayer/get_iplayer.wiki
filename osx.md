@@ -19,7 +19,7 @@
 
 - macOS 10.10 (Yosemite) or higher is required
 - Only macOS system Perl is supported. If you use perlbrew, plenv, ActivePerl, MacPorts Perl, Homebrew Perl, etc., you are responsible for configuring it correctly.
-- The macOS get_iplayer package installs scripts in /usr/local/bin. These will overwrite any scripts installed manually or from any other source. **You are strongly advised to remove any previous installations not provided by the get_iplayer installer package**.
+- The macOS get_iplayer package installs scripts in /usr/local/bin. These will overwrite any scripts installed manually or from any other source. **You are strongly advised to remove any previous installations not provided by the get_iplayer installer package** before installing.
 
 <a name="installer"></a>
 
@@ -29,7 +29,7 @@ macOS users should install get_iplayer with the provided installer package. Down
 
 <https://github.com/get-iplayer/get_iplayer_macos/releases/latest>
 
-The installer  packageincludes all necessary dependencies: AtomicParsley, ffmpeg and additional Perl modules needed by get_iplayer. This is the only supported configuration of get_iplayer on macOS. If you use any other version of get_iplayer or these tools, your installation is not supported.
+The installer  package includes all necessary dependencies: AtomicParsley, ffmpeg and additional Perl modules needed by get_iplayer. This is the only supported configuration of get_iplayer on macOS. If you use any other version of get_iplayer or these tools, your installation is not supported.
 
 Before installation, close all running instances of get_iplayer, including any Web PVR Manager server window that is open.
 
