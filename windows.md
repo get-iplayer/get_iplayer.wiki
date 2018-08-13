@@ -45,9 +45,9 @@ run get_iplayer commands there.
 
 3. The default location for recorded programmes is the `iPlayer Recordings` folder on your Windows desktop. If get_iplayer cannot locate your desktop folder, it will download into your working directory. If you wish to use a custom location, set it in your get_iplayer preferences. For example:
 
-        :: single directory for TV and radio
+        # single directory for TV and radio
         get_iplayer --prefs-add --output="D:\get_iplayer"
-        :: separate directories for TV and radio
+        # separate directories for TV and radio
         get_iplayer --prefs-add --output-tv "D:\get_iplayer\tv" --output-radio "D:\get_iplayer\radio"        
 
 <a name="wpm"></a>
