@@ -40,7 +40,7 @@
 |--expires-before &lt;hours&gt;|expiresbefore &lt;hours&gt;|Limit search to programmes that will expire in the next &lt;hours&gt; hours
 |--fields &lt;field1&gt;,&lt;field2&gt;,...|fields &lt;field1&gt;,&lt;field2&gt;,...|Searches only in the specified fields. The fields are concatenated with spaces in the order specified and the search term is applied to the resulting string.
 |--future|future 1|Additionally search future programme schedule if it has been indexed (refresh cache with: --refresh --refresh-future).
-|--history|history 1|Search/show recordings history
+|--history|history 1|Search recordings history (requires search term)
 |--long, -l|long 1|Additionally search in programme descriptions and episode names (same as --fields=name,episode,desc )
 |--search &lt;search term&gt;|search &lt;search term&gt;|GetOpt compliant way of specifying search args
 |--since &lt;hours&gt;|since &lt;hours&gt;|Limit search to programmes added to the cache in the last &lt;hours&gt; hours
@@ -110,7 +110,7 @@
 |--pid-recursive|pidrecursive 1|Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
 |--pid-recursive-list|pidrecursivelist 1|If value of --pid is a series or brand PID, list available episodes but do not download. Implies --pid-recursive. Requires --pid.
 |--proxy, -p &lt;url&gt;|proxy &lt;url&gt;|Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
-|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow. Shortcuts: best,better,good,worst,haf,daf,hls,dash,high,std,med,low (default=hafhigh,dafhigh,hafstd,dafstd,hafmed,dafmed,haflow,daflow).
+|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlastd,hlalow. Shortcuts: best,better,good,worst,haf,daf,hls,dash,high,std,med,low (default=hafhigh,dafhigh,hafstd,hlastd,dafstd,hafmed,dafmed,haflow,hlalow,daflow).
 |--start &lt;secs&#124;hh:mm:ss&gt;|start &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
 |--stop &lt;secs&#124;hh:mm:ss&gt;|stop &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming stop offset (actual stop may be several seconds later for HLS and DASH streams)
 |--stream-http|streamhttp 1|Use HTTP (instead of HTTPS) media stream playlist URLs.

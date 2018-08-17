@@ -159,4 +159,12 @@ Builds are for Linux on Intel only. No Raspberry Pi version available (use [get_
 
 ### Upgrading
 
-There is generally no need to uninstall the previous version of get_iplayer before installing a new version. You can simply install get_iplayer over the previous version.  However, if you prefer to uninstall and re-install, that should work as well. The system package manager will handle upgrades to any packaged dependencies.
+Check for updates at the following URL: 
+
+<https://github.com/get-iplayer/get_iplayer/releases>
+
+Updates can also be tracked with a feed from the GitHub repository:
+
+<https://github.com/get-iplayer/get_iplayer/releases.atom>
+
+There is no need to uninstall the previous version of get_iplayer before installing a new version. You can simply download and install get_iplayer over the previous version.  However, if you prefer to uninstall and re-install, that should work as well. The system package manager will handle upgrades to any packaged dependencies.

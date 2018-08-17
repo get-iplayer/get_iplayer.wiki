@@ -1,5 +1,7 @@
 ## get_iplayer 3.10 - 3.19 Release Notes
 
+[get_iplayer 3.17](#release317) - 2018-08-17
+
 [get_iplayer 3.16](#release316) - 2018-07-05
 
 [get_iplayer 3.15](#release315) - 2018-07-04
@@ -13,6 +15,30 @@
 [get_iplayer 3.11](#release311) - 2018-01-14
 
 [get_iplayer 3.10](#release310) - 2018-01-07
+
+<a name="release317"/>
+
+## get_iplayer 3.17 Release Notes
+
+## Changes in 3.17
+
+- The `--force` and `--overwrite` options are no longer allowed in the user options file, with a warning printed if found. They may still be added to presets and PVR searches.
+- The `--sortreverse` option is now recognised with `--pid-recursive` so that series may be downloaded from earliest episode to latest.
+- When subtitles are requested, programme versions containing subtitles are prioritised even if it changes the order of versions used for download attempts. This works around a problem with some box sets where subtitles are not associated with the same programme versions for different episodes.
+- Added additional substitution parameters: `<firstbcastyear`, `<firstbcastmonth>`, `<firstbcastday>`.
+- Revived HLS streams that are the only supported format available for some ancient radio programmes (mode prefix = **hla**, enabled by default).
+- When sanitising file/directory paths, ellipsis is now replaced with space rather than underscore, unless it appears at the beginning of programme name or episode title, in which case underscore is still used. This means that in many cases ellipsis is effectively removed since white space is compressed during sanitisation.
+- Removed BBC Radio Highlands and Islands schedule URLs (no longer available) from programme indexing. This will prevent unnecessary error messages during refresh.
+- Fixed a regression in v3.13 that prevented `--tag-only` from working with `--history`.
+- Removed unnecessary error message when attempting to download non-existent credits or track lists.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release316"/>
 

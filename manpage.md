@@ -111,7 +111,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Additionally search future programme schedule if it has been indexed (refresh cache with: --refresh --refresh-future).
 
 **--history**
-: Search/show recordings history
+: Search recordings history (requires search term)
 
 **--long, -l**
 : Additionally search in programme descriptions and episode names (same as --fields=name,episode,desc )
@@ -289,7 +289,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 
 **--radiomode &lt;mode&gt;,&lt;mode&gt;,...**
-: Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow. Shortcuts: best,better,good,worst,haf,daf,hls,dash,high,std,med,low (default=hafhigh,dafhigh,hafstd,dafstd,hafmed,dafmed,haflow,daflow).
+: Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlastd,hlalow. Shortcuts: best,better,good,worst,haf,daf,hls,dash,high,std,med,low (default=hafhigh,dafhigh,hafstd,hlastd,dafstd,hafmed,dafmed,haflow,hlalow,daflow).
 
 **--start &lt;secs|hh:mm:ss&gt;**
 : Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
@@ -656,7 +656,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.16, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.17, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

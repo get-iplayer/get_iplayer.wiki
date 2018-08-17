@@ -122,12 +122,13 @@ Depending on your Finder settings you may see a ".command" extension on the laun
 
 Also in /Applications/get_iplayer is the "Quick URL Record" application, which can be run from Finder or via Spotlight. When it is running, you can drag an iPlayer TV/radio episode URL from your browser address bar and drop it on the application's dock icon to download the episode with get_iplayer using your default preferences. A small progress window shows the output from get_iplayer while downloading. The progress window displays "Drag files to process" when a download is finished it is ready to accept another URL. You can collect URLs to download later by dragging them to Finder to create .webloc files. You can then drag one or more .webloc files (or a folder containing .webloc files) onto the dock icon to initiate a download of the associated episodes. However, only a single URL at a time can be dragged from the browser address bar. You can also drag single URLs and single .webloc files to the progress window to initiate download. Multiple .webloc files can only be dragged onto the dock icon. If you wish to download a programme with audio description or signing, be sure the correct episode page is loaded in your browser before dragging the URL. The URL should contain /ad/ or /sign/, respectively.
 
-The "Quick URL Record" application supports URLs in these forms:
+The "Quick URL Record" application supports episode URLs in these forms:
 
     https://www.bbc.co.uk/programmes/<pid>
     https://www.bbc.co.uk/iplayer/episode/<pid>/...
     https://www.bbc.co.uk/iplayer/cbbc/episode/<pid>/...
     https://www.bbc.co.uk/iplayer/cbeebies/episode/<pid>/...
+    https://www.bbc.co.uk/radio/play/<pid>
     
 <a name="notes"></a>
 
@@ -139,6 +140,14 @@ The provided versions of AtomicParsley and ffmpeg are only available while get_i
 
 ### Upgrading
 
+Check for updates with `/Applications/get_iplayer/Update/Check for Update`, or use the following URL: 
+
+<https://github.com/get-iplayer/get_iplayer_macos/releases>
+
+Updates can also be tracked with a feed from the GitHub repository:
+
+<https://github.com/get-iplayer/get_iplayer_macos/releases.atom>
+
 Upgrade to future releases by downloading the latest installer package and running it as described above. It will automatically replace your previous version.
 
 <a name="uninstall"></a>
@@ -149,4 +158,4 @@ To uninstall get_iplayer, open Terminal and enter this command at the prompt:
 
     get_iplayer_uninstall
 
-Hit `Return` to run the uninstaller script. The script uses `sudo`, so you will be prompted for your password. As a convenience, in /Applications/get_iplayer you will find an "Uninstall get_iplayer" launcher that can be invoked in Finder or via Spotlight.
+Hit `Return` to run the uninstaller script. The script uses `sudo`, so you will be prompted for your password. As a convenience, you can also run `/Applications/get_iplayer/Uninstall get_iplayer` in Finder or via Spotlight.

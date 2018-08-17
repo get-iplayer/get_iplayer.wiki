@@ -1,6 +1,6 @@
 #!/usr/bin/env perl
 
-# cat ../get_iplayer/get_iplayer.1 | util/man2md.pl > manpage.md
+# cat ../get_iplayer/get_iplayer.1 | man2md.pl > manpage.md
 
 use HTML::Entities;
 

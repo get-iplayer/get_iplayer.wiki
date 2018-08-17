@@ -96,7 +96,15 @@ The scheduler is installed along with the CLI.
 
 ### Upgrading
 
-There is generally no need to uninstall the previous version of get_iplayer before installing a new version. You can simply install over the previous version. However, if you prefer to uninstall and re-install, that should work as well.
+Check for updates with `get_iplayer -> Update -> Check for Update` on the Start Menu, or use the following URL: 
+
+<https://github.com/get-iplayer/get_iplayer_win32/releases>
+
+Updates can also be tracked with a feed from the GitHub repository:
+
+<https://github.com/get-iplayer/get_iplayer_win32/releases.atom>
+
+Upgrade to future releases by downloading the latest installer package and running it as described above. There is no need to uninstall the previous version of get_iplayer before installing a new version. You can simply install over the previous version. However, if you prefer to uninstall and re-install, that should work as well.
 
 <a name="uninstall"></a>
 
