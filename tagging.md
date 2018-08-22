@@ -91,7 +91,7 @@ Metadata tags can be added (or re-added) to existing files with the `--tag-only`
 
 #### Obsolete AtomicParsley
 
-Some Linux/BSD distros ship obsolete versions of AtomicParsley. Tagging will likely fail on large files (>4GB) if you are using AtomicParsley < 0.94. See the [AtomicParsley Bitbucket repository](https://bitbucket.org/wez/atomicparsley) for instructions on building an up-to-date version. If you use Windows or macOS and follow the [installation instructions](installation), you will have an up-to-date build of AtomicParsley.
+Some Linux/BSD distros ship obsolete versions of AtomicParsley. Tagging will likely fail on large files (>4GB) if you are using AtomicParsley < 0.9.4, and there may be other problems. You may be able to install an alternate version of AtomicParsley - see [manual installation](unix#external-programs). See the [AtomicParsley Bitbucket repository](https://bitbucket.org/wez/atomicparsley) for instructions on building your own up-to-date version. If you use Windows or macOS and follow the [installation instructions](installation), you will have an up-to-date build of AtomicParsley.
 
 #### Content Encoding
 
