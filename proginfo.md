@@ -56,7 +56,7 @@ Save **only** the thumbnail for a programme (but don't record the programme). Th
 
     get_iplayer --thumbnail --thumbnail-size=1280 --get 123
 
-See **[display options](manpage#display-options)** for supported image widths.
+See **[output options](manpage#output-options)** for supported image widths.
 
 Use `--thumbnail-square` to retrieve a square version of the image:
 
