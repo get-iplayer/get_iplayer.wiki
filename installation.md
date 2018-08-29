@@ -36,7 +36,7 @@ get_iplayer runs on Linux/BSD (numerous distros supported), macOS (10.10+) and W
 
 Perl modules (with dependencies) required for get_iplayer:
 
-* JSON::PP - JSON parsing
+* JSON::PP - JSON parsing (included with Perl 5.14+)
 * LWP - HTTP access to BBC servers
 * LWP::Protocol::https - HTTPS support for LWP
 * Mojolicious - Web toolkit
