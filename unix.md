@@ -94,7 +94,7 @@ The external programs used by get_iplayer should be available in the package rep
 
 	apt install atomicparsley ffmpeg
 
-Replace the command above with the appropriate package names and installation command for your system (e.g., , `dnf install`, `pkg install`, `pacman -S`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
+Replace the command above with the appropriate package names and installation command for your system (e.g., , `dnf install`, `yum install`, `pkg_add`, `pkg install`, `pacman -S`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
 
 A few distros may not have packaged versions of ffmpeg or AtomicParsley in their repositories.  You may be able to acquire external programs from unofficial repositories, or see the instructions below.  Check your distro's repositories before installing.
 
