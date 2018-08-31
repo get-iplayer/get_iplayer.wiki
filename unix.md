@@ -79,6 +79,8 @@ Once your local library is configured, you can install modules with `cpanm Modul
 
     cpanm Mojolicious
 
+NOTE: Do not preface with `sudo`.
+
 <a name="external-programs"></a>
 
 ### External programs
