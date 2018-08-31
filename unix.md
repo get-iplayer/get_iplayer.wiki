@@ -3,8 +3,8 @@
 ([Return to Installation ToC](installation))
 
 - [Perl](#perl)
-	- [Packaged modules](#perl-packaged)
-	- [local::lib](#perl-locallib)
+	- [Required packages](#perl-packaged)
+	- [local::lib and Mojolicious](#perl-locallib)
 - [External programs](#external-programs)
 - [Command-line interface (CLI)](#cli)
 - [Web PVR Manager (WPM)](#wpm)
@@ -18,40 +18,54 @@ Perl is part of the base system for most Linux/BSD distros.  If not, it will alm
 
 <a name="perl-packaged"></a>
 
-#### Packaged modules
+#### Required packages
 
-Perl modules required by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distros.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case. The package names for the `LWP`, `LWP::Protocol::https`,   `Mojolicious` and `XML::LibXML` modules in some different distros are:
+Perl modules required by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distros.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case. The package names for the `LWP`, `LWP::Protocol::https`, `Mojolicious` and `XML::LibXML` modules in some different distros are:
 
 * DEB-based (e.g., Ubuntu): **libwww-perl** **liblwp-protocol-https-perl** **libmojolicious-perl** **libxml-libxml-perl**
 * RPM-based (e.g., Fedora): **perl-libwww-perl** **perl-LWP-Protocol-https** **perl-Mojolicious** **perl-XML-LibXML**
 * Ports-based (e.g, OpenBSD): **p5-libwww** **p5-LWP-Protocol-https** **p5-Mojolicious** **p5-XML-LibXML**
+* pacman-based (e.g., Arch Linux): **perl-libwww** **perl-lwp-protocol-https** **perl-mojolicious** (from [AUR](https://aur.archlinux.org/packages/perl-mojolicious/)) **perl-xml-libxml**
 
 Users of Perl 5.22 and higher will also need to install the `CGI` module to use the Web PVR Manager. 
 
 * DEB-based (e.g., Ubuntu): **libcgi-pm-perl**
 * RPM-based (e.g., Fedora): **perl-CGI**
 * Ports-based (e.g, OpenBSD): **p5-CGI**
+* pacman-based (e.g., Arch Linux): **perl-cgi**
 
-For example, to install the Perl modules for get_iplayer in Debian with Perl 5.24:
+For example, to install the packages for get_iplayer in Debian with Perl 5.24:
 
     apt install libwww-perl liblwp-protocol-https-perl libmojolicious-perl libxml-libxml-perl libcgi-pm-perl
 
-Replace the command above with the appropriate package names and installation command for your system (e.g., `dnf install`, `pkg install`).  If you are not logged in as root, you will need to run your installation commands with `sudo`.
+Replace the command above with the appropriate package names and installation command for your system (e.g., `dnf install`, `pkg_add`, `pacman -S`).  If you are not logged in as root, you will need to run your installation commands with `sudo`.
 
 Note that the package for `LWP::Protocol::https` may be automatically installed with the package for `LWP`, but that varies by distro. To be safe you should specify it separately in your install command.
 
 <a name="perl-locallib"></a>
 
-#### local::lib
+#### local::lib and Mojolicious
 
-If Perl modules utilised by get_iplayer are not available via the package manager for your system, it is generally unwise to employ superuser access to force additional modules into your system's Perl installation. As an alternative, you can create a local module library with [cpanminus](http://search.cpan.org/~miyagawa/App-cpanminus/) and the Perl [local::lib](http://search.cpan.org/~ether/local-lib) module.  Your local library will contain just the additional Perl modules you need. The instructions below are taken from:
+If Mojolicious is not packaged for your distro, or if the packaged version is obsolete, you can create a local module library with [cpanminus](https://metacpan.org/pod/App::cpanminus) and the Perl [local::lib](https://metacpan.org/pod/local::lib) module. Your local library will contain just the additional Mojolicious modules you need. Package names in some different distros are:
 
-<http://stackoverflow.com/questions/2980297/how-can-i-use-cpan-as-a-non-root-user>
+* DEB-based (e.g., Ubuntu): **cpanminus** **liblocal-lib-perl**
+* RPM-based (e.g., Fedora): **perl-App-cpanminus** **perl-local-lib**
+* Ports-based (e.g, FreeBSD): **p5-App-cpanminus** **p5-local-lib**
+* pacman-based (e.g., Arch Linux): **perl-app-cpanminus** **perl-local-lib**
 
-To install cpanminus and local::lib and set up your local library in ~/perl5:
+For example, to install the packages in Debian with Perl 5.24:
+
+    apt install cpanminus liblocal-lib-perl
+
+Replace the command above with the appropriate package names and installation command for your system (e.g., `dnf install`, `pkg install`, `pacman -S`).  If you are not logged in as root, you will need to run your installation commands with `sudo`.
+
+If cpanminus and local::lib are not packaged for your distro, you may be able to bootstrap them as shown below. However, this may fail due to missing or incompatible dependencies. You would need to work out the requirements for your particular platform.
 
 	# bootstrap cpanminus and local::lib
 	wget -O- "http://cpanmin.us" | perl - -l ~/perl5 App::cpanminus local::lib
+
+Once App::cpanminus and local::lib are installed, configure your local module library in ~/perl5:
+
 	# set configuration for current shell
 	eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`
 	# set configuration for future sessions
@@ -59,9 +73,11 @@ To install cpanminus and local::lib and set up your local library in ~/perl5:
 
 This example is for the bash shell. You may also prefer to initialise your environment in ~/.bashrc (for non-login shells) and source that file from ~/.bash_profile. The "eval" statement initialises environment variables necessary for local::lib to function. If you are not using bash, use the appropriate initialisation mechanism for your shell.
 
-After your local library is set up, you can install modules with `cpanm Module::Name [Module::Name ...]`. For example, to install the Perl modules for get_iplayer on a platform with Perl 5.24:
+From: <http://stackoverflow.com/questions/2980297/how-can-i-use-cpan-as-a-non-root-user>
 
-    cpanm LWP LWP::Protocol::https Mojolicious XML::LibXML CGI
+Once your local library is configured, you can install modules with `cpanm Module::Name [Module::Name ...]`. For example, to install the Mojolicious modules for get_iplayer:
+
+    cpanm Mojolicious
 
 <a name="external-programs"></a>
 
@@ -71,9 +87,9 @@ The external programs used by get_iplayer should be available in the package rep
 
 	apt install atomicparsley ffmpeg
 
-Replace the command above with the appropriate package names and installation command for your system (e.g., `pacman -S`, `pkg install`, `dnf install`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
+Replace the command above with the appropriate package names and installation command for your system (e.g., , `dnf install`, `pkg install`, `pacman -S`).  If you are not logged in as root, you will need to preface your installation commands with `sudo`.
 
-A few distros do not have packaged versions of all the necessary external programs in their repositories.  You may need to acquire external programs from unofficial repositories or - in rare instances - be required to build your own.  Check your distro's repositories before installing.
+A few distros may not have packaged versions of ffmpeg or AtomicParsley in their repositories.  You may be able to acquire external programs from unofficial repositories, or see the instructions below.  Check your distro's repositories before installing.
 
 **NOTE**: Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg3"), use the `--ffmpeg` option to  configure get_iplayer to use the correct program executable.
 
