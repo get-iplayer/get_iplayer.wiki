@@ -112,6 +112,8 @@ Settings are grouped into 5 tabs: Advanced Search, Display, Columns, Recording a
 
 The settings correspond to options for the get_iplayer CLI.  See [this page](options) for a full list.  Not all get_iplayer options are available to the WPM.  For those options, get_iplayer uses either its default values or values that have been saved to its user options file with `get_iplayer --prefs-add` (examples [here](documentation#saving-settings)).
 
+Because the WPM is merely a frontend to the get_iplayer CLI, you may see error messages and warnings that reference command line options. You will need to translate them into the corresponding WPM settings, if available. For example, if you are warned that the `--force` option is required to re-download a programme, you would instead set **Force Recording = On** in the Recording tab.
+
 When you change settings, use the buttons beneath the settings tabs to apply them:
 
 - **Apply Settings** applies the options in settings tabs to the current search.
