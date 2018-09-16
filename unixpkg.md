@@ -12,7 +12,6 @@ Volunteers have packaged get_iplayer for several distros. **These packages are N
 - **Raspbian Stretch/Raspberry Pi** (from [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk))
     - Raspbian users should **NEVER** install get_iplayer from default repositories. It will be obsolete and broken. Use the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk).
     - Appropriate versions of all dependencies (including ffmpeg and AtomicParsley) will be installed when using the [get_iplayer Raspbian repo](http://packages.hedgerows.org.uk).
-- **Slackware** (from [Slackbuilds](https://slackbuilds.org), [package info](https://slackbuilds.org/repository/14.2/multimedia/get_iplayer/?search=get_iplayer))
 - **Ubuntu/Mint** (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
     - Ubuntu/Mint users should **NEVER** install get_iplayer from default repositories. It will be obsolete and broken. get_iplayer is no longer offered in default repositories from Ubuntu/Mint 18.04/19 onwards. Use the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer).
     - Users of Ubuntu/Mint versions before 18.04/19 should **NOT** install ffmpeg or AtomicParsley from default repositories. For earlier supported releases of Ubuntu/Mint, appropriate versions of those utilities will be installed when using the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer).
