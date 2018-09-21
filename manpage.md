@@ -301,7 +301,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Use HTTP (instead of HTTPS) media stream playlist URLs.
 
 **--subtitles-required**
-: Do not download TV programme if subtitles are not available.
+: Do not download TV programme if subtitles are not available. Implies --subtitles.
 
 **--test, -t**
 : Test only - no recording (will show programme type)
@@ -375,19 +375,19 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Offset the subtitle timestamps by the specified number of milliseconds
 
 **--subs-embed**
-: Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete.
+: Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete. Implies --subtitles.
 
 **--subs-mono**
-: Create monochrome titles, with leading hyphen used to denote change of speaker.
+: Create monochrome titles, with leading hyphen used to denote change of speaker. Implies --subtitles.
 
 **--subs-raw**
-: Additionally save the raw subtitles file
+: Additionally save the raw subtitles file. Implies --subtitles.
 
 **--subtitles**
 : Download subtitles into srt/SubRip format if available and supported
 
 **--subtitles-only**
-: Only download the subtitles, not the programme
+: Only download the subtitles, not the programme.
 
 **--tag-only**
 : Only update the programme metadata tag and not download the programme. Use with --history or --tag-only-filename.
