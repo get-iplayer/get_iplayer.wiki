@@ -114,7 +114,7 @@
 |--start &lt;secs&#124;hh:mm:ss&gt;|start &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
 |--stop &lt;secs&#124;hh:mm:ss&gt;|stop &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming stop offset (actual stop may be several seconds later for HLS and DASH streams)
 |--stream-http|streamhttp 1|Use HTTP (instead of HTTPS) media stream playlist URLs.
-|--subtitles-required|subsrequired 1|Do not download TV programme if subtitles are not available.
+|--subtitles-required|subsrequired 1|Do not download TV programme if subtitles are not available. Implies --subtitles.
 |--test, -t|test 1|Test only - no recording (will show programme type)
 |--tvmode &lt;mode&gt;,&lt;mode&gt;,...|tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
 |--url &lt;url&gt;,&lt;url&gt;,...|url &lt;url&gt;,&lt;url&gt;,...|Record the PIDs contained in the specified iPlayer episode URLs.
@@ -144,9 +144,9 @@
 |--subdir, -s|subdir 1|Save recorded files into subdirectory of output directory.  Default: same name as programme (see --subdir-format).
 |--subdir-format &lt;format&gt;|subdirformat &lt;format&gt;|The format to be used for subdirectory naming.  Use substitution parameters in format string (see docs for list).
 |--suboffset &lt;offset&gt;|suboffset &lt;offset&gt;|Offset the subtitle timestamps by the specified number of milliseconds
-|--subs-embed|subsembed 1|Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete.
-|--subs-mono|subsmono 1|Create monochrome titles, with leading hyphen used to denote change of speaker.
-|--subs-raw|subsraw 1|Additionally save the raw subtitles file
+|--subs-embed|subsembed 1|Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete. Implies --subtitles.
+|--subs-mono|subsmono 1|Create monochrome titles, with leading hyphen used to denote change of speaker. Implies --subtitles.
+|--subs-raw|subsraw 1|Additionally save the raw subtitles file. Implies --subtitles.
 |--subtitles|subtitles 1|Download subtitles into srt/SubRip format if available and supported
 |--subtitles-only|subsonly 1|Only download the subtitles, not the programme
 |--tag-only|tagonly 1|Only update the programme metadata tag and not download the programme. Use with --history or --tag-only-filename.
