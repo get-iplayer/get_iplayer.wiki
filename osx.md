@@ -63,7 +63,7 @@ Notes:
 
     If yours is a new installation, the update will take longer than usual since get_iplayer will be building a full 30-day cache.
 
-3. The default location for downloaded programmes is your current working directory. It is likely that you will wish to use a custom location, which can be set in your get_iplayer preferences. For example:
+3. The default location for recorded programmes is the `iPlayer Recordings` folder on your macOS desktop. If get_iplayer cannot locate your desktop folder, it will download into your working directory. If you wish to use a custom location, set it in your get_iplayer preferences. For example:
 
         # single directory for TV and radio
         get_iplayer --prefs-add --output="$HOME/get_iplayer"
