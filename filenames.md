@@ -2,24 +2,31 @@
 
 **[Click here for all output options](manpage#output-options)** ([Return to ToC](documentation))
 
-* [Recording to specific directories](#output)
+* [Default output directories](#default)
+* [Recording to alternate output directories](#output)
 * [Subdirectories](#subdir)
 * [Filenames](#prefix)
 
+<a name="default"></a>
+
+### Default output directories
+
+`iPlayer Recordings` on your desktop (Windows/mac OS) or current working directory (Linux/BSD)
+
 <a name="output"></a>
 
-### Recording to specific directories
+### Recording to alternate output directories
 
-Use a specific directory for all programmes recorded:
+Use an alternate output directory for all programmes:
 
     get_iplayer --get 123 --output="/home/user/recordings/"
 
-Override the above for all radio (or TV) programmes recorded:
+Use different output directories for radio and TV programmes:
 
-    get_iplayer --get 12345 --outputradio="/home/user/recordings-radio/"
-    get_iplayer --get 123 --outputtv="/home/user/recordings-tv/"
+    get_iplayer --get 123 --outputradio="/home/user/recordings-radio/"
+    get_iplayer --get 456 --outputtv="/home/user/recordings-tv/"
 
-To make options permanent, you can one or more of them to your preferences:
+To make options permanent, you can save one or more of them to your preferences:
 
     get_iplayer --prefs-add --output="/home/user/recordings/"
     get_iplayer --prefs-add --outputradio="/home/user/recordings-radio/"
