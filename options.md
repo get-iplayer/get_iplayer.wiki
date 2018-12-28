@@ -24,12 +24,15 @@
 
 * [Deprecated Options](#deprecated-options)
 
+    Boolean options can be negated by adding a "no-" prefix, e.g., --no-subtitles or --no-whitespace. This applies even if the base option name already begins with "no-", e.g., --no-no-tag or --no-no-artwork
+
 <a id="search-options"></a>
 
 ### Search Options
 
 |Command line|Options file|Description|
 |------------|------------|-----------|
+|--available-before &lt;hours&gt;|availablebefore &lt;hours&gt;|Limit search to programmes that became available before &lt;hours&gt; hours ago
 |--available-since &lt;hours&gt;|availablesince &lt;hours&gt;|Limit search to programmes that have become available in the last &lt;hours&gt; hours
 |--before &lt;hours&gt;|before &lt;hours&gt;|Limit search to programmes added to the cache before &lt;hours&gt; hours ago
 |--category &lt;string&gt;|category &lt;string&gt;|Narrow search to matched categories (comma-separated regex list).  Defaults to substring match.  Only works with --history.
@@ -93,14 +96,13 @@
 |--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|excludesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to skip.  Possible values: akamai,limelight,bidi
 |--force|force 1|Ignore programme history (unsets --hide option also).
 |--fps25|fps25 1|Use only 25fps streams for TV programmes (HD video not available).
-|--get, -g||Start recording matching programmes.  Search terms required unless --pid specified.  Use  --search=.* to force download of all available programmes.
+|--get, -g||Start recording matching programmes. Search terms required.
 |--hash|hash 1|Show recording progress as hashes
-|--hls-hq-audio|hlshqaudio 1|Attempt to download higher-quality audio for &#39;hlshd&#39; mode (TV only). Output file may require editing to sync audio and video.
+|--hls-lq-audio|hlslqaudio 1|Use default lower-quality audio for &#39;hvf&#39; modes (TV only). Instead of 320k audio, output file will contain 128k or 96k audio, depending on the stream downloaded.
 |--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|includesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
 |--log-progress|logprogress 1|Force HLS/DASH download progress display to be captured when screen output is redirected to file.  Progress display is normally omitted unless writing to terminal.
 |--mark-downloaded||Mark programmes in search results or specified with --pid/--url as downloaded by inserting records in download history.
 |--modes &lt;mode&gt;,&lt;mode&gt;,...|modes &lt;mode&gt;,&lt;mode&gt;,...|Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvbest,tvbetter,tvgood,tvworst,radiobest,radiobetter,radiogood,radioworst (default=default for programme type).
-|--no-dash-remux|nodashremux 1|Do not perform additional remux to ensure DASH downloads are compatible with iTunes, Windows Media Player, and some others.
 |--no-proxy|noproxy 1|Ignore --proxy setting in preferences and/or http_proxy environment variable.
 |--no-resume|noresume 1|Do not resume partial HLS/DASH downloads.
 |--no-verify|noverify 1|Do not verify size of downloaded HLS/DASH file segments or file resize upon resume.
@@ -110,12 +112,11 @@
 |--pid-recursive|pidrecursive 1|Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
 |--pid-recursive-list|pidrecursivelist 1|If value of --pid is a series or brand PID, list available episodes but do not download. Implies --pid-recursive. Requires --pid.
 |--proxy, -p &lt;url&gt;|proxy &lt;url&gt;|Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
-|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlastd,hlalow. Shortcuts: best,better,good,worst,haf,daf,hls,dash,high,std,med,low (default=hafhigh,dafhigh,hafstd,hlastd,dafstd,hafmed,dafmed,haflow,hlalow,daflow).
+|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlahigh,hlastd,hlsmed,hlalow. Shortcuts: best,better,good,worst,haf,hla,daf,hls,dash,high,std,med,low (default=hafhigh,hlahigh,dafhigh,hafstd,hlastd,dafstd,hafmed,hlamed,dafmed,haflow,hlalow,daflow).
 |--start &lt;secs&#124;hh:mm:ss&gt;|start &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
 |--stop &lt;secs&#124;hh:mm:ss&gt;|stop &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming stop offset (actual stop may be several seconds later for HLS and DASH streams)
-|--stream-http|streamhttp 1|Use HTTP (instead of HTTPS) media stream playlist URLs.
-|--subtitles-required|subsrequired 1|Do not download TV programme if subtitles are not available. Implies --subtitles.
-|--test, -t|test 1|Test only - no recording (will show programme type)
+|--subtitles-required|subsrequired 1|Do not download TV programme if subtitles are not available.
+|--test, -t|test 1|Test only - no recording (only shows search results with --pvr and --pid-recursive)
 |--tvmode &lt;mode&gt;,&lt;mode&gt;,...|tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
 |--url &lt;url&gt;,&lt;url&gt;,...|url &lt;url&gt;,&lt;url&gt;,...|Record the PIDs contained in the specified iPlayer episode URLs.
 |--versions &lt;versions&gt;|versionlist &lt;versions&gt;|Version of programme to record. List is processed from left to right and first version found is downloaded.  Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
@@ -144,9 +145,9 @@
 |--subdir, -s|subdir 1|Save recorded files into subdirectory of output directory.  Default: same name as programme (see --subdir-format).
 |--subdir-format &lt;format&gt;|subdirformat &lt;format&gt;|The format to be used for subdirectory naming.  Use substitution parameters in format string (see docs for list).
 |--suboffset &lt;offset&gt;|suboffset &lt;offset&gt;|Offset the subtitle timestamps by the specified number of milliseconds
-|--subs-embed|subsembed 1|Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete. Implies --subtitles.
-|--subs-mono|subsmono 1|Create monochrome titles, with leading hyphen used to denote change of speaker. Implies --subtitles.
-|--subs-raw|subsraw 1|Additionally save the raw subtitles file. Implies --subtitles.
+|--subs-embed|subsembed 1|Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete.
+|--subs-mono|subsmono 1|Create monochrome titles, with leading hyphen used to denote change of speaker.
+|--subs-raw|subsraw 1|Additionally save the raw subtitles file
 |--subtitles|subtitles 1|Download subtitles into srt/SubRip format if available and supported
 |--subtitles-only|subsonly 1|Only download the subtitles, not the programme
 |--tag-only|tagonly 1|Only update the programme metadata tag and not download the programme. Use with --history or --tag-only-filename.

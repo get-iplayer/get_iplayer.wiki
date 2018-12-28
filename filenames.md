@@ -78,13 +78,19 @@ Use a filename format that is friendly to Kodi scrapers:
 
 This would produce a file prefix like "Dancing_on_the_Edge.s01e01.Episode_1" for a TV series episode, but just "The_Painted_Veil" for a film.
 
+Conditional separators can also be used as suffixes:
+
+    get_iplayer --get 123 --fileprefix="<senum.><episodeshort.><nameshort>" --whitespace
+
+This would produce a file prefix like "s01e01.Episode_1.Dancing_on_the_Edge" for a TV series episode, but just "The_Painted_Veil" for a film.
+
 Use whitespace in Kodi-friendly filename:
 
     get_iplayer --get 123 --fileprefix="<nameshort><.senum><.episodeshort>" --whitespace
 
 This would produce a file prefix like "Dancing on the Edge.s01e01.Episode 1" for a TV series episode, but just "The Painted Veil" for a film.
 
-**NOTE:** This separator syntax is only useful with `<senum>` and `<episodeshort>` since all other metadata fields will almost always be populated.  The new syntax was implemented primarily to make it easier (along with the `--whitespace` option, if desired) to create output file names compatible with Kodi scrapers.
+**NOTE:** This separator syntax is only useful with `<senum>`, `<series>` and `<episodeshort>` since all other metadata fields will almost always be populated.  The new syntax was implemented primarily to make it easier (along with the `--whitespace` option, if desired) to create output file names compatible with Kodi scrapers.
 
 #### Dates in episode names
 
@@ -92,4 +98,4 @@ Some programmes (EastEnders, for example) have episode names that contain only t
 
 #### Zero-padding in `<episodenum>` and `<seriesnum>`
 
-In `--fileprefix` or `--subdir-format`, you can now use parameters in the form `<00episodenum>` or `<00seriesnum>` to produce values padded with zeroes. Padded string width is determined by number of zeroes, so the above would pad "5" to "05". If you are also using an optional prefix character, it must come before the padding indicator, e.g., `<.00episodenum>`.
+In `--fileprefix` or `--subdir-format`, you can now use parameters in the form `<00episodenum>` or `<00seriesnum>` to produce values padded with zeroes. Padded string width is determined by number of zeroes, so the above would pad "5" to "05". If you are also using a conditionsl separator, it must come before the padding indicator, e.g., `<.00episodenum>`.

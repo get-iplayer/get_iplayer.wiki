@@ -65,8 +65,8 @@ get_iplayer lists, searches and records BBC iPlayer TV and radio programmes.
 get_iplayer has two modes: recording a complete programme for later playback, and as a Personal Video Recorder (PVR), subscribing to
 search terms and recording programmes automatically.
 
-If given no arguments, get_iplayer updates and displays the list of currently available TV programmes.
-Use --type=radio for radio programmes Each available programme has an alphanumeric identifier (PID).
+If given the regex &quot;.*&quot; (incl. quotes), get_iplayer updates and displays the list of currently available TV programmes.
+Use --type=radio for radio programmes. Each available programme has an alphanumeric identifier (PID).
 
 In PVR mode, get_iplayer can be called from cron to record programmes on a schedule.
 
@@ -75,10 +75,16 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 ### OPTIONS
 
 
+Boolean options can be negated by adding a &quot;no-&quot; prefix, e.g., --no-subtitles or --no-whitespace.
+This applies even if the base option name already begins with &quot;no-&quot;, e.g., --no-no-tag or --no-no-artwork
+
 <a id="search-options"></a>
 
 #### Search Options
 
+
+**--available-before &lt;hours&gt;**
+: Limit search to programmes that became available before &lt;hours&gt; hours ago
 
 **--available-since &lt;hours&gt;**
 : Limit search to programmes that have become available in the last &lt;hours&gt; hours
@@ -238,13 +244,13 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Use only 25fps streams for TV programmes (HD video not available).
 
 **--get, -g**
-: Start recording matching programmes.  Search terms required unless --pid specified.  Use  --search=.* to force download of all available programmes.
+: Start recording matching programmes. Search terms required.
 
 **--hash**
 : Show recording progress as hashes
 
-**--hls-hq-audio**
-: Attempt to download higher-quality audio for &#39;hlshd&#39; mode (TV only). Output file may require editing to sync audio and video.
+**--hls-lq-audio**
+: Use default lower-quality audio for &#39;hvf&#39; modes (TV only). Instead of 320k audio, output file will contain 128k or 96k audio, depending on the stream downloaded.
 
 **--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
 : Comma-separated list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
@@ -257,9 +263,6 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 
 **--modes &lt;mode&gt;,&lt;mode&gt;,...**
 : Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvbest,tvbetter,tvgood,tvworst,radiobest,radiobetter,radiogood,radioworst (default=default for programme type).
-
-**--no-dash-remux**
-: Do not perform additional remux to ensure DASH downloads are compatible with iTunes, Windows Media Player, and some others.
 
 **--no-proxy**
 : Ignore --proxy setting in preferences and/or http_proxy environment variable.
@@ -289,7 +292,7 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 
 **--radiomode &lt;mode&gt;,&lt;mode&gt;,...**
-: Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlastd,hlalow. Shortcuts: best,better,good,worst,haf,daf,hls,dash,high,std,med,low (default=hafhigh,dafhigh,hafstd,hlastd,dafstd,hafmed,dafmed,haflow,hlalow,daflow).
+: Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlahigh,hlastd,hlsmed,hlalow. Shortcuts: best,better,good,worst,haf,hla,daf,hls,dash,high,std,med,low (default=hafhigh,hlahigh,dafhigh,hafstd,hlastd,dafstd,hafmed,hlamed,dafmed,haflow,hlalow,daflow).
 
 **--start &lt;secs|hh:mm:ss&gt;**
 : Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
@@ -297,14 +300,11 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 **--stop &lt;secs|hh:mm:ss&gt;**
 : Recording/streaming stop offset (actual stop may be several seconds later for HLS and DASH streams)
 
-**--stream-http**
-: Use HTTP (instead of HTTPS) media stream playlist URLs.
-
 **--subtitles-required**
-: Do not download TV programme if subtitles are not available. Implies --subtitles.
+: Do not download TV programme if subtitles are not available.
 
 **--test, -t**
-: Test only - no recording (will show programme type)
+: Test only - no recording (only shows search results with --pvr and --pid-recursive)
 
 **--tvmode &lt;mode&gt;,&lt;mode&gt;,...**
 : TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
@@ -375,19 +375,19 @@ In PVR mode, get_iplayer can be called from cron to record programmes on a sched
 : Offset the subtitle timestamps by the specified number of milliseconds
 
 **--subs-embed**
-: Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete. Implies --subtitles.
+: Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete.
 
 **--subs-mono**
-: Create monochrome titles, with leading hyphen used to denote change of speaker. Implies --subtitles.
+: Create monochrome titles, with leading hyphen used to denote change of speaker.
 
 **--subs-raw**
-: Additionally save the raw subtitles file. Implies --subtitles.
+: Additionally save the raw subtitles file
 
 **--subtitles**
 : Download subtitles into srt/SubRip format if available and supported
 
 **--subtitles-only**
-: Only download the subtitles, not the programme.
+: Only download the subtitles, not the programme
 
 **--tag-only**
 : Only update the programme metadata tag and not download the programme. Use with --history or --tag-only-filename.
@@ -656,7 +656,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.17, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.18, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

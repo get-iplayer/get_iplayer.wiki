@@ -20,6 +20,8 @@ while( <> ) {
 		push @dmp, "\n### ", encode_entities( $sh, '&<>"\'' ), "\n";
 		push @dmp, "\n|Command line|Options file|Description|\n";
 		push @dmp,   "|------------|------------|-----------|\n";
+	} elsif ( $line =~ /^\s{4,}\S/ ) {
+		push @dmp, "\n", $line, "\n";
 	} else {
 		my( undef, $cli, undef, $file, undef, $desc, undef ) = unpack( $format, $line );
 		$cli =~ s/([^\.]\.{1,2})$/$1\./;

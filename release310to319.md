@@ -1,5 +1,7 @@
 ## get_iplayer 3.10 - 3.19 Release Notes
 
+[get_iplayer 3.18](#release318) - 2018-12-28
+
 [get_iplayer 3.17](#release317) - 2018-08-17
 
 [get_iplayer 3.16](#release316) - 2018-07-05
@@ -15,6 +17,44 @@
 [get_iplayer 3.11](#release311) - 2018-01-14
 
 [get_iplayer 3.10](#release310) - 2018-01-07
+
+<a name="release318"/>
+
+## get_iplayer 3.18 Release Notes
+
+## Changes in 3.18
+
+- Fixed a bug that caused unnecessary cache updates when `--refresh-future` was used.
+- Fixed a bug that prevented a stale cache from being updated with `--pvr` when first PVR search was PID-based.
+- Added `--hls-lq-audio` option to download lower-quality audio with HLS video streams. Use this if 320k audio is too rich for your diet. You will get the same audio as DASH streams (128k or 96k, depending on the stream).
+- Added `--available-before` option for use with `--available-since` to bracket searches based on programme availability date.
+- The `--no-subtitles` option on the command line will now override all `--subs-{embed,mono,raw,required}` options saved in preferences. Those options no longer imply `--subtitles`, which is now required with any of them.
+- get_iplayer no longer looks for a local options file in `./.get_iplayer/options`. That could cause problems when using `--profile-dir` while working in user's home directory if a default profile directory had been created. Use a preset instead.
+- The `--test` option will only show lists of matching episodes with PVR searches and `--pid-recursive`. Download and parsing of media stream data will only occur with `--test` if `--get` or standalone `--pid` is specified.
+- Changes to [substitution parameters](subparams):
+	- Added `<sebcast>`, `<sebcastdate>`, `<sebcasttime>`, `<sesort>`. See definitions in [Substitution Parameters](subparams). These parameters provide additional options for constructing sortable file names with `--file-prefix`.
+	- A value for `<episodenum>` must now be found in programme metadata in order for `<senum>` to be populated. A value of "1" is no longer synthesised for some TV programmes. A value of "1" is still synthesised for `<seriesnum>` if `<episodenum>` is populated and no series number is found in programme metadata.
+	- The episode number prepended to `<episode>` is now zero-padded to 2 digits. This is reflected in the default output file name format.
+	- Conditional separators can now be used as suffixes. See example in [Filenames and Directories](filenames).
+- The functionality of the options below has been removed. The options are now ignored and will be completely removed in the next release. A warning message will be printed if any of these options is found in your preferences.
+	- `--hls-hq-audio`: Now essentially useless and could lead to audio sync problems.
+	- `--no-dash-remux`: If you prefer DASH media streams for some reason you can no longer produce potentially unusable output files, at the cost of some extra time in post-processing downloads.
+	- `--stream-http`: get_iplayer will now automatically look for HTTP media playlist URLs if no HTTPS URLs are found.
+
+	You can remove these obsolete options from your preferences (whether or not they are actually defined) with:
+
+        get_iplayer --prefs-del --hls-hq-audio --no-dash-remux --stream-http
+- A get_iplayer profile directory (containing programme index caches, pvr searches, preset definitions, download history) can now be shared between Windows and Linux/BSD/macOS. get_iplayer on all platforms now processes any CRLF line endings (default for text files on Windows) when reading files from the profile directory. Files will still be written with native line endings (CRLF on Windows, LF on other platforms), so different files may have different line endings if you share them between platforms. This also means that the "download_history" file will have *mixed* line endings if written on different platforms. The different line endings shouldn't affect get_iplayer, but be aware of them if editing those files directly. 
+	- If you only use get_iplayer on Windows, or only on Linux/BSD/macOS, you should notice no difference.
+    - **Warning for Linux/BSD/macOS users: This only works with get_iplayer 3.18 or higher**. Once you have CRLF line endings in your files, you cannot use get_iplayer versions before 3.18 unless you first change all line endings in all files to LF and then never again write to those files in Windows.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release317"/>
 

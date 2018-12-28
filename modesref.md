@@ -34,10 +34,11 @@ The mode shortcuts are used for the `--modes`, `--tvmode` and `--radiomode` opti
 |------|-----------|-----
 |**hvf**|HLS (Apple HTTP Live Streaming)|TV
 |**dvf**|MPEG-DASH (Dynamic Adaptive Streaming over HTTP)|TV
-|**tv**|Combined **hvf** and **dvf**|TV (default)
+|**tv**|Combined **hvf** + **dvf**|TV (default)
 |**haf**|HLS (Apple HTTP Live Streaming)|radio
+|**hla**|HLS (Apple HTTP Live Streaming)|radio (legacy)
 |**daf**|MPEG-DASH (Dynamic Adaptive Streaming over HTTP)|radio
-|**radio**|Combined **haf** and **daf**|radio (default)
+|**radio**|Combined **haf** + **hla** + **daf**|radio (default)
 
 <a name="max-quality"></a>
 
@@ -96,7 +97,7 @@ Recording modes are configured using the options below.
 |Options file|Command line|Description
 |------------|------------|-----------
 |modes|--modes &lt;mode&gt;,&lt;mode&gt;,...| Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults. Shortcuts: tvworst,tvgood,tvbetter,tvbest,radioworst,radiogood,radiobetter,radiobest (default=default for programme type).
-|radiomode|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow. Shortcuts: best,better,good,worst,haf,daf,hls,dash,high,std,med,low (default=hafhigh,dafhigh,hafstd,dafstd,hafmed,dafmed,haflow,daflow).
+|radiomode|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlahigh,hlastd,hlamed,hlalow. Shortcuts: best,better,good,worst,haf,hla,daf,hls,dash,high,std,med,low (default=hafhigh,hlahigh,dafhigh,hafstd,dafstd,hafmed,hlamed,dafmed,haflow,hlalow,daflow).
 |tvmode|--tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
 
 <a name="details"></a>
@@ -119,21 +120,21 @@ Below are representative values for recordings made with each of the TV recordin
 
 |Recording Mode|Stream Format|Video Codec|Video Size|Video FPS|Video Bit Rate|Audio Codec|Audio Bit Rate|Overall Bit Rate
 |--------------|-------------|-----------|----------------|----------------|-------------|-----------|-------------|---------------
-|**hlshd**|HLS|H.264|1280 x 720|25|2280 kbps|AAC|320, 128 or 96 kbps(*)|2379 kbps
-|**hvfhd**|HLS|H.264|1280 x 720|**50**|4852 kbps|AAC|320 or 128 kbps|4991 kbps
-|**hvfsd**|HLS|H.264|960 x 540|**50**|2648 kbps|AAC|320 or 128 kbps|2787 kbps
-|**hvfxsd**|HLS|H.264|960 x 540|25|1542 kbps|AAC|320 or 96 kbps|1646 kbps
-|**hvfhigh**|HLS|H.264|704 x 396|**50**|1481 kbps|AAC|320 or 128 kbps|1604 kbps
-|**hvfxhigh**|HLS|H.264|704 x 396|25|810 kbps|AAC|320 or 96 kbps|914 kbps
-|**hvflow**|HLS|H.264|512 x 288|25|413 kbps|AAC|320 or 96 kbps|518 kbps
+|**hvfhd**|HLS|H.264|1280 x 720|**50**|4852 kbps|AAC|320 or 128 kbps(*)|4991 kbps
+|**hvfsd**|HLS|H.264|960 x 540|**50**|2648 kbps|AAC|320 or 128 kbps(*)|2787 kbps
+|**hvfxsd**|HLS|H.264|960 x 540|25|1542 kbps|AAC|320 or 96 kbps(*)|1646 kbps
+|**hvfhigh**|HLS|H.264|704 x 396|**50**|1481 kbps|AAC|320 or 128 kbps(*)|1604 kbps
+|**hvfxhigh**|HLS|H.264|704 x 396|25|810 kbps|AAC|320 or 96 kbps(*)|914 kbps
+|**hvflow**|HLS|H.264|512 x 288|25|413 kbps|AAC|320 or 96 kbps(*)|518 kbps
 |**dvfhd**|MPEG-DASH|H.264|1280 x 720|**50**|4852 kbps|AAC|128 kbps|4991 kbps
 |**dvfsd**|MPEG-DASH|H.264|960 x 540|**50**|2648 kbps|AAC|128 kbps|2787 kbps
 |**dvfxsd**|MPEG-DASH|H.264|960 x 540|25|1542 kbps|AAC|96 kbps|1646 kbps
 |**dvfhigh**|MPEG-DASH|H.264|704 x 396|**50**|1481 kbps|AAC|128 kbps|1604 kbps
 |**dvfxhigh**|MPEG-DASH|H.264|704 x 396|25|810 kbps|AAC|96 kbps|914 kbps
 |**dvflow**|MPEG-DASH|H.264|512 x 288|25|413 kbps|AAC|96 kbps|518 kbps
+|**hlshd**|HLS|H.264|1280 x 720|25|2280 kbps|AAC|96 kbps|2379 kbps
 
-(*)Audio bit rate for **hlshd** mode depends on whether or not `--hls-hq-audio` option is used.
+(*)Audio bit rate depends on whether or not `--hls-lq-audio` option is used.
 
 <a name="radio-modes"></a>
 
@@ -147,6 +148,10 @@ Below are representative values for recordings made with each of the radio recor
 |**hafstd**|HLS|AAC|128 kbps|UK only
 |**hafmed**|HLS|AAC|96 kbps|UK and Intl
 |**haflow**|HLS|AAC|48 kbps|UK and Intl
+|**hlahigh**|HLS|AAC|320 kbps|UK only (legacy)
+|**hlastd**|HLS|AAC|128 kbps|UK only (legacy)
+|**hlamed**|HLS|AAC|96 kbps|UK and Intl (legacy)
+|**hlalow**|HLS|AAC|48 kbps|UK and Intl (legacy)
 |**dafhigh**|MPEG-DASH|AAC|320 kbps|UK only
 |**dafstd**|MPEG-DASH|AAC|128 kbps|UK only
 |**dafmed**|MPEG-DASH|AAC|96 kbps|UK and Intl
@@ -241,6 +246,11 @@ TV shortcut expansions depend on whether or not you use the `--fps25` option, wh
 |**hafbetter**|hafstd,hafmed,haflow
 |**hafgood**|hafmed,haflow
 |**hafworst**|haflow
+|**hla**|synonym for **hlabest**
+|**hlabest**|hlahigh,hlastd,hlamed,hlalow
+|**hlabetter**|hlastd,hlamed,hlalow
+|**hlagood**|hlamed,hlalow
+|**hlaworst**|hlalow
 
 <a name="cdns"></a>
 
@@ -282,5 +292,7 @@ The table below shows the external programmes required to convert and tag files 
 |TV|dvfhd, dvfsd, dvfxsd, dvfhigh, dvfxhigh, dvflow (with --raw)|fragmented m4v/m4a (separate h264/aac files)|---|---
 |Radio|hafhigh, hafstd, hafmed, haflow|m4a (aac)|X|X
 |Radio|hafhigh, hafstd, hafmed, haflow (with --raw)|mpegts (aac)|---|---
+|Radio|hlaahigh, hlastd, hlamed, hlalow|m4a (aac)|X|X
+|Radio|hlahigh, hlastd, hlamed, hlalow (with --raw)|mpegts (aac)|---|---
 |Radio|dafhigh, dafstd, dafmed, daflow|m4a (aac)|X|X
 |Radio|dafhigh, dafstd, dafmed, daflow (with --raw)|fragmented m4a (aac)|---|---

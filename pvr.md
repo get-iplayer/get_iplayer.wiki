@@ -79,6 +79,16 @@ Use the `--pvr-series` option as a shortcut to create simple PVR searches to rec
 		type tv
 		search0 ^Arthur: Series 19$
 
+In many cases, you can define a PVR search that will capture all current and future series of a programme. For example, a PVR search for all current and future series of Doctor Who could be defined with:
+
+    get_iplayer --pvr-add doctor_who_tv --type=tv "^Doctor Who"
+
+That will match TV programme cache entries with the programme brand name ("Doctor Who") located at the beginning (signified by the circumflex [^] regular expression metacharacter) of the complete programme name. If the brand name appears before a colon in the complete programme name, e.g., "Doctor Who: Series 11", use it in your search string to make it as specific as possible:
+
+    get_iplayer --pvr-add doctor_who_tv --type=tv "^Doctor Who:"
+
+Take care not to make auch search strings overly broad. For example, "^Today" would match more than just the "Today" programme - it would match any programme whose name begins with "Today".
+
 List the PVR searches already added:
 
     get_iplayer --pvr-list
@@ -107,7 +117,7 @@ Run the PVR (this really should be added to a scheduler such as cron):
 
 A tutorial is on how to set up and use the PVR with cron is **[here](pvrcron)**. Basic steps:
 
-Add this line to add to user's crontab (use `crontab -e` to edit) - this will run all of the PVR jobs every hour:
+Add this line to add to user's crontab (use `crontab -e` to edit) - this will run all of the PVR searches every hour:
 
     0 * * * * /path/to/get_iplayer --pvr --quiet 2>> /tmp/get_iplayer.log
 
@@ -121,5 +131,21 @@ Or, run the PVR Scheduler from the command line. This will fire off the PVR ever
 
 #### Windows
 
-With the latest installer there will be an entry in the Start menu to 'Run PVR Scheduler Now'. This will start a command window which will fire off the PVR every 4 hours. Alternatively, if you wish to use the Windows Scheduler see [this guide](http://www.beebotron.org/helper_get_iplayer_help.php) for full instructions.
+There is an entry in the Start menu labelled 'Run PVR Scheduler Now'. This will start a command window which will fire off the PVR every 4 hours. Or, run the PVR Scheduler from the command line as shown above for Unix/macOS.
 
+You may also use the PVR with Windows Task Scheduler. Below is a basic incantation for the `schtasks` utility to create a scheduled task to run all PVR searches every four hours (even if you are logged off), with output appended to a log file in your home directory.
+
+    schtasks /create /ru <username> /rp <password> /sc hourly /mo 4 /tn get_iplayer_pvr_task /tr "get_iplayer --pvr --quiet 2>> \"%^USERPROFILE%\get_iplayer_pvr_task.txt\""
+
+You can disable/enable/delete the scheduled task using `schtasks`:
+    
+    schtasks /change /disable /tn get_iplayer_pvr_task
+    schtasks /change /enable /tn get_iplayer_pvr_task
+    schtasks /delete /tn get_iplayer_pvr_task
+
+You can also use the Task Scheduler GUI application to create and configure a scheduled task. If so, the quoting and escaping in your task's "Start a program" action settings is slightly different to the form used above for `schtasks`:
+    
+    Program/script=get_iplayer
+    Add arguments=--pvr --quiet 2>> "%USERPROFILE%\get_iplayer_pvr_task.txt"
+
+Search the internet for additional information about Task Scheduler and `schtasks`.    
