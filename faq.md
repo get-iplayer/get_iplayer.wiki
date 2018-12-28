@@ -225,6 +225,10 @@ Some anti-virus software may flag the installer itself, the generated uninstalle
 
 The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete and partially broken versions of get_iplayer. You must use the [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) to install get_iplayer on Ubuntu/Mint, or else perform a [manual installation](unix). Also see Ubuntu section in <https://github.com/get-iplayer/get_iplayer/wiki/unixpkg>.
 
+#### Why do I get an error message when attempting to download with --pid where the programme PID begins with 'm'?
+
+Your get_iplayer is years out of date. Upgrade to the latest release.
+
 <a name="wpm"/>
 
 ### Troubleshooting - Web PVR Manager
