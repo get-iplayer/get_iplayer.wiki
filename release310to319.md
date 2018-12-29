@@ -36,7 +36,7 @@
 	- A value for `<episodenum>` must now be found in programme metadata in order for `<senum>` to be populated. A value of "1" is no longer synthesised for some TV programmes. A value of "1" is still synthesised for `<seriesnum>` if `<episodenum>` is populated and no series number is found in programme metadata.
 	- The episode number prepended to `<episode>` is now zero-padded to 2 digits. This is reflected in the default output file prefix. **EDIT:** If you use the default file prefix and you mistakenly use `--force` for a programme you do not wish to re-download, or you mistakenly attempt to re-download a programme you already have that has been removed from your download history, it is likely that you will end up with a duplicate because the zero-padding generates a different file name (assuming an episode number is present). To revert to the previous default file prefix without zero-padding, use:
 
-        `--file-prefix="<name> - <episodenum. ><episodeshort> <pid> <version>"`
+            get_iplayer --prefs-add --file-prefix="<name> - <episodenum. ><episodeshort> <pid> <version>"
 
         If you use a custom file prefix that contains `<episode>`, replace it with `<episodenum. ><episodeshort>` to achieve the same effect.
 	- Conditional separators can now be used as suffixes. See example in [Filenames and Directories](filenames).
