@@ -25,11 +25,11 @@
 ## Changes in 3.18
 
 - Fixed a bug that caused unnecessary cache updates when `--refresh-future` was used.
-- Fixed a bug that prevented a stale cache from being updated with `--pvr` when first PVR search was PID-based.
+- Fixed a bug that prevented a stale cache from being updated with `--pvr` when first PVR search was PID-based. **EDIT:** This change will refresh both TV and radio programme index caches when PID-based PVR searches are used, even if `--type=radio` is not defined in preferences or the PVR searches. This is to ensure availability of at least minimal metadata for programmes found with PID-based PVR searches.
 - Added `--hls-lq-audio` option to download lower-quality audio with HLS video streams. Use this if 320k audio is too rich for your diet. You will get the same audio as DASH streams (128k or 96k, depending on the stream).
 - Added `--available-before` option for use with `--available-since` to bracket searches based on programme availability date.
 - The `--no-subtitles` option on the command line will now override all `--subs-{embed,mono,raw,required}` options saved in preferences. Those options no longer imply `--subtitles`, which is now required with any of them.
-- get_iplayer no longer looks for a local options file in `./.get_iplayer/options`. That could cause problems when using `--profile-dir` while working in user's home directory if a default profile directory had been created. Use a preset instead.
+- get_iplayer no longer looks for a local options file under the current working directory (in `./.get_iplayer/options`). That could cause problems when using `--profile-dir` while working in user's home directory if a default profile directory had been created. Use a preset instead. **EDIT:** This functionality was never documented and thus you are extremely unlikely to be affected by its removal.
 - The `--test` option will only show lists of matching episodes with PVR searches and `--pid-recursive`. Download and parsing of media stream data will only occur with `--test` if `--get` or standalone `--pid` is specified.
 - Changes to [substitution parameters](subparams):
 	- Added `<sebcast>`, `<sebcastdate>`, `<sebcasttime>`, `<sesort>`. See definitions in [Substitution Parameters](subparams). These parameters provide additional options for constructing sortable file names with `--file-prefix`.
