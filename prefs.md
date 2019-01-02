@@ -2,27 +2,51 @@
 
 **[Click here for all config options](manpage#config-options)** ([Return to ToC](documentation))
 
-* [Profile directory](#profile)
-* [Saving options](#options)
+* [User preferences](#user)
+* [System defaults](#system)
+* [Options file format](#format)
+* [Working with options](#options)
 * [Option presets](#presets)
 
-<a name="profile"></a>
+<a name="user"></a>
 
-### Profile directory
+### User preferences
 
-All preferences and application data (download history, cache files, PVR searches, presets) are stored in your profile directory (`$HOME/.get_iplayer` or `%USERPROFILE%\.get_iplayer` in Windows). You can specify an alternate profile directory at runtime with the `--profile-dir` option. However, the `--profile-dir` option itself cannot be saved in your preferences. In order to permanently configure an alternate profile directory, use the `GETIPLAYER_PROFILE` environment variable in your shell to specify its full path.
+All user-level preferences and application data (download history, cache files, PVR searches, presets) are stored in your profile directory (`$HOME/.get_iplayer` or `%USERPROFILE%\.get_iplayer` in Windows). Default user preferences are saved in a file named "options" (`$HOME/.get_iplayer/options` or `%USERPROFILE%\.get_iplayer\options` in Windows). You can specify an alternate profile directory at runtime with the `--profile-dir` option. However, the `--profile-dir` option itself cannot be saved in your preferences. In order to permanently configure an alternate profile directory, use the `GETIPLAYER_PROFILE` environment variable in your shell to specify its full path.
+
+<a name="system"></a>
+
+### System defaults
+
+System-wide defaults for all users can be added to `/etc/get_iplayer/options` on Unix/macOS and `%ALLUSERSPROFILE%\get_iplayer\options` in Windows. You may also use the `GETIPLAYER_DEFAULTS` environment variable in your shell to specify the full path to a custom system options file. You are extremely unlikely to need this facility unless you are packaging get_iplayer for an unusual Linux/BSD configuration.
+
+<a name="format"></a>
+
+### Options file format
+
+**You are strongly discouraged from editing options files directly. Use the commands for working with options described below.**
+
+The options file format is as follows:
+
+    <option key> <option value>
+
+The key and value are separated by a space. The option key is the option name with hyphens removed (except for `--tag-xxx` options, where hyphens are replaced by underscores).  For example, `--file-prefix` becomes `fileprefix` and `--tag-utf8` becomes `tag_utf8`.  Boolean options (those that do not take an argument) have a value in the options file of 0 (off) or 1 (on). Example entries:
+
+    output /path/for/output
+    fileprefix <name>-<episode>
+    raw 1
+
+For option values that contain white space, do not wrap the values with quotes. This is particularly true for option values that represent full or partial file paths (e.g., `output` or `fileprefix`). You almost certainly don't want wrapping quotes to appear in the final file path.
 
 <a name="options"></a>
 
-### Saving options
+### Working with options
 
 Default user preferences can be added, removed or changed as shown in the following examples. **Note that preferences will be applied when running get_iplayer from the command line AND when running it from the Web PVR Manager, unless overridden at run time.**
 
-Save or update proxy settings and verbose mode as user defaults in get_iplayer profile directory (`$HOME/.get_iplayer/options` or `%USERPROFILE%\.get_iplayer\options` in Windows):
+Save or update proxy settings and verbose mode as user defaults in get_iplayer profile directory :
 
     get_iplayer --prefs-add --verbose --proxy=http://proxy.domain.com:3128
-
-See below for options file format.
 
 Additionally save programme type settings (this will only update the specified options - existing options will be retained):
 
@@ -64,15 +88,6 @@ Completely clear all saved default options:
 
     get_iplayer --prefs-clear
 
-System-wide defaults can be added to `/etc/get_iplayer/options` on Unix/macOS and `%ALLUSERSPROFILE%\get_iplayer\options` in Windows. You may also use the `GETIPLAYER_DEFAULTS` environment variable in your shell to specify the full path to an options file. The format is as follows:
-
-    <option key> <option value>
-
-The key and value are separated by a space. The option key is the option name with hyphens removed (except for `--tag-xxx` options, where hyphens are replaced by underscores).  For example, `--file-prefix` becomes `fileprefix` and `--tag-utf8` becomes `tag_utf8`.  Boolean options (those that do not take an argument) have a value in the options file of 0 (off) or 1 (on). Example entries:
-
-    output /path/for/output
-    fileprefix <name>-<episode>
-    raw 1
 
 See [Options list](options) for a full list of available options.
 
@@ -80,7 +95,7 @@ See [Options list](options) for a full list of available options.
 
 ### Option presets
 
-User-defined groups of options can be specified as presets. Preset files have the same format as the user settings files (see above). Options defined in presets override corresponding options in saved preferences. Options specified on the command line override corresponding options in both.
+User-defined groups of options can be specified as presets, which are stored in separate files (1 per preset), in the "presets" subdirectory of your profile directory. Preset files have the same format as the user options file (see above). Options defined in presets override corresponding options in the user options file. Options specified on the command line override corresponding options in both.
 
 Save or update several options in the preset named 'my\_preset' (saved in `$HOME/.get_iplayer/presets/my_preset` or `C:\Users\%USERNAME%\.get_iplayer\presets\my_preset` in Windows):
 
@@ -89,6 +104,14 @@ Save or update several options in the preset named 'my\_preset' (saved in `$HOME
 Additionally save programme type for preset named 'my\_preset' (this will only update the specified preset - existing preset options will be retained):
 
     get_iplayer --preset=my_preset --prefs-add --type=radio,tv
+
+To use a preset to override default settings, use the `--preset` option:
+
+    get_iplayer --preset=my_preset "Doctor Who"
+
+The `--preset` option value can be saved as part of a PVR search:
+
+    get_iplayer --pvr-add=the_doctor --preset=my_preset "Doctor Who"
 
 [Custom commands](custcmd) can be saved in presets:
 
