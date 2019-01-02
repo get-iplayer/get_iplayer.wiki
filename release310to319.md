@@ -25,7 +25,7 @@
 ## Changes in 3.18
 
 - Fixed a bug that caused unnecessary cache updates when `--refresh-future` was used.
-- Fixed a bug that prevented a stale cache from being updated with `--pvr` when first PVR search was PID-based. **EDIT:** This change will refresh both TV and radio programme index caches when PID-based PVR searches are used, even if `--type=radio` is not defined in preferences or the PVR searches. This is to ensure availability of at least minimal metadata for programmes found with PID-based PVR searches.
+- Fixed a bug that prevented a stale cache from being updated with `--pvr` when first PVR search was PID-based. **EDIT:** This change will refresh both TV and radio programme index caches when PID-based PVR searches are used, even if `--type=radio` is not defined in preferences or the PVR searches. This is to ensure availability of at least minimal metadata for indexed programmes found with PID-based PVR searches.
 - Added `--hls-lq-audio` option to download lower-quality audio with HLS video streams. Use this if 320k audio is too rich for your diet. You will get the same audio as DASH streams (128k or 96k, depending on the stream).
 - Added `--available-before` option for use with `--available-since` to bracket searches based on programme availability date.
 - The `--no-subtitles` option on the command line will now override all `--subs-{embed,mono,raw,required}` options saved in preferences. Those options no longer imply `--subtitles`, which is now required with any of them.
