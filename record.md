@@ -245,6 +245,10 @@ Recursive recording of a brand/series will first print a list of the enclosed ep
 
 You can then pick out the PID(s) for the desired episode(s) and use them with `--pid`
 
+Previously downloaded episodes can be excluded with `--hide`: 
+
+    get_iplayer --pid=b006m8wd --pid-recursive --hide
+
 <a name="quality"></a>
 
 ### Configuring recording quality
