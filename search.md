@@ -118,7 +118,7 @@ To search for a particular episode PID using alternative search term format:
 
 ### Filtering search results
 
-Results can be filtered by channel/station. To list all TV programmes from channel 'BBC One':
+Search results can be filtered by channel/station. To list all TV programmes from channel 'BBC One':
 
     get_iplayer --channel="BBC One" ".*"
 
@@ -133,6 +133,33 @@ Channel filters also employ substring matching by default. For example:
 can be used in lieu of:
 
     get_iplayer --type=radio --channel="BBC Radio 6 Music" ".*"
+
+Search results can also be filtered by excluding certain programmes by name, though this is rarely useful. For example:
+
+	get_iplayer --channel=CBBC Dengineers 
+
+returns a list of episodes from several series:
+
+	5888:	The Dengineers: Series 1 - Football Den, CBBC, b06s614d
+	5889:	The Dengineers: Series 2 - Community Den, CBBC, b0844sdq
+	5890:	The Dengineers: Series 3 - Revisits Episode 1, CBBC, b09f4cd2
+	5891:	The Dengineers: Series 3 - Revisits Episode 2, CBBC, b09g36b4
+	5892:	The Dengineers: Series 3 - Observatory Den, CBBC, b09glkq2
+	5893:	The Dengineers: Series 3 - Christmas Den, CBBC, b09k8q02
+	5894:	The Dengineers: Series 3 - Witchcraft and Wizardry Den, CBBC, b09qjdxd
+	5895:	The Dengineers: Series 4 - Revisits One, CBBC, p06m3qw0
+	5896:	The Dengineers: Series 4 - Revisits Two, CBBC, p06m3r0f
+
+If you already acquired Series 3 from a source other than get_iplayer, you can filter the results to exclude that series:
+
+	get_iplayer --channel=CBBC Dengineers --exclude="Series 3"
+
+which returns:
+
+	5888:	The Dengineers: Series 1 - Football Den, CBBC, b06s614d
+	5889:	The Dengineers: Series 2 - Community Den, CBBC, b0844sdq
+	5895:	The Dengineers: Series 4 - Revisits One, CBBC, p06m3qw0
+	5896:	The Dengineers: Series 4 - Revisits Two, CBBC, p06m3r0f
 
 Search results can be filtered according to when programmes were added to the cache, or according to when they became available via iPlayer. 
 
@@ -154,9 +181,9 @@ List all radio channels with programmes available (incl. counts):
 
 <a name="regex"></a>
 
-### Search strings as regular expressions
+### Search strings and filter criteria as regular expressions
 
-Search strings are interpreted as [regular expressions](http://www.regular-expressions.info/quickstart.html). If you don't use any regular expression metacharacters in your search string, get_iplayer looks for a substring match. get_iplayer searches are case-insensitive.
+Search strings and filter criteria are interpreted as [regular expressions](http://www.regular-expressions.info/quickstart.html). If you don't use any regular expression metacharacters in your search string, get_iplayer looks for a simple substring match. get_iplayer searches are case-insensitive.
 
 For example, this search would find all TV programmes with 'east' anywhere in the name ("EastEnders", "East Midlands Today", "Minibeast Adventure", etc.):
 
