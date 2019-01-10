@@ -144,10 +144,10 @@
 |--raw|raw 1|Don&#39;t remux or change the recording in any way.  Saves output file in native container format (HLS-&gt;MPEG-TS, DASH-&gt;MP4)
 |--subdir, -s|subdir 1|Save recorded files into subdirectory of output directory.  Default: same name as programme (see --subdir-format).
 |--subdir-format &lt;format&gt;|subdirformat &lt;format&gt;|The format to be used for subdirectory naming.  Use substitution parameters in format string (see docs for list).
-|--suboffset &lt;offset&gt;|suboffset &lt;offset&gt;|Offset the subtitle timestamps by the specified number of milliseconds
-|--subs-embed|subsembed 1|Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete.
-|--subs-mono|subsmono 1|Create monochrome titles, with leading hyphen used to denote change of speaker.
-|--subs-raw|subsraw 1|Additionally save the raw subtitles file
+|--suboffset &lt;offset&gt;|suboffset &lt;offset&gt;|Offset the subtitle timestamps by the specified number of milliseconds.  Requires --subtitles.
+|--subs-embed|subsembed 1|Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete. Requires --subtitles.
+|--subs-mono|subsmono 1|Create monochrome titles, with leading hyphen used to denote change of speaker. Requires --subtitles.
+|--subs-raw|subsraw 1|Additionally save the raw subtitles file.  Requires --subtitles.
 |--subtitles|subtitles 1|Download subtitles into srt/SubRip format if available and supported
 |--subtitles-only|subsonly 1|Only download the subtitles, not the programme
 |--tag-only|tagonly 1|Only update the programme metadata tag and not download the programme. Use with --history or --tag-only-filename.
