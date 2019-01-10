@@ -372,16 +372,16 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : The format to be used for subdirectory naming.  Use substitution parameters in format string (see docs for list).
 
 **--suboffset &lt;offset&gt;**
-: Offset the subtitle timestamps by the specified number of milliseconds
+: Offset the subtitle timestamps by the specified number of milliseconds.  Requires --subtitles.
 
 **--subs-embed**
-: Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete.
+: Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete. Requires --subtitles.
 
 **--subs-mono**
-: Create monochrome titles, with leading hyphen used to denote change of speaker.
+: Create monochrome titles, with leading hyphen used to denote change of speaker. Requires --subtitles.
 
 **--subs-raw**
-: Additionally save the raw subtitles file
+: Additionally save the raw subtitles file.  Requires --subtitles.
 
 **--subtitles**
 : Download subtitles into srt/SubRip format if available and supported
