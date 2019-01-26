@@ -23,7 +23,7 @@ The world's most insecure web-based PVR manager for get_iplayer
 
         get_iplayer.cgi.cmd -p 1935 [-g \path\to\get_iplayer] [-l 127.0.0.1] [--ffmpeg \path\to\ffmpeg]
 
-* Access using: http://localhost:1935
+* Access using: http://127.0.0.1:1935
 
 ### Installation as Apache CGI script
 
