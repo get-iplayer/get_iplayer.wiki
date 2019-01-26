@@ -17,13 +17,13 @@ The world's most insecure web-based PVR manager for get_iplayer
 * By default this will run as the user you start the script with
 * Start with:
 
-        ./get_iplayer.cgi -p 1935 [-g /path/to/get_iplayer] [-l 127.0.0.1] [--ffmpeg /path/to/ffmpeg]
+        get_iplayer.cgi -p 1935 [-g /path/to/get_iplayer] [-l 127.0.0.1] [--ffmpeg /path/to/ffmpeg]
 
 * On Win32 start with:
 
-        perl.exe .\get_iplayer.cgi -p 1935 [-g \path\to\get_iplayer] [-l 127.0.0.1] [--ffmpeg \path\to\ffmpeg]
+        get_iplayer.cgi.cmd -p 1935 [-g \path\to\get_iplayer] [-l 127.0.0.1] [--ffmpeg \path\to\ffmpeg]
 
-* Access using: `http://localhost:1935/`
+* Access using: http://localhost:1935
 
 ### Installation as Apache CGI script
 
