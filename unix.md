@@ -140,10 +140,6 @@ Builds are for Linux on Intel only. No Raspberry Pi version available (use [get_
 
     **NOTE**: If you are not logged is as root, you will need to preface your install command with `sudo`.
 
-    If you don't wish to install get_iplayer in $PATH, ensure your local copy is executable:
-
-    	chmod 755 ./get_iplayer
-
 3. Run CLI at a command prompt
 
     	get_iplayer [...]
@@ -163,10 +159,6 @@ Builds are for Linux on Intel only. No Raspberry Pi version available (use [get_
     	install -m 755 ./get_iplayer.cgi /usr/local/bin
 
     **NOTE**: If you are not logged is as root, you will need to preface your install command with `sudo`.
-
-    If you don't wish to install get_iplayer.cgi in $PATH, ensure your local copy is executable:
-
-    	chmod 755 ./get_iplayer.cgi
 
 4. Launch the WPM server at a command prompt
 
