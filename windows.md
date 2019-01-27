@@ -56,7 +56,7 @@ run get_iplayer commands there.
 
 The WPM is installed along with the CLI.
 
-1. To start the WPM go to `get_iplayer -> Web PVR Manager` on the Start Menu.  In the Windows 8 Start screen, click the `Web PVR Manager` tile.
+1. To start the WPM go to `get_iplayer -> Web PVR Manager` on the Start Menu.  In the Windows 8 Start screen, click the `Web PVR Manager` tile. Alternatively, run `get_iplayer_web_pvr` at a command prompt.
 
 2. The WPM server will launch in a console window and your default browser will be opened to this URL:
 
