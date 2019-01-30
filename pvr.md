@@ -25,9 +25,9 @@ Add a new PVR search for a specific radio programme with lower recording quality
 
 Use recursive recording with the PVR for programmes that are posted over a period of time (e.g., BBC Three programmes or certain podcasts):
 
-    get_iplayer --pvr-add=Being_Human --pid=b00hqlc4 --pid-recursive
+    get_iplayer --pvr-add=Being_Human —-hide --pid=b00hqlc4 --pid-recursive
 
-This can also be used for iPlayer box sets, stacked series, BBC Three programmes, or certain podcasts that are made available all at once. However, there is no need to use the PVR for that purpose since those would be one-off downloads.
+The `--hide` option skips episodes already downloaded. The above command form can also be used for iPlayer box sets, stacked series, BBC Three programmes, or certain podcasts that are made available all at once. However, there is no need to use the PVR for that purpose since those would be one-off downloads.
 
 Add a new one-off recording PVR search. This will effectively queue the programmes for recording and delete the PVR search after completion:
 
