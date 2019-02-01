@@ -9,9 +9,11 @@
 
 ### PVR Basics
 
-The PVR functionality allows you to record any number of iPlayer programmes using any combination of search terms that you would normally run on the command line. This feature allows you to run multiple batch recordings from a scheduler such as Unix cron (and possibly the Windows scheduler). The PVR searches are saved in `$HOME/.get_iplayer/pvr/` or `%USERPROFILE%\.get_iplayer\pvr\` in Windows. You can add, delete and list the PVR searches:
+The PVR functionality allows you to record iPlayer programmes using saved combinations of search terms and options that you would normally run on the command line. This feature allows you to run multiple batch recordings from a scheduler such as Unix cron Windows Task Scheduler. The PVR searches are saved in `$HOME/.get_iplayer/pvr/` or `%USERPROFILE%\.get_iplayer\pvr\` in Windows. You can add, delete and list the PVR searches:
 
-Add a new PVR search for a specific programme (i.e. 'series link'):
+#### Adding searches
+
+Add a new PVR search for a specific programme (i.e. set up a 'series link'):
 
     get_iplayer --pvr-add=Top_Gear "Top Gear"
 
@@ -23,21 +25,29 @@ Add a new PVR search for a specific radio programme with lower recording quality
 
     get_iplayer --pvr-add=Doctor_Who_Radio "Doctor Who" --type=radio --radiomode=good
 
-Use recursive recording with the PVR for programmes that are posted over a period of time (e.g., BBC Three programmes or certain podcasts):
+#### Queuing one-off recordings
 
-    get_iplayer --pvr-add=Being_Human —-hide --pid=b00hqlc4 --pid-recursive
-
-The `--hide` option skips episodes already downloaded. The above command form can also be used for iPlayer box sets, stacked series, BBC Three programmes, or certain podcasts that are made available all at once. However, there is no need to use the PVR for that purpose since those would be one-off downloads.
-
-Add a new one-off recording PVR search. This will effectively queue the programmes for recording and delete the PVR search after completion:
+Add a new one-off recording PVR search. This will queue the programmes for recording and delete the PVR search after completion:
 
     get_iplayer --pvr-queue 123 231 32 "Blue Peter"
 
-Add a new one-off recording PVR search for a specific PID:
+Queue a new one-off recording for a specific PID:
 
     get_iplayer --pvr-queue --pid=b01a2b3c
 
-Use the `--pvr-series` option as a shortcut to create simple PVR searches to record specific series. This is analogous to an "Add Series" link in the Web PVR. Examples:
+Queue a new one-off recording for multiple PIDs:
+
+    get_iplayer --pvr-queue --pid=b01a2b3c,b0bxbj27
+
+#### Adding searches to record entire series
+
+You can use recursive series/brand recording with the PVR:
+
+    get_iplayer --pvr-add=Being_Human --pid=b00hqlc4 --pid-recursive
+
+The above command form can also be used for iPlayer box sets, stacked series, BBC Three programmes, or certain radio programmes with whole series made available in advance. However, there is no need to use the PVR functionality for those programmes since they would be one-time downloads.
+
+You can also use the `--pvr-series` option as a shortcut to create simple PVR searches to record specific series. This is analogous to an "Add Series" link in the Web PVR. Examples:
 
 	$ get_iplayer troy
 	
@@ -89,6 +99,8 @@ That will match TV programme cache entries with the programme brand name ("Docto
 
 Take care not to make auch search strings overly broad. For example, "^Today" would match more than just the "Today" programme - it would match any programme whose name begins with "Today".
 
+#### List/remove/disable/enable PVR searches
+
 List the PVR searches already added:
 
     get_iplayer --pvr-list
@@ -105,9 +117,23 @@ Re-enable a PVR search:
 
     get_iplayer --pvr-enable=Top_Gear
 
-Run the PVR (this really should be added to a scheduler such as cron):
+#### Execute PVR searches
+
+Run all PVR searches (this really should be added to a scheduler such as cron):
 
     get_iplayer --pvr
+
+Run only PVR searches with "top" in their names:
+
+    get_iplayer --pvr top
+
+Run a single PVR search:
+
+    get_iplayer --pvr-single=Top_Gear
+
+Run PVR searches in test mode (programmes not downloaded):
+
+    get_iplayer --pvr --test
 
 <a name="schedule"></a>
 
@@ -124,6 +150,8 @@ Add this line to add to user's crontab (use `crontab -e` to edit) - this will ru
 Optionally, to notify by email when programmes have been recorded, add this to the top of your crontab (this will take the stdout from the cron job and send it to the specified email address):
 
     MAILTO=me@mydomain.com
+
+macOS users can also schedule PVR runs with `launchd`. See <http://launched.zerowidth.com> for help in generating a .plist file to define the schedule for get_iplayer PVR runs.
 
 Or, run the PVR Scheduler from the command line. This will fire off the PVR every hour as long as the command is running:
 
