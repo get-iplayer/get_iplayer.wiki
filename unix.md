@@ -57,7 +57,11 @@ For example, to install the packages in Debian with Perl 5.24:
 
     apt install cpanminus liblocal-lib-perl
 
-Replace the command above with the appropriate package names and installation command for your system (e.g., `dnf install`, `yum install`, `pkg_add`, `pkg install`, `pacman -S`). If you are not logged in as root, you will need to preface installation commands with `sudo`.
+Replace the command above with the appropriate package names and installation command for your system (e.g., `dnf install`, `yum install`, `pkg_add`, `pkg install`, `pacman -S`). If you are not logged in as root, you will need to preface installation commands with `sudo`. 
+
+If cpanminus and local::lib are not packaged for your system, you can install them under your home directory with:
+
+	wget -O- http://cpanmin.us | perl - -l ~/perl5 App::cpanminus local::lib
 
 Once cpanminus and local::lib are installed, configure your local module library in ~/perl5:
 
