@@ -107,8 +107,11 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--exclude-channel &lt;string&gt;**
 : Narrow search to exclude matched channel(s) (comma-separated regex list).  Defaults to substring match.
 
+**--expires-after &lt;hours&gt;**
+: Limit search to programmes that will expire after &lt;hours&gt; hours from now
+
 **--expires-before &lt;hours&gt;**
-: Limit search to programmes that will expire in the next &lt;hours&gt; hours
+: Limit search to programmes that will expire before &lt;hours&gt; hours from now
 
 **--fields &lt;field1&gt;,&lt;field2&gt;,...**
 : Searches only in the specified fields. The fields are concatenated with spaces in the order specified and the search term is applied to the resulting string.
@@ -264,6 +267,9 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--modes &lt;mode&gt;,&lt;mode&gt;,...**
 : Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvbest,tvbetter,tvgood,tvworst,radiobest,radiobetter,radiogood,radioworst (default=default for programme type).
 
+**--no-merge-versions**
+: Do not merge programme versions with same name and duration.
+
 **--no-proxy**
 : Ignore --proxy setting in preferences and/or http_proxy environment variable.
 
@@ -281,6 +287,9 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 
 **--pid &lt;pid&gt;,&lt;pid&gt;,...**
 : Record arbitrary PIDs that do not necessarily appear in the index.
+
+**--pid-index**
+: Update (if necessary) and use programme index cache with --pid. Cache is not searched for programme by default with --pid. Synonym: --pid-refresh.
 
 **--pid-recursive**
 : Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
@@ -656,7 +665,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.18, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.19, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

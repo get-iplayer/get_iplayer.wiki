@@ -1,5 +1,7 @@
 ## get_iplayer 3.10 - 3.19 Release Notes
 
+[get_iplayer 3.19](#release319) - 2019-02-24
+
 [get_iplayer 3.18](#release318) - 2018-12-28
 
 [get_iplayer 3.17](#release317) - 2018-08-17
@@ -17,6 +19,30 @@
 [get_iplayer 3.11](#release311) - 2018-01-14
 
 [get_iplayer 3.10](#release310) - 2018-01-07
+
+<a name="release319"/>
+
+## get_iplayer 3.19 Release Notes
+
+## Changes in 3.19
+
+- Fixed a bug that caused one-off PVR searches created with `--pvr-queue` to be deleted when run with `--test` (thanks @wiehe).
+- Replaced BBC Two Scotland with BBC Scotland in programme indexing.
+- Adapted `--pid-recursive` and `--pid-recursive-list` functionality for the change in layout of programme episode lists on the iPlayer site. The switch to series-by-series listings for many programmes meant that get_iplayer would only display episodes from the earliest series listed. This almost exclusively affected CBBC and CBeebies programmes, but could affect any programme.
+- The episode ordering with `--pid-recursive` and `--pid-recursive-list` is now always oldest to newest (as determined by the order of the listings on the iPlayer site). This ensures a consistent order regardless of the source of the episode lists, and it is generally consistent with how search results are ordered by default. Use `--sort-reverse` to list episodes from newest to oldest.
+- Added `<senumx>` substitution parameter to format series and episode numbers as ##x## instead of s##e## as with `<senum>`. As with `<senum>`, `<senumx>` may be absent.
+- Added `--expires-after` option for use with `--expires-before` to bracket searches based on programme expiration date.
+- Added `--pid-index` option. The programme index cache is no longer used by default with `--pid`, whether in a PVR search or from the command line. For an indexed programme, the cache entry provides a backup source of basic metadata, but it is not required. If you notice incomplete metadata or output file names with missing components, use `--pid-index` to ensure the cache is updated and used with `--pid`. This would only be of help with indexed programmes from the past 30 days.
+- Added `--no-merge-versions` option. get_iplayer now attempts to merge media streams from programme versions with the same name and duration (e.g., `editorial` and `editorial2`). There are some extremely rare cases where you may not want to do so because broken streams may be included in the result due to problems with BBC metadata. In that case, use `--no-merge-versions` to prevent merging and pick out the specific version you want with `--versionlist`.
+- Performed final removal of `--hls-hq-audio`, `--no-dash-remux` and `--stream-http` options.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release318"/>
 
