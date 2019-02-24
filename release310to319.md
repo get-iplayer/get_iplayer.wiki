@@ -27,7 +27,7 @@
 ## Changes in 3.19
 
 - Fixed a bug that caused one-off PVR searches created with `--pvr-queue` to be deleted when run with `--test` (thanks @wiehe).
-- Replaced BBC Two Scotland with BBC Scotland in programme indexing.
+- Replaced BBC Two Scotland with BBC Scotland in programme indexing. If a cache update extends back before the week of 2019-02-18, it will produce errors because a BBC Scotland schedule does not exist for earlier dates. The error can be ignored.
 - Adapted `--pid-recursive` and `--pid-recursive-list` functionality for the change in layout of programme episode lists on the iPlayer site. The switch to series-by-series listings for many programmes meant that get_iplayer would only display episodes from the earliest series listed. This almost exclusively affected CBBC and CBeebies programmes, but could affect any programme.
 - The episode ordering with `--pid-recursive` and `--pid-recursive-list` is now always oldest to newest (as determined by the order of the listings on the iPlayer site). This ensures a consistent order regardless of the source of the episode lists, and it is generally consistent with how search results are ordered by default. Use `--sort-reverse` to list episodes from newest to oldest.
 - Added `<senumx>` substitution parameter to format series and episode numbers as ##x## instead of s##e## as with `<senum>`. As with `<senum>`, `<senumx>` may be absent.
