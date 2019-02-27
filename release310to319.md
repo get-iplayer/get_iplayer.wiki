@@ -27,7 +27,7 @@
 ## Changes in 3.19
 
 - Fixed a bug that caused one-off PVR searches created with `--pvr-queue` to be deleted when run with `--test` (thanks @wiehe).
-- Replaced BBC Two Scotland with BBC Scotland in programme indexing. If a cache update extends back before the week of 2019-02-18, it will produce errors because a BBC Scotland schedule does not exist for earlier dates. The error can be ignored. **EDIT:** If you find that BBC Scotland programmes of interest are missing from search results, force all available BBC Scotland programmes to be indexed and cached with: 
+- Replaced BBC Two Scotland with BBC Scotland in programme indexing. If a cache update extends back before the week of 2019-02-18, it will produce errors because a BBC Scotland schedule does not exist for earlier dates. The error can be ignored. **EDIT:** If you find that BBC Scotland programmes of interest are missing from search results, force all available BBC Scotland programmes to be indexed and cached with (ignore any 404 errors): 
 
         get_iplayer --refresh --refresh-include="BBC Scotland" --refresh-limit=30
 
