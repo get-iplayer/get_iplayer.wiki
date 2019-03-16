@@ -48,7 +48,7 @@ Unix/macOS:
 
 Windows:
 
-	get_iplayer --get 123 --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy  -y \""<dir>/<fileprefix>.mkv"\""
+	get_iplayer --get 123 --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy  -y \""<dir>\<fileprefix>.mkv"\""
 
 You can remux to an AVI file by changing `.mkv` to `.avi` in the commands above.
 
@@ -60,7 +60,7 @@ Unix/macOS:
 
 Windows:
 
-	get_iplayer --prefs-add --preset=mp4tomkv --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>/<fileprefix>.mkv"\""
+	get_iplayer --prefs-add --preset=mp4tomkv --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>\<fileprefix>.mkv"\""
 
 Use the preset with recording commands. Examples:
 
@@ -75,7 +75,7 @@ Unix/macOS:
 
 Windows:
 
-	get_iplayer --prefs-add --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>/<fileprefix>.mkv"\""
+	get_iplayer --prefs-add --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>\<fileprefix>.mkv"\""
 
 Remember to override `--command-tv` on the command line if you want to do something different with your TV programmes.
 
@@ -95,7 +95,7 @@ Unix/macOS:
 
 Windows:
 
-	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -y \""<dir>/<fileprefix>.mkv"\""
+	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -y \""<dir>\<fileprefix>.mkv"\""
 
 #### Remux raw MPEG-DASH TV download into an AVI file:
 
@@ -107,7 +107,7 @@ Unix/macOS:
 
 Windows:
 
-	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -bsf:v h264_mp4toannexb -y \""<dir>/<fileprefix>.avi"\""
+	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -bsf:v h264_mp4toannexb -y \""<dir>\<fileprefix>.avi"\""
 
 <a name="metadata"></a>
 
@@ -123,11 +123,11 @@ Unix/macOS (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
 
 Windows (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
 
-    get_iplayer --get 123 --metadata=generic --command="xsltproc --output \""<dir>/<fileprefix>".nfo\" \"c:\path\to\nfo.xsl\" \""<dir>/<fileprefix>".xml\""
+    get_iplayer --get 123 --metadata=generic --command="xsltproc --output \""<dir>/<fileprefix>".nfo\" \"c:\path\to\nfo.xsl\" \""<dir>\<fileprefix>".xml\""
 
 Windows (with [xmlstarlet](http://xmlstar.sourceforge.net)):
 
-    get_iplayer --get 123 --metadata=generic --command="xml tr \"c:\path\to\nfo.xsl\" \""<dir>/<fileprefix>".xml\" > \""<dir>/<fileprefix>".nfo\""
+    get_iplayer --get 123 --metadata=generic --command="xml tr \"c:\path\to\nfo.xsl\" \""<dir>/<fileprefix>".xml\" > \""<dir>\<fileprefix>".nfo\""
 
 where `nfo.xsl` is:
 
