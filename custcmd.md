@@ -123,11 +123,11 @@ Unix/macOS (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
 
 Windows (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
 
-    get_iplayer --get 123 --metadata=generic --command="xsltproc --output \""<dir>/<fileprefix>".nfo\" \"c:\path\to\nfo.xsl\" \""<dir>\<fileprefix>".xml\""
+    get_iplayer --get 123 --metadata=generic --command="xsltproc --output \""<dir>/<fileprefix>".nfo\" \"c:\path\to\nfo.xsl\" \""<dir>\<fileprefix>.xml"\""
 
 Windows (with [xmlstarlet](http://xmlstar.sourceforge.net)):
 
-    get_iplayer --get 123 --metadata=generic --command="xml tr \"c:\path\to\nfo.xsl\" \""<dir>/<fileprefix>".xml\" > \""<dir>\<fileprefix>".nfo\""
+    get_iplayer --get 123 --metadata=generic --command="xml tr \"c:\path\to\nfo.xsl\" \""<dir>/<fileprefix>".xml\" > \""<dir>\<fileprefix>.nfo"\""
 
 where `nfo.xsl` is:
 
