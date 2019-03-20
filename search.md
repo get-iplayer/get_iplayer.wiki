@@ -24,9 +24,9 @@ BBC schedule pages are used for indexing TV programmes, which means:
 - You cannot search for programmes by category
 - You cannot search for audio described or signed programmes
 - You cannot search for web-only (e.g., BBC Three) and red button programmes
-- You cannot search for programmes that are part of iPlayer box sets
+- You cannot search for podcasts
 
-Some programmes that appear in the programme index will not be available via iPlayer, and thus will not be available with get_iplayer. Always check the iPlayer site for availability if a programme is not found by a get_iplayer search. 
+Some programmes that appear in the programme index will not be available via iPlayer, and thus will not be available with get_iplayer. Always check the iPlayer site for availability if a programme is not found by a get_iplayer search. By default, search results won't include programmes that have become available since your last cache refresh. You must refresh your cache to search for more recent programmes. See [Refreshing the cache](cache#refresh).
 
 You may occasionally find that due to problems with get_iplayer or with the BBC web site, there may be a gap in the programmes indexed in your cache and thus search results may not include some recent programmes. In such cases, the solution is to rebuild your cache. See [Rebuilding the cache](cache#rebuild).
 
