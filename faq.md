@@ -147,6 +147,8 @@ If you use a version of get_iplayer packaged for your system, use your package m
 
 - Some programmes lack the metadata get_iplayer needs for indexing. These programmes cannot be searched.
 
+- Is your programme index cache up-to-date? By default, search results won't include programmes that have become available since your last cache refresh.
+
 - If there was a problem with get_iplayer or with the BBC web site, there may be a gap in the programmes indexed in your cache and thus you may need to rebuild it. See: [Rebuilding the cache](cache#rebuild).
     
 - When in doubt, use the programme episode PID or URL to download a programme directly (see above).  All available programmes can be downloaded via PID or URL regardless of whether or not they are in the get_iplayer cache. In the Web PVR, paste the URL in the Quick URL box and click "Record".
