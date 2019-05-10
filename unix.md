@@ -74,19 +74,32 @@ This example is for the bash shell. You may also prefer to initialise your envir
 
 From: <http://stackoverflow.com/questions/2980297/how-can-i-use-cpan-as-a-non-root-user>
 
-Once your local library is configured, you can install modules with `cpanm Module::Name [Module::Name ...]`. Before using your local library, make sure any missing modules are not available via the system package manager.
+Once your local library is configured, you can install modules with `cpanm Module::Name [Module::Name ...]`. Before using your local library, make sure any missing modules are not available via the system package manager. It may be necessary to combined packaged modules with modules installed in your local library.
 
 EXAMPLE: CentOS 7
 
-The missing Env and Time::Piece modules should be installed separately with the package manager:
+If you are not logged in as root, you will need to preface your installation commands with `sudo`.
 
-    yum install perl-Env perl-Time-Piece
+Install missing core Perl modules along with cpanminus and local::lib:
 
-If you are not logged in as root, you will need to preface your installation command with `sudo`.
+    yum install perl-core perl-App-cpanminus perl-local-lib
 
-The obsolete IO::Socket::SSL module and the missing Mojolicious module must be upgraded/installed in your local library:
+Install developer tools (for building Perl Modules in local library):
 
-    cpanm IO::Socket::SSL Mojolicious
+    yum groupinstall 'Development Tools'
+
+Install available Perl modules with package manager as described above:
+
+    yum install perl-libwww-perl perl-LWP-Protocol-https perl-XML-LibXML perl-CGI
+
+Configure local module library under home directory as described above:
+
+    eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`
+    echo 'eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`' >> ~/.bash_profile
+
+Upgrade/install obsolete/missing Perl Modules in local library with cpanminus:
+
+    cpanm Mozilla::CA IO::Socket::SSL List::Util Mojolicious
 
 NOTE: Do not preface the `cpanm` command with `sudo` since it is installing modules in your local library, which is inside your home directory.
 
