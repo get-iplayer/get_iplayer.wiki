@@ -74,7 +74,7 @@ This example is for the bash shell. You may also prefer to initialise your envir
 
 From: <http://stackoverflow.com/questions/2980297/how-can-i-use-cpan-as-a-non-root-user>
 
-Once your local library is configured, you can install modules with `cpanm Module::Name [Module::Name ...]`. Before using your local library, make sure any missing modules are not available via the system package manager. It may be necessary to combined packaged modules with modules installed in your local library.
+Once your local library is configured, you can install modules with `cpanm Module::Name [Module::Name ...]`. Before using your local library, make sure any missing modules are not available via the system package manager. You can install all get_iplayer dependencies in your local library, but it is often unnecessary.
 
 EXAMPLE: CentOS 7
 
@@ -84,7 +84,7 @@ Install missing core Perl modules along with cpanminus and local::lib:
 
     yum install perl-core perl-App-cpanminus perl-local-lib
 
-Install developer tools (for building Perl Modules in local library):
+Install developer tools (for building Perl Modules in your local library):
 
     yum groupinstall 'Development Tools'
 
@@ -92,12 +92,12 @@ Install available Perl modules with package manager as described above:
 
     yum install perl-libwww-perl perl-LWP-Protocol-https perl-XML-LibXML perl-CGI
 
-Configure local module library under home directory as described above:
+Configure local module library inside your home directory as described above:
 
     eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`
     echo 'eval `perl -I ~/perl5/lib/perl5 -Mlocal::lib`' >> ~/.bash_profile
 
-Upgrade/install obsolete/missing Perl Modules in local library with cpanminus:
+Upgrade/install obsolete/missing Perl Modules in your local library with cpanminus:
 
     cpanm Mozilla::CA IO::Socket::SSL List::Util Mojolicious
 
