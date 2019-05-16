@@ -119,15 +119,15 @@ You can use [XSLT](https://en.wikipedia.org/wiki/XSLT) to transform the XML meta
 
 Unix/macOS (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
 
-    get_iplayer --get 123 --metadata=generic --command='xsltproc --output "<dir>/<fileprefix>.nfo" "/path/to/nfo.xsl" "<dir>/<fileprefix>.xml"'
+    get_iplayer --get 123 --metadata --command='xsltproc --output "<dir>/<fileprefix>.nfo" "/path/to/nfo.xsl" "<dir>/<fileprefix>.xml"'
 
 Windows (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
 
-    get_iplayer --get 123 --metadata=generic --command="xsltproc --output \""<dir>/<fileprefix>".nfo\" \"c:\path\to\nfo.xsl\" \""<dir>\<fileprefix>.xml"\""
+    get_iplayer --get 123 --metadata --command="xsltproc --output \""<dir>\<fileprefix>".nfo\" \"c:\path\to\nfo.xsl\" \""<dir>\<fileprefix>.xml"\""
 
 Windows (with [xmlstarlet](http://xmlstar.sourceforge.net)):
 
-    get_iplayer --get 123 --metadata=generic --command="xml tr \"c:\path\to\nfo.xsl\" \""<dir>/<fileprefix>".xml\" > \""<dir>\<fileprefix>.nfo"\""
+    get_iplayer --get 123 --metadata --command="xml tr \"c:\path\to\nfo.xsl\" \""<dir>\<fileprefix>".xml\" > \""<dir>\<fileprefix>.nfo"\""
 
 where `nfo.xsl` is:
 
@@ -136,6 +136,8 @@ where `nfo.xsl` is:
         xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
         xmlns:gip="http://linuxcentre.net/xmlstuff/get_iplayer"
         exclude-result-prefixes="gip">
+    <xsl:output method="xml" indent="yes"/>
+    <xsl:strip-space elements="*"/>
     <xsl:template match="gip:program_meta_data">
     <episodedetails>
         <aired><xsl:value-of select="gip:firstbcastdate"/></aired>
