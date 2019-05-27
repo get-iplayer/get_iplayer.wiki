@@ -114,7 +114,9 @@ As a convenience, application launchers may be found /Applications/get_iplayer:
 - Web PVR Manager
 - Run PVR Scheduler
 
-Depending on your Finder settings you may see a ".command" extension on the launcher scripts. When you double-click a launcher in Finder or invoke it from Spotlight, a Terminal window will be opened and the associated script (described above) will be executed.
+Depending on your Finder settings you may see a ".command" extension on the launcher scripts. When you double-click a launcher in Finder or invoke it from Spotlight, a Terminal window will be opened and the associated script (described above) will be executed. 
+
+The get_iplayer application launcher will automatically update the programme index cache when invoked. If you do not want that behaviour, do not use the launcher. Run get_iplayer from a command prompt in Terminal instead, as described above.
 
 <a name="qur"></a>
 
