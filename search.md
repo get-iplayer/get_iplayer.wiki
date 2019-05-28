@@ -15,18 +15,18 @@
 
 ### Basics
 
-**NOTE: get_iplayer can only search for programmes that were scheduled for broadcast on BBC linear services within the previous 30 days, even if some are available for more than 30 days on the iPlayer site. BBC Three programmes, iPlayer box sets, iPlayer exclusives, and BBC podcasts are not searchable. Old programmes that are still available after 30 days must be located on the iPlayer site and downloaded directly via PID or URL (see below).**
+**NOTE: get_iplayer can only search for programmes that were scheduled for broadcast on BBC linear services within the previous 30 days, even if some are available for more than 30 days on the iPlayer/Sounds site. BBC Three programmes, iPlayer box sets, iPlayer exclusives, and BBC podcasts are not searchable. Old programmes that are still available after 30 days must be located on the iPlayer/Sounds site and downloaded directly via PID or URL (see below).**
  
 get_iplayer performs searches against a local cache of the programme index it creates with data retrieved from BBC sites. (see [Indexing and caching](cache)). The cache will automatically be updated with programmes from the past 30 days.
 
-BBC schedule pages are used for indexing TV programmes, which means:
+BBC schedule pages are used for indexing programmes, which means:
 
 - You cannot search for programmes by category
 - You cannot search for audio described or signed programmes
 - You cannot search for web-only (e.g., BBC Three) and red button programmes
 - You cannot search for podcasts
 
-Some programmes that appear in the programme index will not be available via iPlayer, and thus will not be available with get_iplayer. Always check the iPlayer site for availability if a programme is not found by a get_iplayer search. By default, search results won't include programmes that have become available since your last cache refresh. You must refresh your cache to search for more recent programmes. See [Refreshing the cache](cache#refresh).
+Some programmes that appear in the programme index will not be available via iPlayer, and thus will not be available with get_iplayer. Always check the iPlayer/Sounds site for availability if a programme is not found by a get_iplayer search. By default, search results won't include programmes that have become available since your last cache refresh. You must refresh your cache to search for more recent programmes. See [Refreshing the cache](cache#refresh).
 
 You may occasionally find that due to problems with get_iplayer or with the BBC web site, there may be a gap in the programmes indexed in your cache and thus search results may not include some recent programmes. In such cases, the solution is to rebuild your cache. See [Rebuilding the cache](cache#rebuild).
 
