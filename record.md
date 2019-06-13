@@ -57,21 +57,29 @@ Record all programmes with 'hello' in the name, episode or description:
  
 If you cannot find a programme in get_iplayer search results, but it is available on the iPlayer site or iPlayer Radio site, you can download it directly using its episode URL (or episode PID - see below). The episode URL is the URL of the web page containing the media player for the specific episode of interest. In other words, it is the web page where you can actually play your programme.
 
-Record a radio programme using its episode URL on the iPlayer Radio site:
+Record a radio programme using its episode URL on the Sounds site:
 
-    get_iplayer "http://www.bbc.co.uk/programmes/b07hfwrr"
+    get_iplayer https://www.bbc.co.uk/sounds/play/b07hfwrr
+
+Record a radio programme using the episode URL from its programme website:
+
+    get_iplayer http://www.bbc.co.uk/programmes/b07hfwrr
 
 Record a TV programme using its episode URL on the iPlayer site:
 
-    get_iplayer "http://www.bbc.co.uk/iplayer/episode/b01sc0wf/Doctors_Series_15_Perfect/"
+    get_iplayer http://www.bbc.co.uk/iplayer/episode/b01sc0wf/Doctors_Series_15_Perfect
+
+Record a TV programme using the episode URL from its programme website:
+
+    get_iplayer http://www.bbc.co.uk/programmes/b01sc0wf
 
 get_iplayer detects that you have provided a URL, but you may also use the more explicit form with `--url`:
 
-    get_iplayer --url="http://www.bbc.co.uk/programmes/b07hfwrr"
+    get_iplayer --url=http://www.bbc.co.uk/programmes/b07hfwrr
 
-You can record multiple URLs:
+Recording multiple URLs requires `--url`:
 
-    get_iplayer --url="http://www.bbc.co.uk/programmes/b07hfwrr" --url="http://www.bbc.co.uk/programmes/b07hfwxx"
+    get_iplayer --url=http://www.bbc.co.uk/programmes/b07hfwrr --url=http://www.bbc.co.uk/programmes/b07hfwxx
 
 <a name="pid"></a>
 
