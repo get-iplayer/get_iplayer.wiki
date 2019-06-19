@@ -131,6 +131,7 @@ The "Quick URL Record" application supports episode URLs in these forms:
     https://www.bbc.co.uk/iplayer/cbbc/episode/<pid>/...
     https://www.bbc.co.uk/iplayer/cbeebies/episode/<pid>/...
     https://www.bbc.co.uk/radio/play/<pid>
+    https://www.bbc.co.uk/sounds/play/<pid>
     
 <a name="notes"></a>
 
