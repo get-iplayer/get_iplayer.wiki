@@ -117,7 +117,7 @@ NOTE: Do not preface the `cpanm` command with `sudo` since it is installing modu
 
 ### External programs
 
-The external programs used by get_iplayer should be available in the package repositories for your system. The package name will usually be the same as the program itself, though not always. For example, to install the external programs for get_iplayer in Debian:
+The external programs used by get_iplayer should be available in the package repositories for your system. The package name will usually be the same as the program itself, though not always. For example, to install the external programs for get_iplayer in Debian 9+/Ubuntu 18.04+/Mint 19+:
 
 	apt install atomicparsley ffmpeg
 
