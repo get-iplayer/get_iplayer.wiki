@@ -22,7 +22,7 @@ Perl is part of the base system for most Linux/BSD distros.  If not, it will alm
 
 Perl modules required by get_iplayer should be available in the package repositories for your system.  However, the naming convention for packaged Perl modules differs between distros.  Generally speaking, a module's namespace separator ("::") is replaced by a hyphen, a prefix (and sometimes a suffix) are added, and the name is sometimes changed to lower case. The package names for the `LWP`, `LWP::Protocol::https`, `Mojolicious` and `XML::LibXML` modules in some different distros are:
 
-* DEB-based (e.g., Debian, Ubuntu): **libwww-perl** **liblwp-protocol-https-perl** **libmojolicious-perl** **libxml-libxml-perl**
+* DEB-based (e.g., Debian, Ubuntu, Mint): **libwww-perl** **liblwp-protocol-https-perl** **libmojolicious-perl** **libxml-libxml-perl**
 * RPM-based (e.g., Fedora, CentOS): **perl-libwww-perl** **perl-LWP-Protocol-https** **perl-Mojolicious** **perl-XML-LibXML**
 * Ports-based (e.g, OpenBSD, FreeBSD): **p5-libwww** **p5-LWP-Protocol-https** **p5-Mojolicious** **p5-XML-LibXML**
 * pacman-based (e.g., Arch Linux, Manjaro): **perl-libwww** **perl-lwp-protocol-https** **perl-mojolicious** (from [AUR](https://aur.archlinux.org/packages/perl-mojolicious/)) **perl-xml-libxml**
@@ -34,7 +34,7 @@ Users of Perl 5.22 and higher will also need to install the `CGI` module to use 
 * Ports-based (e.g, OpenBSD, FreeBSD): **p5-CGI**
 * pacman-based (e.g., Arch Linux, Manjaro): **perl-cgi**
 
-For example, to install the packages for get_iplayer in Debian with Perl 5.24:
+For example, to install the packages for get_iplayer in Debian 9+/Ubuntu 18.04+/Mint 19+:
 
     apt install libwww-perl liblwp-protocol-https-perl libmojolicious-perl libxml-libxml-perl libcgi-pm-perl
 
@@ -46,22 +46,26 @@ Note that the package for `LWP::Protocol::https` may be automatically installed 
 
 #### local::lib and missing Perl modules
 
-Some required Perl modules may not be installed with the above packages, and others such as Mojolicious may not be packaged for your distro, or may be obsolete. If so, you can create a local module library with [cpanminus](https://metacpan.org/pod/App::cpanminus) and the Perl [local::lib](https://metacpan.org/pod/local::lib) module. Your local library will contain just the additional Perl modules you need. Package names in some different distros are:
+Some required Perl modules may not be installed with the above packages, and others such as Mojolicious may not be packaged for your distro, or may be obsolete. If so, you can create a local module library with [cpanminus](https://metacpan.org/pod/App::cpanminus) and [local::lib](https://metacpan.org/pod/local::lib) and install Perl modules from [CPAN](https://www.cpan.org). Your local library will contain just the additional Perl modules you need. Package names in some different distros are:
 
-* DEB-based (e.g., Debian, Ubuntu): **cpanminus** **liblocal-lib-perl**
+* DEB-based (e.g., Debian, Ubuntu, Mint): **cpanminus** **liblocal-lib-perl**
 * RPM-based (e.g., Fedora, CentOS): **perl-App-cpanminus** **perl-local-lib**
 * Ports-based (e.g, OpenBSD, FreeBSD): **p5-App-cpanminus** **p5-local-lib**
 * pacman-based (e.g., Arch Linux, Manjaro): **perl-app-cpanminus** **perl-local-lib**
 
-For example, to install the packages in Debian with Perl 5.24:
+NOTE: Developer tools (gcc, make, etc.) will be required to install some Perl modules. Refer to your distro documentation for help installing those tools. For example, Debian/Ubuntu/Mint provides the "build-essential" package.
 
-    apt install cpanminus liblocal-lib-perl
+For example, to install the required packages in Debian 9+/Ubuntu 18.04+/Mint 19+:
+
+    apt install build-essential cpanminus liblocal-lib-perl
 
 Replace the command above with the appropriate package names and installation command for your system (e.g., `dnf install`, `yum install`, `pkg_add`, `pkg install`, `pacman -S`). If you are not logged in as root, you will need to preface installation commands with `sudo`. 
 
 If cpanminus and local::lib are not packaged for your system, you can install them under your home directory with:
 
 	wget -O- http://cpanmin.us | perl - -l ~/perl5 App::cpanminus local::lib
+
+Developer tools must be installed separately.
 
 Once cpanminus and local::lib are installed, configure your local module library in ~/perl5:
 
@@ -74,9 +78,15 @@ This example is for the bash shell. You may also prefer to initialise your envir
 
 From: <http://stackoverflow.com/questions/2980297/how-can-i-use-cpan-as-a-non-root-user>
 
-Once your local library is configured, you can install modules with `cpanm Module::Name [Module::Name ...]`. Before using your local library, make sure any missing modules are not available via the system package manager. You can install all get_iplayer dependencies in your local library, but it is often unnecessary.
+Once your local library is configured and developer tools are installed, you can install modules with `cpanm Module::Name [Module::Name ...]`. Before using your local library, make sure any missing modules are not available via the system package manager. You can install all get_iplayer dependencies in your local library, but often only a hybrid installation is necessary. 
 
-EXAMPLE: CentOS 7
+To install all get_iplayer dependencies in local library:
+
+    cpanm LWP LWP::Protocol:https XML::LibXML Mojolicious CGI
+
+NOTE: Do not preface the `cpanm` command with `sudo` since it is installing modules in your local library, which is inside your home directory.
+
+Example of hybrid installation: CentOS 7 
 
 If you are not logged in as root, you will need to preface your installation commands with `sudo`.
 
