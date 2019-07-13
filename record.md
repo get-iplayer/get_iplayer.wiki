@@ -17,7 +17,7 @@
 
 **NOTE: get_iplayer does not support downloading news/sport videos, other embedded media, archive sites, special collections, educational material, programme clips or any content other than whole episodes of programmes broadcast on BBC linear services within the previous 30 days, plus episodes of BBC Three programmes posted within the same period. It may be possible to download other content such as iPlayer box sets directly via PID or URL (see below), but such use is not supported.**
 
-In its simplest form, recording only requires you to add `--get` to your search command searches to record the matching programmes. You can also record single programs by PID or URL (see below).
+In its simplest form, recording only requires you to add `--get` to your search commands to record the matching programmes. You can also record single programs by PID or URL (see below).
 
 Record TV programme number 123 (index number from search results):
 
@@ -227,7 +227,7 @@ You can discover what versions of a programme are available by using the `--info
 
 <a name="recursive"></a>
 
-### Recursive (series/brand) recording
+### Recursive (full series/brand) recording
 
 PIDs can also reference brands or series as well as individual programme episodes. You can find the relevant PID in the brand/series home page URL. For example, the brand home page for Casualty is:
 
@@ -256,6 +256,10 @@ You can then pick out the PID(s) for the desired episode(s) and use them with `-
 Previously downloaded episodes can be excluded with `--hide`: 
 
     get_iplayer --pid=b006m8wd --pid-recursive --hide
+
+If a series contains a mix of TV and radio programmes, you can limit your downloads to only one programme type with `--pid-recursive-type`:
+
+    get_iplayer --pid b007r6vx --pid-recursive --pid-recursive-type=tv
 
 <a name="quality"></a>
 

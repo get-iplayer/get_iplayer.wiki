@@ -297,6 +297,9 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--pid-recursive-list**
 : If value of --pid is a series or brand PID, list available episodes but do not download. Implies --pid-recursive. Requires --pid.
 
+**--pid-recursive-type &lt;type&gt;**
+: Download only programmes of &lt;type&gt; (radio or tv) with --pid-recursive. Requires --pid-recursive.
+
 **--proxy, -p &lt;url&gt;**
 : Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 
@@ -319,7 +322,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
 
 **--url &lt;url&gt;,&lt;url&gt;,...**
-: Record the PIDs contained in the specified iPlayer episode URLs.
+: Record the PIDs contained in the specified iPlayer episode URLs. Alias for --pid.
 
 **--versions &lt;versions&gt;**
 : Version of programme to record. List is processed from left to right and first version found is downloaded.  Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
@@ -342,7 +345,13 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Download programme credits, if available.
 
 **--credits-only**
-: Only download programme credits (if available), not programme.
+: Only download programme credits, if available.
+
+**--cuesheet**
+: Create cue sheet (.cue file) for programme, if data available. Radio programmes only. Cue sheet will be very inaccurate and will required further editing. Cue sheet may require addition of UTF-8 BOM (byte-order mark) for some applications to identify encoding.
+
+**--cuesheet-only**
+: Only create cue sheet (.cue file) for programme, if data available. Radio programmes only.
 
 **--file-prefix &lt;format&gt;**
 : The filename prefix template (excluding dir and extension). Use substitution parameters in template (see docs for list). Default: &lt;name&gt; - &lt;episode&gt; &lt;pid&gt; &lt;version&gt;
@@ -351,7 +360,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : The maximum length for a file prefix.  Defaults to 240 to allow space within standard 256 limit.
 
 **--metadata**
-: Create metadata info file after recording.
+: Create metadata info file after recording. Valid values: generic,json. XML generated for &#39;generic&#39;, JSON for &#39;json&#39;. If no value specified, &#39;generic&#39; is used.
 
 **--metadata-only**
 : Create specified metadata info file without any recording or streaming.
@@ -384,10 +393,10 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Offset the subtitle timestamps by the specified number of milliseconds.  Requires --subtitles.
 
 **--subs-embed**
-: Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete. Requires --subtitles.
+: Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete. Requires --subtitles. Implies --subs-mono.
 
 **--subs-mono**
-: Create monochrome titles, with leading hyphen used to denote change of speaker. Requires --subtitles.
+: Create monochrome titles, with leading hyphen used to denote change of speaker. Requires --subtitles. Not required with --subs-embed.
 
 **--subs-raw**
 : Additionally save the raw subtitles file.  Requires --subtitles.
@@ -423,10 +432,10 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Download square version of thumbnail image.
 
 **--tracklist**
-: Download track list of music played in programme, if available. Track times and durations may be missing or incorrect.
+: Create track list of music played in programme, if data available. Track times and durations may be missing or incorrect.
 
 **--tracklist-only**
-: Only download track list of music played in programme (if available), not programme.
+: Only create track list of music played in programme, if data available.
 
 **--whitespace, -w**
 : Keep whitespace in file and directory names.  Default behaviour is to replace whitespace with underscores.
@@ -639,6 +648,9 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--purge-files**
 : Delete downloaded programmes more than 30 days old
 
+**--release-check**
+: Forces check for new release if used on command line. Checks for new release weekly if saved in preferences.
+
 **--throttle &lt;Mb/s&gt;**
 : Bandwidth limit (in Mb/s) for media file download. Default: unlimited. Synonym: --bw
 
@@ -665,7 +677,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.20, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.21, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

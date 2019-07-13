@@ -114,6 +114,7 @@
 |--pid-index|pidindex 1|Update (if necessary) and use programme index cache with --pid. Cache is not searched for programme by default with --pid. Synonym: --pid-refresh.
 |--pid-recursive|pidrecursive 1|Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
 |--pid-recursive-list|pidrecursivelist 1|If value of --pid is a series or brand PID, list available episodes but do not download. Implies --pid-recursive. Requires --pid.
+|--pid-recursive-type &lt;type&gt;|pidrecursivetype &lt;type&gt;|Download only programmes of &lt;type&gt; (radio or tv) with --pid-recursive. Requires --pid-recursive.
 |--proxy, -p &lt;url&gt;|proxy &lt;url&gt;|Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 |--radiomode &lt;mode&gt;,&lt;mode&gt;,...|radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlahigh,hlastd,hlsmed,hlalow. Shortcuts: best,better,good,worst,haf,hla,daf,hls,dash,high,std,med,low (default=hafhigh,hlahigh,dafhigh,hafstd,hlastd,dafstd,hafmed,hlamed,dafmed,haflow,hlalow,daflow).
 |--start &lt;secs&#124;hh:mm:ss&gt;|start &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
@@ -121,7 +122,7 @@
 |--subtitles-required|subsrequired 1|Do not download TV programme if subtitles are not available.
 |--test, -t|test 1|Test only - no recording (only shows search results with --pvr and --pid-recursive)
 |--tvmode &lt;mode&gt;,&lt;mode&gt;,...|tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
-|--url &lt;url&gt;,&lt;url&gt;,...|url &lt;url&gt;,&lt;url&gt;,...|Record the PIDs contained in the specified iPlayer episode URLs.
+|--url &lt;url&gt;,&lt;url&gt;,...|url &lt;url&gt;,&lt;url&gt;,...|Record the PIDs contained in the specified iPlayer episode URLs. Alias for --pid.
 |--versions &lt;versions&gt;|versionlist &lt;versions&gt;|Version of programme to record. List is processed from left to right and first version found is downloaded.  Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
 
 <a id="output-options"></a>
@@ -134,10 +135,12 @@
 |--command-radio &lt;command&gt;|commandradio &lt;command&gt;|User command to run after successful recording of radio programme. Use substitution parameters in command string (see docs for list). Overrides --command.
 |--command-tv &lt;command&gt;|commandtv &lt;command&gt;|User command to run after successful recording of TV programme. Use substitution parameters in command string (see docs for list). Overrides --command.
 |--credits|credits 1|Download programme credits, if available.
-|--credits-only|creditsonly 1|Only download programme credits (if available), not programme.
+|--credits-only|creditsonly 1|Only download programme credits, if available.
+|--cuesheet|cuesheet 1|Create cue sheet (.cue file) for programme, if data available. Radio programmes only. Cue sheet will be very inaccurate and will required further editing. Cue sheet may require addition of UTF-8 BOM (byte-order mark) for some applications to identify encoding.
+|--cuesheet-only|cuesheetonly 1|Only create cue sheet (.cue file) for programme, if data available. Radio programmes only.
 |--file-prefix &lt;format&gt;|fileprefix &lt;format&gt;|The filename prefix template (excluding dir and extension). Use substitution parameters in template (see docs for list). Default: &lt;name&gt; - &lt;episode&gt; &lt;pid&gt; &lt;version&gt;
 |--limitprefixlength &lt;length&gt;|limitprefixlength &lt;length&gt;|The maximum length for a file prefix.  Defaults to 240 to allow space within standard 256 limit.
-|--metadata|metadata|Create metadata info file after recording.
+|--metadata|metadata|Create metadata info file after recording. Valid values: generic,json. XML generated for &#39;generic&#39;, JSON for &#39;json&#39;. If no value specified, &#39;generic&#39; is used.
 |--metadata-only|metadataonly 1|Create specified metadata info file without any recording or streaming.
 |--no-metadata|nometadata 1|Do not create metadata info file after recording (overrides --metadata).
 |--no-sanitise|nosanitise 1|Do not sanitise output file and directory names. Implies --whitespace. Invalid characters for Windows (&quot;*:&lt;&gt;?&#124;) and macOS (:) will be removed.
@@ -148,8 +151,8 @@
 |--subdir, -s|subdir 1|Save recorded files into subdirectory of output directory.  Default: same name as programme (see --subdir-format).
 |--subdir-format &lt;format&gt;|subdirformat &lt;format&gt;|The format to be used for subdirectory naming.  Use substitution parameters in format string (see docs for list).
 |--suboffset &lt;offset&gt;|suboffset &lt;offset&gt;|Offset the subtitle timestamps by the specified number of milliseconds.  Requires --subtitles.
-|--subs-embed|subsembed 1|Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete. Requires --subtitles.
-|--subs-mono|subsmono 1|Create monochrome titles, with leading hyphen used to denote change of speaker. Requires --subtitles.
+|--subs-embed|subsembed 1|Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete. Requires --subtitles. Implies --subs-mono.
+|--subs-mono|subsmono 1|Create monochrome titles, with leading hyphen used to denote change of speaker. Requires --subtitles. Not required with --subs-embed.
 |--subs-raw|subsraw 1|Additionally save the raw subtitles file.  Requires --subtitles.
 |--subtitles|subtitles 1|Download subtitles into srt/SubRip format if available and supported
 |--subtitles-only|subsonly 1|Only download the subtitles, not the programme
@@ -161,8 +164,8 @@
 |--thumbnail-series|thumbseries 1|Force use of series/brand thumbnail (series preferred) instead of episode thumbnail
 |--thumbnail-size &lt;width&gt;|thumbsize &lt;width&gt;|Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Invalid values will be mapped to nearest available. Default: 192
 |--thumbnail-square|thumbsquare 1|Download square version of thumbnail image.
-|--tracklist|tracklist 1|Download track list of music played in programme, if available. Track times and durations may be missing or incorrect.
-|--tracklist-only|tracklistonly 1|Only download track list of music played in programme (if available), not programme.
+|--tracklist|tracklist 1|Create track list of music played in programme, if data available. Track times and durations may be missing or incorrect.
+|--tracklist-only|tracklistonly 1|Only create track list of music played in programme, if data available.
 |--whitespace, -w|whitespace 1|Keep whitespace in file and directory names.  Default behaviour is to replace whitespace with underscores.
 
 <a id="pvr-options"></a>
@@ -260,6 +263,7 @@
 |--encoding-locale-fs &lt;name&gt;||Character encoding used to encode file and directory names.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
 |--index-maxconn &lt;number&gt;|indexmaxconn &lt;number&gt;|Maximum number of connections to use for concurrent programme indexing.  Default: 5 Min: 1 Max: 10
 |--purge-files||Delete downloaded programmes more than 30 days old
+|--release-check|releasecheck 1|Forces check for new release if used on command line. Checks for new release weekly if saved in preferences.
 |--throttle &lt;Mb/s&gt;|throttle &lt;Mb/s&gt;|Bandwidth limit (in Mb/s) for media file download. Default: unlimited. Synonym: --bw
 |--trim-history &lt;# days to retain&gt;|trimhistory &lt;# days to retain&gt;|Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history
 

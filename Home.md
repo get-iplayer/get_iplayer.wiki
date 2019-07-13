@@ -8,11 +8,9 @@
 
 [FAQ list](faq)
 
-[Tutorials](https://squarepenguin.co.uk/guides)
+[Tutorials](https://squarepenguin.co.uk/guides) (external site)
 
-[Support forums](https://squarepenguin.co.uk/forums)
-
-* All bug reports and feature requests should go to the support forums
+[Support](https://squarepenguin.co.uk/forums) (external site)
 
 [Contribute](contribute)
 

@@ -50,8 +50,9 @@ A limited subset of substitution parameters (corresponding to fields in programm
     <sebcastdate>      = date portion of <sebcast> in YYYYMMDD format
     <sebcasttime>      = time portion of <sebcast> in hhmm format
     <senum>            = series and episode numbers in s##e## format (may be absent)
-    <senumx>            = series and episode numbers in ##x## format (may be absent)
+    <senumx>           = series and episode numbers in ##x## format (may be absent)
     <sesort>           = <senum> if present, else <sebcast>
+    <sesortx>          = <senumx> if present, else <sebcast>
     <series>           = series title (may be absent)
     <seriesnum>(*)     = series number
     <subsfile>         = full path of downloaded subtitles file [SRT] (if requested)

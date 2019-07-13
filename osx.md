@@ -108,7 +108,7 @@ Notes:
 
 ### Application launchers
 
-As a convenience, application launchers may be found /Applications/get_iplayer:
+As a convenience, application launchers may be found in /Applications/get_iplayer:
 
 - get_iplayer
 - Web PVR Manager
@@ -143,9 +143,13 @@ The provided versions of AtomicParsley and ffmpeg are only available while get_i
 
 ### Upgrading
 
-Check for updates with `/Applications/get_iplayer/Update/Check for Update`, or use the following URL: 
+Check for new releases with `/Applications/get_iplayer/Check for Update`, or use the following URL: 
 
 <https://github.com/get-iplayer/get_iplayer_macos/releases>
+
+You can also check for new releases from the command line:
+
+    get_iplayer --release-check
 
 Updates can also be tracked with a feed from the GitHub repository:
 

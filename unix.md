@@ -196,9 +196,13 @@ Builds are for Linux on Intel only. No Raspberry Pi version available (use [get_
 
 ### Upgrading
 
-Check for updates at the following URL: 
+Check for new releases at the following URL: 
 
 <https://github.com/get-iplayer/get_iplayer/releases>
+
+You can also check for new releases from the command line:
+
+    get_iplayer --release-check
 
 Updates can also be tracked with a feed from the GitHub repository:
 

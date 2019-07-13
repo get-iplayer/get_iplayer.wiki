@@ -8,6 +8,7 @@
 * [Metadata files](#metafile)
 * [Thumbnail images](#thumb)
 * [Track lists](#tracklist)
+* [Cue sheets](#cuesheet)
 * [Programme credits](#credits)
 * [Update multiple files](#multiple)
 * [Media stream info](#stream)
@@ -39,6 +40,16 @@ Save the metadata after a successful download into an XML file in the output dir
 Save **only** the metadata for a programme into an XML file (but don't record the programme). This is useful if you forgot to download the metadata when recording.
 
     get_iplayer --metadata-only 123
+
+Save the metadata after a successful download into a JSON file in the output directory:
+
+    get_iplayer --metadata=json --get 123
+
+Save **only** the metadata for a programme into a JSON file (but don't record the programme). This is useful if you forgot to download the metadata when recording.
+
+    get_iplayer --metadata=json --metadata-only 123
+
+See **[Custom Commands](custcmd#metadata)** for examples of using metadata files during post-processing.
 
 <a name="thumb"></a>
 
@@ -75,11 +86,31 @@ Use the `--tracklist` or `--tracklist-only` option to download music track lists
 Track lists are generally available for radio music programmes, but may exist for some TV programmes, such as Top of the Pops. The track list is downloaded to a plain text `.tracks.txt` file in your output directory. 
 
 - Where available, track timings are included. Track timing data is usually only available for music programmes on national radio stations. The track timing data also may be incorrect at source. 
-- When track timing data is available and `--start` and `--stop` are used, all tracks are included in the list, but only tracks between `--start` and `--stop` will have timings.
+- When track timing data is available and `--start` and `--stop` are used with `--tracklist`, all tracks are included in the list, but only tracks between `--start` and `--stop` will have timings. With `--tracklist-only`, all tracks and timings are included.
+
+<a name="cuesheet"></a>
+
+### Cue sheets
+
+Use the `--cuesheet` or `--cuesheet-only` option to download music track information in the form of a [cue sheet](https://en.wikipedia.org/wiki/Cue_sheet_(computing)) (.cue file).
+
+    get_iplayer --cuesheet --get 123
+
+    get_iplayer --cusheet-only 123
+
+
+- Applies to radio programmes only. Only useful with radio programmes that publish track lists on BBC site.
+- Cue sheets are inaccurate since track timing data is often wrong. You must correct cue sheets as needed if you use them to play back or edit downloaded programmes.
+- Makes no attempt to identify track ends or air breaks between tracks. You must set track end times manually when editing downloaded programmes.
+- You will need to add a UTF-8 BOM (byte order mark) to cue sheets so that non-ASCII characters are displayed properly in some applications, e.g., foobar2000. This can be done with any capable text editor, or in the Notepad "Save" dialog with Encoding = "UTF-8 with BOM" (Windows 10) or Encoding = "UTF-8" (Windows 7). 
+- When `--start` and `--stop` are used with `--cuesheet`, the cue sheet only includes track entries between `--start` and `--stop`. With `--cuesheet-only`, all track entries are included.
+
+<a name="credits"></a>
 
 ### Programme credits
 
 Use the `--credits` or `--credits-only` option to download programme credits. 
+
     get_iplayer --credits --get 123
 
     get_iplayer --credits-only 123

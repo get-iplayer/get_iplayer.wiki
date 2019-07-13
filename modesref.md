@@ -134,7 +134,7 @@ Below are representative values for recordings made with each of the TV recordin
 |**dvflow**|MPEG-DASH|H.264|512 x 288|25|413 kbps|AAC|96 kbps|518 kbps
 |**hlshd**|HLS|H.264|1280 x 720|25|2280 kbps|AAC|96 kbps|2379 kbps
 
-(*)Audio bit rate depends on whether or not `--hls-lq-audio` option is used.
+(*)Audio bit rate depends on available streams and whether or not `--hls-lq-audio` option is used.
 
 <a name="radio-modes"></a>
 

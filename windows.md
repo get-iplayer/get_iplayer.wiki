@@ -15,7 +15,7 @@
 
 ### Before you begin
 
-- Windows 7 is the minimum version supported by the get_iplayer developer - **Windows XP and Vista are not supported**. get_iplayer may install and run on Windows XP or Vista without problem, but you must test it yourself.
+- Windows 7 is the minimum version supported by the get_iplayer developers - **Windows XP and Vista are not supported**. get_iplayer may install and run on Windows XP or Vista without problem, but you must test it yourself.
 - Windows 7 is the minimum version required by the bundled version of ffmpeg. ffmpeg is required to convert downloaded files to MP4 and to add metadata tags. You must install a compatible version of ffmpeg (typically in `C:\Program Files\get_iplayer\utils` or `C:\Program Files (x86)\get_iplayer\utils`) in order to use get_iplayer on Windows XP or Vista.
 
 <a name="installer"></a>
@@ -98,9 +98,13 @@ The scheduler is installed along with the CLI.
 
 ### Upgrading
 
-Check for updates with `get_iplayer -> Update -> Check for Update` on the Start Menu, or use the following URL: 
+Check for new releases with `get_iplayer -> Check for Update` on the Start Menu, or use the following URL: 
 
 <https://github.com/get-iplayer/get_iplayer_win32/releases>
+
+You can also check for new releases from the command line:
+
+    get_iplayer --release-check
 
 Updates can also be tracked with a feed from the GitHub repository:
 
@@ -112,4 +116,4 @@ Upgrade to future releases by downloading the latest installer package and runni
 
 ### Uninstalling
 
-To uninstall get_iplayer, go to `get_iplayer -> Uninstall` on the Start Menu. You can also uninstall get_iplayer from Control Panel.
+To uninstall get_iplayer, go to `get_iplayer -> Uninstall get_iplayer` on the Start Menu. You can also uninstall get_iplayer from the Windows Control Panel.

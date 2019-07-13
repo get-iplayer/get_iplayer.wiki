@@ -38,6 +38,10 @@ Require that subtitles are available in order to download a programme:
 
 If multiple programme versions are available, those without subtitles will be skipped.
 
+If you always to download subtitles when available, add the option to your preferences:
+
+    get_iplayer --prefs-add --subtitles
+
 <a name="raw"></a>
 
 ### Raw subtitles
@@ -52,15 +56,18 @@ The TTML file will have a `.ttml` extension.
 
 ### Subtitle colours
 
-get_iplayer places `<font>` tags in SRT output to retain the subtitle colours in the TTML original. If your media player cannot use `<font>` tags in SRT files, or you don't like colour subtitles, use `--subs-mono` to produce monochrome subtitles. You can configure get_iplayer to always produce monochrome subtitles with:
+get_iplayer places `<font>` tags in SRT output to retain the subtitle colours in the TTML original. If your media player cannot use `<font>` tags in SRT files, or you don't like colour subtitles, use `--subs-mono` to produce monochrome subtitles with leading hyphens to denote changes of speaker. You can configure get_iplayer to always produce monochrome subtitles with:
 
-    get_iplayer --prefs-add --subs-mono
+    get_iplayer --prefs-add --subtitles --subs-mono
 
 <a name="embed"></a>
 
 ### Embedded soft subtitles
 
-Use the `--subs-embed` option to embed soft subtitles in the MP4 output file. Embedded subtitles can be used by iTunes, Apple TV, and some other media players that do not support external `.srt` files. The normal `.srt` files are still created.
+Use the `--subs-embed` option to embed soft subtitles in the MP4 output file. Embedded subtitles can be used by iTunes, Apple TV, and some other media players that do not support external `.srt` files. The external `.srt` files are still created. You can configure get_iplayer to embed subtitles with:
 
+    get_iplayer --prefs-add --subtitles --subs-embed
+
+- `--subs-embed` implies `--subs-mono`, so the external `.srt` files are formatted the same as the embedded subtitles. If you you add `--subs-embed` to your preferences as shown above, you do not need to add `--subs-mono` as well.
+- If you normally use `--subs-embed` but wish to create external `.srt` files with colour subtitles, use `--subtitles-only --no-subs-embed --no-subs-mono --overwrite` to re-download subtitles and replace the `.srt` files with the default colour subtitles.
 - Embedding is done by ffmpeg when converting the raw download to MP4, so there is a possibility that problems with the subtitles may prevent the MP4 conversion from completing. 
-- Colours likely will be ignored in embedded subtitles, so you may wish to use `--subs-mono`.

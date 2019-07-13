@@ -113,7 +113,7 @@ Windows:
 
 ### Metadata examples
 
-#### Create a Kodi `.nfo` file for a TV or radio programme:
+#### Create a Kodi `.nfo` file for a TV or radio programme with XML metadata:
 
 You can use [XSLT](https://en.wikipedia.org/wiki/XSLT) to transform the XML metadata file for a programme into a `.nfo` file.
 
@@ -129,7 +129,7 @@ Windows (with [xmlstarlet](http://xmlstar.sourceforge.net)):
 
     get_iplayer --get 123 --metadata --command="xml tr \"c:\path\to\nfo.xsl\" \""<dir>\<fileprefix>".xml\" > \""<dir>\<fileprefix>.nfo"\""
 
-where `nfo.xsl` is:
+where `nfo.xsl` contains:
 
     <?xml version="1.0"?>
     <xsl:stylesheet version="1.0"
@@ -147,8 +147,35 @@ where `nfo.xsl` is:
         <plot><xsl:value-of select="gip:desclong"/></plot>
         <season><xsl:value-of select="gip:seriesnum"/></season>
         <studio><xsl:value-of select="gip:channel"/></studio>
-        <title><xsl:value-of select="gip:episodeshort"/></title>
         <thumb><xsl:value-of select="gip:thumbnail"/></thumb>
+        <title><xsl:value-of select="gip:episodeshort"/></title>
     </episodedetails>
     </xsl:template>
     </xsl:stylesheet>
+
+#### Create a Kodi `.nfo` file for a TV or radio programme with JSON metadata:
+
+You can use [jq](https://stedolan.github.io/jq/) to transform the JSON metadata file for a programme into a `.nfo` file.
+
+Unix/macOS:
+
+    get_iplayer --get 123 --metadata=json --command='jq -f "/path/to/nfo.jq" -n -r -S --slurpfile meta "<dir>/<fileprefix>.json" > "<dir>/<fileprefix>.nfo"'
+
+Windows:
+
+    get_iplayer --get 123 --metadata=json --command="jq -f \"c:\path\to\nfo.jq\" -n -r -S --slurpfile meta \""<dir>\<fileprefix>.json"\" > \""<dir>\<fileprefix>.nfo"\""
+
+where `nfo.jq` contains:
+
+	"<?xml version=\"1.0\"?>
+	<episodedetails>
+	    <aired>\($meta[0].firstbcastdate)</aired>
+	    <episode>\($meta[0].episodenum)</episode>
+	    <genre>\($meta[0].category)</genre>
+	    <id>\($meta[0].pid)</id>
+	    <plot>\($meta[0].desclong)</plot>
+	    <season>\($meta[0].seriesnum)</season>
+	    <studio>\($meta[0].channel)</studio>
+	    <thumb>\($meta[0].thumbnail)</thumb>
+	    <title>\($meta[0].episodeshort)</title>
+	</episodedetails>"
