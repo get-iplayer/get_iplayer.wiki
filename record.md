@@ -261,6 +261,8 @@ If a series contains a mix of TV and radio programmes, you can limit your downlo
 
     get_iplayer --pid b007r6vx --pid-recursive --pid-recursive-type=tv
 
+Option value is not reflected in listings from `--pid-recursive-list`, nor is it applied when only downloading auxiliary resources (e.g., `--subtitles-only`).
+
 <a name="quality"></a>
 
 ### Configuring recording quality
