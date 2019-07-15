@@ -10,7 +10,7 @@
 
 [Tutorials](https://squarepenguin.co.uk/guides) (external site)
 
-[Support](https://squarepenguin.co.uk/forums) (external site)
+[Forums](https://squarepenguin.co.uk/forums) (external site)
 
 [Contribute](contribute)
 
