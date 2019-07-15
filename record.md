@@ -9,6 +9,7 @@
 * [Prevent recording a programme](#prevent)
 * [Recording alternate versions (incl. audiodescribed, signed)](#versions)
 * [Recording an entire series/brand](#recursive)
+* [Recording only part of a programme](#startstop)
 * [Configuring recording quality](#quality)
 
 <a name="basics"></a>
@@ -262,6 +263,17 @@ If a series contains a mix of TV and radio programmes, you can limit your downlo
     get_iplayer --pid b007r6vx --pid-recursive --pid-recursive-type=tv
 
 Option value is not reflected in listings from `--pid-recursive-list`, nor is it applied when only downloading auxiliary resources (e.g., `--metadata-only`).
+
+<a name="startstop"></a>
+
+### Recording only part of a programme
+
+Use `--start` and `--stop` options to record only part of a programme. The values of `--start` and `--stop` can be expressed in seconds or in hh:mm:ss format:
+
+    get_iplayer --get 123 --start=00:15:30 --stop=01:30:45
+    get_iplayer --get 123 --start=930 --stop=5445
+
+You can use `--start` without `--stop`, and vice versa.
 
 <a name="quality"></a>
 
