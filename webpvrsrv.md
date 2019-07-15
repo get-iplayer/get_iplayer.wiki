@@ -14,14 +14,18 @@ The world's most insecure web-based PVR manager for get_iplayer
 
 ### Run with standalone web server
 
-* By default this will run as the user you start the script with
-* Start with:
+* By default this will run as the logged-in user
+* On Linux start with:
 
-        get_iplayer.cgi -p 1935 [-g /path/to/get_iplayer] [-l 127.0.0.1] [--ffmpeg /path/to/ffmpeg]
+        get_iplayer.cgi -p 1935 [-l 127.0.0.1] [-g /path/to/get_iplayer] [--ffmpeg /path/to/ffmpeg]
+
+* On macOS start with:
+
+        get_iplayer_cgi -p 1935 [-l 127.0.0.1] [-g /path/to/get_iplayer] [--ffmpeg /path/to/ffmpeg]
 
 * On Win32 start with:
 
-        get_iplayer.cgi.cmd -p 1935 [-g \path\to\get_iplayer] [-l 127.0.0.1] [--ffmpeg \path\to\ffmpeg]
+        get_iplayer_cgi.cmd -p 1935 [-l 127.0.0.1] [-g \path\to\get_iplayer] [--ffmpeg \path\to\ffmpeg]
 
 * Access using: http://127.0.0.1:1935
 
