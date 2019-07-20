@@ -1,6 +1,6 @@
 ## get_iplayer Known Issues
 
-**v3.21:** When using `--pid-recursive` to download 2019 Proms programmes, the programme names in the episode list have a string "listeniplayerrecommend" appended. This is due to a flaw in scraping the related pages in the iPlayer site. The appended string can be ignored. It should not appear in the file name or in the metadata tags for a Proms programme. 
+**v3.21:** When using `--pid-recursive` to download 2019 Proms programmes, the programme names in the episode list have a string "listeniplayerrecommend" appended, as shown below. This is due to a flaw in scraping the related pages in the iPlayer site. The appended string can be ignored. It should not appear in the file name or in the metadata tags for a Proms programme. 
 
 ```
 Episodes:
