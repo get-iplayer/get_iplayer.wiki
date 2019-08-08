@@ -166,4 +166,4 @@ The [WPM Server README](webpvrsrv) gives examples.
 
 ## CGI Deployment
 
-The [WPM Server README](webpvrsrv) contains instructions. **NOTE: CGI installation is unsupported.**
+The [WPM Server README](webpvrsrv) contains instructions. **NOTE: Web server deployment - CGI or otherwise - is not supported.**
