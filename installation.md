@@ -58,6 +58,6 @@ get_iplayer employs external programs to convert and tag media files:
 
 get_iplayer will run without these external programs, but downloaded files will be left in their raw streaming formats and metadata tags will not be created.
 
-#### Web server deployment
+#### Web server deployment not supported
 
-**NOTE: Web server deployment of either get_iplayer or Web PVR Manager is not supported.**
+**NOTE: Web server deployment is not supported for get_iplayer or Web PVR Manager.**
