@@ -57,3 +57,7 @@ get_iplayer employs external programs to convert and tag media files:
 - [ffmpeg](http://ffmpeg.org) - Converts MPEG-DASH and MPEG-TS files to MP4 and M4A.
 
 get_iplayer will run without these external programs, but downloaded files will be left in their raw streaming formats and metadata tags will not be created.
+
+#### Web server deployment
+
+**NOTE: Web server deployment of both get_iplayer and Web PVR Manager is not supported.**
