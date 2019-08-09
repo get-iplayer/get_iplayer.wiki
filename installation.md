@@ -60,4 +60,4 @@ get_iplayer will run without these external programs, but downloaded files will 
 
 #### Web server deployment
 
-**NOTE: Web server deployment of both get_iplayer and Web PVR Manager is not supported.**
+**NOTE: Web server deployment of either get_iplayer or Web PVR Manager is not supported.**
