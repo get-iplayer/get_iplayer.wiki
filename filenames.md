@@ -21,6 +21,8 @@ Use an alternate output directory for all programmes:
 
     get_iplayer --get 123 --output="/home/user/recordings/"
 
+You can also use the `GETIPLAYER_OUTPUT` environment variable instead of `--output`.
+
 Use different output directories for radio and TV programmes:
 
     get_iplayer --get 123 --outputradio="/home/user/recordings-radio/"
