@@ -12,13 +12,13 @@
 
 ### User preferences
 
-All user-level preferences and application data (download history, cache files, PVR searches, presets) are stored in your profile directory (`$HOME/.get_iplayer` or `%USERPROFILE%\.get_iplayer` in Windows). Default user preferences are saved in a file named "options" (`$HOME/.get_iplayer/options` or `%USERPROFILE%\.get_iplayer\options` in Windows). You can specify an alternate profile directory at runtime with the `--profile-dir` option. However, the `--profile-dir` option itself cannot be saved in your preferences. In order to permanently configure an alternate profile directory, use the `GETIPLAYER_PROFILE` environment variable in your shell to specify its full path.
+All user-level preferences and application data (download history, cache files, PVR searches, presets) are stored in your profile directory (`$HOME/.get_iplayer` or `%USERPROFILE%\.get_iplayer` in Windows). Default user preferences are saved in a file named "options" (`$HOME/.get_iplayer/options` or `%USERPROFILE%\.get_iplayer\options` in Windows). You can specify an alternate profile directory at runtime with the `--profile-dir` option. However, the `--profile-dir` option itself cannot be saved in your preferences. In order to permanently configure an alternate profile directory, use the `GETIPLAYER_PROFILE` environment variable to specify its full path.
 
 <a name="system"></a>
 
 ### System defaults
 
-System-wide defaults for all users can be added to `/etc/get_iplayer/options` on Unix/macOS and `%ALLUSERSPROFILE%\get_iplayer\options` in Windows. You may also use the `GETIPLAYER_DEFAULTS` environment variable in your shell to specify the full path to a custom system options file. You are extremely unlikely to need this facility unless you are packaging get_iplayer for an unusual Linux/BSD configuration.
+System-wide defaults for all users can be added to `/etc/get_iplayer/options` on Unix/macOS and `%ALLUSERSPROFILE%\get_iplayer\options` in Windows. You may also use the `GETIPLAYER_DEFAULTS` environment variable to specify the full path to a custom system options file. You are extremely unlikely to need this facility unless you are packaging get_iplayer for an unusual Linux/BSD configuration.
 
 <a name="format"></a>
 
