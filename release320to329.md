@@ -1,8 +1,29 @@
 ## get_iplayer 3.20 - 3.29 Release Notes
 
+[get_iplayer 3.22](#release322) - 2019-08-19
+
 [get_iplayer 3.21](#release321) - 2019-07-14
 
 [get_iplayer 3.20](#release320) - 2019-02-25
+
+<a name="release322"/>
+
+## get_iplayer 3.22 Release Notes
+
+## Changes in 3.22
+
+- Fixed schedule page parsing used for cache updates. This was broken by BBC changes.
+- get_iplayer now recognises previously-unknown programme versions (e.g., "legal") when the "default" pseudo-version is specified in the value of the `--versionlist` option. 
+- The `--pid-recursive-type` option is now applied when only downloading auxiliary resources (e.g., `--subtitles-only`).
+- Fixed programme title extraction with `--pid-recursive` to prevent unwanted extra text being appended to title in episode listing (e.g., for Proms programmes).
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release321"/>
 
@@ -33,7 +54,6 @@
 - Fixed a bug that caused the channel name to be tagged as "BBC iPlayer" when downloading individual programmes with `--pid`.
 - Fixed a bug that caused downloads to fail when using default settings if the only available version of a radio programme was "podcastX" (where X = 2,3,...).
 
-
 ## Installation
 
 See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
@@ -41,6 +61,7 @@ See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
 ## Documentation
 
 See: <https://github.com/get-iplayer/get_iplayer/wiki>
+
 <a name="release320"/>
 
 ## get_iplayer 3.20 Release Notes
