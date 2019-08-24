@@ -6,8 +6,6 @@
 
 [get_iplayer 3.20](#release320) - 2019-02-25
 
-**EDIT: This is a reminder that support for Windows XP and Vista was dropped over 3 years ago**. From 3.21.0, the Windows installer can no longer be launched on Windows XP. get_iplayer can run on Windows XP and Vista, but you must figure out how to install and configure it yourself. Do not request support for installing or using get_iplayer on either Windows XP or Vista.
-
 <a name="release322"/>
 
 ## get_iplayer 3.22 Release Notes
@@ -18,6 +16,8 @@
 - get_iplayer now recognises previously-unknown programme versions (e.g., "legal") when the "default" pseudo-version is specified in the value of the `--versionlist` option. 
 - The `--pid-recursive-type` option is now applied when only downloading auxiliary resources (e.g., `--subtitles-only`).
 - Fixed programme title extraction with `--pid-recursive` to prevent unwanted extra text being appended to title in episode listing (e.g., for Proms programmes).
+
+**EDIT: This is a reminder that support for Windows XP and Vista was dropped over 3 years ago**. From 3.21.0, the Windows installer can no longer be launched on Windows XP. get_iplayer can run on Windows XP and Vista, but you must figure out how to install and configure it yourself. Do not request support for installing or using get_iplayer on either Windows XP or Vista.
 
 ## Installation
 
