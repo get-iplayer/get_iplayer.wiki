@@ -77,7 +77,7 @@ Once your local library is configured and developer tools are installed, you can
 
 To install all get_iplayer dependencies in local library:
 
-    cpanm LWP LWP::Protocol:https XML::LibXML Mojolicious CGI
+    cpanm LWP LWP::Protocol::https XML::LibXML Mojolicious CGI
 
 **NOTE**: Do not preface the `cpanm` command with `sudo` since it is installing modules in your local library, which is inside your home directory.
 
