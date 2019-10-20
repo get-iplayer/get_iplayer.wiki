@@ -38,6 +38,8 @@ The key and value are separated by a space. The option key is the option name wi
 
 For option values that contain white space, do not wrap the values with quotes. This is particularly true for option values that represent full or partial file paths (e.g., `output` or `fileprefix`). You almost certainly don't want wrapping quotes to appear in the final file path.
 
+Comment lines in options files with a leading hash character (**#**).
+
 <a name="options"></a>
 
 ### Working with options
