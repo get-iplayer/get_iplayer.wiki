@@ -252,9 +252,6 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--hash**
 : Show recording progress as hashes
 
-**--hls-lq-audio**
-: Use default lower-quality audio for &#39;hvf&#39; modes (TV only). Instead of 320k audio, output file will contain 128k or 96k audio, depending on the stream downloaded.
-
 **--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
 : Comma-separated list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
 
@@ -374,10 +371,10 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--output, -o &lt;dir&gt;**
 : Recording output directory
 
-**--outputradio &lt;dir&gt;**
+**--output-radio &lt;dir&gt;**
 : Output directory for radio recordings (overrides --output)
 
-**--outputtv &lt;dir&gt;**
+**--output-tv &lt;dir&gt;**
 : Output directory for tv recordings (overrides --output)
 
 **--raw**
@@ -677,7 +674,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.22, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.23, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

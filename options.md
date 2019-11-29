@@ -99,7 +99,6 @@
 |--fps25|fps25 1|Use only 25fps streams for TV programmes (HD video not available).
 |--get, -g||Start recording matching programmes. Search terms required.
 |--hash|hash 1|Show recording progress as hashes
-|--hls-lq-audio|hlslqaudio 1|Use default lower-quality audio for &#39;hvf&#39; modes (TV only). Instead of 320k audio, output file will contain 128k or 96k audio, depending on the stream downloaded.
 |--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|includesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
 |--log-progress|logprogress 1|Force HLS/DASH download progress display to be captured when screen output is redirected to file.  Progress display is normally omitted unless writing to terminal.
 |--mark-downloaded||Mark programmes in search results or specified with --pid/--url as downloaded by inserting records in download history.
@@ -145,8 +144,8 @@
 |--no-metadata|nometadata 1|Do not create metadata info file after recording (overrides --metadata).
 |--no-sanitise|nosanitise 1|Do not sanitise output file and directory names. Implies --whitespace. Invalid characters for Windows (&quot;*:&lt;&gt;?&#124;) and macOS (:) will be removed.
 |--output, -o &lt;dir&gt;|output &lt;dir&gt;|Recording output directory
-|--outputradio &lt;dir&gt;|outputradio &lt;dir&gt;|Output directory for radio recordings (overrides --output)
-|--outputtv &lt;dir&gt;|outputtv &lt;dir&gt;|Output directory for tv recordings (overrides --output)
+|--output-radio &lt;dir&gt;|outputradio &lt;dir&gt;|Output directory for radio recordings (overrides --output)
+|--output-tv &lt;dir&gt;|outputtv &lt;dir&gt;|Output directory for tv recordings (overrides --output)
 |--raw|raw 1|Don&#39;t remux or change the recording in any way.  Saves output file in native container format (HLS-&gt;MPEG-TS, DASH-&gt;MP4)
 |--subdir, -s|subdir 1|Save recorded files into subdirectory of output directory.  Default: same name as programme (see --subdir-format).
 |--subdir-format &lt;format&gt;|subdirformat &lt;format&gt;|The format to be used for subdirectory naming.  Use substitution parameters in format string (see docs for list).

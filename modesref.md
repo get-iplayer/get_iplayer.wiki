@@ -120,12 +120,12 @@ Below are representative values for recordings made with each of the TV recordin
 
 |Recording Mode|Stream Format|Video Codec|Video Size|Video FPS|Video Bit Rate|Audio Codec|Audio Bit Rate|Overall Bit Rate
 |--------------|-------------|-----------|----------------|----------------|-------------|-----------|-------------|---------------
-|**hvfhd**|HLS|H.264|1280 x 720|**50**|4852 kbps|AAC|320 or 128 kbps(*)|4991 kbps
-|**hvfsd**|HLS|H.264|960 x 540|**50**|2648 kbps|AAC|320 or 128 kbps(*)|2787 kbps
-|**hvfxsd**|HLS|H.264|960 x 540|25|1542 kbps|AAC|320 or 96 kbps(*)|1646 kbps
-|**hvfhigh**|HLS|H.264|704 x 396|**50**|1481 kbps|AAC|320 or 128 kbps(*)|1604 kbps
-|**hvfxhigh**|HLS|H.264|704 x 396|25|810 kbps|AAC|320 or 96 kbps(*)|914 kbps
-|**hvflow**|HLS|H.264|512 x 288|25|413 kbps|AAC|320 or 96 kbps(*)|518 kbps
+|**hvfhd**|HLS|H.264|1280 x 720|**50**|4852 kbps|AAC|128 kbps|4991 kbps
+|**hvfsd**|HLS|H.264|960 x 540|**50**|2648 kbps|AAC|128 kbps|2787 kbps
+|**hvfxsd**|HLS|H.264|960 x 540|25|1542 kbps|AAC|96 kbps|1646 kbps
+|**hvfhigh**|HLS|H.264|704 x 396|**50**|1481 kbps|AAC|128 kbps|1604 kbps
+|**hvfxhigh**|HLS|H.264|704 x 396|25|810 kbps|AAC|96 kbps|914 kbps
+|**hvflow**|HLS|H.264|512 x 288|25|413 kbps|AAC|96 kbps|518 kbps
 |**dvfhd**|MPEG-DASH|H.264|1280 x 720|**50**|4852 kbps|AAC|128 kbps|4991 kbps
 |**dvfsd**|MPEG-DASH|H.264|960 x 540|**50**|2648 kbps|AAC|128 kbps|2787 kbps
 |**dvfxsd**|MPEG-DASH|H.264|960 x 540|25|1542 kbps|AAC|96 kbps|1646 kbps
@@ -133,8 +133,6 @@ Below are representative values for recordings made with each of the TV recordin
 |**dvfxhigh**|MPEG-DASH|H.264|704 x 396|25|810 kbps|AAC|96 kbps|914 kbps
 |**dvflow**|MPEG-DASH|H.264|512 x 288|25|413 kbps|AAC|96 kbps|518 kbps
 |**hlshd**|HLS|H.264|1280 x 720|25|2280 kbps|AAC|96 kbps|2379 kbps
-
-(*)Audio bit rate depends on available streams and whether or not `--hls-lq-audio` option is used.
 
 <a name="radio-modes"></a>
 
@@ -144,11 +142,11 @@ Below are representative values for recordings made with each of the radio recor
 
 |Recording Mode|Stream Format|Audio Codec|Audio Bit Rate|Notes
 |--------------|-------------|-----------|-------------|-----
-|**hafhigh**|HLS|AAC|320 kbps|UK only
+|**hafhigh**|HLS|AAC|320 kbps|UK only (obsolete)
 |**hafstd**|HLS|AAC|128 kbps|UK only
-|**hafmed**|HLS|AAC|96 kbps|UK and Intl
+|**hafmed**|HLS|AAC|96 kbps|UK and Intl (obsolete)
 |**haflow**|HLS|AAC|48 kbps|UK and Intl
-|**hlahigh**|HLS|AAC|320 kbps|UK only (legacy)
+|**hlahigh**|HLS|AAC|320 kbps|UK only (legacy, obsolete)
 |**hlastd**|HLS|AAC|128 kbps|UK only (legacy)
 |**hlamed**|HLS|AAC|96 kbps|UK and Intl (legacy)
 |**hlalow**|HLS|AAC|48 kbps|UK and Intl (legacy)

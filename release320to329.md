@@ -1,12 +1,42 @@
 ## get_iplayer 3.20 - 3.29 Release Notes
 
+[get_iplayer 3.23](#release323) - 2019-11-29
+
 [get_iplayer 3.22](#release322) - 2019-08-19
 
 [get_iplayer 3.21](#release321) - 2019-07-14
 
 [get_iplayer 3.20](#release320) - 2019-02-25
 
+<a name="release323"/>
+
+## get_iplayer 3.23 Release Notes
+
+## Changes in 3.23
+
+- Adapted for BBC changes that caused "403 Forbidden" errors when attempting to download HLS streams (the default). 
+	- The `--hls-lq-audio` option is now ignored and will be removed in the next release. 320k audio for TV programmes is no longer available, so the option has no effect.
+	- 320k/96k HLS streams for radio programmes are no longer available, except for 96k HLS streams for some World Service programmes. DASH streams are still available for those bit rates. Some older programmes may still have 320k/96k HLS streams available, but they should eventually disappear.
+	- If you use default settings for download quality (which should be the case for most users), you do not need to change anything. The best quality available will still be downloaded by default. 
+	- If you don't use default settings, you may need to adjust your recording modes for radio programmes. The `hafhigh` and `hafmed` modes will still be accepted, but they likely will have no effect. Recording modes for TV programmes should not need changes.
+- Added CBeebies Radio to programme indexing
+- Radio button labels in Web PVR Manager are now clickable (@hintswen)
+- Fixed a bug that caused get_iplayer to fail with Perl 5.16 (@llewelld)
+- Fixed a bug that caused PVR searches for Proms programmes to download both TV and radio episodes even if `--type=radio` was specified.
+
+## Support Notes
+
+Windows 7 and 8 are no longer formally supported. In practice this means that should get_iplayer or any of its dependencies become incompatible with Windows 7 or 8, no fix will be supplied. It also means that any Windows-related bug reports will only be evaluated on the latest version of Windows 10, since the developers will no longer have access to Windows 7 or 8. However, get_iplayer should continue to run on Windows 7 and 8 for the time being.
+
 <a name="release322"/>
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 ## get_iplayer 3.22 Release Notes
 
@@ -16,8 +46,6 @@
 - get_iplayer now recognises previously-unknown programme versions (e.g., "legal") when the "default" pseudo-version is specified in the value of the `--versionlist` option. 
 - The `--pid-recursive-type` option is now applied when only downloading auxiliary resources (e.g., `--subtitles-only`).
 - Fixed programme title extraction with `--pid-recursive` to prevent unwanted extra text being appended to title in episode listing (e.g., for Proms programmes).
-
-**EDIT: This is a reminder that support for Windows XP and Vista was dropped over 3 years ago**. From 3.21.0, the Windows installer can no longer be launched on Windows XP. get_iplayer can run on Windows XP and Vista, but you must figure out how to install and configure it yourself. Do not request support for installing or using get_iplayer on either Windows XP or Vista.
 
 ## Installation
 

@@ -20,10 +20,10 @@ A limited subset of substitution parameters (corresponding to fields in programm
     <dldate>           = date when the file was obtained in YYYY-MM-DD format
     <dltime>           = time when the file was obtained in hh:mm:ss format
     <duration>(*)      = programme duration in seconds
-    <episode>(*)       = episode title (incl. episode number if available)
+    <episode>(*)       = episode title incl. episode number if available (not films)
     <episodenum>(*)    = episode number
     <episodepart>      = letter denoting part of multi-part episode
-    <episodeshort>     = episode title with episode number stripped
+    <episodeshort>     = episode title with episode number stripped (not films)
     <expires>(*)       = time when programme will expire (epoch format)
     <ext>              = filename extension of recorded file
     <filename>         = full path of output media file
