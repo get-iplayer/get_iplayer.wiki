@@ -98,7 +98,7 @@ Recording modes are configured using the options below.
 |------------|------------|-----------
 |modes|--modes &lt;mode&gt;,&lt;mode&gt;,...| Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults. Shortcuts: tvworst,tvgood,tvbetter,tvbest,radioworst,radiogood,radiobetter,radiobest (default=default for programme type).
 |radiomode|--radiomode &lt;mode&gt;,&lt;mode&gt;,...|Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlahigh,hlastd,hlamed,hlalow. Shortcuts: best,better,good,worst,haf,hla,daf,hls,dash,high,std,med,low (default=hafhigh,hlahigh,dafhigh,hafstd,dafstd,hafmed,hlamed,dafmed,haflow,hlalow,daflow).
-|tvmode|--tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
+|tvmode|--tvmode &lt;mode&gt;,&lt;mode&gt;,...|TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
 
 <a name="details"></a>
 
@@ -109,12 +109,6 @@ The characteristics for all recording modes are shown below for reference: [TV M
 <a name="tv-modes"></a>
 
 #### TV modes
-
-<a name="hlshd"></a>
-
-##### "hlshd" mode
-
-Prior to April 2018, the BBC made most TV programmes available in an additional HLS format, which get_iplayer denoted with modes using the "hls" prefix. In particular, this included a 1280x720@25fps format, known as "hlshd" mode in get_iplayer. That format is no longer provided for new TV programmes, and the "hls" modes - except for "hlshd" -  have been removed for both TV and radio. The "hlshd" mode may still be available for some repeats and box sets. However, the "hlshd" mode is not contained in any shortcut expansions, so it must be specified separately in `--modes` or `--tvmode` option values.
 
 Below are representative values for recordings made with each of the TV recording modes.
 
@@ -132,7 +126,6 @@ Below are representative values for recordings made with each of the TV recordin
 |**dvfhigh**|MPEG-DASH|H.264|704 x 396|**50**|1481 kbps|AAC|128 kbps|1604 kbps
 |**dvfxhigh**|MPEG-DASH|H.264|704 x 396|25|810 kbps|AAC|96 or 128 kbps|914 kbps
 |**dvflow**|MPEG-DASH|H.264|512 x 288|25|413 kbps|AAC|96 kbps|518 kbps
-|**hlshd**|HLS|H.264|1280 x 720|25|2280 kbps|AAC|96 kbps|2379 kbps
 
 <a name="radio-modes"></a>
 
@@ -284,8 +277,8 @@ The table below shows the external programmes required to convert and tag files 
 
 |Type|Modes|Format|ffmpeg|atomicparsley
 |----|-----|------|------|-------------
-|TV|hlshd, hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow|mp4 (h264/aac)|X|X
-|TV|hlshd, hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow (with --raw)|mpegts (h264/aac)|---|---
+|TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow|mp4 (h264/aac)|X|X
+|TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow (with --raw)|mpegts (h264/aac)|---|---
 |TV|dvfhd, dvfsd, dvfxsd, dvfhigh, dvfxhigh, dvflow|mp4 (h264/aac)|X|X
 |TV|dvfhd, dvfsd, dvfxsd, dvfhigh, dvfxhigh, dvflow (with --raw)|fragmented m4v/m4a (separate h264/aac files)|---|---
 |Radio|hafhigh, hafstd, hafmed, haflow|m4a (aac)|X|X
