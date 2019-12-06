@@ -135,7 +135,7 @@ get_iplayer uses ffmpeg to convert raw downloads to MP4/M4A files. Old Linux dis
     sudo install -m 755 ffmpeg-*-static/ffmpeg /usr/local/bin
     get_iplayer --prefs-add --ffmpeg=/usr/local/bin/ffmpeg
 
-These instructions should work for any Linux distro that lacks ffmpeg 3.0+ or whose version of ffmpeg is either broken or lacks features required by get_iplayer. By installing a separate static build of ffmpeg, you can support get_iplayer without interfering with your system's ffmpeg or libav packages and their dependents.
+These instructions should work for any Linux distro that lacks ffmpeg 3.0+ or whose version of ffmpeg is either broken or lacks features required by get_iplayer. By installing a separate static build of ffmpeg, you can support get_iplayer without interfering with your system's ffmpeg or libav packages and their dependents. If you use one of the ffmpeg static builds, please consider making a donation towards their maintenance. Their maintainer is not affiliated with get_iplayer.
 
 #### AtomicParsley for old or obsolete Linux distros
 
