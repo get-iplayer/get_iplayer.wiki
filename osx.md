@@ -29,7 +29,7 @@ macOS users should install get_iplayer with the provided installer package. Down
 
 <https://github.com/get-iplayer/get_iplayer_macos/releases/latest>
 
-The installer  package includes all necessary dependencies: AtomicParsley, ffmpeg, and Perl supported needed by get_iplayer. This is the only supported configuration of get_iplayer on macOS. If you use any other version of get_iplayer or these tools, your installation is not supported.
+The installer  package includes all necessary dependencies: AtomicParsley, ffmpeg, and Perl support needed by get_iplayer. This is the only supported configuration of get_iplayer on macOS. If you use any other version of get_iplayer or these tools, your installation is not supported.
 
 Before installation, close all running instances of get_iplayer, including any Web PVR Manager server window that is open.
 
