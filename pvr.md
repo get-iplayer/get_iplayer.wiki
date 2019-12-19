@@ -177,3 +177,7 @@ You can also use the Task Scheduler GUI application to create and configure a sc
     Add arguments=--pvr --quiet 2>> "%USERPROFILE%\get_iplayer_pvr_task.txt"
 
 Search the internet for additional information about Task Scheduler and `schtasks`.    
+
+Or, run the PVR Scheduler from the command line. This will fire off the PVR every hour as long as the command is running:
+
+    get_iplayer --pvrscheduler 3600
