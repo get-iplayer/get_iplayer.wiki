@@ -176,6 +176,6 @@ Search the internet for additional information about Task Scheduler and `schtask
 
 #### All platforms
 
-Run the PVR Scheduler from the command line. This will fire off the PVR every hour as long as the command is running:
+Run the PVR Scheduler from the command line. This will fire off the PVR every hour (3600 secs) as long as the command is running:
 
     get_iplayer --pvrscheduler 3600
