@@ -153,10 +153,6 @@ Optionally, to notify by email when programmes have been recorded, add this to t
 
 macOS users can also schedule PVR runs with `launchd`. See <http://launched.zerowidth.com> for help in generating a .plist file to define the schedule for get_iplayer PVR runs.
 
-Or, run the PVR Scheduler from the command line. This will fire off the PVR every hour as long as the command is running:
-
-    get_iplayer --pvrscheduler 3600
-
 #### Windows
 
 There is an entry in the Start menu labelled 'Run PVR Scheduler Now'. This will start a command window which will fire off the PVR every 4 hours. Or, run the PVR Scheduler from the command line as shown above for Unix/macOS.
@@ -178,6 +174,8 @@ You can also use the Task Scheduler GUI application to create and configure a sc
 
 Search the internet for additional information about Task Scheduler and `schtasks`.    
 
-Or, run the PVR Scheduler from the command line. This will fire off the PVR every hour as long as the command is running:
+#### All platforms
+
+Run the PVR Scheduler from the command line. This will fire off the PVR every hour as long as the command is running:
 
     get_iplayer --pvrscheduler 3600
