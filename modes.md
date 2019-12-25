@@ -63,7 +63,7 @@ The `--fps25` option configures get_iplayer to use only 25fps streams (HD not av
 |704x396|25|950 kbps|`get_iplayer --prefs-add --tvmode=good --fps25`|
 |512x288|25|550 kbps|`get_iplayer --prefs-add --tvmode=worst --fps25`|
 
-If you do want get_iplayer to fall back to lower resolutions, use more specific values for `--tvmode`:
+If you do not want get_iplayer to fall back to lower resolutions, use more specific values for `--tvmode`:
 
 |Max Size|Max FPS|Max Bit Rate|Quality Configuration|Notes
 |---|---|---|---|---
