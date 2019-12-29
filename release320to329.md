@@ -1,5 +1,7 @@
 ## get_iplayer 3.20 - 3.29 Release Notes
 
+[get_iplayer 3.24](#release324) - 2019-12-29
+
 [get_iplayer 3.23](#release323) - 2019-11-29
 
 [get_iplayer 3.22](#release322) - 2019-08-19
@@ -7,6 +9,21 @@
 [get_iplayer 3.21](#release321) - 2019-07-14
 
 [get_iplayer 3.20](#release320) - 2019-02-25
+
+
+<a name="release324"/>
+
+## get_iplayer 3.24 Release Notes
+
+## Changes in 3.24
+
+- Restored 25fps HLS streams omitted from v3.23.
+- Removed `--hls-lq-audio` option. It will now generate an error if used.
+- Added `--mpeg-ts` option. If MPEG-TS is your preferred output format (e.g., for device compatibility),  use this option to ensure output files are in proper MPEG-TS format regardless of the stream format (HLS or DASH). This is identical to `--raw` for HLS streams, but the DASH raw format is different. If you have been using `--raw` to generate MPEG-TS output, switch to `--mpeg-ts` (which overrides `--raw`).
+
+## Support Notes
+
+Users of macOS 10.15 (Catalina) and higher should not use the `--tag-podcast`, `--tag-podcast-radio` and `--tag-podcast-tv` options if also using the new Music, Podcasts, and TV apps from Apple. Those options may prevent get_iplayer output files from being imported into the new apps. Users of Windows and older macOS releases, which have the old unitary iTunes app, can continue to use those options.
 
 <a name="release323"/>
 

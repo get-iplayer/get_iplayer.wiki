@@ -141,6 +141,7 @@
 |--limitprefixlength &lt;length&gt;|limitprefixlength &lt;length&gt;|The maximum length for a file prefix.  Defaults to 240 to allow space within standard 256 limit.
 |--metadata|metadata|Create metadata info file after recording. Valid values: generic,json. XML generated for &#39;generic&#39;, JSON for &#39;json&#39;. If no value specified, &#39;generic&#39; is used.
 |--metadata-only|metadataonly 1|Create specified metadata info file without any recording or streaming.
+|--mpeg-ts|mpegts 1|Ensure raw audio and video files are re-muxed into MPEG-TS file regardless of stream format. Overrides --raw.
 |--no-metadata|nometadata 1|Do not create metadata info file after recording (overrides --metadata).
 |--no-sanitise|nosanitise 1|Do not sanitise output file and directory names. Implies --whitespace. Invalid characters for Windows (&quot;*:&lt;&gt;?&#124;) and macOS (:) will be removed.
 |--output, -o &lt;dir&gt;|output &lt;dir&gt;|Recording output directory

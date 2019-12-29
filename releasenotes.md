@@ -2,6 +2,8 @@
 
 ([Return to ToC](documentation))
 
+[get_iplayer 3.24](release320to329#release324) - 2019-12-29
+
 [get_iplayer 3.23](release320to329#release323) - 2019-11-29
 
 [get_iplayer 3.22](release320to329#release322) - 2019-08-19
