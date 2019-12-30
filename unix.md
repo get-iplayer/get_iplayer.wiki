@@ -130,8 +130,8 @@ A few distros may not have packaged versions of ffmpeg or AtomicParsley in their
 
 get_iplayer uses ffmpeg to convert raw downloads to MP4/M4A files. Old Linux distros or long-term support releases do not provide a modern version of ffmpeg (3.0+) that can support all of the raw formats used. In particular, users of Debian/Raspbian 8 (jessie) and below, Ubuntu 16.04 and below, and Mint 18.x and below must install a modern version of ffmpeg (3.0+), which is not available from default repositories. However, you can install a static build of the latest ffmpeg from <https://johnvansickle.com/ffmpeg>. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "64bit" to "32bit" for 32-bit systems. For Raspberry Pi, change "64bit" to "armhf-32bit" or "armel-32bit" as appropriate.  If you're not sure which, try "armhf-32bit" first. Before installing, check the version of ffmpeg supplied with your system with `ffmpeg -version`.
 
-    wget https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-64bit-static.tar.xz
-    tar -xf ffmpeg-release-64bit-static.tar.xz
+    wget https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz
+    tar -xf ffmpeg-release-amd64-static.tar.xz
     sudo install -m 755 ffmpeg-*-static/ffmpeg /usr/local/bin
     get_iplayer --prefs-add --ffmpeg=/usr/local/bin/ffmpeg
 
