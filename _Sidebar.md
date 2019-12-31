@@ -6,9 +6,9 @@
 
 [FAQ list](faq)
 
-[Tutorials](http://squarepenguin.co.uk/guides) (external site)
+[Tutorials](https://squarepenguin.co.uk/guides) (external site)
 
-[Forums](http://squarepenguin.co.uk/forums) (external site)
+[Forums](https://squarepenguin.co.uk/forums) (external site)
 
 [Contribute](contribute)
 

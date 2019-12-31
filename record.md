@@ -64,23 +64,23 @@ Record a radio programme using its episode URL on the Sounds site:
 
 Record a radio programme using the episode URL from its programme website:
 
-    get_iplayer http://www.bbc.co.uk/programmes/b07hfwrr
+    get_iplayer https://www.bbc.co.uk/programmes/b07hfwrr
 
 Record a TV programme using its episode URL on the iPlayer site:
 
-    get_iplayer http://www.bbc.co.uk/iplayer/episode/b01sc0wf/Doctors_Series_15_Perfect
+    get_iplayer https://www.bbc.co.uk/iplayer/episode/b01sc0wf/Doctors_Series_15_Perfect
 
 Record a TV programme using the episode URL from its programme website:
 
-    get_iplayer http://www.bbc.co.uk/programmes/b01sc0wf
+    get_iplayer https://www.bbc.co.uk/programmes/b01sc0wf
 
 get_iplayer detects that you have provided a URL, but you may also use the more explicit form with `--url`:
 
-    get_iplayer --url=http://www.bbc.co.uk/programmes/b07hfwrr
+    get_iplayer --url=https://www.bbc.co.uk/programmes/b07hfwrr
 
 Recording multiple URLs requires `--url`:
 
-    get_iplayer --url=http://www.bbc.co.uk/programmes/b07hfwrr --url=http://www.bbc.co.uk/programmes/b07hfwxx
+    get_iplayer --url=https://www.bbc.co.uk/programmes/b07hfwrr --url=https://www.bbc.co.uk/programmes/b07hfwxx
 
 <a name="pid"></a>
 
@@ -232,7 +232,7 @@ You can discover what versions of a programme are available by using the `--info
 
 PIDs can also reference brands or series as well as individual programme episodes. You can find the relevant PID in the brand/series home page URL. For example, the brand home page for Casualty is:
 
-<http://www.bbc.co.uk/programmes/b006m8wd>
+<https://www.bbc.co.uk/programmes/b006m8wd>
 
 so the brand PID is 'b006m8wd'. The brand home page can usually be accessed via the "Programme website" link on iPlayer episode pages for TV programmes or the "Home" link on iPlayer Radio episode pages for radio programmes. The series home page for Casualty Series 32 is:
 

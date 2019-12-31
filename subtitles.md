@@ -20,7 +20,7 @@ Record programme number 123 with subtitles (if available):
 Subtitles can be downloaded when recording with programme PID or URL:
 
     get_iplayer --subtitles --pid=b01sc0wf
-    get_iplayer --subtitles http://www.bbc.co.uk/iplayer/episode/b01sc0wf/Doctors_Series_15_Perfect
+    get_iplayer --subtitles https://www.bbc.co.uk/iplayer/episode/b01sc0wf/Doctors_Series_15_Perfect
 
 A subtitle delay can be inserted (specified in milliseconds, here 5 secs):
 

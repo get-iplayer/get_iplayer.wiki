@@ -39,7 +39,7 @@ If you would like to contribute documentation, you can edit the project wiki (Gi
 
 There is a mailing list for get_iplayer:
 
-<http://lists.infradead.org/mailman/listinfo/get_iplayer>
+<https://lists.infradead.org/mailman/listinfo/get_iplayer>
 
 ### Money
 

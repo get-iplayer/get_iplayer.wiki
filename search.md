@@ -183,7 +183,7 @@ List all radio channels with programmes available (incl. counts):
 
 ### Search strings and filter criteria as regular expressions
 
-Search strings and filter criteria are interpreted as [regular expressions](http://www.regular-expressions.info/quickstart.html). If you don't use any regular expression metacharacters in your search string, get_iplayer looks for a simple substring match. get_iplayer searches are case-insensitive.
+Search strings and filter criteria are interpreted as [regular expressions](https://www.regular-expressions.info/quickstart.html). If you don't use any regular expression metacharacters in your search string, get_iplayer looks for a simple substring match. get_iplayer searches are case-insensitive.
 
 For example, this search would find all TV programmes with 'east' anywhere in the name ("EastEnders", "East Midlands Today", "Minibeast Adventure", etc.):
 

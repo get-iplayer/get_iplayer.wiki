@@ -8,11 +8,11 @@ The Web PVR Manager (WPM) is a Web-based search front-end to get_iplayer which a
 
 ## Installation
 
-See the [get_iplayer installation page](installation) for instructions on how to install and run the WPM.  Bear in mind that the WPM is a front end for the get_iplayer command-line interface (CLI), so you must install the CLI, its related Perl modules and the necessary external applications along with the WPM.  In particular, note that [ffmpeg](http://ffmpeg.org) is required for recording and streaming programmes.
+See the [get_iplayer installation page](installation) for instructions on how to install and run the WPM.  Bear in mind that the WPM is a front end for the get_iplayer command-line interface (CLI), so you must install the CLI, its related Perl modules and the necessary external applications along with the WPM.  In particular, note that [ffmpeg](https://ffmpeg.org) is required for recording and streaming programmes.
 
 Windows users should download and run the latest [get_iplayer installer](https://github.com/get-iplayer/get_iplayer_win32/releases/latest), which will set up everything you need.  You can launch the WPM from `All Programs -> get_iplayer -> Web PVR Manager` on the Start Menu (`All Apps -> get_iplayer -> Web PVR Manager` on Windows 10) or the `Web PVR Manager` tile in the Windows 8 Start screen.
 
-It is also recommended to install [VLC Media Player](http://www.videolan.org/vlc/) to use with the **Play** and **Play File** links in the **Recordings** page.
+It is also recommended to install [VLC Media Player](https://www.videolan.org/vlc/) to use with the **Play** and **Play File** links in the **Recordings** page.
 
 ## Usage
 

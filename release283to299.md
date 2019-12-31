@@ -166,8 +166,8 @@ The features below were deprecated in get_iplayer 2.95 and have now been removed
 	- For content not supported by get_iplayer try [youtube-dl](https://rg3.github.io/youtube-dl/).
 - The `podcast` programme type
 	- You can use a web browser or podcatcher application for BBC podcasts
-	- BBC podcasts are found at <http://www.bbc.co.uk/podcasts>
-	- A full OPML directory is at <http://www.bbc.co.uk/podcasts.opml>
+	- BBC podcasts are found at <https://www.bbc.co.uk/podcasts>
+	- A full OPML directory is at <https://www.bbc.co.uk/podcasts.opml>
 	- If you prefer the podcast edit of a radio programme, use `--version=podcast` with get_iplayer
 - The `localfiles` programme type
 - Streaming and recording of live programmes
@@ -392,10 +392,10 @@ Users of OS X, Windows, BSD variants, and most Linux distros do not need to be c
 
 #### Ubuntu 14.04/12.04, Mint 17/13
 
-Users of these releases and their derivatives should be able to install and configure a static build of ffmpeg using the commands below as a guide. Change "64bit" to "32bit" for 32-bit systems.
+Users of these releases and their derivatives should be able to install and configure a static build of ffmpeg using the commands below as a guide. Change "amd64" to "i686" for 32-bit systems.
 
-	wget http://johnvansickle.com/ffmpeg/releases/ffmpeg-release-64bit-static.tar.xz
-	tar -xf ffmpeg-release-64bit-static.tar.xz
+	wget https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz
+	tar -xf ffmpeg-release-amd64-static.tar.xz
 	sudo install -m 755 ffmpeg-*-static/ffmpeg /usr/local/bin
 	get_iplayer --prefs-add --ffmpeg=/usr/local/bin/ffmpeg
 
@@ -541,7 +541,7 @@ There are three significant differences to be aware of:
 
 There is one very important limitation: Downloads from Video Factory streams cannot be re-muxed to MP4 by avconv or ffmpeg <2.5. Only ffmpeg 2.5+ appears to work. This is of particular note to users still on old LTS versions of Ubuntu (12.04, 14.04) and Mint (13, 17), and Mageia 5. If you are unable or unwilling to upgrade your system, you will need to acquire a modern version of ffmpeg if you wish create MP4 files from Video Factory streams (you can still download with `--raw`). There may be several alternatives available, but one possible solution is to use a static build of ffmpeg from:
 
-<http://johnvansickle.com/ffmpeg/>
+<https://johnvansickle.com/ffmpeg/>
 
 ### 6. New Windows installer
 
@@ -790,7 +790,7 @@ Hopefully, BBC schedule data will remain available for the foreseeable future.  
 
 You may have read about Nitro, the BBC's newish all-singing, all-dancing programme metadata API.  The latest Nitro announcement, which also announced the imminent death of the TV listing feeds (Dynamite):
 
-http://www.bbc.co.uk/blogs/internet/entries/bc82562e-ea9d-4655-982d-e6219b2c877b
+<https://www.bbc.co.uk/blogs/internet/entries/bc82562e-ea9d-4655-982d-e6219b2c877b>
 
 After nearly two years, Nitro has still not been opened to outside developers, though it may be opened up later this year.  Even so, Nitro is not an option for get_iplayer, at least not directly.  The terms and conditions (and the BBC) prevent direct access to Nitro services by get_iplayer.
 
@@ -1293,7 +1293,7 @@ No idea. All the data sources now employed by get_iplayer to support programme s
 
 If you have some contribution to make towards future solutions, subscribe to the get_iplayer mailing list and have your say:
 
-<http://lists.infradead.org/mailman/listinfo/get_iplayer>
+<https://lists.infradead.org/mailman/listinfo/get_iplayer>
 
 ## What about BBC podcasts?
 
@@ -1367,7 +1367,7 @@ Installation information for all platforms can be found here:
 
 **WARNING:** get_iplayer 2.87 is broken with Perl v5.10.0 and below.  Until the next release, see this post for a description of the problem and a solution:
 
-<http://www.mail-archive.com/get_iplayer@lists.infradead.org/msg06034.html>
+<https://www.mail-archive.com/get_iplayer@lists.infradead.org/msg06034.html>
 
 #### Linux/Unix
 
@@ -1531,7 +1531,7 @@ The BBC recently changed the way that programme thumbnail images are generated. 
 
 ### Support for iPlayer Radio Site URLs
 
-You can now use URLs in the form `http://www.bbc.co.uk/programmes/b007k447` on the get_iplayer command line to download radio programmes.  These URLs may also be used in the "Quick URL" field of the Web PVR Manager.  The URLs should correspond to episode player pages in the iPlayer Radio site (<http://www.bbc.co.uk/radio/>).  Note that there are other types of pages in the site that have the same URL form.  This feature relies on HTML scraping and should therefore be regarded as fragile.  If it fails, you should take the PID from the end of the URL and use it with `--pid`, e.g., `get_iplayer --type=radio --pid=b007k447`.
+You can now use URLs in the form `https://www.bbc.co.uk/programmes/b007k447` on the get_iplayer command line to download radio programmes.  These URLs may also be used in the "Quick URL" field of the Web PVR Manager.  The URLs should correspond to episode player pages in the iPlayer Radio site (<https://www.bbc.co.uk/radio/>).  Note that there are other types of pages in the site that have the same URL form.  This feature relies on HTML scraping and should therefore be regarded as fragile.  If it fails, you should take the PID from the end of the URL and use it with `--pid`, e.g., `get_iplayer --type=radio --pid=b007k447`.
 
 ### Zero-padding in `<episodenum>` and `<seriesnum>`
 
@@ -1545,7 +1545,7 @@ You may use `--avi` to transcode downloaded video files into a AVI container (.a
 
 The above is just a rough example - you will need to work out the correct parameters for your own needs.  See also:
 
-<http://trac.ffmpeg.org/wiki/How%20to%20encode%20Xvid%20/%20DivX%20video%20with%20ffmpeg>
+<https://trac.ffmpeg.org/wiki/Encode/MPEG-4>
 
 **Do not** use `--avi` to simply re-mux the normal H.264/AAC video/audio content.  If your media player cannot handle MP4 files, it is highly likely it cannot handle those stream formats.
 
