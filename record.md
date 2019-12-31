@@ -186,7 +186,7 @@ Use the `--mark-downloaded` option to prevent downloading programmes found in se
 
 ### Recording alternate versions
  
-A single iPlayer programme episode may be available in several versions. For example, some TV programmes may be available with and without signing or audio description. Some programmes may be available in "original" and "editorial" versions, with the latter being edited after transmission. Some radio programmes may be available in "original" and "podcast" versions, with the latter having music clips removed or other edits made for podcast distribution. Multiple versions with the same base name will have a digit appended to the additional instance, e.g., "iplayer" and "iplayer2" versions. Use the `--versions` options to indicate the version you wish to download.
+A single iPlayer programme episode may be available in several versions. For example, some TV programmes may be available with and without signing or audio description. Some radio programmes may be available in "podcast" and non-podcast versions, with the former having music clips removed or other edits made for podcast distribution. Multiple versions with the same base name will have a digit appended to the additional instance, e.g., "iplayer" and "iplayer2" versions. Use the `--versions` options to indicate the version you wish to download.
 
 Download a TV programme with audio description, with no download if a version with audio description is not available:
 
@@ -196,9 +196,9 @@ Download a TV programme with signing, with no download if a version with signing
 
     get_iplayer --get 123 --versions=signed
 
-Multiple versions may be specified as a comma-delimited list, with values being processed from left to right. get_iplayer will attempt to download the first version found.  
+Multiple versions may be specified as a comma-delimited list, with values being processed from left to right. get_iplayer will attempt to download the first version found. get_iplayer uses "default" as a pseudo-version that represents the first version found in programme metadata (as determined by built-in heuristics).
 
-Download a TV programme *without* audio description if a version *with* audio description is not available
+Download a TV programme *without* audio description if a version *with* audio description is not available:
 
     get_iplayer --get 123 --versions=audiodescribed,default
 
