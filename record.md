@@ -186,7 +186,7 @@ Use the `--mark-downloaded` option to prevent downloading programmes found in se
 
 ### Recording alternate versions
  
-A single iPlayer programme episode may be available in several versions. For example, some TV programmes may be available with and without signing or audio description. Some radio programmes may be available in "podcast" and non-podcast versions, with the former having music clips removed or other edits made for podcast distribution. Multiple versions with the same base name will have a digit appended to the additional instance, e.g., "iplayer" and "iplayer2" versions. Use the `--versions` options to indicate the version you wish to download.
+A single iPlayer programme episode may be available in several versions. For example, some TV programmes may be available with and without signing or audio description. Some radio programmes may be available in "podcast" and non-podcast versions, with the former having music clips removed or other edits made for podcast distribution.  Use the `--versions` option to indicate the version(s) acceptable for download.
 
 Download a TV programme with audio description, with no download if a version with audio description is not available:
 
@@ -216,9 +216,9 @@ Download the "podcast" version of a radio programme, with fallback to non-podcas
 
     get_iplayer --get 12345 --versions=podcast,default
 
-Sometimes multiple versions have the same base name. For a TV programme with "iplayer" and "iplayer2" versions, prefer download of "iplayer2" to "iplayer" ("iplayer" would be tried first otherwise), with fallback to other available version if necessary:
+Multiple versions with the same base name will have a digit appended to the additional instances, e.g., "audiodescribed" and "audiodescribed2". For a TV programme with "audiodescribed" and "audiodescribed2" versions, prefer download of "audiodescribed2" to "audiodescribed" ("audiodescribed" would be tried first otherwise), with fallback to other available version if necessary:
 
-    get_iplayer --get 12345 --versions=iplayer2,iplayer,default
+    get_iplayer --get 12345 --versions=audiodescribed2,audiodescribed,default
 
 Unless you require TV programmes with audio description or signing, or podcast edits for radio programmes, you are extremely unlikely to need `--versions`. The default version determined by get_iplayer is nearly always what you want.
 
