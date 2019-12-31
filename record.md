@@ -196,11 +196,13 @@ Download a TV programme with signing, with no download if a version with signing
 
     get_iplayer --get 123 --versions=signed
 
-Multiple versions may be specified as a comma-delimited list, with values being processed from left to right. get_iplayer will attempt to download the first version found. get_iplayer uses "default" as a pseudo-version that represents the first version found in programme metadata (as determined by built-in heuristics).
+Multiple versions may be specified as a comma-delimited list, with values being processed from left to right. get_iplayer will attempt to download the first version found. get_iplayer uses "default" as a pseudo-version that represents the first available version (that is not "audiodescribed" or "signed") found in programme metadata (as determined by built-in heuristics).
 
 Download a TV programme *without* audio description if a version *with* audio description is not available:
 
     get_iplayer --get 123 --versions=audiodescribed,default
+
+where "default" is used to indicate the first available version without audio description.
 
 Download a TV programme *without* signing if a version *with* audio description is not available:
 
@@ -212,7 +214,7 @@ Sometimes only an audiodescribed version may be available, or a version without 
 
     get_iplayer --get 123 --versions=default,audiodescribed
 
-Download the "podcast" version of a radio programme, with fallback to non-podcast version if the "podcast" version is not available:
+Download the "podcast" version of a radio programme, with fallback to non-podcast version:
 
     get_iplayer --get 12345 --versions=podcast,default
 
