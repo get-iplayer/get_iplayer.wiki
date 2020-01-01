@@ -236,7 +236,7 @@ PIDs can also reference brands or series as well as individual programme episode
 
 <https://www.bbc.co.uk/programmes/b006m8wd>
 
-so the brand PID is 'b006m8wd'. The brand home page can usually be accessed via the "Programme website" link on iPlayer episode pages for TV programmes or the "Home" link on iPlayer Radio episode pages for radio programmes. The series home page for Casualty Series 32 is:
+so the brand PID is 'b006m8wd'. The brand home page can usually be accessed via the "Programme website" link on iPlayer/Sounds episode player pages. The series home page for Casualty Series 32 is:
 
 <https://www.bbc.co.uk/programmes/b092jkyg>
 
@@ -283,4 +283,4 @@ You can use `--start` without `--stop`, and vice versa.
 
 iPlayer programmes are streamed in several formats and quality levels.  However, you can also pick specific media streams or maximum quality levels for recording. See [Recording quality](modes) for details.
 
-With default settings, get_iplayer will download the best quality stream for your programme. "Best" means "largest video size" for TV programmes and "highest audio bit rate" for radio programmes. However, you may prefer to use lower quality streams to save bandwidth and disk space. For example, HD TV downloaded with default settings requires 2GB+ per hour of video, so if that is too much for your needs you may wish to configure get_iplayer to restrict the maximum quality of downloads. See [Configuring recording quality](modes#config) for information. 
+With default settings, get_iplayer will download the best quality stream for your programme. "Best" means "highest video resolution” for TV programmes and "highest audio bit rate" for radio programmes. However, you may prefer to use lower quality streams to save bandwidth and disk space. For example, HD TV downloaded with default settings requires 2GB+ per hour of video, so if that is too much for your needs you may wish to configure get_iplayer to restrict the maximum quality of downloads. See [Configuring recording quality](modes#config) for information. 
