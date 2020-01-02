@@ -608,13 +608,13 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Use ISO8601 dates (YYYY-MM-DD) in album/show names and track titles
 
 **--tag-podcast**
-: Tag downloaded radio and tv programmes as iTunes podcasts
+: Tag downloaded radio and tv programmes as iTunes podcasts (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
 
 **--tag-podcast-radio**
-: Tag only downloaded radio programmes as iTunes podcasts
+: Tag only downloaded radio programmes as iTunes podcasts (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
 
 **--tag-podcast-tv**
-: Tag only downloaded tv programmes as iTunes podcasts
+: Tag only downloaded tv programmes as iTunes podcasts (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
 
 **--tag-tracklist**
 : Add track list of music played in programme (if available) to lyrics field.
