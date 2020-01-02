@@ -56,7 +56,23 @@ Record all programmes with 'hello' in the name, episode or description:
 
 ### Recording with episode URL
  
-If you cannot find a programme in get_iplayer search results, but it is available on the iPlayer site or iPlayer Radio site, you can download it directly using its episode URL (or episode PID - see below). The episode URL is the URL of the web page containing the media player for the specific episode of interest. In other words, it is the web page where you can actually play your programme.
+If you cannot find a programme in get_iplayer search results, but it is available on the iPlayer site or Sounds site, you can download it directly using its episode URL (or episode PID - see below). The episode URL is the URL of the web page containing the media player for the specific episode of interest. In other words, it is the web page where you can actually play your programme.
+
+Only URLs in the forms shown below are valid. Note that all valid URLs contain the episode PID. get_iplayer requires the PID in order to download the associated episode.
+
+    https://www.bbc.co.uk/programmes/<pid>
+    https://www.bbc.co.uk/iplayer/episode/<pid>/...
+    https://www.bbc.co.uk/iplayer/cbbc/episode/<pid>/...
+    https://www.bbc.co.uk/iplayer/cbeebies/episode/<pid>/...
+    https://www.bbc.co.uk/radio/play/<pid>
+    https://www.bbc.co.uk/sounds/play/<pid>
+
+Note also that some episode URLs found on the dedicated sites for CBBC and CBeebies will not work with get_iplayer because they do not contain episode PIDs. These URLs are in the forms:
+
+    https://www.bbc.co.uk/cbbc/watch/...
+    https://www.bbc.co.uk/cbeebies/watch/...
+
+Search the iPlayer site or Sounds site to find valid URLs for such programmes (if they exist).
 
 Record a radio programme using its episode URL on the Sounds site:
 
