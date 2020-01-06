@@ -25,6 +25,14 @@
 
 Users of macOS 10.15 (Catalina) and higher should not use the `--tag-podcast`, `--tag-podcast-radio` and `--tag-podcast-tv` options if also using the new Music, Podcasts, and TV apps from Apple. Those options may prevent get_iplayer output files from being imported into the new apps. Users of Windows and older macOS releases, which have the old unitary iTunes app, can continue to use those options.
 
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
+
 <a name="release323"/>
 
 ## get_iplayer 3.23 Release Notes
@@ -45,8 +53,6 @@ Users of macOS 10.15 (Catalina) and higher should not use the `--tag-podcast`, `
 
 Windows 7 and 8 are no longer formally supported. In practice this means that should get_iplayer or any of its dependencies become incompatible with Windows 7 or 8, no fix will be supplied. It also means that any Windows-related bug reports will only be evaluated on the latest version of Windows 10, since the developers will no longer have access to Windows 7 or 8. However, get_iplayer should continue to run on Windows 7 and 8 for the time being.
 
-<a name="release322"/>
-
 ## Installation
 
 See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
@@ -54,6 +60,8 @@ See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
 ## Documentation
 
 See: <https://github.com/get-iplayer/get_iplayer/wiki>
+
+<a name="release322"/>
 
 ## get_iplayer 3.22 Release Notes
 
