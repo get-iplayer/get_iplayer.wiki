@@ -27,7 +27,7 @@ Follow a few basic guidelines for pull requests:
 
 Help answer queries in the support forums:
 
-<https://squarepenguin.co.uk/forums/>
+<https://forums.squarepenguin.co.uk>
 
 ### Documentation
 
