@@ -8,7 +8,7 @@
 
 [Tutorials](https://squarepenguin.co.uk/guides) (external site)
 
-[Forums](https://squarepenguin.co.uk/forums) (external site)
+[Forums](https://forums.squarepenguin.co.uk) (external site)
 
 [Contribute](contribute)
 
