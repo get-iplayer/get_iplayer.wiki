@@ -63,7 +63,7 @@ The `--fps25` option configures get_iplayer to use only 25fps streams (HD not av
 |704x396|25|950 kbps|`get_iplayer --prefs-add --tvmode=good --fps25`|
 |512x288|25|550 kbps|`get_iplayer --prefs-add --tvmode=worst --fps25`|
 
-Note that 25fps streams generally have HE-AAC audio.
+Note that 25fps streams generally contain HE-AAC audio.
 
 If you do not want get_iplayer to fall back to lower resolutions, use more specific values for `--tvmode`:
 
@@ -94,6 +94,8 @@ Note that 25fps streams generally have HE-AAC audio.
 |128 kbps|`get_iplayer --prefs-add --radiomode=better`|
 |96 kbps|`get_iplayer --prefs-add --radiomode=good`|
 |48 kbps|`get_iplayer --prefs-add --radiomode=worst`|
+
+Note that 96k and below streams generally contain HE-AAC audio.
 
 **NOTE**: 96kbps is the highest bit rate normally available to international users.
 
