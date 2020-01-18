@@ -105,6 +105,12 @@ For the CLI, use `get_iplayer -V`. For the Web PVR Manager, the version is print
 
 #### How do I find out if a new version of get_iplayer is available?
 
+Use:
+
+    get_iplayer --release-check
+
+Alternate method:
+
 Check your current version as described above, then check for new releases:
 
 Windows: <https://github.com/get-iplayer/get_iplayer_win32/releases>
@@ -172,6 +178,10 @@ get_iplayer supports downloading whole episodes of TV and radio programmes broad
 - In some cases, attempting to download a programme using its name or PID displayed in search results may generate a "No media streams found" warning because the corresponding programme was posted to the iPlayer site using a different PID than the one listed in the channel schedules (the source for the programme index cache). Find the correct episode URL or episode PID on the iPlayer site and use that instead.
     
 - Are you outside the UK? Only lower-quality radio programmes are available to international users. Even if you have a VPS, VPN, HTTP proxy or DNS proxy, you may still be blocked by the BBC.
+
+#### Does get_iplayer support recording UHD 4K programmes?
+
+No.
 
 #### Does get_iplayer support live recording?
 
