@@ -23,11 +23,23 @@ The world's most insecure web-based PVR manager for get_iplayer
 
         get_iplayer_cgi -p 1935 [-l 127.0.0.1] [-g /path/to/get_iplayer] [--ffmpeg /path/to/ffmpeg]
 
-* On Win32 start with:
+* On Windows start with:
 
         get_iplayer_cgi.cmd -p 1935 [-l 127.0.0.1] [-g \path\to\get_iplayer] [--ffmpeg \path\to\ffmpeg]
 
-* Access using: http://127.0.0.1:1935
+* Access in web browser using: http://127.0.0.1:1935
+
+```
+Options:
+ --listen,-l        Use the built-in web server and listen on this interface address (default: 0.0.0.0)
+ --port,-p          Use the built-in web server and listen on this TCP port
+ --getiplayer,-g    Path to the get_iplayer script
+ --ffmpeg           Path to the ffmpeg binary
+ --encodinglocalefs Encoding for file names (default: Linux/Unix/OSX = UTF-8, Windows = cp1252)
+ --debug            Debug mode
+ --baseurl,-b       Base URL for link generation. Set to full proxy URL if running behind reverse proxy.
+ --help,-h          This help text
+```
 
 ### Installation as Apache CGI script
 
