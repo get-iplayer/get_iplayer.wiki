@@ -141,7 +141,7 @@ If an output file with exactly the same name already exists, `--force` will not 
 
     get_iplayer --pid b01sc0wf --force --overwrite
 
-Exercise caution when overwriting files.
+Exercise caution when overwriting files. Also be aware that generated names for output files may change over time due to changes in BBC programme data or changes in get_iplayer settings. If you delete your download history or use `--force`, the `--overwrite` option is not guaranteed to prevent a duplicate download.
 
 <a name="prevent"></a>
 
