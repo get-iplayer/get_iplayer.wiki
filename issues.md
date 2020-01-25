@@ -1,6 +1,6 @@
 ## get_iplayer Known Issues
 
-#### v3.24: Cannot download track lists due to BBC changes
+#### v3.24: Cannot produce track lists or cue sheets due to BBC changes
 
 <https://forums.squarepenguin.co.uk/thread-2180.html>
 
