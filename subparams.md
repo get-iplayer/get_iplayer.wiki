@@ -12,6 +12,7 @@ A limited subset of substitution parameters (corresponding to fields in programm
     <category>         = main programme category
     <channel>(*)       = programme channel
     <credits>          = full path of downloaded programme credits file (if requested)
+    <cuesheet>         = full path of downloaded cue sheet file (if requested)
     <desc>(*)          = brief description
     <desclong>         = long description
     <descmedium>       = medium description
@@ -56,6 +57,7 @@ A limited subset of substitution parameters (corresponding to fields in programm
     <series>           = series title (may be absent)
     <seriesnum>(*)     = series number
     <subsfile>         = full path of downloaded subtitles file [SRT] (if requested)
+    <subspart>         = full path of partially downloaded raw subtitles file (TTML) (if requested)
     <subsraw>          = full path of downloaded raw subtitles file [TTML] (if requested)
     <thumbfile>        = full path of downloaded thumbnail file (if requested)
     <thumbnail>(*)     = programme thumbnail URL (only default size with `--list-format`)
