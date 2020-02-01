@@ -1,5 +1,7 @@
 ## get_iplayer 3.20 - 3.29 Release Notes
 
+[get_iplayer 3.25](#release325) - 2020-02-01
+
 [get_iplayer 3.24](#release324) - 2019-12-29
 
 [get_iplayer 3.23](#release323) - 2019-11-29
@@ -10,6 +12,22 @@
 
 [get_iplayer 3.20](#release320) - 2019-02-25
 
+
+<a name="release325"/>
+
+## get_iplayer 3.25 Release Notes
+
+## Changes in 3.25
+
+- Restored track list and cue sheet generation broken by BBC changes.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release324"/>
 

@@ -316,7 +316,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Test only - no recording (only shows search results with --pvr and --pid-recursive)
 
 **--tvmode &lt;mode&gt;,&lt;mode&gt;,...**
-: TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hlshd,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
+: TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
 
 **--url &lt;url&gt;,&lt;url&gt;,...**
 : Record the PIDs contained in the specified iPlayer episode URLs. Alias for --pid.
@@ -361,6 +361,9 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 
 **--metadata-only**
 : Create specified metadata info file without any recording or streaming.
+
+**--mpeg-ts**
+: Ensure raw audio and video files are re-muxed into MPEG-TS file regardless of stream format. Overrides --raw.
 
 **--no-metadata**
 : Do not create metadata info file after recording (overrides --metadata).
@@ -611,7 +614,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Tag downloaded radio and tv programmes as iTunes podcasts (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
 
 **--tag-podcast-radio**
-: Tag only downloaded radio programmes as iTunes podcasts (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
+: Tag only downloaded radio programmes as iTunes podcasts(incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
 
 **--tag-podcast-tv**
 : Tag only downloaded tv programmes as iTunes podcasts (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
@@ -674,7 +677,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.23, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.25, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.
