@@ -26,7 +26,7 @@ Windows users should install get_iplayer with the provided installer.  Download 
 
 <https://github.com/get-iplayer/get_iplayer_win32/releases/latest>
 
-The installer is the file under "Assets" whose name ends in "-setup.exe". The other files contain checksums to validate the installer download. 
+The installer is the file under "Assets" whose name ends in ".exe". Other files with names ending in ".md5", ".sha1", and ".sha256" contain checksums that can be used to validate the installer download. 
 
 The installer includes all necessary dependencies: AtomicParsley, ffmpeg and a customised version of [Strawberry Perl](http://strawberryperl.com/). This is the only supported configuration of get_iplayer on Windows. If you use any other version of these tools, your installation of get_iplayer is not supported.
 
