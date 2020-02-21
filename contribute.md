@@ -23,9 +23,9 @@ Follow a few basic guidelines for pull requests:
 - Make sure your patches apply cleanly to the current **contribute** branch in the get_iplayer repo, otherwise they may be rejected. Don't expect committers to fix your code.
 - If you are not able to test your code on at least one version each of Linux/BSD, macOS and Windows, say so in your pull request description. If that is the case, your pull request is less likely to be accepted, but it is necessary for committers to know what testing may be required.
 
-### Support
+### Forums
 
-Help answer queries in the support forums:
+Help answer queries in the get_iplayer forums:
 
 <https://forums.squarepenguin.co.uk>
 
