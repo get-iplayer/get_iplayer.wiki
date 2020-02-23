@@ -278,12 +278,14 @@ The table below shows the external programmes required to convert and tag files 
 |Type|Modes|Format|ffmpeg|atomicparsley
 |----|-----|------|------|-------------
 |TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow|mp4 (h264/aac)|X|X
-|TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow (with --raw)|mpegts (h264/aac)|---|---
+|TV|hvfhd, hvfsd, hvfxsd, hvfhigh, hvfxhigh, hvflow (with --raw or --mpeg-ts)|mpegts (h264/aac)|---|---
 |TV|dvfhd, dvfsd, dvfxsd, dvfhigh, dvfxhigh, dvflow|mp4 (h264/aac)|X|X
 |TV|dvfhd, dvfsd, dvfxsd, dvfhigh, dvfxhigh, dvflow (with --raw)|fragmented m4v/m4a (separate h264/aac files)|---|---
+|TV|dvfhd, dvfsd, dvfxsd, dvfhigh, dvfxhigh, dvflow (with --mpeg-ts)|mpegts (h264/aac)|X|X
 |Radio|hafhigh, hafstd, hafmed, haflow|m4a (aac)|X|X
-|Radio|hafhigh, hafstd, hafmed, haflow (with --raw)|mpegts (aac)|---|---
+|Radio|hafhigh, hafstd, hafmed, haflow (with --raw or --mpeg-ts)|mpegts (aac)|---|---
 |Radio|hlaahigh, hlastd, hlamed, hlalow|m4a (aac)|X|X
-|Radio|hlahigh, hlastd, hlamed, hlalow (with --raw)|mpegts (aac)|---|---
+|Radio|hlahigh, hlastd, hlamed, hlalow (with --raw or --mpeg-ts)|mpegts (aac)|---|---
 |Radio|dafhigh, dafstd, dafmed, daflow|m4a (aac)|X|X
 |Radio|dafhigh, dafstd, dafmed, daflow (with --raw)|fragmented m4a (aac)|---|---
+|Radio|dafhigh, dafstd, dafmed, daflow (with --mpeg-ts)|mpegts (aac)|X|X
