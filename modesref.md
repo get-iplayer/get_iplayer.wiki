@@ -135,11 +135,11 @@ Below are representative values for recordings made with each of the radio recor
 
 |Recording Mode|Stream Format|Audio Codec|Audio Bit Rate|Notes
 |--------------|-------------|-----------|-------------|-----
-|**hafhigh**|HLS|AAC|320 kbps|UK only (obsolete)
+|**hafhigh**|HLS|AAC|320 kbps|UK only
 |**hafstd**|HLS|AAC|128 kbps|UK only
-|**hafmed**|HLS|AAC|96 kbps|UK and Intl (obsolete)
+|**hafmed**|HLS|AAC|96 kbps|UK and Intl
 |**haflow**|HLS|AAC|48 kbps|UK and Intl
-|**hlahigh**|HLS|AAC|320 kbps|UK only (legacy, obsolete)
+|**hlahigh**|HLS|AAC|320 kbps|UK only (legacy)
 |**hlastd**|HLS|AAC|128 kbps|UK only (legacy)
 |**hlamed**|HLS|AAC|96 kbps|UK and Intl (legacy)
 |**hlalow**|HLS|AAC|48 kbps|UK and Intl (legacy)
