@@ -59,7 +59,7 @@ See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 - Adapted for BBC changes that caused "403 Forbidden" errors when attempting to download HLS streams (the default). 
 	- The `--hls-lq-audio` option is now ignored and will be removed in the next release. 320k audio for TV programmes is no longer available, so the option has no effect.
-	- 320k/96k HLS streams (`hafhigh` and `hafmed` recording modes) for radio programmes are no longer available, except for 96k HLS streams for some World Service programmes. DASH streams are still available for those bit rates. Some older programmes may still have 320k/96k HLS streams available, but they should eventually disappear. **EDIT: 320k HLS streams (`hafhigh` mode) have since returned, though they may only be available for the podcast versions of World Service programmes**.
+	- 320k/96k HLS streams (`hafhigh` and `hafmed` recording modes) for radio programmes are no longer available, except for 96k HLS streams for some World Service programmes. DASH streams are still available for those bit rates. Some older programmes may still have 320k/96k HLS streams available, but they should eventually disappear.
 	- If you use default settings for download quality (which should be the case for most users), you do not need to change anything. The best quality available will still be downloaded by default. 
 	- If you don't use default settings, you may need to adjust your recording modes for radio programmes. The `hafhigh` and `hafmed` modes will still be accepted, but they likely will have no effect. Recording modes for TV programmes should not need changes.
 - Added CBeebies Radio to programme indexing
