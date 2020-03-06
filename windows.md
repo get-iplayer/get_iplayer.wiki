@@ -17,6 +17,11 @@
 
 - Windows 7 is the minimum version supported by the get_iplayer developers - **Windows XP and Vista are not supported**. get_iplayer may install and run on Windows XP or Vista without problem, but you must test it yourself.
 - Windows 7 is the minimum version required by the bundled version of ffmpeg. ffmpeg is required to convert downloaded files to MP4 and to add metadata tags. You must install a compatible version of ffmpeg (typically in `C:\Program Files\get_iplayer\utils` or `C:\Program Files (x86)\get_iplayer\utils`) in order to use get_iplayer on Windows XP or Vista.
+- Brief tutorial videos (produced by a third party) are available on YouTube:
+
+    [Download From iPlayer - Using get_iplayer](https://www.youtube.com/watch?v=l2GEododxjQ)
+
+    [Download From B.B.C. iPlayer - Get iPlayer Graphical User Interface](https://www.youtube.com/watch?v=bdSHTkd1bwc)
 
 <a name="installer"></a>
 
