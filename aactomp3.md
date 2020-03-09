@@ -19,10 +19,10 @@ The examples below show you how to remove the original M4A file after conversion
 
 Ignore `--get 12345` in the following examples. It is merely a placeholder for whatever options you may be using to download programmes.
 
+**Important: On Windows, [substitution parameters](subparams) (e.g., `<filename>`) must not be located within quotes.**
+
 <a name="aactomp3-vbr"></a>
 ### Convert radio programmes to MP3 at variable bit rate (VBR)
-
-**Important: On Windows, [substitution parameters](subparams) (e.g., `<filename>`) must not be located within quotes.**
 
 <a name="aactomp3-vbr-single"></a>
 #### Convert a single radio programme to MP3 format at best variable bit rate (VBR) and automatically delete M4A file:
