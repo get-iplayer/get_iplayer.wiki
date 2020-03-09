@@ -49,7 +49,7 @@ Save **only** the metadata for a programme into a JSON file (but don't record th
 
     get_iplayer --metadata=json --metadata-only 123
 
-See **[Custom Commands](custcmd#metadata)** for examples of using metadata files during post-processing.
+See **[User Commands](usercmd#metadata)** for examples of using metadata files during post-processing.
 
 <a name="thumb"></a>
 

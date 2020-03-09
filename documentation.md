@@ -17,7 +17,7 @@
 * [PVR usage](pvr)
 * [External programs](utils)
 * [Metadata tagging](tagging)
-* [Custom commands](custcmd)
+* [User commands](usercmd)
 * Reference information
     * [Substitution parameters](subparams)
     * [Channel groups](channels)

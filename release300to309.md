@@ -391,7 +391,7 @@ With the removal of deprecated features, the following options have been removed
 
 ## Fixed
 
-- Fixed a bug where `<dir>` would break custom commands if output directory was a UNC path.
+- Fixed a bug where `<dir>` would break user commands if output directory was a UNC path.
 - Restored **hls** modes for local news bulletins that were lost due to BBC changes.
 
 ## Support Notes

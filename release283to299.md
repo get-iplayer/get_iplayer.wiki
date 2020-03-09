@@ -144,7 +144,7 @@ The HLS/DASH downloader can now resume downloads interrupted by dropped connecti
 ### 7. Other changes
 
 - get_iplayer now verifies that the size of each downloaded HLS/DASH stream segment matches the size reported by the CDN web server. If they don't match, an "Unexpected size for segment" message is displayed and the download is retried. This verification can be suppressed with the `--no-verify` option, but you may find the resulting file has gaps or corrupted segments.
-- You can now configure separate custom commands for post-processing TV and radio programmes. Use the new `--command-tv` and `--command-radio` options. They will override `--command` if specified.
+- You can now configure separate user commands for post-processing TV and radio programmes. Use the new `--command-tv` and `--command-radio` options. They will override `--command` if specified.
 - get_iplayer now attempts to check your ffmpeg version and enables the `--raw` option if it is not suitable for converting the downloaded file to MP4. 
 	- If the version cannot be determined (e.g., from a snapshot build), a warning is issued but MP4 conversion is still attempted. 
 	- You can override the ffmpeg checks with the `--ffmpeg-force` option, which forces get_iplayer to attempt MP4 conversion for any downloaded file with whatever version of ffmpeg you are using.
@@ -179,12 +179,12 @@ The features below were deprecated in get_iplayer 2.95 and have now been removed
 	- Web PVR can still stream downloaded programmes
 - ID3 metadata tagging (for MP3 files)
 - Built-in support for alternative media output formats or containers (MP3/AVI/MKV)
-	- See custom command examples in documentation for some alternatives
+	- See user command examples in documentation for some alternatives
 	- There are many applications available that can convert get_iplayer output files to MP3/AVI/MKV
 	- CLI converters can be used with `--command`
 - Built-in support for alternative metadata formats (Kodi/Freevo/MythTV)
 	- `--metadata=generic` is the only metadata option now available
-	- See custom command examples in documentation for alternative method to create Kodi .nfo files
+	- See user command examples in documentation for alternative method to create Kodi .nfo files
 - Built-in support for alternative search results formats (HTML/Freevo/MythTV)
 - Multimode recording
 - Symbolic linking of output files

@@ -115,7 +115,7 @@ The `--preset` option value can be saved as part of a PVR search:
 
     get_iplayer --pvr-add=the_doctor --preset=my_preset "Doctor Who"
 
-[Custom commands](custcmd) can be saved in presets:
+[User commands](usercmd) can be saved in presets:
 
 Unix/macOS
 

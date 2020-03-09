@@ -291,15 +291,15 @@ Use of get_iplayer with any VPN/VPS/proxy - even if you are in the UK - is not s
 
 #### How do I convert a radio programme into an MP3 file?
 
-The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](aactomp3) in documentation.
+The best solution is to use a separate media converter utility on your downloaded files. Also see some related [user command examples](aactomp3) in documentation.
 
 #### How do I repackage audio and video from a TV programme into an MKV file?
 
-The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](custcmd) in documentation.
+The best solution is to use a separate media converter utility on your downloaded files. Also see [user command examples](usercmd) in documentation.
 
 #### How do I repackage audio and video from a TV programme into an AVI file?
 
-The best solution is to use a separate media converter utility on your downloaded files. Also see [custom command examples](custcmd) in documentation.
+The best solution is to use a separate media converter utility on your downloaded files. Also see [user command examples](usercmd) in documentation.
 
 <a name="advanced"/>
 
@@ -315,7 +315,7 @@ From v3.00, programme indexing relies on BBC schedule pages, and get_iplayer emp
 
 #### How do I create .nfo files for Kodi?
 
-See [custom command examples](custcmd) in documentation.
+See [user command examples](usercmd) in documentation.
     
 #### How do I record an entire series?
 
