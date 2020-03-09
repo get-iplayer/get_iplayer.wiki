@@ -24,6 +24,8 @@ Use `--command` to run a custom user command using [substitution parameters](sub
 * User commands may be added to preferences, presets and pvr jobs for ease of reuse. 
 * You will find it helpful to first work out the syntax of your user commands at a command prompt before using `--command{-tv,-radio}`. 
 
+**Important: On Windows, [substitution parameters](subparams) (e.g., `<filename>`) must not be located within quotes.**
+
 <a name="radio"></a>
 
 ### Radio examples
@@ -48,7 +50,7 @@ Unix/macOS:
 
 Windows:
 
-	get_iplayer --get 123 --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy  -y \""<dir>\<fileprefix>.mkv"\""
+	get_iplayer --get 123 --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy  -y \""<dir>\<fileprefix>".mkv\""
 
 You can remux to an AVI file by changing `.mkv` to `.avi` in the commands above.
 
@@ -60,7 +62,7 @@ Unix/macOS:
 
 Windows:
 
-	get_iplayer --prefs-add --preset=mp4tomkv --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>\<fileprefix>.mkv"\""
+	get_iplayer --prefs-add --preset=mp4tomkv --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>\<fileprefix>".mkv\""
 
 Use the preset with recording commands. Examples:
 
@@ -75,7 +77,7 @@ Unix/macOS:
 
 Windows:
 
-	get_iplayer --prefs-add --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>\<fileprefix>.mkv"\""
+	get_iplayer --prefs-add --command-tv="ffmpeg -i \""<filename>"\" -c:v copy -c:a copy -y \""<dir>\<fileprefix>".mkv\""
 
 Remember to override `--command-tv` on the command line if you want to do something different with your TV programmes.
 
@@ -95,7 +97,7 @@ Unix/macOS:
 
 Windows:
 
-	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -y \""<dir>\<fileprefix>.mkv"\""
+	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -y \""<dir>\<fileprefix>".mkv\""
 
 #### Remux raw MPEG-DASH TV download into an AVI file:
 
@@ -107,7 +109,7 @@ Unix/macOS:
 
 Windows:
 
-	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -bsf:v h264_mp4toannexb -y \""<dir>\<fileprefix>.avi"\""
+	get_iplayer --get 123 --tvmode=dvf --raw --command-tv="ffmpeg -i \""<rawvideo>"\" -i \""<rawaudio>"\" -c:v copy -c:a copy -bsf:v h264_mp4toannexb -y \""<dir>\<fileprefix>".avi\""
 
 <a name="metadata"></a>
 
@@ -123,11 +125,11 @@ Unix/macOS (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
 
 Windows (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
 
-    get_iplayer --get 123 --metadata --command="xsltproc --output \""<dir>\<fileprefix>".nfo\" \"c:\path\to\nfo.xsl\" \""<dir>\<fileprefix>.xml"\""
+    get_iplayer --get 123 --metadata --command="xsltproc --output \""<dir>\<fileprefix>".nfo\" \"c:\path\to\nfo.xsl\" \""<dir>\<fileprefix>".xml\""
 
 Windows (with [xmlstarlet](http://xmlstar.sourceforge.net)):
 
-    get_iplayer --get 123 --metadata --command="xml tr \"c:\path\to\nfo.xsl\" \""<dir>\<fileprefix>".xml\" > \""<dir>\<fileprefix>.nfo"\""
+    get_iplayer --get 123 --metadata --command="xml tr \"c:\path\to\nfo.xsl\" \""<dir>\<fileprefix>".xml\" > \""<dir>\<fileprefix>".nfo\""
 
 where `nfo.xsl` contains:
 
@@ -163,7 +165,7 @@ Unix/macOS:
 
 Windows:
 
-    get_iplayer --get 123 --metadata=json --command="jq -f \"c:\path\to\nfo.jq\" -n -r -S --slurpfile meta \""<dir>\<fileprefix>.json"\" > \""<dir>\<fileprefix>.nfo"\""
+    get_iplayer --get 123 --metadata=json --command="jq -f \"c:\path\to\nfo.jq\" -n -r -S --slurpfile meta \""<dir>\<fileprefix>.json"\" > \""<dir>\<fileprefix>".nfo\""
 
 where `nfo.jq` contains:
 
