@@ -38,10 +38,12 @@ The installer includes all necessary dependencies: AtomicParsley, ffmpeg and a c
 Before installation, close all running instances of get_iplayer, including any Web PVR Manager server window that is open.
 
 Double-click the installer to launch it and follow the wizard steps. The installer is not signed, so you will first be presented with the Windows UAC prompt to allow it to make changes to your system. An "All Users" installation will be performed, with get_iplayer installed into `C:\Program Files\get_iplayer` (`C:\Program Files (x86)\get_iplayer` on 64-bit Windows) and Start Menu shortcuts created for all users.
+
+If the installation hangs or fails, completely disable all components of your anti-virus and related software (if present on your system) and then retry the installation. Anti-virus and related software have been known to interfere with get_iplayer installation.
+
 <a name="cli"></a>
 
 ### Command-line interface (CLI)
-
 
 1. To start the CLI go to `get_iplayer -> get_iplayer` on the Start Menu. In the Windows 8 Start screen, click the `get_iplayer` tile. The CLI will launch in a console window.  The working directory of the console window will be your home directory (`%HOMEDRIVE%%HOMEPATH%`). You may also open a normal command prompt (cmd.exe) and 
 run get_iplayer commands there.
