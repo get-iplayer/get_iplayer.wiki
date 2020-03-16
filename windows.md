@@ -39,7 +39,7 @@ Before installation, close all running instances of get_iplayer, including any W
 
 Double-click the installer to launch it and follow the wizard steps. The installer is not signed, so you will first be presented with the Windows UAC prompt to allow it to make changes to your system. An "All Users" installation will be performed, with get_iplayer installed into `C:\Program Files\get_iplayer` (`C:\Program Files (x86)\get_iplayer` on 64-bit Windows) and Start Menu shortcuts created for all users.
 
-If the installation hangs or fails, completely disable all components of your anti-virus and related software (if present on your system) and then retry the installation. Anti-virus and related software have been known to interfere with get_iplayer installation.
+If the installation hangs or fails, completely disable all components of your anti-virus and related software (if present on your system) and then retry the installation. Anti-virus and related software have been known to interfere with get_iplayer installation. Be sure to re-enable your anti-virus after installation.
 
 <a name="cli"></a>
 
