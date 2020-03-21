@@ -60,6 +60,8 @@ You should also set preferences on your system so that you know where the downlo
 
     get_iplayer --prefs-add --output='/home/jbloggs/videos/'
 
+**Do not run get_iplayer from crontab of root user** (unless it is the only user on your system).
+
 ### Logging new downloads
 
 If you would prefer not to receive an email for new download, you can add an option to the cron command to keep track of new downloads in a log file.
