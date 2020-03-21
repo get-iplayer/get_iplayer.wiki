@@ -151,6 +151,8 @@ Optionally, to notify by email when programmes have been recorded, add this to t
 
     MAILTO=me@mydomain.com
 
+**Do not run get_iplayer from crontab of root user** (unless it is the only user on your system).
+
 macOS users can also schedule PVR runs with `launchd`. See <http://launched.zerowidth.com> for help in generating a .plist file to define the schedule for get_iplayer PVR runs.
 
 #### Windows
