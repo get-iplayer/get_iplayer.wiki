@@ -155,6 +155,8 @@ Optionally, to notify by email when programmes have been recorded, add this to t
 
 macOS users can also schedule PVR runs with `launchd`. See <http://launched.zerowidth.com> for help in generating a .plist file to define the schedule for get_iplayer PVR runs.
 
+**Do not run get_iplayer as root user via launchd**.
+
 #### Windows
 
 There is an entry in the Start menu labelled 'Run PVR Scheduler Now'. This will start a command window which will fire off the PVR every 4 hours. Or, run the PVR Scheduler from the command line as shown above for Unix/macOS.
