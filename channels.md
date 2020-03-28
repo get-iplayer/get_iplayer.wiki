@@ -29,6 +29,7 @@ tv
 		BBC One Northern Ireland
 		BBC One Scotland
 		BBC One Wales
+		BBC Scotland
 		BBC Two England
 		BBC Two Northern Ireland
 		BBC Two Scotland
