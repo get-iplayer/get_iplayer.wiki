@@ -68,7 +68,7 @@ radio
 		BBC Radio Cymru
 		BBC Radio Foyle
 		BBC Radio Nan Gaidheal
-		BBC Radio Scotland (incl. FM, MW, Orkney, Shetland, Highlands & Islands)
+		BBC Radio Scotland (incl. FM, MW, Orkney, Shetland)
 		BBC Radio Ulster
 		BBC Radio Wales
 	local
