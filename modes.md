@@ -184,7 +184,7 @@ Note that 25fps streams generally have HE-AAC audio.
 
 ### Overriding configured quality
 
-There are somes circumstances in which you may wish to override the default/configured quality settings for single recordings. Any recording modes or quality levels set on the command line will override the defaults and those configured in your preferences. Some examples are listed below.
+There are some circumstances in which you may wish to override the default/configured quality settings for single recordings. Any recording modes or quality levels set on the command line will override the defaults and those configured in your preferences. Some examples are listed below.
 
 Download 50fps HD stream with fallback to next best resolution stream (50fps if available):
 
