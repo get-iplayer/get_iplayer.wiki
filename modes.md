@@ -238,11 +238,11 @@ Download a 128k audio stream for a radio programme with fallback to 48k stream:
 
     get_iplayer --radiomode=std,low [...]
 
-Download a 320k stream for a radio programm, for podcast version only, with fallback to next best bitrate stream:
+Download a 320k stream for a radio programme, for podcast version only, with fallback to next best bitrate stream:
 
     get_iplayer --radiomode=best --version=podcast [...]
 
-Download a 320k stream for a radio programm, for podcast version only, without fallback to lower-bitrate streams:
+Download a 320k stream for a radio programme, for podcast version only, without fallback to lower-bitrate streams:
 
     get_iplayer --radiomode=high --version=podcast [...]
 
