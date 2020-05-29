@@ -13,17 +13,13 @@
     - Raspbian users should **NEVER** install get_iplayer from default repositories. It will be obsolete and broken. Use the [get_iplayer Raspbian repo](https://packages.hedgerows.org.uk).
     - Appropriate versions of all dependencies (including ffmpeg and AtomicParsley) will be installed when using the [get_iplayer Raspbian repo](https://packages.hedgerows.org.uk).
     - A script is provided to launch the Web PVR Manager server. Run `get_iplayer_web_pvr` from a command prompt and open <http://127.0.0.1:1935> in your browser.
-- **Ubuntu/Mint (and other Ubuntu-based distros)** (from [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer))
-    - Users of Ubuntu/Mint (and other Ubuntu-based distros) should **NEVER** install get_iplayer from default repositories. It will be obsolete and broken. get_iplayer is no longer offered in default repositories from Ubuntu/Mint 18.04/19 onwards. Use the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer).
-    - Users of Ubuntu/Mint versions before 18.04/19 (and equivalent Ubuntu-based distros) should **NOT** install ffmpeg or AtomicParsley from default repositories. For earlier supported releases of Ubuntu-based distros, appropriate versions of those utilities will be installed when using the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer).
-
-        **NOTE: the ffmpeg provided for Ubuntu 14.04 and Mint 17 via the get_iplayer PPA converts some, but not all, iPlayer formats. You are strongly encouraged to follow the instructions [here](unix#external-programs) to install a modern version of ffmpeg (3.0+).**
-
-    - A script is provided to launch the Web PVR Manager server. Run `get_iplayer_web_pvr` from a command prompt and open <http://127.0.0.1:1935> in your browser.
+- **Ubuntu/Mint (and other Ubuntu-based distros)** 
+    - Users of Ubuntu/Mint (and other Ubuntu-based distros) should use the snap version - see Distros with snap support below.
 - **Distros with snap support** (from [Snapcraft Store](https://snapcraft.io/get-iplayer))
     - The default get_iplayer profile directory will be $HOME/snap/get-iplayer/common/.get_iplayer ($SNAP_USER_COMMON/.get_iplayer in snap environment)
     - get_iplayer will not be able to create files under /media unless the snap's "removable-media" interface is  connected
       `snap connect get-iplayer:removable-media :removable-media`
+    - A script is provided to launch the Web PVR Manager server. Run `get-iplayer.get-iplayer-cgi` from a command prompt and open <http://127.0.0.1:1935> in your browser.
 
 ### ffmpeg and AtomicParsley for old or obsolete Linux distros
 
