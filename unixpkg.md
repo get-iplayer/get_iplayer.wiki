@@ -23,6 +23,7 @@
 - **Distros with snap support** (from [Snapcraft Store](https://snapcraft.io/get-iplayer))
     - The default get_iplayer profile directory will be $HOME/snap/get-iplayer/common/.get_iplayer ($SNAP_USER_COMMON/.get_iplayer in snap environment)
     - get_iplayer will not be able to create files under /media unless the snap's "removable-media" interface is  connected
+      `snap connect get-iplayer:removable-media :removable-media`
 
 ### ffmpeg and AtomicParsley for old or obsolete Linux distros
 
