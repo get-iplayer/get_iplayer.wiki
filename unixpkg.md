@@ -38,11 +38,13 @@
             cp -r ~/.get_iplayer/* ~/snap/get-iplayer/common/.get_iplayer
 
 - **Distros with snap support**
-    - Installation instructions can be found at [Snapcraft Store](https://snapcraft.io/get-iplayer). Also available in Ubuntu Snap Store application.
+    - Installation instructions can be found at [Snapcraft Store](https://snapcraft.io/get-iplayer). Can also be installed from the Ubuntu Snap Store application (if available).
     - The default get_iplayer profile directory will be $HOME/snap/get-iplayer/common/.get_iplayer ($HOME is set to the value of $SNAP_USER_COMMON in snap environment)
     - get_iplayer will not be able to create files under /media unless the snap's "removable-media" interface is  connected:
 
             sudo snap connect get-iplayer:removable-media :removable-media
+
+        You can also select "Read/write files on removable storage devices" in the permissions for get-iplayer in the Snap Store application (if available).
 
     - A script is provided to launch the Web PVR Manager server. Run `get-iplayer.cgi` from a command prompt and open <http://127.0.0.1:1935> in your browser.
 
