@@ -14,12 +14,37 @@
     - Appropriate versions of all dependencies (including ffmpeg and AtomicParsley) will be installed when using the [get_iplayer Raspbian repo](https://packages.hedgerows.org.uk).
     - A script is provided to launch the Web PVR Manager server. Run `get_iplayer_web_pvr` from a command prompt and open <http://127.0.0.1:1935> in your browser.
 - **Ubuntu/Mint (and other Ubuntu-based distros)** 
-    - Users of Ubuntu/Mint (and other Ubuntu-based distros) should use the snap version - see Distros with snap support below.
-- **Distros with snap support** (from [Snapcraft Store](https://snapcraft.io/get-iplayer))
-    - The default get_iplayer profile directory will be $HOME/snap/get-iplayer/common/.get_iplayer ($SNAP_USER_COMMON/.get_iplayer in snap environment)
-    - get_iplayer will not be able to create files under /media unless the snap's "removable-media" interface is  connected
-      `snap connect get-iplayer:removable-media :removable-media`
-    - A script is provided to launch the Web PVR Manager server. Run `get-iplayer.get-iplayer-cgi` from a command prompt and open <http://127.0.0.1:1935> in your browser.
+    - Users of Ubuntu/Mint (and other Ubuntu-based distros) should use the snap version - see "Distros with snap support" below.
+    - **IMPORTANT**: Before installing the snap version you must remove any PPA version installed, or else the snap version may fail with the error message "ERROR: Cannot read options file: /etc/get_iplayer/options"
+
+            sudo apt purge get-iplayer # remove get-iplayer package and configuration files
+            sudo apt autoremove        # remove dependencies installed with get-iplayer and no longer needed
+
+        To remove the PPA itself from your system:
+
+            sudo add-apt-repository --remove  ppa:jon-hedgerows/get-iplayer
+
+        See also: <https://itsfoss.com/how-to-remove-or-delete-ppas-quick-tip/>
+
+        If the error still appears when you run the snap version, remove the problem directory (it is not required)
+
+            sudo rm -fr /etc/get_iplayer
+        
+    - **IMPORTANT**: When you transition from the PPA version to the snap version, you must move or copy the contents of your profile directory to the location used by the snap version (see below).
+
+            get_iplayer # run once to ensure snap version initialises profile directory
+            mv ~/.get_iplayer/* ~/snap/get-iplayer/common/.get_iplayer
+            OR
+            cp -r ~/.get_iplayer/* ~/snap/get-iplayer/common/.get_iplayer
+
+- **Distros with snap support**
+    - Installation instructions can be found at [Snapcraft Store](https://snapcraft.io/get-iplayer)
+    - The default get_iplayer profile directory will be $HOME/snap/get-iplayer/common/.get_iplayer ($HOME is set to the value of $SNAP_USER_COMMON in snap environment)
+    - get_iplayer will not be able to create files under /media unless the snap's "removable-media" interface is  connected:
+
+            sudo snap connect get-iplayer:removable-media :removable-media
+
+    - A script is provided to launch the Web PVR Manager server. Run `get-iplayer.cgi` from a command prompt and open <http://127.0.0.1:1935> in your browser.
 
 ### ffmpeg and AtomicParsley for old or obsolete Linux distros
 
