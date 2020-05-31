@@ -124,7 +124,7 @@ A few distros may not have packaged versions of ffmpeg or AtomicParsley in their
 
 **NOTE**: Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg3"), use the `--ffmpeg` option to  configure get_iplayer to use the correct program executable.
 
-**NOTE**: Users of Ubuntu/Mint versions before 18.04/19 should **NOT** install ffmpeg or AtomicParsley from default repositories. Use the [get-player PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) or the instructions below instead.
+**NOTE**: Users of Ubuntu/Mint versions before 18.04/19 should **NOT** install ffmpeg or AtomicParsley from default repositories. Use the instructions below instead.
 
 **NOTE**: Raspbian users should **NOT** install ffmpeg or AtomicParsley from default repositories. Use the  [get_iplayer Raspbian repo](https://packages.hedgerows.org.uk) instead.
 
