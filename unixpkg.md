@@ -15,7 +15,7 @@
     - A script is provided to launch the Web PVR Manager server. Run `get_iplayer_web_pvr` from a command prompt and open <http://127.0.0.1:1935> in your browser.
 - **Ubuntu/Mint (and other Ubuntu-based distros)** 
     - Users of Ubuntu/Mint (and other Ubuntu-based distros) should use the snap version - see "Distros with snap support" below.
-    - **IMPORTANT**: Before installing the snap version you must remove any PPA version installed (get_iplayer v3.25 or below, `check with get_iplayer -V`), or else the snap version may fail with the error message "ERROR: Cannot read options file: /etc/get_iplayer/options"
+    - **IMPORTANT**: Before installing the snap version you must remove any PPA version installed (get_iplayer v3.25-ppaXXX or below, `check with get_iplayer -V`), or else the snap version may fail with the error message "ERROR: Cannot read options file: /etc/get_iplayer/options"
 
             sudo apt purge get-iplayer # remove get-iplayer package and configuration files
             sudo apt autoremove        # remove dependencies installed with get-iplayer and no longer needed
