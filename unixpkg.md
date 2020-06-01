@@ -26,7 +26,7 @@
 
         See also: <https://itsfoss.com/how-to-remove-or-delete-ppas-quick-tip/>
 
-        If the error still appears when you run the snap version, remove the problem directory (it is not required)
+        If the error still appears when you run the snap version, remove the problem directory (it is not required by get_iplayer):
 
             sudo rm -fr /etc/get_iplayer
         
