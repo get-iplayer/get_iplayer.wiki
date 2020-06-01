@@ -38,7 +38,7 @@
             cp -r ~/.get_iplayer/* ~/snap/get-iplayer/common/.get_iplayer
 
 - **Distros with snap support**
-    - Installation instructions can be found at [Snapcraft Store](https://snapcraft.io/get-iplayer). Can also be installed from the Ubuntu Snap Store application (if available). The snap is named "get-iplayer" (note the hyphen).
+    - Installation instructions can be found at [Snapcraft Store](https://snapcraft.io/get-iplayer). Can also be installed from the Snap Store application (if available). The snap is named "get-iplayer" (note the hyphen).
     - The default get_iplayer profile directory will be $HOME/snap/get-iplayer/common/.get_iplayer ($HOME is set to the value of $SNAP_USER_COMMON in snap environment)
     - get_iplayer will not be able to create files under /media unless the snap's "removable-media" interface is  connected:
 
