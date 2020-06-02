@@ -30,7 +30,7 @@
 
             sudo rm -fr /etc/get_iplayer
         
-    - **IMPORTANT**: When you transition from the PPA version to the snap version, you must move or copy the contents of your profile directory to the location used by the snap version (see below).
+    - **IMPORTANT**: After you remove the PPA version and install the snap version, you must move or copy the contents of your profile directory to the location used by the snap version (see below).
 
             get_iplayer # run once to ensure snap version initialises profile directory
             mv ~/.get_iplayer/* ~/snap/get-iplayer/common/.get_iplayer
