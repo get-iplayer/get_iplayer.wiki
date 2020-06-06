@@ -24,7 +24,7 @@
     
         - Perform a [manual installation](unix), which is well-supported by Ubuntu and derivative distros.
     
-        - Install the snap version - see "Distros with snap support" below. NOTE: Mint does not support snaps by default.
+        - Install the snap version - see "Distros with snap support" below.
     
     - Upgrading from PPA version to manual installation
         
@@ -67,7 +67,7 @@
 
 - **Distros with snap support**
   
-    - Installation instructions can be found at the [Snap Store](https://snapcraft.io/get-iplayer). get_iplayer can also be installed from the Ubuntu Software/Snap Store desktop application (if available). The snap is named "get-iplayer" (note the hyphen).
+    - Installation instructions for various distros can be found at the [Snap Store](https://snapcraft.io/get-iplayer). get_iplayer can also be installed from the Ubuntu Software/Snap Store desktop application (if available). The snap is named "get-iplayer" (note the hyphen).
   
     - The default get_iplayer profile directory will be $HOME/snap/get-iplayer/common/.get_iplayer ($HOME is set to the value of $SNAP_USER_COMMON in snap environment).
   
