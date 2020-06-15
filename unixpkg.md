@@ -77,7 +77,7 @@
     
         You can also select "Read/write files on removable storage devices" in the permissions for get-iplayer in the Ubuntu Software/Snap Store desktop application (if available) after installation.
   
-    - A script is provided to launch the Web PVR Manager server. Run `get-iplayer.cgi` from a command prompt and open <http://127.0.0.1:1935> in your browser.
+    - To launch the Web PVR Manager: run `get-iplayer.cgi --port=1935` from a command prompt and open <http://127.0.0.1:1935> in your browser.
 
 ### ffmpeg and AtomicParsley for old or obsolete Linux distros
 
