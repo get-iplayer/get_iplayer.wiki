@@ -162,6 +162,8 @@ Builds are for Linux on Intel only. No Raspberry Pi or other ARM version availab
 
     	install -m 755 ./get_iplayer /usr/local/bin
 
+    If /usr/local/bin is not in $PATH, use another location appropriate for your system, e.g., /usr/bin.
+
     **NOTE**: If you are not logged is as root, you will need to preface your install command with `sudo`.
 
 3. Run CLI at a command prompt
@@ -181,6 +183,8 @@ Builds are for Linux on Intel only. No Raspberry Pi or other ARM version availab
 3. Install get_iplayer.cgi WPM script
 
     	install -m 755 ./get_iplayer.cgi /usr/local/bin
+
+    If /usr/local/bin is not in $PATH, use another location appropriate for your system, e.g., /usr/bin.
 
     **NOTE**: If you are not logged is as root, you will need to preface your install command with `sudo`.
 
