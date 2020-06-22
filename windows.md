@@ -65,17 +65,19 @@ run get_iplayer commands there.
 
 The WPM is installed along with the CLI.
 
-1. To start the WPM go to `get_iplayer -> Web PVR Manager` on the Start Menu.  In the Windows 8 Start screen, click the `Web PVR Manager` tile. Alternatively, run `get_iplayer_web_pvr` at a command prompt.
+1. To start the WPM go to `get_iplayer -> Web PVR Manager` on the Start Menu.  In the Windows 8 Start screen, click the `Web PVR Manager` tile.
 
 2. The WPM server will launch in a console window and your default browser will be opened to this URL:
 
     <http://localhost:1935>
 
     If the WPM does not open in your browser automatically, click the link above or enter the address in your web browser.
+    
+3. As an alternative to `get_iplayer -> Web PVR Manager` on the Start Menu, run `get_iplayer_cgi` at a command prompt and then click the link above or enter the address in your web browser.
 
-3. After the WPM has opened in your browser, select the programme types you wish to index (e.g., BBC TV, BBC Radio), then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed. If yours is a new installation, the update will take longer than usual since get_iplayer will be building a full 30-day cache.
+4. After the WPM has opened in your browser, select the programme types you wish to index (e.g., BBC TV, BBC Radio), then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed. If yours is a new installation, the update will take longer than usual since get_iplayer will be building a full 30-day cache.
 
-4. Stop the WPM by closing the console window where it is running.
+5. Stop the WPM by closing the console window where it is running.
 
 <a name="scheduler"></a>
 
