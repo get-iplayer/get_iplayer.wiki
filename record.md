@@ -220,7 +220,7 @@ Download a TV programme *without* audio description if a version *with* audio de
 
 where "default" is used to indicate the first available version without audio description.
 
-Download a TV programme *without* signing if a version *with* audio description is not available:
+Download a TV programme *without* signing if a version *with* signing is not available:
 
     get_iplayer --get 123 --versions=signed,default
 
