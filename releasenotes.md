@@ -2,6 +2,8 @@
 
 ([Return to ToC](documentation))
 
+[get_iplayer 3.26](release320to329#release326) - 2020-06-28
+
 [get_iplayer 3.25](release320to329#release325) - 2020-02-01
 
 [get_iplayer 3.24](release320to329#release324) - 2019-12-29

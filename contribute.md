@@ -22,6 +22,7 @@ Follow a few basic guidelines for pull requests:
 - Run `git diff --check` on your code before committing to ensure you don't have whitespace errors.  If you do, fix them before submitting your pull request.
 - Make sure your patches apply cleanly to the current **contribute** branch in the get_iplayer repo, otherwise they may be rejected. Don't expect committers to fix your code.
 - If you are not able to test your code on at least one version each of Linux/BSD, macOS and Windows, say so in your pull request description. If that is the case, your pull request is less likely to be accepted, but it is necessary for committers to know what testing may be required.
+
 ### Documentation
 
 If you would like to contribute documentation, you can edit the project wiki (GitHub account required):

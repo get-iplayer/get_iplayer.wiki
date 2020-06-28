@@ -8,8 +8,6 @@
 
 [Tutorials](https://squarepenguin.co.uk/guides) (external site)
 
-[Forums - CLOSED](https://forums.squarepenguin.co.uk) (external site)
-
 [Contribute](contribute)
 
 [Known issues](issues)

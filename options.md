@@ -94,12 +94,12 @@
 |--attempts &lt;number&gt;|attempts &lt;number&gt;|Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  Many modes have two or more streams available.
 |--audio-only|audioonly 1|Only download audio stream for TV programme. &#39;hls&#39; recording modes are not supported and ignored. Produces .m4a file. Implies --force.
 |--download-abortonfail|downloadabortonfail 1|Exit immediately if stream for any recording mode fails to download. Use to avoid repeated failed download attempts if connection is dropped or access is blocked.
-|--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|excludesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to skip.  Possible values: akamai,limelight,bidi
+|--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|excludesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers (CDNs) to skip. Possible values: akamai,limelight,bidi. Synonym: --exclude-cdn.
 |--force|force 1|Ignore programme history (unsets --hide option also).
 |--fps25|fps25 1|Use only 25fps streams for TV programmes (HD video not available).
 |--get, -g||Start recording matching programmes. Search terms required.
 |--hash|hash 1|Show recording progress as hashes
-|--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|includesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
+|--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|includesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers (CDNs) to use if not included by default or if previously excluded by --exclude-supplier. Possible values: akamai,limelight,bidi. Synonym: --include-cdn.
 |--log-progress|logprogress 1|Force HLS/DASH download progress display to be captured when screen output is redirected to file.  Progress display is normally omitted unless writing to terminal.
 |--mark-downloaded||Mark programmes in search results or specified with --pid/--url as downloaded by inserting records in download history.
 |--modes &lt;mode&gt;,&lt;mode&gt;,...|modes &lt;mode&gt;,&lt;mode&gt;,...|Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvbest,tvbetter,tvgood,tvworst,radiobest,radiobetter,radiogood,radioworst (default=default for programme type).
@@ -136,6 +136,7 @@
 |--credits|credits 1|Download programme credits, if available.
 |--credits-only|creditsonly 1|Only download programme credits, if available.
 |--cuesheet|cuesheet 1|Create cue sheet (.cue file) for programme, if data available. Radio programmes only. Cue sheet will be very inaccurate and will required further editing. Cue sheet may require addition of UTF-8 BOM (byte-order mark) for some applications to identify encoding.
+|--cuesheet-offset [-]&lt;offset&gt;|cuesheetoffset|Offset track times in cue sheet and track list by the specified number of seconds. Synonym: --tracklist-offset
 |--cuesheet-only|cuesheetonly 1|Only create cue sheet (.cue file) for programme, if data available. Radio programmes only.
 |--file-prefix &lt;format&gt;|fileprefix &lt;format&gt;|The filename prefix template (excluding dir and extension). Use substitution parameters in template (see docs for list). Default: &lt;name&gt; - &lt;episode&gt; &lt;pid&gt; &lt;version&gt;
 |--limitprefixlength &lt;length&gt;|limitprefixlength &lt;length&gt;|The maximum length for a file prefix.  Defaults to 240 to allow space within standard 256 limit.
@@ -162,8 +163,8 @@
 |--thumb-ext &lt;ext&gt;|thumbext &lt;ext&gt;|Thumbnail filename extension to use
 |--thumbnail-only|thumbonly 1|Only download thumbnail image if available, not the programme
 |--thumbnail-series|thumbseries 1|Force use of series/brand thumbnail (series preferred) instead of episode thumbnail
-|--thumbnail-size &lt;width&gt;|thumbsize &lt;width&gt;|Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Invalid values will be mapped to nearest available. Default: 192
-|--thumbnail-square|thumbsquare 1|Download square version of thumbnail image.
+|--thumbnail-size &lt;width&gt;|thumbsize &lt;width&gt;|Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Invalid values will be mapped to nearest available. Default: 1920 (1280 with --thumbnail-square)
+|--thumbnail-square|thumbsquare 1|Download square version of thumbnail image. Limits --thumbnail-size to 1280.
 |--tracklist|tracklist 1|Create track list of music played in programme, if data available. Track times and durations may be missing or incorrect.
 |--tracklist-only|tracklistonly 1|Only create track list of music played in programme, if data available.
 |--whitespace, -w|whitespace 1|Keep whitespace in file and directory names.  Default behaviour is to replace whitespace with underscores.
@@ -242,14 +243,15 @@
 |--no-artwork|noartwork 1|Do not embed thumbnail image in output file. Also removes existing artwork. All other metadata values will be written.
 |--no-tag|notag 1|Do not tag downloaded programmes.
 |--tag-credits|tag_credits 1|Add programme credits (if available) to lyrics field.
+|--tag-encoding &lt;name&gt;|tag_encoding &lt;name&gt;|(Windows only) Single-byte character encoding for non-ASCII characters in metadata tags. Encoding name must be known to Perl Encode module. Unicode (UTF* or UCS*) character encodings are not supported. Default: cp1252 (Windows code page 1252)
 |--tag-format-show|tag_formatshow|Format template for programme name in tag metadata. Use substitution parameters in template (see docs for list). Default: &lt;name&gt;
 |--tag-format-title|tag_formattitle|Format template for episode title in tag metadata. Use substitution parameters in template (see docs for list). Default: &lt;episodeshort&gt;
 |--tag-isodate|tag_isodate 1|Use ISO8601 dates (YYYY-MM-DD) in album/show names and track titles
+|--tag-no-unicode|tag_nounicode 1|(Windows only) Do not attempt to perform Unicode tagging and use single-byte character encoding instead (see --tag-encoding)
 |--tag-podcast|tag_podcast 1|Tag downloaded radio and tv programmes as iTunes podcasts (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
-|--tag-podcast-radio|tag_podcast_radio 1|Tag only downloaded radio programmes as iTunes podcasts(incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
+|--tag-podcast-radio|tag_podcast_radio 1|Tag only downloaded radio programmes as iTunes podcasts (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
 |--tag-podcast-tv|tag_podcast_tv 1|Tag only downloaded tv programmes as iTunes podcasts (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
 |--tag-tracklist|tag_tracklist 1|Add track list of music played in programme (if available) to lyrics field.
-|--tag-utf8|tag_utf8 1|Use UTF-8 encoding for non-ASCII characters in AtomicParsley parameter values (Linux/Unix/macOS only). Use only if auto-detect fails.
 
 <a id="misc-options"></a>
 

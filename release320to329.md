@@ -1,4 +1,6 @@
-## get_iplayer 3.20 - 3.29 Release Notes
+# get_iplayer 3.20 - 3.29 Release Notes
+
+[get_iplayer 3.26](#release326) - 2020-06-28
 
 [get_iplayer 3.25](#release325) - 2020-02-01
 
@@ -12,10 +14,66 @@
 
 [get_iplayer 3.20](#release320) - 2019-02-25
 
+<a name="release326"/>
+
+# get_iplayer 3.26 Release Notes
+
+## Changes in 3.26
+
+- Restored download of programme credits - broken by BBC changes.
+- Restored channel names to `--pid-recursive-list` output - broken by BBC changes.
+- Restored subtitle colours - broken by BBC changes.
+- Media streams mislabelled as belonging to the defunct BBC Store are no longer ignored - a few may contain valid content.
+- Fixed hash initialisation in Pvr class (@praxilian)
+- Added new `--cuesheet-offset` option (synonym: `--tracklist-offset`) that can be used to apply a positive or negative offset to track times in cue sheet or track list. If you find track times off by a consistent amount after download, use `--cuesheet-only` with `--cuesheet-offset=<n>` or `--tracklist-only` with `--tracklist-offset=<n>` (where n = offset in seconds) to generate a new cue sheet or track list with adjusted track times.
+- The default value of the `--thumbnail-size` option is now 1920, which downloads a 1920x1080 image. The previous default was 192, which downloaded a 192x108 image. This larger default size should work better on TVs and larger devices, but it will still scale down for smaller devices and media manager software. 
+	- If you have added `--thumbnail-size` to your preferences, it will continue to be used.
+	- This change will add ~200KB to the size of tagged output files, compared to the previous default. 
+	- If you wish to restore the previous default thumbnail size:
+  
+        	get_iplayer --prefs-add --thumbnail-size=192
+	
+- Thumbnail size is now automatically limited to 1280 when `--thumbnail-square` is used, in order to avoid distorted images.
+- The @wrt atom in metadata tags (iTunes: Composer field) is now set to "BBC Sounds" for radio programmes. The value is still set to "BBC iPlayer" for TV programmes. 
+- The `--tag-utf8` option is now ignored and will be removed in the next release. It hasn't served any useful purpose for some time. To remove it from your preferences if necessary:
+
+        get_iplayer --prefs-del --tag-utf8
+
+- The minimum version of Perl nominally required for get_iplayer is now 5.16, in line with recent changes in requirements for the Mojolicious module. This requirement is not yet enforced in get_iplayer code since some combinations of older Perl and Mojolicious versions will still work. This only concerns Linux users doing manual installations, and who for some reason attempt to install new versions of Mojolicious with obsolete versions of Perl, so it is unlikely to apply to you.
+- get_iplayer previously allowed a PVR run to continue even if the previous run might still be active, as long as 12 hours had elapsed since the previous run was launched, on the presumption that after 12 hours the previous run must be hung. That is no longer the case.
+	- If an invalid (e.g., due to disk write error) PVR lockfile is found, get_iplayer deletes the lockfile and exits with an error and an instruction for you to check if get_iplayer PVR is already running before restarting.
+	- If a valid PVR lockfile is found and the previous run is still active, get_iplayer will now always exit with an error regardless of whether or not 12 hours has elapsed. It now prints the process ID associated with the running PVR so that you can check the process status if necessary.
+	- get_iplayer is not prone to hanging as it sometimes was when it relied on rtmpdump and ffmpeg for downloading, so this change should have little effect on you. One possible exception is if you try to use get_iplayer in Windows Subsystem for Linux v1 (WSL 1), where AtomicParsley always hangs and thus hangs every PVR run. **Don't use get_iplayer on WSL 1**. AtomicParsley does work with WSL 2.
+- **Ubuntu/Mint (and other Ubuntu-based distros) only: Farewell get_iplayer PPA** 
+  - The [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/ubuntu/get-iplayer) is no longer supported by its maintainer, so you can no longer install get_iplayer from there. Perform a manual installation or use the snap version (if snap support is available for your system). NOTE: The snap version is not implemented, endorsed, or supported by the get_iplayer developers.
+  - **Android note**: If you have been using UserLAnd + Ubuntu + PPA to run get_iplayer on Android, you will need to switch to a manual installation since snap support is not available.
+  - If you upgrade from a PPA release to the snap version, you will first need to remove the PPA version. You will also need to transfer your settings after installing the snap version. 
+  - See: [Linux/BSD package installation](unixpkg)
+- **Windows only: Metadata tagging changes**
+  - Metadata tags are now encoded as Unicode (UTF-8) by default, equivalent to the behaviour on other platforms. This requires workarounds for Windows Perl limitations and a customised version of AtomicParsley (provided with Windows installer). This change will make your files a bit more portable to other platforms and may save a bit of post-download tag editing.
+  - If you encounter problems with the new Unicode tagging, it can be bypassed with the new `--tag-no-unicode` option.
+  - If Unicode tagging fails or is bypassed with `--tag-no-unicode`, get_iplayer falls back to the previous non-Unicode method that converts tags to a single-byte encoding. The "cp1252" encoding (Windows code page 1252) is used by default, which should be appropriate for all programmes supported by get_iplayer.
+  - The new `--tag-encoding` option can be used to set an alternate character encoding for single-byte conversion, but you shouldn't need to use it for any programme supported by get_iplayer. This option has been included for testing and as future-proofing against any edge cases.
+  - If Unicode tagging fails or is bypassed with `--tag-no-unicode`, characters that cannot be converted to the single-byte encoding are no longer removed from metadata tags, but are replaced with XML character references, e.g., "знали" becomes `&#x437;&#x43d;&#x430;&#x43b;&#x438;`. This should only occur in rare cases where the default encoding is used and metadata contains text in a non-Roman script, e.g., a Cyrillic song title in a programme track list that was added to metadata tags via `--tag-tracklist`.
+  		- Before converting XML character references, first load the file into [Mp3tag](https://www.mp3tag.de/en/) and use its "Convert codepage" action to convert the metadata tags back to Unicode (there may be other methods to accomplish this). The XML character references will remain in the converted metadata.
+  		- You should then be able to copy and paste XML character references into an online editor that renders HTML (e.g., [Dillinger](https://dillinger.io)) and then copy the rendered UTF-8 characters back into your file using [Mp3tag](https://www.mp3tag.de/en/) (or equivalent). Desktop applications that can render HTML should be able to perform the same function (e.g., the HTML view in MediaInfo).  
+  		- The expansion of unencoded characters into XML character references may lead to tag values that are too long and are thus truncated during tagging (you may see warnings issued by AtomicParsley). This should only be a problem when most or all of the metadata tags are in a non-Roman script, which is not the case for programmes supported by get_iplayer. If you download such programmes and Unicode tagging does not work for some reason, be sure to set the proper encoding with `--tag-encoding`, e.g., "cp1251" (Windows code page 1252) for metadata tags in Cyrillic.
+	- **NOTE:** In a future release, metadata tagging on Windows will be Unicode-only. The options for single-byte encoding will be removed. They have been provided as a fallback should problems arise in this initial implementation. 
+- **Windows only: 64-bit version available** 
+	- There is now a 64-bit version of get_iplayer for Windows (Intel/AMD only). 
+	- A 32-bit version is still available, and it will still work on 64-bit systems.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release325"/>
 
-## get_iplayer 3.25 Release Notes
+# get_iplayer 3.25 Release Notes
 
 ## Changes in 3.25
 
@@ -31,7 +89,7 @@ See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release324"/>
 
-## get_iplayer 3.24 Release Notes
+# get_iplayer 3.24 Release Notes
 
 ## Changes in 3.24
 
@@ -53,15 +111,15 @@ See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release323"/>
 
-## get_iplayer 3.23 Release Notes
+# get_iplayer 3.23 Release Notes
 
 ## Changes in 3.23
 
 - Adapted for BBC changes that caused "403 Forbidden" errors when attempting to download HLS streams (the default). 
-	- The `--hls-lq-audio` option is now ignored and will be removed in the next release. 320k audio for TV programmes is no longer available, so the option has no effect.
-	- 320k/96k HLS streams (`hafhigh` and `hafmed` recording modes) for radio programmes are no longer available, except for 96k HLS streams for some World Service programmes. DASH streams are still available for those bit rates. Some older programmes may still have 320k/96k HLS streams available, but they should eventually disappear. **EDIT: 320k HLS streams (`hafhigh` mode) have since returned, though they may only be available for the podcast versions of World Service programmes**.
-	- If you use default settings for download quality (which should be the case for most users), you do not need to change anything. The best quality available will still be downloaded by default. 
-	- If you don't use default settings, you may need to adjust your recording modes for radio programmes. The `hafhigh` and `hafmed` modes will still be accepted, but they likely will have no effect. Recording modes for TV programmes should not need changes.
+  - The `--hls-lq-audio` option is now ignored and will be removed in the next release. 320k audio for TV programmes is no longer available, so the option has no effect.
+  - 320k/96k HLS streams (`hafhigh` and `hafmed` recording modes) for radio programmes are no longer available, except for 96k HLS streams for some World Service programmes. DASH streams are still available for those bit rates. Some older programmes may still have 320k/96k HLS streams available, but they should eventually disappear. **EDIT: 320k HLS streams (`hafhigh` mode) have since returned, though they may only be available for the podcast versions of World Service programmes**.
+  - If you use default settings for download quality (which should be the case for most users), you do not need to change anything. The best quality available will still be downloaded by default. 
+  - If you don't use default settings, you may need to adjust your recording modes for radio programmes. The `hafhigh` and `hafmed` modes will still be accepted, but they likely will have no effect. Recording modes for TV programmes should not need changes.
 - Added CBeebies Radio to programme indexing
 - Radio button labels in Web PVR Manager are now clickable (@hintswen)
 - Fixed a bug that caused get_iplayer to fail with Perl 5.16 (@llewelld)
@@ -81,7 +139,7 @@ See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release322"/>
 
-## get_iplayer 3.22 Release Notes
+# get_iplayer 3.22 Release Notes
 
 ## Changes in 3.22
 
@@ -100,23 +158,23 @@ See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release321"/>
 
-## get_iplayer 3.21 Release Notes
+# get_iplayer 3.21 Release Notes
 
 ## Changes in 3.21
 
 - Added `--release-check` option to check for new releases
-	- If used on the command line (`get_iplayer --release-check`) an immediate check is made.
-	- If added to preferences (`get_iplayer --prefs-add --release-check`) a weekly check is made. The modification time on the "release_check" file in your profile directory is used to determine when a check is due.
-	- Accesses release feeds from GitHub repositories.
-	- get_iplayer is NOT automatically updated with `--release-check` . It only prints a message notifying you that a new release is available.
+  - If used on the command line (`get_iplayer --release-check`) an immediate check is made.
+  - If added to preferences (`get_iplayer --prefs-add --release-check`) a weekly check is made. The modification time on the "release_check" file in your profile directory is used to determine when a check is due.
+  - Accesses release feeds from GitHub repositories.
+  - get_iplayer is NOT automatically updated with `--release-check` . It only prints a message notifying you that a new release is available.
 - Added `--cuesheet` and `--cuesheet-only` options to download track information in the form of a [cue sheet](https://en.wikipedia.org/wiki/Cue_sheet_(computing)) (.cue file). 
-	- Applies to radio programmes only. Only useful with radio programmes that publish track lists on BBC site.
-	- You cannot assume cue sheets to be accurate since track data is often wrong. You must correct cue sheets as needed if you use them to play back or edit downloaded programmes.
-	- get_iplayer makes no attempt to identify air breaks between tracks. You must set track end times manually if you use cue sheets to edit downloaded programmes.
-	- You will need to add a UTF-8 BOM (byte order mark) to cue sheets so that non-ASCII characters are displayed properly in some applications, e.g., foobar2000. This can be done with any capable text editor, or in the Notepad "Save" dialog with Encoding = "UTF-8 with BOM" (Windows 10) or Encoding = "UTF-8" (Windows 7).
+  - Applies to radio programmes only. Only useful with radio programmes that publish track lists on BBC site.
+  - You cannot assume cue sheets to be accurate since track data is often wrong. You must correct cue sheets as needed if you use them to play back or edit downloaded programmes.
+  - get_iplayer makes no attempt to identify air breaks between tracks. You must set track end times manually if you use cue sheets to edit downloaded programmes.
+  - You will need to add a UTF-8 BOM (byte order mark) to cue sheets so that non-ASCII characters are displayed properly in some applications, e.g., foobar2000. This can be done with any capable text editor, or in the Notepad "Save" dialog with Encoding = "UTF-8 with BOM" (Windows 10) or Encoding = "UTF-8" (Windows 7).
 - `--subs-embed` now implies `--subs-mono`. If you use `--subs-embed`, you no longer need to use `--subs-mono`.
-	- Embedded subtitles are rendered in a single colour, so this  change ensures that embedded subtitles have leading hyphens to denote changes of speaker.
-	- This change also ensures that the external SRT file is formatted the same as the embedded subtitles. If you wish to create an external SRT file with colour subtitles along with embedded subtitles, use `--subtitles-only --no-subs-embed --no-subs-mono --overwrite` to re-download colour subtitles and replace the SRT file.
+  - Embedded subtitles are rendered in a single colour, so this  change ensures that embedded subtitles have leading hyphens to denote changes of speaker.
+  - This change also ensures that the external SRT file is formatted the same as the embedded subtitles. If you wish to create an external SRT file with colour subtitles along with embedded subtitles, use `--subtitles-only --no-subs-embed --no-subs-mono --overwrite` to re-download colour subtitles and replace the SRT file.
 - Added `--metadata=json` option to create metadata file in JSON format (.json file). Content is the same as default XML-format metadata files (produced by `--metadata` without format value specified).
 - Added `--pid-recursive-type` option to limit recursive downloads to programmes of specified type (radio or tv) when series includes both radio and TV programmes. Option value is not reflected in listings from `--pid-recursive-list`, nor is it applied when only downloading auxiliary resources (e.g., `--metadata-only`). Requires `--pid-recursive`.
 - Added `<sesortx>` substitution parameter. See definition in [Substitution Parameters](subparams). This parameter provides an additional option for constructing sortable file names with `--file-prefix`.
@@ -137,14 +195,16 @@ See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release320"/>
 
-## get_iplayer 3.20 Release Notes
+# get_iplayer 3.20 Release Notes
 
 ## Changes in 3.20
 
 - Fixed a bug in v3.19 that caused a "Can't use an undefined value as an ARRAY reference" error when using `--pid-recursive` or `--pid-recursive-list` with programmes that have no available episodes
-- Fixed a bug in v3.19 that prevented Windows users from viewing and editing PVR searches in the Web PVR Manager.
-- **EDIT:** If you find that BBC Scotland programmes of interest are missing from search results, force all available BBC Scotland programmes to be indexed and cached with (ignore any 404 errors): 
 
+- Fixed a bug in v3.19 that prevented Windows users from viewing and editing PVR searches in the Web PVR Manager.
+
+- **EDIT:** If you find that BBC Scotland programmes of interest are missing from search results, force all available BBC Scotland programmes to be indexed and cached with (ignore any 404 errors): 
+  
         get_iplayer --refresh --refresh-include="BBC Scotland" --refresh-limit=30
 
 v3.20 was released soon after v3.19, which was withdrawn. See the [get_iplayer 3.19 release notes](release310to319#release319) for other recent changes.
@@ -155,4 +215,4 @@ See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
 
 ## Documentation
 
-See: <https://github.com/get-iplayer/get_iplayer/wiki>    
+See: <https://github.com/get-iplayer/get_iplayer/wiki>

@@ -98,9 +98,12 @@ Use the `--cuesheet` or `--cuesheet-only` option to download music track informa
 
     get_iplayer --cusheet-only 123
 
-
 - Applies to radio programmes only. Only useful with radio programmes that publish track lists on BBC site.
 - Cue sheets are inaccurate since track timing data is often wrong. You must correct cue sheets as needed if you use them to play back or edit downloaded programmes.
+- Cue sheets with erroneous track timings can be re-downloaded with an adjustment applied (specified in seconds, here +5 secs):
+
+        get_iplayer --cuesheet-only --cuesheet-offset 5 123
+
 - Makes no attempt to identify track ends or air breaks between tracks. You must set track end times manually when editing downloaded programmes.
 - You will need to add a UTF-8 BOM (byte order mark) to cue sheets so that non-ASCII characters are displayed properly in some applications, e.g., foobar2000. This can be done with any capable text editor, or in the Notepad "Save" dialog with Encoding = "UTF-8 with BOM" (Windows 10) or Encoding = "UTF-8" (Windows 7). 
 - When `--start` and `--stop` are used with `--cuesheet`, the cue sheet only includes track entries between `--start` and `--stop`. With `--cuesheet-only`, all track entries are included.
@@ -123,15 +126,15 @@ Credits are available for many TV programmes, and a few radio programmes. The cr
 
 As long as your programmes remain in the directory they were originally recorded into you can retrospectively download the thumbnail, metadata or subtitles of the shows in your recordings history, provided that the resources are still available from the iPlayer site.
 
-Get all thumbnails for files that still exist (in this case for programmes matching 'Doctor Who'):
+Get all thumbnails for files that still exist on your system (in this case for programmes matching 'Doctor Who'):
 
     get_iplayer --thumbnail-only --history --skipdeleted "Doctor Who"
 
-Get all the metadata for files that still exist:
+Get all the metadata for files that still exist on your system:
 
     get_iplayer --metadata-only --metadata --history --skipdeleted ".*"
 
-Get all subtitles for files that still exist (Note that you can only get subs if the programme is still available on iPlayer):
+Get all subtitles for files that still exist on your system (note that you can only get subs if the programme is still available on iPlayer/Sounds):
 
     get_iplayer --subtitles-only --history --skipdeleted ".*"
 

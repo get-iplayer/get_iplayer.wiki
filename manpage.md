@@ -238,7 +238,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Exit immediately if stream for any recording mode fails to download. Use to avoid repeated failed download attempts if connection is dropped or access is blocked.
 
 **--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
-: Comma-separated list of media stream suppliers to skip.  Possible values: akamai,limelight,bidi
+: Comma-separated list of media stream suppliers (CDNs) to skip. Possible values: akamai,limelight,bidi. Synonym: --exclude-cdn.
 
 **--force**
 : Ignore programme history (unsets --hide option also).
@@ -253,7 +253,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Show recording progress as hashes
 
 **--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
-: Comma-separated list of media stream suppliers to use if not included by default.  Possible values: akamai,limelight,bidi
+: Comma-separated list of media stream suppliers (CDNs) to use if not included by default or if previously excluded by --exclude-supplier. Possible values: akamai,limelight,bidi. Synonym: --include-cdn.
 
 **--log-progress**
 : Force HLS/DASH download progress display to be captured when screen output is redirected to file.  Progress display is normally omitted unless writing to terminal.
@@ -347,6 +347,9 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--cuesheet**
 : Create cue sheet (.cue file) for programme, if data available. Radio programmes only. Cue sheet will be very inaccurate and will required further editing. Cue sheet may require addition of UTF-8 BOM (byte-order mark) for some applications to identify encoding.
 
+**--cuesheet-offset [-]&lt;offset&gt;**
+: Offset track times in cue sheet and track list by the specified number of seconds. Synonym: --tracklist-offset
+
 **--cuesheet-only**
 : Only create cue sheet (.cue file) for programme, if data available. Radio programmes only.
 
@@ -426,10 +429,10 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Force use of series/brand thumbnail (series preferred) instead of episode thumbnail
 
 **--thumbnail-size &lt;width&gt;**
-: Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Invalid values will be mapped to nearest available. Default: 192
+: Thumbnail size to use for the current recording and metadata. Specify width: 192,256,384,448,512,640,704,832,960,1280,1920. Invalid values will be mapped to nearest available. Default: 1920 (1280 with --thumbnail-square)
 
 **--thumbnail-square**
-: Download square version of thumbnail image.
+: Download square version of thumbnail image. Limits --thumbnail-size to 1280.
 
 **--tracklist**
 : Create track list of music played in programme, if data available. Track times and durations may be missing or incorrect.
@@ -601,6 +604,9 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--tag-credits**
 : Add programme credits (if available) to lyrics field.
 
+**--tag-encoding &lt;name&gt;**
+: (Windows only) Single-byte character encoding for non-ASCII characters in metadata tags. Encoding name must be known to Perl Encode module. Unicode (UTF* or UCS*) character encodings are not supported. Default: cp1252 (Windows code page 1252)
+
 **--tag-format-show**
 : Format template for programme name in tag metadata. Use substitution parameters in template (see docs for list). Default: &lt;name&gt;
 
@@ -610,20 +616,20 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--tag-isodate**
 : Use ISO8601 dates (YYYY-MM-DD) in album/show names and track titles
 
+**--tag-no-unicode**
+: (Windows only) Do not attempt to perform Unicode tagging and use single-byte character encoding instead (see --tag-encoding)
+
 **--tag-podcast**
 : Tag downloaded radio and tv programmes as iTunes podcasts (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
 
 **--tag-podcast-radio**
-: Tag only downloaded radio programmes as iTunes podcasts(incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
+: Tag only downloaded radio programmes as iTunes podcasts (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
 
 **--tag-podcast-tv**
 : Tag only downloaded tv programmes as iTunes podcasts (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
 
 **--tag-tracklist**
 : Add track list of music played in programme (if available) to lyrics field.
-
-**--tag-utf8**
-: Use UTF-8 encoding for non-ASCII characters in AtomicParsley parameter values (Linux/Unix/macOS only). Use only if auto-detect fails.
 
 <a id="misc-options"></a>
 
@@ -677,7 +683,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.25, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.26, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

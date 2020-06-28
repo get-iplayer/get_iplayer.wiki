@@ -22,7 +22,7 @@ Subtitles can be downloaded when recording with programme PID or URL:
     get_iplayer --subtitles --pid=b01sc0wf
     get_iplayer --subtitles https://www.bbc.co.uk/iplayer/episode/b01sc0wf/Doctors_Series_15_Perfect
 
-A subtitle delay can be inserted (specified in milliseconds, here 5 secs):
+A subtitle delay can be inserted (specified in milliseconds, here +5 secs):
 
     get_iplayer --subtitles --suboffset 5000 --get 123
 

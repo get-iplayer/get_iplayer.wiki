@@ -32,7 +32,7 @@ get_iplayer runs on Linux/BSD (numerous distros supported), macOS (10.10+) and W
 
 #### Perl
 
-* Perl 5.10.1+ is required
+* Perl 5.16+ is required
 
 Perl modules (with dependencies) required for get_iplayer:
 

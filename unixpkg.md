@@ -87,4 +87,4 @@ Old Linux distros or long-term support releases may not provide modern versions 
 
 ### Upgrading
 
-The system package manager or snap installer will handle upgrades to get_iplayer and its dependencies. If you have installed a separate version of ffmpeg or AtomicParsley on an old distro, you will need to update it manually if necessary.
+The system package manager or snap system will handle upgrades to get_iplayer and its dependencies. If you have installed a separate version of ffmpeg or AtomicParsley on an old distro, you will need to update it manually if necessary.

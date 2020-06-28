@@ -10,9 +10,9 @@
 
 ### Tag Scheme
 
-get_iplayer uses the AtomicParsley utility to add metadata tags to output files in MP4 and M4A format. The table below describes the scheme used to convert get_iplayer metadata into tags for downloaded programmes. The tag names were selected to match AtomicParsley parameter names.  Each tag is mapped, where possible, to the corresponding get_iplayer substitution parameter, AtomicParsley arg, MP4 atom.  The list of iTunes fields indicate where each tag will appear in the iTunes *Get Info* dialog.  Conversion rules specific to particular fields are indicated in the footnotes.  If you wish to experiment with variations, the conversion of get_iplayer metadata to tag values is encapsulated in the *Tagger::tags_from_metadata* subroutine.
+get_iplayer uses the AtomicParsley utility to add metadata tags to downloaded files in MP4 and M4A format. The table below describes the scheme used to convert get_iplayer metadata into tags for downloaded programmes. The tag names were selected to match AtomicParsley parameter names.  Each tag is mapped, where possible, to the corresponding get_iplayer substitution parameter, AtomicParsley arg, MP4 atom.  The list of iTunes fields indicate where each tag will appear in the iTunes *Get Info* dialog.  Conversion rules specific to particular fields are indicated in the footnotes.
 
-The TV* and hdvideo tags are written to video files only. The iTunes podcast-related tags are written when a `--tag-podcast` option is specified. All other tags are written to all files.
+The TV* and hdvideo tags are written to video files only. The iTunes podcast-related tags are written when a `--tag-podcast[-{tv,radio}]` option is specified. All other tags are written to all files.
 
 |Tag&#160;Name|Substitution&#160;Param<sup>1</sup>|AtomicParsley&#160;arg|MP4 atom|iTunes Field
 |-----|-----|-----|-----|-----
@@ -24,26 +24,26 @@ The TV* and hdvideo tags are written to video files only. The iTunes podcast-rel
 |albumArtist|BBC `<type>`<sup>6</sup>|`--albumArtist`|aART|Info:Album&#160;Artist
 |album|`<name>`|`--album`|©alb|Info:Album/Programme
 |grouping|`<categories>`|`--grouping`|©grp|Info:Grouping
-|composer|BBC iPlayer|`--composer`|©wrt|Info:Composer
+|composer|BBC iPlayer (tv)<br/>BBC Sounds (radio)|`--composer`|©wrt|Info:Composer
 |comment|`<descshort>`|`--comment`|©cmt|Info:Comments
-|genre<sup>7</sup>|`<categories>`|`--genre`|©ge|Info:Genre
+|genre<sup>7</sup>|`<categories>`|`--genre`|©gen|Info:Genre
 |year|`<firstbcast>`<sup>8</sup>|`--year`|©day|Info:Year
 |tracknum|`<episodenum>`|`--tracknum`|trkn|Info:Track&#160;Number
 |disk|`<seriesnum>`|`--disk`|disk|Info:Disc&#160;Number
-|lyrics|`<desc>`<sup>9</sup>|`--lyrics`|©lyr|Lyrics
+|lyrics|`<desc>`<sup>9</sup>|`--lyrics`&#160;*OR*<br/>`--lyricsFile`<sup>10</sup>|©lyr|Lyrics
 |description|`<descshort>`|`--description`|desc|Video:Description
-|longDescription|`<desc>`|`--longdesc`<sup>10</sup>&#160;*OR*<br/>`--longDescription`<sup>11</sup>|ldes|(Hidden):Long&#160;Description
-|hdvideo<sup>12</sup>|`<mode>`|`--hdvideo`<sup>13</sup>|hdvd|(Browser):HD&#160;Icon
+|longDescription|`<desc>`|`--longDescription`<sup>10</sup>&#160;*OR*<br/>`--longdesc`<sup>10</sup>&#160;*OR*<br/>`--longdescFile`<sup>10</sup>|ldes|(Hidden):Long&#160;Description
+|hdvideo<sup>11</sup>|`<mode>`|`--hdvideo`<sup>10</sup>|hdvd|(Browser):HD&#160;Icon
 |TVShowName|`<name>`|`--TVShowName`|tvsh|Video:Show
-|TVEpisode|`<senum>`<sup>14</sup>|`--TVEpisode`|tven|Video:Episode&#160;ID
+|TVEpisode|`<senum>`<sup>12</sup>|`--TVEpisode`|tven|Video:Episode&#160;ID
 |TVSeasonNum|`<seriesnum>`|`--TVSeasonNum`|tvsh|Video:Season&#160;Number
 |TVEpisodeNum|`<episodenum>`|`--TVEpisodeNum`|tves|Video:Episode&#160;Number
 |TVNetwork|`<channel>`|`--TVNetwork`|tvnn|(Hidden):TV&#160;Network
 |artwork|`<thumbfile>`|`--artwork`|covr|Artwork
-|podcastFlag<sup>15</sup>|true|`--podcastFlag`|pcst|Options:Media&#160;Kind
-|category<sup>15</sup>|`<categories>`<sup>16</sup>|`--category`|catg|(Hidden):Podcast&#160;Category
-|keyword<sup>15</sup>|`<categories>`|`--keyword`|keyw|(Hidden):Podcast&#160;Keywords
-|podcastGUID<sup>15</sup>|`<player>`|`--podcastGUID`|egid|(Hidden):Podcast&#160;GUID
+|podcastFlag<sup>13</sup>|true|`--podcastFlag`|pcst|Options:Media&#160;Kind
+|category<sup>13</sup>|`<categories>`<sup>14</sup>|`--category`|catg|(Hidden):Podcast&#160;Category
+|keyword<sup>13</sup>|`<categories>`|`--keyword`|keyw|(Hidden):Podcast&#160;Keywords
+|podcastGUID<sup>13</sup>|`<player>`|`--podcastGUID`|egid|(Hidden):Podcast&#160;GUID
 
 1. Full list of substitution parameters may be found [here](subparams).
 
@@ -65,17 +65,13 @@ The TV* and hdvideo tags are written to video files only. The iTunes podcast-rel
 
 10. Not available with all AtomicParsley versions
 
-11. Not available with all AtomicParsley versions
+11. *true* if `<mode>` contains "hd", *false* otherwise
 
-12. *true* if `<mode>` contains "hd", *false* otherwise
+12. If `<senum>` empty, `<pid>` is used
 
-13. Not available with all AtomicParsley versions
+13. `--tag-podcast[-{tv,radio}]` required (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
 
-14. If `<senum>` empty, `<pid>` is used
-
-15. `--tag-podcast` required
-
-16. Uses same rules as genre [7]
+14. Uses same rules as genre [7]
 
 <a name="retag"></a>
 
@@ -91,9 +87,9 @@ Metadata tags can be added (or re-added) to existing files with the `--tag-only`
 
 #### Obsolete AtomicParsley
 
-Some Linux/BSD distros ship obsolete versions of AtomicParsley. Tagging will likely fail on large files (>4GB) if you are using AtomicParsley < 0.9.4, and there may be other problems. You may be able to install an alternate version of AtomicParsley - see [manual installation](unix#external-programs). See the [AtomicParsley Bitbucket repository](https://bitbucket.org/wez/atomicparsley) for instructions on building your own up-to-date version. If you use Windows or macOS and follow the [installation instructions](installation), you will have an up-to-date build of AtomicParsley.
+Some Linux/BSD distros ship obsolete versions of AtomicParsley. Tagging will likely fail on large files (>4GB) if you are using AtomicParsley < 0.9.4, and there may be other problems. You may be able to install an alternate version of AtomicParsley - see [manual installation](unix#external-programs). See the [AtomicParsley repository](https://github.com/get-iplayer/atomicparsley) for instructions on building your own up-to-date version. If you use Windows or macOS and follow the [installation instructions](installation), you will have an up-to-date build of AtomicParsley.
 
-#### Content Encoding
+#### Character Encoding
 
-The get_iplayer metadata is assumed to be encoded as UTF-8 and is then re-encoded as necessary for the different tagging applications.  This doesn't always hold true, so substitution characters may sometimes appear in the tags, particularly _lyrics_ or _longDescription_.
+The get_iplayer metadata is assumed to be encoded as UTF-8, but conversion to a single-byte character encoding can be forced with `--tag-no-unicode` (**Windows only**). Characters that cannot be converted will be replaced by XML character references, e.g., &quot;знали&quot; becomes `&#x437;&#x43d;&#x430;&#x43b;&#x438;`.
 

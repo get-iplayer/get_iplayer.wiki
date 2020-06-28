@@ -66,9 +66,11 @@ Use an abbreviated format with first broadcast date instead of episode name:
 
 #### Valid characters
 
-All filenames and subdirectories are converted to ASCII-only with most punctuation removed. However, you can specify that whitespace be allowed (by default it is converted to '\_'):
+All filenames and subdirectories are converted to ASCII with most punctuation removed. However, you can specify that whitespace be allowed (by default it is converted to '\_'):
 
     get_iplayer --get 123 --whitespace
+
+ASCII conversion can be bypassed with the `--no-sanitise` option, though that is not a good idea on Windows. get_iplayer cannot create Unicode file names on Windows due to limitations of Windows Perl, so non-ASCII characters in a file name may lead to failure.
 
 #### Conditional separators
 
