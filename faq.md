@@ -113,6 +113,8 @@ Alternate method:
 
 Check your current version as described above, then check for new releases:
 
+macOS: <https://github.com/get-iplayer/get_iplayer_macos/releases>
+
 Windows: <https://github.com/get-iplayer/get_iplayer_win32/releases>
 
 Other: <https://github.com/get-iplayer/get_iplayer/releases>
@@ -120,6 +122,13 @@ Other: <https://github.com/get-iplayer/get_iplayer/releases>
 You can subscribe to the lists of releases with a feed reader by appending `.atom` to the URLs above. 
 
 If you use a version of get_iplayer packaged for your system, use your package management tools to check for updates.
+
+#### How do I create a verbose log to attach to a bug report?
+
+Create a verbose log as shown below. The syntax is the same on all platforms.
+
+    get_iplayer [...options...] --verbose > log.txt 2>&1
+  
 
 <a name="searching"/>
 
