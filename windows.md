@@ -123,6 +123,8 @@ Add to preferences for automatic weekly check:
 
     get_iplayer --prefs-add --release-check
 
+A notification message will be printed in your get_iplayer output once per week.
+
 Updates can also be tracked with a feed from the GitHub repository:
 
 <https://github.com/get-iplayer/get_iplayer_win32/releases.atom>
