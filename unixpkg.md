@@ -39,7 +39,7 @@
     
     - Upgrading from PPA version to snap version
 
-        - **IMPORTANT**: Before installing the snap version you must remove any PPA package installed (get_iplayer v3.25-ppa33g or below, check with `get_iplayer -V`), along with its configuration files, or else the snap version may fail with the error message "ERROR: Cannot read options file: /etc/get_iplayer/options":
+        - **IMPORTANT**: Before installing the snap version you must remove any PPA package installed (get_iplayer v3.26-ppa33g or below, check with `get_iplayer -V`), along with its configuration files, or else the snap version may fail with the error message "ERROR: Cannot read options file: /etc/get_iplayer/options":
   
                 # remove get-iplayer package and configuration files
                 sudo apt purge get-iplayer
