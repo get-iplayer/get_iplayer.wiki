@@ -12,4 +12,4 @@
 
 [Contribute](contribute)
 
-[Issue Tracker](https://github.com/get-iplayer/get_iplayer/issues)
+[Issues](https://github.com/get-iplayer/get_iplayer/issues)
