@@ -367,6 +367,6 @@ You can set specific locations for the different types of files with the followi
 --outputtv
 ```
 
-Full info in the [Output Options section](options/#output-options) of the Options wiki page.
+Full info in the [Output Options section](options#output-options) of the Options wiki page.
 
 If you have skipped down to this section, go back up to the [How do I search for programmes using get_iplayer?](#how-do-i-search-for-programmes-using-get_iplayer) section learn how to perform a simple search.
