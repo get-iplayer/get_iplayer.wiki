@@ -234,4 +234,4 @@ Full info in the [Output Options section](options/#output-options) of the Option
 
 ## How do I make get_iplayer automatically convert radio programmes to MP3?
 
-It is possible for get_iplayer to automatically post-process your files after download and convert them MP3. This is an advanced topic beyond the scope of this introductory guide. See the [User Commands wiki entry](https://github.com/get_iplayer/get_iplayer/wiki/usercmd) for examples.
+It is possible for get_iplayer to automatically post-process your files after download and convert them MP3. This is an advanced topic beyond the scope of this introductory guide. See the [User Commands wiki entry](usercmd) for examples.
