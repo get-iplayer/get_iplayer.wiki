@@ -1,4 +1,4 @@
-## Setting Preferences
+## Setting preferences
 
 **[Click here for all config options](manpage#config-options)** ([Return to ToC](documentation))
 
