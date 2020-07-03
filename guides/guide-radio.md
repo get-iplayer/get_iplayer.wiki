@@ -14,9 +14,9 @@ However, if you are coming back here to use this guide as a reference or just ha
 1. [How do I record a radio programme with get_iplayer?](#how-do-i-record-a-radio-programme-with-get_iplayer)
 1. [Where does get_iplayer save downloaded radio programmes?](#where-does-get_iplayer-save-downloaded-radio-programmes)
 1. [How do I specify or change the quality level of radio programmes downloaded in get_iplayer?](#how-do-i-specify-or-change-the-quality-level-of-radio-programmes-downloaded-in-get_iplayer)
-1. [How do I make get_iplayer automatically convert radio programmes to MP3?](#how-do-i-make-get_iplayer-automatically-convert-radio-programmes-to-mp3)
 1. [How do I change or specify where get_iplayer saves downloaded radio programmes?](#how-do-i-change-or-specify-where-get_iplayer-saves-downloaded-radio-programmes)
-2. [How do I permanently change where get_ipayer saves downloaded radio programmes?](#how-do-i-permanently-change-where-get-ipayer-saves-downloaded-radio-programmes)
+1. [How do I permanently change where get_ipayer saves downloaded radio programmes?](#how-do-i-permanently-change-where-get_iplayer-saves-downloaded-radio-programmes)
+1. [How do I make get_iplayer automatically convert radio programmes to MP3?](#how-do-i-make-get_iplayer-automatically-convert-radio-programmes-to-mp3)
 
 ## How do I search for radio programmes using get_iplayer?
 
@@ -197,7 +197,7 @@ To specify the directory/folder get_iplayer outputs downloaded files to, we use 
 
 The file path should go within the quotation marks. You are free to type out the location and get_iplayer will create it for you if it doesn't exist already, or it will simply add files to the directory if it already exists.
 
-## How do I permanently change where get_ipayer saves downloaded radio programmes?
+## How do I permanently change where get_iplayer saves downloaded radio programmes?
 
 It's quite common to want to permanently change the location get_iplayer saves its downloaded files. For a complete overview of all output options take a look at the [Output Options](options/#output-options) in the wiki, but lets take a look at a few simple and common options you can use.
 
