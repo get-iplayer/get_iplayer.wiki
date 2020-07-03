@@ -250,7 +250,7 @@ get_iplayer --get "Top Gear" --tvmode=best --type=tv --channel="BBC Two"
 
 To make get_iplayer rename downloaded programmes to a scheme of our choice, we use the "File Prefix" command coupled with the "Substitution Parameters" of our choice to 'build' the file name we want.
 
-A full list of available Substitution Parameters can be found in the [Substitution Parameters Wiki entry](https://github.com/get_iplayer/get_iplayer/wiki/subparams).
+A full list of available Substitution Parameters can be found in the [Substitution Parameters wiki entry](subparams).
 
 For our purposes, we will be using the following three Substitution Parameters:
 
