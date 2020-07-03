@@ -1,4 +1,4 @@
-Guide ©[Josh Archer](https://github.com/SquarePenguin101/www.squarepenguin.co.uk) and licensed under the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) license. Some local edits applied.
+Guide ©[Josh Archer](https://github.com/SquarePenguin101/www.squarepenguin.co.uk) and licensed under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/). Some edits applied.
 
 # get_iPlayer PVR Guide
 

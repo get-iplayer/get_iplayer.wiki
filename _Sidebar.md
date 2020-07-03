@@ -6,8 +6,6 @@
 
 [FAQ list](faq)
 
-[Tutorials](https://squarepenguin.co.uk/guides) (external site)
+[Tutorials](tutorials)
 
 [Contribute](contribute)
-
-[Known issues](issues)

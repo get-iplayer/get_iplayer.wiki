@@ -1,4 +1,4 @@
-Guide ©[Josh Archer](https://github.com/SquarePenguin101/www.squarepenguin.co.uk) and licensed under the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) license. Some local edits applied.
+Guide ©[Josh Archer](https://github.com/SquarePenguin101/www.squarepenguin.co.uk) and licensed under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/). Some edits applied.
 
 # get_iplayer TV Download Guide
 
@@ -10,7 +10,7 @@ However, if you are coming back here to use this guide as a reference or just ha
 
 ## Guide Contents
 
-1. [How do I search for programmes using get_iplayer?](#how-do-i-search-for-programmes-using-get-iplayer)
+1. [How do I search for programmes using get_iplayer?](guide-tv#how-do-i-search-for-programmes-using-get-iplayer)
 2. [How do I record a programme with get_iplayer?](#how-do-i-record-a-programme-with-get-iplayer)
 3. [Where does get_iplayer save downloaded programmes?](#where-does-get-iplayer-save-downloaded-programmes)
 4. [How do I specify or change the quality level of programmes downloaded in get_iplayer?](#how-do-i-specify-or-change-the-quality-level-of-programmes-downloaded-in-get-iplayer)
