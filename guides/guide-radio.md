@@ -15,7 +15,7 @@ However, if you are coming back here to use this guide as a reference or just ha
 1. [Where does get_iplayer save downloaded radio programmes?](#where-does-get_iplayer-save-downloaded-radio-programmes)
 1. [How do I specify or change the quality level of radio programmes downloaded in get_iplayer?](#how-do-i-specify-or-change-the-quality-level-of-radio-programmes-downloaded-in-get_iplayer)
 1. [How do I change or specify where get_iplayer saves downloaded radio programmes?](#how-do-i-change-or-specify-where-get_iplayer-saves-downloaded-radio-programmes)
-1. [How do I permanently change where get_ipayer saves downloaded radio programmes?](#how-do-i-permanently-change-where-get_iplayer-saves-downloaded-radio-programmes)
+1. [How do I permanently change where get_iplayer saves downloaded radio programmes?](#how-do-i-permanently-change-where-get_iplayer-saves-downloaded-radio-programmes)
 1. [How do I make get_iplayer automatically convert radio programmes to MP3?](#how-do-i-make-get_iplayer-automatically-convert-radio-programmes-to-mp3)
 
 ## How do I search for radio programmes using get_iplayer?
