@@ -10,12 +10,12 @@ However, if you are coming back here to use this guide as a reference or just ha
 
 ## Guide Contents
 
-1. [How do I search for radio programmes using get_iplayer?](#how-do-i-search-for-radio-programmes-using-get-iplayer)
-1. [How do I record a radio programme with get_iplayer?](#how-do-i-record-a-radio-programme-with-get-iplayer)
-1. [Where does get_iplayer save downloaded radio programmes?](#where-does-get-iplayer-save-downloaded-radio-programmes)
-1. [How do I specify or change the quality level of radio programmes downloaded in get_iplayer?](#how-do-i-specify-or-change-the-quality-level-of-radio-programmes-downloaded-in-get-iplayer)
-1. [How do I make get_iplayer automatically convert radio programmes to MP3?](#how-do-i-make-get-iplayer-automatically-convert-radio-programmes-to-mp3)
-1. [How do I change or specify where get_iplayer saves downloaded radio programmes?](#how-do-i-change-or-specify-where-get-iplayer-saves-downloaded-radio-programmes)
+1. [How do I search for radio programmes using get_iplayer?](#how-do-i-search-for-radio-programmes-using-get_iplayer)
+1. [How do I record a radio programme with get_iplayer?](#how-do-i-record-a-radio-programme-with-get_iplayer)
+1. [Where does get_iplayer save downloaded radio programmes?](#where-does-get_iplayer-save-downloaded-radio-programmes)
+1. [How do I specify or change the quality level of radio programmes downloaded in get_iplayer?](#how-do-i-specify-or-change-the-quality-level-of-radio-programmes-downloaded-in-get_iplayer)
+1. [How do I make get_iplayer automatically convert radio programmes to MP3?](#how-do-i-make-get_iplayer-automatically-convert-radio-programmes-to-mp3)
+1. [How do I change or specify where get_iplayer saves downloaded radio programmes?](#how-do-i-change-or-specify-where-get_iplayer-saves-downloaded-radio-programmes)
 2. [How do I permanently change where get_ipayer saves downloaded radio programmes?](#how-do-i-permanently-change-where-get-ipayer-saves-downloaded-radio-programmes)
 
 ## How do I search for radio programmes using get_iplayer?
@@ -146,7 +146,7 @@ So when using the PID method you can still use all the other commands throughout
 
 get_iplayer saves files to your current working directory as a default on both Mac OS X and Linux, whereas it saves programmes to the folder you specified when first installing on Windows.
 
-You can see how to download programmes to a directory (folder) of your choice in the [How do I change or specify where get_iplayer saves downloaded radio programmes?](#how-do-i-change-or-specify-where-get-iplayer-saves-downloaded-radio-programmes) section.
+You can see how to download programmes to a directory (folder) of your choice in the [How do I change or specify where get_iplayer saves downloaded radio programmes?](#how-do-i-change-or-specify-where-get_iplayer-saves-downloaded-radio-programmes) section.
 
 Click the link to jump there now if you need to, or if this is your first time using this guide simply read on and we'll get to that shortly.
 
@@ -234,4 +234,4 @@ Full info in the [Output Options section](options/#output-options) of the Option
 
 ## How do I make get_iplayer automatically convert radio programmes to MP3?
 
-It is possible for get_iplayer to automatically post-process your files after download and convert them MP3. This is an advanced topic beyond the scope of this introductory guide. See the [User Commands wiki entry](https://github.com/get-iplayer/get_iplayer/wiki/usercmd) for examples.
+It is possible for get_iplayer to automatically post-process your files after download and convert them MP3. This is an advanced topic beyond the scope of this introductory guide. See the [User Commands wiki entry](https://github.com/get_iplayer/get_iplayer/wiki/usercmd) for examples.

@@ -11,15 +11,15 @@ However, if you are coming back here to use this guide as a reference or just ha
 ## Guide Contents
 
 1. [How do I search for programmes using get_iplayer?](#how-do-i-search-for-programmes-using-get_iplayer)
-2. [How do I record a programme with get_iplayer?](#how-do-i-record-a-programme-with-get-iplayer)
-3. [Where does get_iplayer save downloaded programmes?](#where-does-get-iplayer-save-downloaded-programmes)
-4. [How do I specify or change the quality level of programmes downloaded in get_iplayer?](#how-do-i-specify-or-change-the-quality-level-of-programmes-downloaded-in-get-iplayer)
-5. [How do I make sure get_iplayer downloads a TV show and not a Radio programme?](#how-do-i-make-sure-get-iplayer-downloads-a-tv-show-and-not-a-radio-programme)
-6. [How do I make sure get_iplayer downloads from the correct channel?](#how-do-i-make-sure-get-iplayer-downloads-from-the-correct-channel)
-7. [How do I make get_iplayer automatically rename downloaded programmes?](#how-do-i-make-get-iplayer-automatically-rename-downloaded-programmes)
-8. [How do I make get_iplayer automatically rename downloaded programmes for use with XBMC and Plex?](#how-do-i-make-get-iplayer-automatically-rename-downloaded-programmes-for-use-with-xbmc-and-plex)
-9. [How do I change or specify where get_iplayer saves downloaded programmes?](#how-do-i-change-or-specify-where-get-iplayer-saves-downloaded-programmes)
-10. [How do I permanently change where get_ipayer saves downloaded TV programmes?](#how-do-i-permanently-change-where-get-ipayer-saves-downloaded-tv-programmes)
+2. [How do I record a programme with get_iplayer?](#how-do-i-record-a-programme-with-get_iplayer)
+3. [Where does get_iplayer save downloaded programmes?](#where-does-get_iplayer-save-downloaded-programmes)
+4. [How do I specify or change the quality level of programmes downloaded in get_iplayer?](#how-do-i-specify-or-change-the-quality-level-of-programmes-downloaded-in-get_iplayer)
+5. [How do I make sure get_iplayer downloads a TV show and not a Radio programme?](#how-do-i-make-sure-get_iplayer-downloads-a-tv-show-and-not-a-radio-programme)
+6. [How do I make sure get_iplayer downloads from the correct channel?](#how-do-i-make-sure-get_iplayer-downloads-from-the-correct-channel)
+7. [How do I make get_iplayer automatically rename downloaded programmes?](#how-do-i-make-get_iplayer-automatically-rename-downloaded-programmes)
+8. [How do I make get_iplayer automatically rename downloaded programmes for use with XBMC and Plex?](#how-do-i-make-get_iplayer-automatically-rename-downloaded-programmes-for-use-with-xbmc-and-plex)
+9. [How do I change or specify where get_iplayer saves downloaded programmes?](#how-do-i-change-or-specify-where-get_iplayer-saves-downloaded-programmes)
+10. [How do I permanently change where get_iplayer saves downloaded TV programmes?](#how-do-i-permanently-change-where-get-ipayer-saves-downloaded-tv-programmes)
 
 ## How do I search for programmes using get_iplayer?
 
@@ -159,7 +159,7 @@ That is all there is to it, nothing too hard as long as you search first and the
 
 get_iplayer saves files to your current working directory as a default on both Mac OS X and Linux, whereas it saves programmes to the folder you specified when first installing if you're using Windows.
 
-I will show you how to download programmes to a directory (folder) of your choice in the [How do I change or specify where get_iplayer saves downloaded programmes?](#how-do-i-change-or-specify-where-get-iplayer-saves-downloaded-programmes) section.
+I will show you how to download programmes to a directory (folder) of your choice in the [How do I change or specify where get_iplayer saves downloaded programmes?](#how-do-i-change-or-specify-where-get_iplayer-saves-downloaded-programmes) section.
 
 Click the link to jump there now if you need to, or if this is your first time using this guide simply read on and we'll get to that shortly.
 
@@ -250,7 +250,7 @@ get_iplayer --get "Top Gear" --tvmode=best --type=tv --channel="BBC Two"
 
 To make get_iplayer rename downloaded programmes to a scheme of our choice, we use the "File Prefix" command coupled with the "Substitution Parameters" of our choice to 'build' the file name we want.
 
-A full list of available Substitution Parameters can be found in the [Substitution Parameters Wiki entry](https://github.com/get-iplayer/get_iplayer/wiki/subparams).
+A full list of available Substitution Parameters can be found in the [Substitution Parameters Wiki entry](https://github.com/get_iplayer/get_iplayer/wiki/subparams).
 
 For our purposes, we will be using the following three Substitution Parameters:
 
@@ -369,4 +369,4 @@ You can set specific locations for the different types of files with the followi
 
 Full info in the [Output Options section](options/#output-options) of the Options wiki page.
 
-If you have skipped down to this section, go back up to the [How do I search for programmes using get_iplayer?](#how-do-i-search-for-programmes-using-get-iplayer) section learn how to perform a simple search.
+If you have skipped down to this section, go back up to the [How do I search for programmes using get_iplayer?](#how-do-i-search-for-programmes-using-get_iplayer) section learn how to perform a simple search.

@@ -2,13 +2,13 @@ Guide ©[Josh Archer](https://github.com/SquarePenguin101/www.squarepenguin.co.u
 
 # get_iPlayer PVR Guide
 
-1. [How do I use the get_iplayer PVR function?](#how-do-i-use-the-get-iplayer-pvr-function)
+1. [How do I use the get_iplayer PVR function?](#how-do-i-use-the-get_iplayer-pvr-function)
 1. [PVR controls](#pvr-controls)
-1. [How do I add a PVR record to get_iplayer?](#how-do-i-add-a-pvr-record-to-get-iplayer)
-1. [How do I list all PVR records in get_iplayer?](#how-do-i-list-all-pvr-records-in-get-iplayer)
-1. [How do I remove or delete a PVR record from get_iplayer?](#how-do-i-remove-or-delete-a-pvr-record-from-get-iplayer)
-1. [How do I run saved PVR searches in get_iplayer and automatically download programmes?](#how-do-i-run-saved-pvr-searches-in-get-iplayer-and-automatically-download-programmes)
-1. [How do I edit PVR records that I have already created in get_iplayer?](#how-do-i-edit-pvr-records-that-i-have-already-created-in-get-iplayer)
+1. [How do I add a PVR record to get_iplayer?](#how-do-i-add-a-pvr-record-to-get_iplayer)
+1. [How do I list all PVR records in get_iplayer?](#how-do-i-list-all-pvr-records-in-get_iplayer)
+1. [How do I remove or delete a PVR record from get_iplayer?](#how-do-i-remove-or-delete-a-pvr-record-from-get_iplayer)
+1. [How do I run saved PVR searches in get_iplayer and automatically download programmes?](#how-do-i-run-saved-pvr-searches-in-get_iplayer-and-automatically-download-programmes)
+1. [How do I edit PVR records that I have already created in get_iplayer?](#how-do-i-edit-pvr-records-that-i-have-already-created-in-get_iplayer)
 
 ## How do I use the get_iplayer PVR function?
 
@@ -80,7 +80,7 @@ For me this outputs:
 
 From the list of PVR records we see above, you can easily see the names of all your PVR records, which we will need to be able to remove them using the Command Line Interface.
 
-I'll show you how to remove them in the File Manager shortly - or skip to the bottom of the [How do I edit PVR records that I have already created in get_iplayer?](#how-do-i-edit-pvr-records-that-i-have-already-created-in-get-iplayer) section to see how right now. To remove a PVR record, simply add the PVR records name to the 'Remove PVR' command like this:
+I'll show you how to remove them in the File Manager shortly - or skip to the bottom of the [How do I edit PVR records that I have already created in get_iplayer?](#how-do-i-edit-pvr-records-that-i-have-already-created-in-get_iplayer) section to see how right now. To remove a PVR record, simply add the PVR records name to the 'Remove PVR' command like this:
 
     get_iplayer --pvr-del="name of PVR from list"
 
@@ -110,7 +110,7 @@ Easy as pie!
 
 There are two ways to edit a PVR record you have already created. The first is to create another PVR record with the exact same name as the one you want to edit.
 
-This will completely overwrite the old PVR record with the new one you create. This is useful if you only have one or two PVR records to edit. If you are unsure how to create a new PVR record, jump up to the [How do I add a PVR record to get_iplayer?](#how-do-i-add-a-pvr-record-to-get-iplayer) section.
+This will completely overwrite the old PVR record with the new one you create. This is useful if you only have one or two PVR records to edit. If you are unsure how to create a new PVR record, jump up to the [How do I add a PVR record to get_iplayer?](#how-do-i-add-a-pvr-record-to-get_iplayer) section.
 
 ### The following info is relevant to Linux Ubuntu
 
