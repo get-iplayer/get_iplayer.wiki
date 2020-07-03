@@ -137,7 +137,7 @@ Open this up and you'll find a series of text files. These are the saved informa
 
 ![get_iplayer-_PVR-records_-example](guides/get_iplayer-_PVR-records_-example1.png)
 
-Simply double-click on the file you need to change and open it in a text editor. You can make changes to the record and then save the file to disk. See [Setting preferences](prefs) for the format of PVR records.
+Simply double-click on the file you need to change and open it in a text editor. You can make changes to the record and then save the file to disk. See [Setting Preferences](prefs) for the format of PVR records.
 
 ![get_iplayer-_PVR-Record-being-edited_-example](guides/get_iplayer-_PVR-Record-being-edited_-example1.png)
 
