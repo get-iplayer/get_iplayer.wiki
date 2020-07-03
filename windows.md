@@ -4,6 +4,7 @@
 
 * [Before you begin](#before)
 * [Installing](#installer)
+* [Tutorials](#tutorials)
 * [Command line interface](#cli)
 * [Web PVR Manager](#wpm)
 * [Run PVR Scheduler](#scheduler)
@@ -17,11 +18,6 @@
 
 - Windows 10 is the minimum version supported by the get_iplayer developers, though get_iplayer should run on Windows XP and later.
 - Windows 7 is the minimum version required by the bundled versions of ffmpeg and AtomicParsley. ffmpeg is required to convert downloaded files to MP4 and AtomicParsley is required to add metadata tags. In order to use get_iplayer on Windows XP/Vista, you must install compatible versions of ffmpeg and AtomicParsley in `C:\Program Files\get_iplayer\utils\bin` or `C:\Program Files (x86)\get_iplayer\utils\bin`.
-- Brief tutorial videos (produced by a third party) are available on YouTube:
-
-    [Download From iPlayer - Using get_iplayer](https://www.youtube.com/watch?v=l2GEododxjQ)
-
-    [Download From B.B.C. iPlayer - Get iPlayer Graphical User Interface](https://www.youtube.com/watch?v=bdSHTkd1bwc)
 
 <a name="installer"></a>
 
@@ -40,6 +36,12 @@ Before installation, close all running instances of get_iplayer, including any W
 Double-click the installer to launch it and follow the wizard steps. The installer is not signed, so you will first be presented with the Windows UAC prompt to allow it to make changes to your system. An "All Users" installation will be performed, with get_iplayer installed into `C:\Program Files\get_iplayer` or `C:\Program Files (x86)\get_iplayer` and Start Menu shortcuts created for all users.
 
 If the installation hangs or fails, it may be due to your anti-virus software. Anti-virus and related software have been known to interfere with get_iplayer installation. If you are not comfortable disabling your anti-virus software, then do not make any further attempt to install get_iplayer. Otherwise, completely disable all components of your anti-virus and related software (if present on your system) and then retry the installation.  Be sure to re-enable your anti-virus after installation.
+
+<a name="tutorials"></a>
+
+### Tutorials
+
+Once get_iplayer is installed, [check out some tutorials](tutorials) to help you get started.
 
 <a name="cli"></a>
 

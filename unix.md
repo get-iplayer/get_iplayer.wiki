@@ -8,6 +8,7 @@
 	- [Required packages](#perl-packaged)
 	- [local::lib and missing/obsolete Perl modules](#perl-locallib)
 - [External programs](#external-programs)
+* [Tutorials](#tutorials)
 - [Command-line interface (CLI)](#cli)
 - [Web PVR Manager (WPM)](#wpm)
 - [Upgrading](#upgrade)
@@ -150,6 +151,11 @@ get_iplayer uses AtomicParsley to add metadata tags to downloaded media files, b
 
 Builds are for Linux on Intel/AMD only. No Raspberry Pi or other ARM version available (use [get_iplayer Raspbian repo](https://packages.hedgerows.org.uk)). Does not work on WSL 1 (Windows Subsystem for Linux v1), but does work on WSL 2.
 
+<a name="tutorials"></a>
+
+### Tutorials
+
+Once get_iplayer is installed, [check out some tutorials](tutorials) to help you get started.
 <a name="cli"></a>
 
 ### Command-line interface (CLI)

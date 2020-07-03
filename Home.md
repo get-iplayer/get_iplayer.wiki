@@ -8,8 +8,6 @@
 
 [FAQ list](faq)
 
-[Tutorials](https://squarepenguin.co.uk/guides) (external site)
+[Tutorials](tutorials)
 
 [Contribute](contribute)
-
-[Issues](https://github.com/get-iplayer/get_iplayer/issues)

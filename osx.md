@@ -4,6 +4,7 @@
 
 * [Before you begin](#before)
 * [Installing](#installer)
+* [Tutorials](#tutorials)
 * [Command line interface](#cli)
 * [Web PVR Manager](#wpm)
 * [Run PVR Scheduler](#scheduler)
@@ -45,6 +46,12 @@ Notes:
 - Files installed will be owned by root
 - Files installed in /usr/local/bin, /usr/local/get_iplayer and /Applications/get_iplayer
 - Man page installed in /usr/local/share/man/man1
+
+<a name="tutorials"></a>
+
+### Tutorials
+
+Once get_iplayer is installed, [check out some tutorials](tutorials) to help you get started.
 
 <a name="cli"></a>
 
