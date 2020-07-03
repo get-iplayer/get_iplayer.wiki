@@ -60,7 +60,7 @@ This is a long programme name for a show
 
 Then the above command would download this show, because "programme name" exists in the show name.
 
-This behaviour is useful because it allows you to set up a PVR (explained in the [get_iplayer PVR Guide](/guides/get_iplayer-pvr-guide/)) for a programme and it doesn't matter if the name changes slightly over time, such as "Programme Name Series 1" to "Programme Name Series 2" because the search string will still match and the download still run as "Programme Name" is still there.
+This behaviour is useful because it allows you to set up a PVR (explained in the [get_iplayer PVR Guide](guide-per)) for a programme and it doesn't matter if the name changes slightly over time, such as "Programme Name Series 1" to "Programme Name Series 2" because the search string will still match and the download still run as "Programme Name" is still there.
 
 ### Using the Index Number
 
