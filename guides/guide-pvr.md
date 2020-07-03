@@ -8,6 +8,7 @@ Guide ©[Josh Archer](https://github.com/SquarePenguin101/www.squarepenguin.co.u
 1. [How do I list all PVR records in get_iplayer?](#how-do-i-list-all-pvr-records-in-get_iplayer)
 1. [How do I remove or delete a PVR record from get_iplayer?](#how-do-i-remove-or-delete-a-pvr-record-from-get_iplayer)
 1. [How do I run saved PVR searches in get_iplayer and automatically download programmes?](#how-do-i-run-saved-pvr-searches-in-get_iplayer-and-automatically-download-programmes)
+1. [How do I run a single saved PVR search in get_iplayer and automatically download programmes?](#how-do-i-run-a-single-saved-pvr-search-in-get_iplayer-and-automatically-download-programmes)
 1. [How do I edit PVR records that I have already created in get_iplayer?](#how-do-i-edit-pvr-records-that-i-have-already-created-in-get_iplayer)
 
 ## How do I use the get_iplayer PVR function?
@@ -20,23 +21,23 @@ Using the PVR function can be boiled down to the following commands:
 
 ### PVR controls
 
-Add PVR
+Add PVR record
 
     get_iplayer --pvr-add=PVR_Name
 
-List all PVR
+List all PVR record
 
     get_iplayer --pvr-list
 
-Remove PVR
+Remove PVR record
 
     get_iplayer --pvr-del="name of PVR from list"
 
-Disable PVR
+Disable PVR record
 
     get_iplayer --pvr-disable="name of PVR from list"
 
-Re-enable PVR
+Re-enable PVR record
 
     get_iplayer --pvr-enable="name of PVR from list"
 
@@ -106,19 +107,19 @@ It'll output to the directories/folders you specified and rename the files as yo
 
 Easy as pie!
 
+## How do I run a single saved PVR search in get_iplayer and automatically download programmes?
+
+Use the `--pvr-single` option with name of the PVR record:
+
+    get_iplayer --pvr-single="Top_Gear"
+
 ## How do I edit PVR records that I have already created in get_iplayer?
 
-There are two ways to edit a PVR record you have already created. The first is to create another PVR record with the exact same name as the one you want to edit.
+There are two ways to edit a PVR record you have already created. The first is to create another PVR record with the exact same name as the one you want to edit. This will completely overwrite the old PVR record with the new one you create. This is useful if you only have one or two PVR records to edit. If you are unsure how to create a new PVR record, jump up to the [How do I add a PVR record to get_iplayer?](#how-do-i-add-a-pvr-record-to-get_iplayer) section.
 
-This will completely overwrite the old PVR record with the new one you create. This is useful if you only have one or two PVR records to edit. If you are unsure how to create a new PVR record, jump up to the [How do I add a PVR record to get_iplayer?](#how-do-i-add-a-pvr-record-to-get_iplayer) section.
+The second method is to navigate to the hidden PVR directory where the actual text files storing the PVR records are kept on your hard drive, and edit those files. Whilst this sounds trickier, it's actually easier for editing a large number of files (to change their output folder/directory if you now need get_iplayer to download them to a different folder for example). The example below is for Ubuntu Linux, but the mechanism is the same on all platforms.
 
-### The following info is relevant to Linux Ubuntu
-
-The second method is to navigate to the hidden PVR directory, where the actual text files storing the PVR records are kept on your hard drive, and edit those files.
-
-Whilst this sounds trickier, it's actually easier for editing a large number of files (to change their output folder/directory if you now need get_iplayer to download them to a different folder for example).
-
-The PVR directory is located in a hidden file inside you 'Home' folder. To navigate to it using the file explorer/manager, open up a new file explorer window and click on 'Home' in the sidebar. To see hidden files you can simply press the "ctrl+h" buttons on your keyboard.
+The PVR directory is located inside your get_iplayer profile directory, which is a hidden directory inside your 'Home' folder. To navigate to it using the file explorer/manager, open up a new file manager window and click on 'Home' in the sidebar. Use Ctrl+H to toggle viewing of hidden files and directories.
 
 ![get_iplayer-_Home-folder_-example](guides/get_iplayer-_Home-folder_-example1.png)
 
@@ -126,7 +127,9 @@ The PVR directory is located in a hidden file inside you 'Home' folder. To navig
 
 ![get_iplayer-_Home-folder-with-hidden-files_-example](guides/get_iplayer-_Home-folder-with-hidden-files_-example1.png)
 
-Inside the .get_iplayer folder, you'll find a folder called "PVR".
+*Other platforms*: For macOS, click on the Home icon with your username in the Finder sidebar to navigate to your home directory, then use `Cmd+Shift+.` to toggle viewing of hidden files and directories. For Windows navigate to "C:\Users\<username>" in Windows Explorer and use `Win+H` to toggle viewing of hidden files and directories.
+
+Inside the ".get_iplayer" folder, you'll find a folder called "pvr".
 
 ![get_iplayer-_PVR-folder-highlighted_-example](guides/get_iplayer-_PVR-folder-highlighted_-example1.png)
 
@@ -134,7 +137,7 @@ Open this up and you'll find a series of text files. These are the saved informa
 
 ![get_iplayer-_PVR-records_-example](guides/get_iplayer-_PVR-records_-example1.png)
 
-Simply double click on the file you need to edit and it will be opened in a text editor. You can make changes to the record and then hit "Save" to save those changes.
+Simply double-click on the file you need to change and open it in a text editor. You can make changes to the record and then save the file to disk. See [Setting preferences](prefs) for the format of PVR records.
 
 ![get_iplayer-_PVR-Record-being-edited_-example](guides/get_iplayer-_PVR-Record-being-edited_-example1.png)
 

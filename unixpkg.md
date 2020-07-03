@@ -20,7 +20,7 @@
 
 - **Ubuntu/Mint (and other Ubuntu-based distros)** 
     
-    - The [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/ubuntu/get-iplayer) is no longer supported.  You have two options:
+    - The [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/ubuntu/get-iplayer) is no longer supported. get_iplayer v3.26 was the last version available from the PPA. You have two options:
     
         - Perform a [manual installation](unix), which is well-supported by Ubuntu and derivative distros.
     
@@ -83,7 +83,11 @@
 
 ### ffmpeg and AtomicParsley for old or obsolete Linux distros
 
-Old Linux distros or long-term support releases may not provide modern versions of ffmpeg (3.0+) and AtomicParsley (0.9.4+) required to support some get_iplayer functionality. You may be able to install alternate versions of those applications. See [manual installation](unix#external-programs).
+Old Linux distros or long-term support releases may not provide modern versions of ffmpeg (3.0+) and AtomicParsley (0.9.4+) required to support some get_iplayer functionality. You may be able to install alternate versions of those applications. See [external programs](unix#external-programs).
+
+### Tutorials
+
+Once get_iplayer is installed, [check out some tutorials](tutorials) to help you get started.
 
 ### Upgrading
 
