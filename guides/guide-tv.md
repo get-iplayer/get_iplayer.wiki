@@ -19,7 +19,7 @@ However, if you are coming back here to use this guide as a reference or just ha
 7. [How do I make get_iplayer automatically rename downloaded programmes?](#how-do-i-make-get_iplayer-automatically-rename-downloaded-programmes)
 8. [How do I make get_iplayer automatically rename downloaded programmes for use with XBMC and Plex?](#how-do-i-make-get_iplayer-automatically-rename-downloaded-programmes-for-use-with-xbmc-and-plex)
 9. [How do I change or specify where get_iplayer saves downloaded programmes?](#how-do-i-change-or-specify-where-get_iplayer-saves-downloaded-programmes)
-10. [How do I permanently change where get_iplayer saves downloaded TV programmes?](#how-do-i-permanently-change-where-get-ipayer-saves-downloaded-tv-programmes)
+10. [How do I permanently change where get_iplayer saves downloaded TV programmes?](#how-do-i-permanently-change-where-get_iplayer-saves-downloaded-tv-programmes)
 
 ## How do I search for programmes using get_iplayer?
 
@@ -334,7 +334,7 @@ get_iplayer --get "Top Gear" --type=tv --channel="BBC Two" --file-prefix="<names
 
 This complete code will be made available again in the Example Section, but you can use it from here to download, rename and output the file to a directory of your choice. Just make sure to replace the relevant search string, channel and output destination to suit you.
 
-## How do I permanently change where get_ipayer saves downloaded tv programmes?
+## How do I permanently change where get_iplayer saves downloaded tv programmes?
 
 It's quite common to want to permanently change the location get_iplayer saves its downloaded files. For a complete overview of all output options take a look at the [Output Options](options/#output-options) in the wiki, but lets take a look at a few simple and common options you can use.
 
