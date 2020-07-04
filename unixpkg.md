@@ -14,15 +14,18 @@
 
 - **Raspbian/Raspberry Pi OS**
   
-    - The respository previously at packages.hedgerows.org.uk has been deleted due to abuse.  You have two options:
+    - The respository previously at packages.hedgerows.org.uk has been deleted by its maintainer due to abuse.  You have two options:
 
         - Perform a [manual installation](unix), which is well-supported by Ubuntu and derivative distros.
     
         - Install the snap version (if available) - see "Distros with snap support" below.
 
+        - See Ubuntu/Mint section below for upgrading instructions. The same considerations apply when upgrading from the Raspbian package 
+as when upgrading from the Ubuntu PPA package.
+
 - **Ubuntu/Mint (and other Ubuntu-based distros)** 
     
-    - The [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/ubuntu/get-iplayer) has been deleted due to abuse. You have two options:
+    - The get_iplayer PPA formerly at launchpad.net/~jon-hedgerows/+archive/ubuntu/get-iplayer has been deleted by its maintainer due to abuse. You have two options:
     
         - Perform a [manual installation](unix), which is well-supported by Ubuntu and derivative distros.
     
