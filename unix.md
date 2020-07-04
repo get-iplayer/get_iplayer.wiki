@@ -8,9 +8,9 @@
 	- [Required packages](#perl-packaged)
 	- [local::lib and missing/obsolete Perl modules](#perl-locallib)
 - [External programs](#external-programs)
-* [Tutorials](#tutorials)
 - [Command-line interface (CLI)](#cli)
 - [Web PVR Manager (WPM)](#wpm)
+- [Tutorials](#tutorials)
 - [Upgrading](#upgrade)
 
 <a name="perl"></a>
@@ -151,11 +151,6 @@ get_iplayer uses AtomicParsley to add metadata tags to downloaded media files, b
 
 Builds are for Linux on Intel/AMD only. No Raspberry Pi or other ARM version available (use [get_iplayer Raspbian repo](https://packages.hedgerows.org.uk)). Does not work on WSL 1 (Windows Subsystem for Linux v1), but does work on WSL 2.
 
-<a name="tutorials"></a>
-
-### Tutorials
-
-Once get_iplayer is installed, [check out some tutorials](tutorials) to help you get started.
 <a name="cli"></a>
 
 ### Command-line interface (CLI)
@@ -203,6 +198,12 @@ Once get_iplayer is installed, [check out some tutorials](tutorials) to help you
 6. After the WPM has opened in your browser, select the programme types (e.g., BBC TV, BBC Radio) you wish to index, then click the `Refresh Cache` button.  A new tab or window will open that shows the cache being refreshed. If yours is a new installation, the update will take longer than usual since get_iplayer will be building a full 30-day cache.
 
 7. Stop the WPM by typing Ctrl-C.
+
+<a name="tutorials"></a>
+
+### Tutorials
+
+Once get_iplayer is installed, [check out some tutorials](tutorials) to help you get started.
 
 <a name="upgrade"></a>
 
