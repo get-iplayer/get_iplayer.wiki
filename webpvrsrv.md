@@ -47,11 +47,7 @@ Options:
 
 Example uses Ubuntu 16.04. Adjust to suit your system.
 
-* Install get_iplayer from get_iplayer PPA:
-
-        sudo apt-add-repository ppa:jon-hedgerows/get-iplayer
-        sudo apt-get update
-        sudo apt-get install get-iplayer
+* Perform a [manual installation](unix) of get_iplayer:
 
 * Install Apache web server:
 
@@ -65,7 +61,7 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
     To run at path /webpvr:
 
-        ScriptAlias /webpvr /usr/share/get_iplayer/get_iplayer.cgi
+        ScriptAlias /webpvr /usr/local/bin/get_iplayer.cgi
         SetEnv HOME /var/www/webpvr
         SetEnvIfNoCase Request_URI /webpvr no-gzip dont-vary
     
@@ -73,7 +69,7 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
         Listen 1935
         <VirtualHost *:1935>
-        ScriptAlias / /usr/share/get_iplayer/get_iplayer.cgi
+        ScriptAlias / /usr/local/bin/get_iplayer.cgi
         SetEnv HOME /var/www/webpvr
         SetEnv no-gzip dont-vary
         </VirtualHost>
@@ -108,7 +104,7 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 * Example assumes Apache user/group is www-data/www-data
 * Add a line in /etc/crontab to run the pvr daily:
 
-        * 0 * * * www-data /usr/bin/get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --pvr 2>/dev/null
+        * 0 * * * www-data /usr/local/bin/get_iplayer --profile-dir=/var/www/webpvr/.get_iplayer --pvr 2>/dev/null
 
 ### Usage
 
