@@ -9,7 +9,7 @@
 
 ### PVR Basics
 
-The PVR functionality allows you to record iPlayer programmes using saved combinations of search terms and options that you would normally run on the command line. This feature allows you to run multiple batch recordings from a scheduler such as Unix cron Windows Task Scheduler. The PVR searches are saved in `$HOME/.get_iplayer/pvr/` or `%USERPROFILE%\.get_iplayer\pvr\` in Windows. See [options file format](prefs#format) for the format of PVR search files.
+The PVR functionality allows you to automatically record iPlayer/Sounds programmes using saved combinations of search terms and options that you would normally run on the command line. This feature allows you to run multiple batch recordings from a scheduler such as Unix cron or Windows Task Scheduler. The PVR searches are saved in `$HOME/.get_iplayer/pvr/` or `%USERPROFILE%\.get_iplayer\pvr\` in Windows. See [options file format](prefs#format) for the format of PVR search files.
 
 #### Adding searches
 
