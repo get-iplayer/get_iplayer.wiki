@@ -248,7 +248,7 @@ Some anti-virus software may flag the installer itself, the generated uninstalle
 
 #### Why does `sudo apt-get install get-iplayer` install an obsolete version of get_iplayer on Ubuntu/Mint?
 
-The get-iplayer packages in Ubuntu/Mint repositories usually include obsolete and partially broken versions of get_iplayer. You must use the [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/get-iplayer) to install get_iplayer on Ubuntu/Mint, or else perform a [manual installation](unix). Also see Ubuntu section in <https://github.com/get-iplayer/get_iplayer/wiki/unixpkg>.
+The get-iplayer packages in old Ubuntu/Mint repositories usually include obsolete and partially broken versions of get_iplayer. You must remove any get_iplayer installed from Ubuntu repositories and perform a [manual installation](unix). Also see Ubuntu section in [Linux/BSD package installation](unixpkg).
 
 #### Why do I get an error message when attempting to download with --pid where the programme PID begins with 'm'?
 
