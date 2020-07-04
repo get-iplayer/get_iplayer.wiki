@@ -12,15 +12,17 @@
 
 - **OpenBSD** (in snapshot repo, [package info](https://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/multimedia/get_iplayer/))
 
-- **Raspbian Stretch/Raspberry Pi** (from [get_iplayer Raspbian repo](https://packages.hedgerows.org.uk))
+- **Raspbian/Raspberry Pi OS**
   
-    - Raspbian users should **NEVER** install get_iplayer from default repositories. It will be obsolete and broken. Use the [get_iplayer Raspbian repo](https://packages.hedgerows.org.uk).
-    - Appropriate versions of all dependencies (including ffmpeg and AtomicParsley) will be installed when using the [get_iplayer Raspbian repo](https://packages.hedgerows.org.uk).
-    - A script is provided to launch the Web PVR Manager server. Run `get_iplayer_web_pvr` from a command prompt and open <http://127.0.0.1:1935> in your browser.
+    - The respository previously at packages.hedgerows.org.uk has been deleted due to abuse.  You have two options:
+
+        - Perform a [manual installation](unix), which is well-supported by Ubuntu and derivative distros.
+    
+        - Install the snap version (if available) - see "Distros with snap support" below.
 
 - **Ubuntu/Mint (and other Ubuntu-based distros)** 
     
-    - The [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/ubuntu/get-iplayer) is no longer supported. get_iplayer v3.26 was the last version available from the PPA. You have two options:
+    - The [get_iplayer PPA](https://launchpad.net/~jon-hedgerows/+archive/ubuntu/get-iplayer) has been deleted due to abuse. You have two options:
     
         - Perform a [manual installation](unix), which is well-supported by Ubuntu and derivative distros.
     
