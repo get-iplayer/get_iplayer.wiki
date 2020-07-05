@@ -75,7 +75,7 @@
 
 - **Distros with snap support**
 
-	- **IMPORTANT**: Before upgrading from a PPA version to the snap version, purge the old package and repository from your system:
+	- **IMPORTANT**: Before upgrading from a PPA version to the snap version on Ubuntu, purge the old package and repository from your system:
 
 			# purge get-iplayer
 			sudo apt -y purge get-iplayer
@@ -84,10 +84,12 @@
 			# remove the launchpad.net/~jon-hedgerows PPA (if used)
 			sudo add-apt-repository --remove  ppa:jon-hedgerows/get-iplayer
 			# remove the launchpad.net/~m-grant-prg PPA (if used)
-			sudo add-apt-repository --removeppa:m-grant-prg/utils
+			sudo add-apt-repository --remove ppa:m-grant-prg/utils
 			# update the packages list
 			sudo apt update
- 
+
+         For other distros, use whatever process is required for completely removing previous releases of get_iplayer from your system.
+
     - Installation instructions for various distros can be found at the [Snap Store](https://snapcraft.io/get-iplayer). get_iplayer can also be installed from the Ubuntu Software/Snap Store desktop application (if available). The snap is named "get-iplayer" (note the hyphen).
   
 	- **IMPORTANT**: The default get_iplayer profile directory will be $HOME/snap/get-iplayer/common/.get_iplayer rather than $HOME/.get_iplayer ($HOME is set to the value of $SNAP_USER_COMMON in the snap environment). Immediately after upgrading from a PPA version to the snap version, you must move or copy the contents of your profile directory to the location used by the snap version:
