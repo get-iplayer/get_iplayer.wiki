@@ -2,7 +2,7 @@
 
 ([Return to Installation ToC](installation))
 
-**Linux/BSD installation of get_iplayer is NOT provided, maintained, or endorsed by the developers.** Volunteers have packaged get_iplayer for several distros. If you have any problems installing a packaged version of get_iplayer, or you are left with an incomplete or broken installation, contact the packager via whatever channel is appropriate for your distro. If the version packaged for your system is older than the latest release (found [here](https://github.com/get-iplayer/get_iplayer/releases)), you may either wait for the new release to be packaged or else remove the obsolete package and perform a [manual installation](unix).
+**Linux/BSD packages for get_iplayer are NOT provided, endorsed, or maintained by the developers.** Volunteers have packaged get_iplayer for several distros. If you have any problems installing a packaged version of get_iplayer, or you are left with an incomplete or broken installation, contact the packager via whatever channel is appropriate for your distro. If the version packaged for your system is older than the latest release (found [here](https://github.com/get-iplayer/get_iplayer/releases)), you may either wait for the new release to be packaged or else remove the obsolete package and perform a [manual installation](unix).
 
 ### Available Packages
 
@@ -18,7 +18,7 @@
 
 - **OpenBSD** (from -current snapshot repo)
 
-- **openSUSE** (from [software.opensuse.org](https://software.opensuse.org/package/get_iplayer)
+- **openSUSE** (from [software.opensuse.org](https://software.opensuse.org/package/get_iplayer))
 
 - **PCLinuxOS** (from core repo)
 
@@ -48,7 +48,7 @@
 
         3. Perform a [manual installation](unix), which is well-supported by Debian and derivative distros.
 
-- **Slackware** (from [Slackbuilds](http://slackbuilds.org/result/?search=get_iplayer)
+- **Slackware** (from [Slackbuilds](http://slackbuilds.org/result/?search=get_iplayer))
     
 - **Ubuntu/Mint (and other Ubuntu-based distros)** (from [Launchpad PPA](https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils))
     
