@@ -42,7 +42,7 @@
 
     - You now have three options:
 
-        1. Install and use a [new third-party repository](https://software.opensuse.org/download.html?project=home%3Am-grant-prg&package=get-iplayer) that is now available. Installation instructions are provided at the repository site.
+        1. Install and use [another third-party repository](https://software.opensuse.org/download.html?project=home%3Am-grant-prg&package=get-iplayer) that is now available. Installation instructions are provided at the repository site.
 
         2. Install the snap version (if available) - see "Distros with snap support" below.
 
@@ -65,7 +65,7 @@
 
     - You now have three options:
 
-        1. Install and use a [new third-party PPA](https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils) that is now available. Installation instructions are provided at the PPA site.
+        1. Install and use [another third-party PPA](https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils) that is now available. Installation instructions are provided at the PPA site.
 
         2. Install the snap version (if available) - see "Distros with snap support" below.
 
