@@ -69,10 +69,10 @@
 
         2. Install the snap version (if available) - see "Distros with snap support" below.
 
-	        - Android note: If you have been using UserLAnd + Ubuntu + PPA to run get_iplayer on Android, you will need to switch to a manual installation since snap support is not available.
-
         3. Perform a [manual installation](unix), which is well-supported by Ubuntu and derivative distros.
     
+    - Android note: If you have been using UserLAnd + Ubuntu + PPA to run get_iplayer on Android, you will need to switch to a manual installation since snap support is not available.
+
 - **Distros with snap support**
 
 	- **IMPORTANT**: Before upgrading from a PPA version to the snap version, purge the old package and repository from your system:
