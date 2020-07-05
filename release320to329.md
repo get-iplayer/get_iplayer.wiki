@@ -44,15 +44,12 @@
 	- If an invalid (e.g., due to disk write error) PVR lockfile is found, get_iplayer deletes the lockfile and exits with an error and an instruction for you to check if get_iplayer PVR is already running before restarting.
 	- If a valid PVR lockfile is found and the previous run is still active, get_iplayer will now always exit with an error regardless of whether or not 12 hours has elapsed. It now prints the process ID associated with the running PVR so that you can check the process status if necessary.
 	- get_iplayer is not prone to hanging as it sometimes was when it relied on rtmpdump and ffmpeg for downloading, so this change should have little effect on you. One possible exception is if you try to use get_iplayer in Windows Subsystem for Linux v1 (WSL 1), where AtomicParsley always hangs and thus hangs every PVR run. **Don't use get_iplayer on WSL 1**. AtomicParsley does work with WSL 2.
-- **Ubuntu/Mint (and other Ubuntu-based distros) only: Farewell get_iplayer PPA** 
-	- The get_iplayer PPA formerly at launchpad.net/~jon-hedgerows/+archive/ubuntu/get-iplayer is no longer available. You can perform a [manual installation](unix) or use the snap version (if snap support is available for your system). NOTE: The snap version is not implemented, endorsed, or supported by the get_iplayer developers.
-	- **Android note**: If you have been using UserLAnd + Ubuntu + PPA to run get_iplayer on Android, you will need to switch to a manual installation since snap support is not available.
-	- If you upgrade from a PPA package to the snap version, you will first need to remove the PPA package. You will also need to transfer your settings after installing the snap version. 
-	- See: [Linux/BSD package installation](unixpkg)
-- **Raspbian/Raspberry PI only: Farewell Raspbian package repository**
-	- The Raspbian package repository at packages.hedgerows.org.uk is no longer available. You can perform a [manual installation](unix) or use the snap version (if snap support is available for your system). NOTE: The snap version is not implemented, endorsed, or supported by the get_iplayer developers.
-	- If you upgrade from a Raspbian package to the snap version, you will first need to remove the Raspbian package. You will also need to transfer your settings after installing the snap version. 
-	- See: [Linux/BSD package installation](unixpkg)
+- **Ubuntu/Mint (and other Ubuntu-based distros) only: The Ubuntu PPA is dead, long live the Ubuntu PPA** 
+	- Shortly after the release of v3.26, the PPA formerly at launchpad.net/~jon-hedgerows/+archive/ubuntu/get-iplayer was deleted by its maintainer.
+	- See: [Linux/BSD package installation](unixpkg) for upgrade information.
+- **Raspbian/Raspberry PI only: The Raspbian repository is dead, long live the Raspbian repository**
+	- Shortly after the release of v3.26, the repository previously at packages.hedgerows.org.uk was deleted by its maintainer.
+	- See: [Linux/BSD package installation](unixpkg) for upgrade information.
 - **Windows only: Metadata tagging changes**
 	- Metadata tags are now encoded as Unicode (UTF-8) by default, equivalent to the behaviour on other platforms. This requires workarounds for Windows Perl limitations and a customised version of AtomicParsley (provided with Windows installer). This change will make your files a bit more portable to other platforms and may save a bit of post-download tag editing.
 	- If you encounter problems with the new Unicode tagging, it can be bypassed with the new `--tag-no-unicode` option.
