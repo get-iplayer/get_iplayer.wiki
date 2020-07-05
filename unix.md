@@ -127,8 +127,6 @@ A few distros may not have packaged versions of ffmpeg or AtomicParsley in their
 
 **NOTE**: Users of Ubuntu/Mint versions before 18.04/19 should **NOT** install ffmpeg or AtomicParsley from default repositories. Use the instructions below instead.
 
-**NOTE**: Raspbian users should **NOT** install ffmpeg or AtomicParsley from default repositories. Use the  [get_iplayer Raspbian repo](https://packages.hedgerows.org.uk) instead.
-
 #### ffmpeg for old or obsolete Linux distros
 
 get_iplayer uses ffmpeg to convert raw downloads to MP4/M4A files. Old Linux distros or long-term support releases do not provide a modern version of ffmpeg (3.0+) that can support all of the raw formats used. In particular, users of Debian/Raspbian 8 (jessie) and below, Ubuntu 16.04 and below, and Mint 18.x and below must install a modern version of ffmpeg (3.0+), which is not available from default repositories. However, you can install a static build of the latest ffmpeg from <https://johnvansickle.com/ffmpeg>. Use the commands below as a guide to install and configure a suitable version of ffmpeg for get_iplayer. Change "amd64” to "i686” for 32-bit systems. For Raspberry Pi, change "amd64" to “armhf” or "armel” as appropriate.  If you're not sure which, try "armhf” first. Before installing, check the version of ffmpeg supplied with your system with `ffmpeg -version`.
@@ -149,7 +147,7 @@ get_iplayer uses AtomicParsley to add metadata tags to downloaded media files, b
     sudo install -m 755 AtomicParsley /usr/local/bin
     get_iplayer --prefs-add --atomicparsley=/usr/local/bin/AtomicParsley
 
-Builds are for Linux on Intel/AMD only. No Raspberry Pi or other ARM version available (use [get_iplayer Raspbian repo](https://packages.hedgerows.org.uk)). Does not work on WSL 1 (Windows Subsystem for Linux v1), but does work on WSL 2.
+Builds are for Linux on Intel/AMD only. No Raspberry Pi or other ARM version available. Does not work on WSL 1 (Windows Subsystem for Linux v1), but does work on WSL 2.
 
 <a name="cli"></a>
 
