@@ -59,7 +59,7 @@
 			# remove dependencies installed with get-iplayer
 			sudo apt autoremove
 			# remove the launchpad.net/~jon-hedgerows PPA
-			sudo add-apt-repository --remove  ppa:jon-hedgerows/get-iplayer
+                        sudo rm -f /etc/apt/sources.list.d/jon-hedgerows-ubuntu-get-iplayer*
 			# update the packages list
 			sudo apt update
 
@@ -82,9 +82,9 @@
 			# remove dependencies installed with get-iplayer
 			sudo apt autoremove
 			# remove the launchpad.net/~jon-hedgerows PPA (if used)
-			sudo add-apt-repository --remove  ppa:jon-hedgerows/get-iplayer
-			# remove the launchpad.net/~m-grant-prg PPA (if used)
-			sudo add-apt-repository --remove ppa:m-grant-prg/utils
+                        sudo rm -f /etc/apt/sources.list.d/jon-hedgerows-ubuntu-get-iplayer*
+			# remove the launchpad.net/~m-grant-prg PPA (if used only for get_iplayer)
+                        sudo rm -f /etc/apt/sources.list.d/m-grant-prg-ubuntu-utils
 			# update the packages list
 			sudo apt update
 
