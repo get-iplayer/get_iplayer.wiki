@@ -2,82 +2,107 @@
 
 ([Return to Installation ToC](installation))
 
-**Linux/BSD installation of get_iplayer is NOT supported by the developers.** Volunteers have packaged get_iplayer for several distros. If you have any problems installing a packaged version of get_iplayer, or you are left with an incomplete or broken installation, contact the packager via whatever channel is appropriate for your distro. If the version packaged for your system is older than the latest release (found [here](https://github.com/get-iplayer/get_iplayer/releases)), you may either wait for the new release to be packaged or else remove the obsolete package and perform a [manual installation](unix).
+**Linux/BSD installation of get_iplayer is NOT provided, maintained, or endorsed by the developers.** Volunteers have packaged get_iplayer for several distros. If you have any problems installing a packaged version of get_iplayer, or you are left with an incomplete or broken installation, contact the packager via whatever channel is appropriate for your distro. If the version packaged for your system is older than the latest release (found [here](https://github.com/get-iplayer/get_iplayer/releases)), you may either wait for the new release to be packaged or else remove the obsolete package and perform a [manual installation](unix).
 
 ### Available Packages
 
-- **Arch** (from [ArchLinux User Repository](https://aur.archlinux.org), [multiple packages](https://aur.archlinux.org/packages/?K=get_iplayer))
+- **Arch** (from [AUR](https://aur.archlinux.org/packages/?K=get_iplayer))
 
-- **Fedora** (from [RPMFusion](https://rpmfusion.org) Rawhide repo, [package info](https://download1.rpmfusion.org/free/fedora/development/rawhide/Everything/x86_64/os/repoview/get_iplayer.html))
+- **Debian** (from [software.opensuse.org](https://software.opensuse.org/download.html?project=home%3Am-grant-prg&package=get-iplayer))
 
-- **OpenBSD** (in snapshot repo, [package info](https://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/multimedia/get_iplayer/))
+- **Fedora** (from [RPMFusion](https://rpmfusion.org))
 
-- **Raspbian/Raspberry Pi OS**
+- **FreeBSD** (from core repo)
+
+- **NetBSD** (from core repo)
+
+- **OpenBSD** (from -current snapshot repo)
+
+- **openSUSE** (from [software.opensuse.org](https://software.opensuse.org/package/get_iplayer)
+
+- **PCLinuxOS** (from core repo)
+
+- **Raspbian/Raspberry Pi OS** (from [software.opensuse.org](https://software.opensuse.org/download.html?project=home%3Am-grant-prg&package=get-iplayer))
   
-    - The respository previously at packages.hedgerows.org.uk has been deleted by its maintainer due to abuse.  You have two options:
+    - Shortly after the release of v3.26, the repository previously at packages.hedgerows.org.uk was deleted by its maintainer. Before upgrading, purge the old package and repository from your system:
 
-        - Perform a [manual installation](unix), which is well-supported by Ubuntu and derivative distros.
-    
-        - Install the snap version (if available) - see "Distros with snap support" below.
+			# purge get-iplayer
+			sudo apt -y purge get-iplayer
+			# remove dependencies installed with get-iplayer
+			sudo apt autoremove
+			# remove the packages.hedgerows.org.uk repository
+			sudo rm -f /etc/apt/sources.list.d/packages.hedgerows.org.uk.list
+			# remove the repository signing key used for packages.hedgerows.org.uk
+			# - for jon@hedgerows.org.uk
+			sudo apt-key del 0F5BFDFE
+			# - for jon's build-bot
+			sudo apt-key del 13924333
+			# update the packages list
+			sudo apt update
 
-        - See Ubuntu/Mint section below for upgrading instructions. The same considerations apply when upgrading from the Raspbian package 
-as when upgrading from the Ubuntu PPA package.
+    - You now have three options:
 
-- **Ubuntu/Mint (and other Ubuntu-based distros)** 
-    
-    - The get_iplayer PPA formerly at launchpad.net/~jon-hedgerows/+archive/ubuntu/get-iplayer has been deleted by its maintainer due to abuse. You have two options:
-    
-        - Perform a [manual installation](unix), which is well-supported by Ubuntu and derivative distros.
-    
-        - Install the snap version (if available) - see "Distros with snap support" below.
+        1. Install and use a [new third-party repository](https://software.opensuse.org/download.html?project=home%3Am-grant-prg&package=get-iplayer) that is now available. Installation instructions are provided at the repository site.
 
-        - Android note: If you have been using UserLAnd + Ubuntu + PPA to run get_iplayer on Android, you will need to switch to a manual installation since snap support is not available.
-    
-    - Upgrading from PPA version to manual installation
-        
-        - Remove the get_iplayer package, but leave configuration files and dependencies intact:
-      
-                # remove get-iplayer package
-                sudo apt remove get-iplayer
-        
-        - Install the new CLI and Web PVR scripts as described in [manual installation](unix#command-line-interface-cli)
-    
-    - Upgrading from PPA version to snap version
+        2. Install the snap version (if available) - see "Distros with snap support" below.
 
-        - **IMPORTANT**: Before installing the snap version you must remove any PPA package installed (get_iplayer v3.26-ppa33g or below, check with `get_iplayer -V`), along with its configuration files, or else the snap version may fail with the error message "ERROR: Cannot read options file: /etc/get_iplayer/options":
-  
-                # remove get-iplayer package and configuration files
-                sudo apt purge get-iplayer
-                # remove dependencies installed with get-iplayer and no longer needed
-                sudo apt autoremove
+        3. Perform a [manual installation](unix), which is well-supported by Debian and derivative distros.
+
+- **Slackware** (from [Slackbuilds](http://slackbuilds.org/result/?search=get_iplayer)
     
-        - Install the snap version as described in "Distros with snap support" below.
+- **Ubuntu/Mint (and other Ubuntu-based distros)** (from [Launchpad PPA](https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils))
     
-        - If the error still appears when you run the snap version, remove this directory (it is not required by get_iplayer):
-      
-                sudo rm -fr /etc/get_iplayer
-      
-        - **IMPORTANT**: After you remove the PPA version and install the snap version, you must move or copy the contents of your profile directory to the location used by the snap version (see below).
-        
-                # run once to ensure snap version initialises profile directory
-                get_iplayer
-                # move/copy contents of profile directory
-                mv ~/.get_iplayer/* ~/snap/get-iplayer/common/.get_iplayer
-                # OR
-                cp -r ~/.get_iplayer/* ~/snap/get-iplayer/common/.get_iplayer
-      
-    - To remove the PPA itself from your system:
+    - Shortly after the release of v3.26, the PPA formerly at launchpad.net/~jon-hedgerows/+archive/ubuntu/get-iplayer was deleted by its maintainer. Before upgrading, purge the old package and repository from your system:
+    
+			# purge get-iplayer
+			sudo apt -y purge get-iplayer
+			# remove dependencies installed with get-iplayer
+			sudo apt autoremove
+			# remove the launchpad.net/~jon-hedgerows PPA
+			sudo add-apt-repository --remove  ppa:jon-hedgerows/get-iplayer
+			# update the packages list
+			sudo apt update
 
-            sudo add-apt-repository --remove  ppa:jon-hedgerows/get-iplayer
+    - You now have three options:
 
-        See also: <https://itsfoss.com/how-to-remove-or-delete-ppas-quick-tip/>
+        1. Install and use a [new third-party PPA](https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils) that is now available. Installation instructions are provided at the PPA site.
 
+        2. Install the snap version (if available) - see "Distros with snap support" below.
+
+	        - Android note: If you have been using UserLAnd + Ubuntu + PPA to run get_iplayer on Android, you will need to switch to a manual installation since snap support is not available.
+
+        3. Perform a [manual installation](unix), which is well-supported by Ubuntu and derivative distros.
+    
 - **Distros with snap support**
-  
+
+	- **IMPORTANT**: Before upgrading from a PPA version to the snap version, purge the old package and repository from your system:
+
+			# purge get-iplayer
+			sudo apt -y purge get-iplayer
+			# remove dependencies installed with get-iplayer
+			sudo apt autoremove
+			# remove the launchpad.net/~jon-hedgerows PPA (if used)
+			sudo add-apt-repository --remove  ppa:jon-hedgerows/get-iplayer
+			# remove the launchpad.net/~m-grant-prg PPA (if used)
+			sudo add-apt-repository --removeppa:m-grant-prg/utils
+			# update the packages list
+			sudo apt update
+ 
     - Installation instructions for various distros can be found at the [Snap Store](https://snapcraft.io/get-iplayer). get_iplayer can also be installed from the Ubuntu Software/Snap Store desktop application (if available). The snap is named "get-iplayer" (note the hyphen).
   
-    - The default get_iplayer profile directory will be $HOME/snap/get-iplayer/common/.get_iplayer ($HOME is set to the value of $SNAP_USER_COMMON in snap environment).
-  
+	- **IMPORTANT**: The default get_iplayer profile directory will be $HOME/snap/get-iplayer/common/.get_iplayer rather than $HOME/.get_iplayer ($HOME is set to the value of $SNAP_USER_COMMON in the snap environment). Immediately after upgrading from a PPA version to the snap version, you must move or copy the contents of your profile directory to the location used by the snap version:
+    
+			# run once to ensure snap version initialises profile directory
+			get_iplayer
+			# move/copy contents of profile directory
+			mv ~/.get_iplayer/* ~/snap/get-iplayer/common/.get_iplayer
+			# OR
+			cp -r ~/.get_iplayer/* ~/snap/get-iplayer/common/.get_iplayer
+
+    - If an "ERROR: Cannot read options file: /etc/get_iplayer/options" message appears when you run the snap version, remove the indicated directory (it is not required by get_iplayer):
+      
+            sudo rm -fr /etc/get_iplayer
+
     - get_iplayer will not be able to create files on removable media under /media unless the snap's "removable-media" interface is  connected:
     
             sudo snap connect get-iplayer:removable-media :removable-media
