@@ -91,7 +91,7 @@
 			# update the packages list
 			sudo apt update
 
-         For other distros, use whatever process is required for completely removing previous releases of get_iplayer from your system.
+         For other distros, use whatever process is required to completely purge a previous release of get_iplayer from your system.
 
     - Installation instructions for various distros can be found at the [Snap Store](https://snapcraft.io/get-iplayer). get_iplayer can also be installed from the Ubuntu Software/Snap Store desktop application (if available). Note that the snap name is "get-iplayer" (with hyphen), but you can still run the application as "get_iplayer" (with underscore).
   
