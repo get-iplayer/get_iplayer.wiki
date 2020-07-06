@@ -22,7 +22,5 @@ A list of frequently asked questions can be found **[here](faq)**.
 
 Other resources:
 
-[Tutorials](https://squarepenguin.co.uk/guides)
-
-[Support forums](https://squarepenguin.co.uk/forums)
+[Tutorials](tutorials)
 
