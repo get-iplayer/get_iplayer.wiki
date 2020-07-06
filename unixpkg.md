@@ -24,11 +24,11 @@
 
 - **Raspbian/Raspberry Pi OS** (from [software.opensuse.org](https://software.opensuse.org/download.html?project=home%3Am-grant-prg&package=get-iplayer))
   
-    - Shortly after the release of v3.26, the repository previously at packages.hedgerows.org.uk was deleted by its maintainer. Before upgrading, purge the old package and repository from your system:
+    - **IMPORTANT**: Shortly after the release of v3.26, the repository previously at packages.hedgerows.org.uk was deleted by its maintainer. Before upgrading, purge the old package and repository from your system:
 
 			# purge get-iplayer
 			sudo apt purge get-iplayer
-			# remove dependencies installed with get-iplayer
+			# remove unneeded dependencies installed with get-iplayer
 			sudo apt autoremove
 			# remove the packages.hedgerows.org.uk repository
 			sudo rm /etc/apt/sources.list.d/packages.hedgerows.org.uk*
@@ -42,7 +42,7 @@
 
     - You now have three options:
 
-        1. Install and use [another third-party repository](https://software.opensuse.org/download.html?project=home%3Am-grant-prg&package=get-iplayer) that is now available. Installation instructions are provided at the repository site.
+        1. Install and use [another third-party repository](https://software.opensuse.org/download.html?project=home%3Am-grant-prg&package=get-iplayer) that is now available. Installation instructions are provided at the repository site. Note that the package name is "get-iplayer" (with hyphen), but you can still run the application as "get_iplayer" (with underscore).
 
         2. Install the snap version (if available) - see "Distros with snap support" below.
 
@@ -52,7 +52,7 @@
     
 - **Ubuntu/Mint (and other Ubuntu-based distros)** (from [Launchpad PPA](https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils))
     
-    - Shortly after the release of v3.26, the PPA formerly at launchpad.net/~jon-hedgerows/+archive/ubuntu/get-iplayer was deleted by its maintainer. Before upgrading, purge the old package and repository from your system:
+    - **IMPORTANT**: Shortly after the release of v3.26, the PPA formerly at launchpad.net/~jon-hedgerows/+archive/ubuntu/get-iplayer was deleted by its maintainer. Before upgrading, purge the old package and repository from your system:
     
 			# purge get-iplayer
 			sudo apt purge get-iplayer
@@ -66,7 +66,7 @@
 
     - You now have three options:
 
-        1. Install and use [another third-party PPA](https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils) that is now available. Installation instructions are provided at the PPA site.
+        1. Install and use [another third-party PPA](https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils) that is now available. Installation instructions are provided at the PPA site. Note that the package name is "get-iplayer" (with hyphen), but you can still run the application as "get_iplayer" (with underscore).
 
         2. Install the snap version (if available) - see "Distros with snap support" below.
 
@@ -80,7 +80,7 @@
 
 			# purge get-iplayer
 			sudo apt purge get-iplayer
-			# remove dependencies installed with get-iplayer
+			# remove unneeded dependencies installed with get-iplayer
 			sudo apt autoremove
 			# remove the launchpad.net/~jon-hedgerows PPA and key (if used)
 			sudo rm /etc/apt/sources.list.d/jon-hedgerows-ubuntu-get-iplayer*
@@ -93,7 +93,7 @@
 
          For other distros, use whatever process is required for completely removing previous releases of get_iplayer from your system.
 
-    - Installation instructions for various distros can be found at the [Snap Store](https://snapcraft.io/get-iplayer). get_iplayer can also be installed from the Ubuntu Software/Snap Store desktop application (if available). The snap is named "get-iplayer" (note the hyphen).
+    - Installation instructions for various distros can be found at the [Snap Store](https://snapcraft.io/get-iplayer). get_iplayer can also be installed from the Ubuntu Software/Snap Store desktop application (if available). Note that the snap name is "get-iplayer" (with hyphen), but you can still run the application as "get_iplayer" (with underscore).
   
 	- **IMPORTANT**: The default get_iplayer profile directory will be $HOME/snap/get-iplayer/common/.get_iplayer rather than $HOME/.get_iplayer ($HOME is set to the value of $SNAP_USER_COMMON in the snap environment). Immediately after upgrading from a PPA version to the snap version, you must move or copy the contents of your profile directory to the location used by the snap version:
     
