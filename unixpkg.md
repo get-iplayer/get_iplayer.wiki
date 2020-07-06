@@ -27,11 +27,11 @@
     - Shortly after the release of v3.26, the repository previously at packages.hedgerows.org.uk was deleted by its maintainer. Before upgrading, purge the old package and repository from your system:
 
 			# purge get-iplayer
-			sudo apt -y purge get-iplayer
+			sudo apt purge get-iplayer
 			# remove dependencies installed with get-iplayer
 			sudo apt autoremove
 			# remove the packages.hedgerows.org.uk repository
-			sudo rm -f /etc/apt/sources.list.d/packages.hedgerows.org.uk.list
+			sudo rm /etc/apt/sources.list.d/packages.hedgerows.org.uk.list*
 			# remove the repository signing key used for packages.hedgerows.org.uk
 			# - for jon@hedgerows.org.uk
 			sudo apt-key del 0F5BFDFE
@@ -55,11 +55,12 @@
     - Shortly after the release of v3.26, the PPA formerly at launchpad.net/~jon-hedgerows/+archive/ubuntu/get-iplayer was deleted by its maintainer. Before upgrading, purge the old package and repository from your system:
     
 			# purge get-iplayer
-			sudo apt -y purge get-iplayer
+			sudo apt purge get-iplayer
 			# remove dependencies installed with get-iplayer
 			sudo apt autoremove
-			# remove the launchpad.net/~jon-hedgerows PPA
-			sudo rm -f /etc/apt/sources.list.d/jon-hedgerows-ubuntu-get-iplayer*
+			# remove the launchpad.net/~jon-hedgerows PPA and key
+			sudo rm /etc/apt/sources.list.d/jon-hedgerows-ubuntu-get-iplayer.list*
+			sudo rm /etc/apt/trusted.gpg.d/jon-hedgerows_ubuntu_get-iplayer.gpg
 			# update the packages list
 			sudo apt update
 
@@ -78,13 +79,15 @@
 	- **IMPORTANT**: Before upgrading from a PPA version to the snap version on Ubuntu, purge the old package and repository from your system:
 
 			# purge get-iplayer
-			sudo apt -y purge get-iplayer
+			sudo apt purge get-iplayer
 			# remove dependencies installed with get-iplayer
 			sudo apt autoremove
-			# remove the launchpad.net/~jon-hedgerows PPA (if used)
-			sudo rm -f /etc/apt/sources.list.d/jon-hedgerows-ubuntu-get-iplayer*
-			# remove the launchpad.net/~m-grant-prg PPA (if used only for get_iplayer)
-			sudo rm -f /etc/apt/sources.list.d/m-grant-prg-ubuntu-utils
+			# remove the launchpad.net/~jon-hedgerows PPA and key (if used)
+			sudo rm /etc/apt/sources.list.d/jon-hedgerows-ubuntu-get-iplayer.list*
+			sudo rm /etc/apt/trusted.gpg.d/jon-hedgerows_ubuntu_get-iplayer.gpg
+			# remove the launchpad.net/~m-grant-prg PPA and key (if used only for get_iplayer)
+			sudo rm /etc/apt/sources.list.d/m-grant-prg-ubuntu-utils.list*
+			sudo rm /etc/apt/trusted.gpg.d/m-grant-prg_ubuntu_utils.gpg
 			# update the packages list
 			sudo apt update
 
