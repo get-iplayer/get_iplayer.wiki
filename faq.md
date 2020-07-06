@@ -25,7 +25,7 @@ See: [get_iplayer Documentation](documentation)
 
 #### I'm a complete noob. Is there a step-by-step guide to using get_iplayer?
 
-See: [Guides](https://squarepenguin.co.uk/guides/)
+See: [Tutorials](tutorials)
 
 #### How do I start get_iplayer on Windows?
 
@@ -39,43 +39,43 @@ See: [Windows installation](windows)
 
 See: [Searching for programmes](search)
 
-Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/)
+Also see: [TV Guide](guide-tv)
 
 #### How do I record TV programmes with get_iplayer?
 
 See: [Recording programmes](record)
 
-Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/)
+Also see: [TV Guide](guide-tv)
 
 #### How do I search for radio programmes with get_iplayer?
 
 See: [Searching for programmes](search)
 
-Also see: [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
+Also see: [Radio Guide](guide-radio)
 
 #### How do I record radio programmes with get_iplayer?
 
 See: [Recording programmes](record)
 
-Also see: [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
+Also see: [Radio Guide](guide-radio)
 
 #### How do I change the output directory for get_iplayer recordings?
 
 See: [Filenames and directories](filenames)
 
-Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/), [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
+Also see: [TV Guide](guide-tv), [Radio Guide](guide-radio)
 
 #### How do I record a programme using its episode URL?
 
 See: [Recording with episode URL](record#url)
 
-Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/), [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
+Also see: [TV Guide](guide-tv), [Radio Guide](guide-radio)
 
 #### How do I record a programme using its episode PID?
 
 See: [Recording with episode PID](record#pid)
 
-Also see: [TV Guide](https://squarepenguin.co.uk/guides/tv-download-guide/), [Radio Guide](https://squarepenguin.co.uk/guides/radio-download-guide/)
+Also see: [TV Guide](guide-tv), [Radio Guide](guide-radio)
 
 #### What is a PID?
 
@@ -85,19 +85,19 @@ See: [Recording with episode PID](record#pid)
 
 See: [Recording alternate versions](record#versions)
 
-Also see: [Audio Described Programmes Guide](https://squarepenguin.co.uk/guides/downloading-audio-described-version-programmes/)
+Also see: [Audio Described Programmes Guide](guide-ad)
 
 #### How do I record TV programmes with signing?
 
 See: [Recording alternate versions](record#versions)
 
-Also see: [Signed Programmes Guide](https://squarepenguin.co.uk/guides/download-signed-programmes-get_iplayer/)
+Also see: [Signed Programmes Guide](guide-sign)
 
 #### How do I use the PVR functionality in get_iplayer?
 
 See: [PVR usage](pvr)
 
-Also see: [PVR Guide](https://squarepenguin.co.uk/guides/get_iplayer-pvr-guide/)
+Also see: [PVR Guide](guide-pvr)
 
 #### How do I find out which version of get_iplayer I have?
 
