@@ -41,11 +41,8 @@ Perl modules (with dependencies) required for get_iplayer:
 * Mojolicious - Web toolkit
 * XML::LibXML - Subtitles formatting and HTML parsing for page scraping
 * CGI - Web PVR Manager (included with Perl 5.20 and earlier)
-* JSON::PP - JSON parsing (included with Perl 5.14 and later)
 
 Users of Perl 5.20 and earlier do not need to install the CGI module separately.
-
-Users of Perl 5.14 and later do not need to install the JSON::PP module separately.
 
 <a name="external-programs"></a>
 
@@ -54,7 +51,7 @@ Users of Perl 5.14 and later do not need to install the JSON::PP module separate
 get_iplayer employs external programs to convert and tag media files:
 
 - [AtomicParsley](http://atomicparsley.sourceforge.net) - Metadata tagging for MP4 and M4A files.
-- [ffmpeg](https://ffmpeg.org) - Converts MPEG-DASH and MPEG-TS files to MP4 and M4A.
+- [ffmpeg](https://ffmpeg.org) - Converts MPEG-DASH and MPEG-TS streams to MP4 and M4A.
 
 get_iplayer will run without these external programs, but downloaded files will be left in their raw streaming formats and metadata tags will not be created.
 
