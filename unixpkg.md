@@ -72,7 +72,7 @@
 
         3. Perform a [manual installation](unix), which is well-supported by Ubuntu and derivative distros.
     
-    - Android note: If you have been using UserLAnd + Ubuntu + PPA to run get_iplayer on Android, you will need to switch to a manual installation since snap support is not available.
+    - Android note: If you have been using UserLAnd + Ubuntu + PPA to run get_iplayer on Android, you will need to switch to a manual installation or to the alternate PPA since snap support is not available.
 
 - **Distros with snap support**
 
