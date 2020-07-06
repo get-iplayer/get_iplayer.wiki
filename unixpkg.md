@@ -31,7 +31,7 @@
 			# remove dependencies installed with get-iplayer
 			sudo apt autoremove
 			# remove the packages.hedgerows.org.uk repository
-			sudo rm /etc/apt/sources.list.d/packages.hedgerows.org.uk.list*
+			sudo rm /etc/apt/sources.list.d/packages.hedgerows.org.uk*
 			# remove the repository signing key used for packages.hedgerows.org.uk
 			# - for jon@hedgerows.org.uk
 			sudo apt-key del 0F5BFDFE
@@ -59,7 +59,7 @@
 			# remove dependencies installed with get-iplayer
 			sudo apt autoremove
 			# remove the launchpad.net/~jon-hedgerows PPA and key
-			sudo rm /etc/apt/sources.list.d/jon-hedgerows-ubuntu-get-iplayer.list*
+			sudo rm /etc/apt/sources.list.d/jon-hedgerows-ubuntu-get-iplayer*
 			sudo rm /etc/apt/trusted.gpg.d/jon-hedgerows_ubuntu_get-iplayer.gpg
 			# update the packages list
 			sudo apt update
@@ -83,10 +83,10 @@
 			# remove dependencies installed with get-iplayer
 			sudo apt autoremove
 			# remove the launchpad.net/~jon-hedgerows PPA and key (if used)
-			sudo rm /etc/apt/sources.list.d/jon-hedgerows-ubuntu-get-iplayer.list*
+			sudo rm /etc/apt/sources.list.d/jon-hedgerows-ubuntu-get-iplayer*
 			sudo rm /etc/apt/trusted.gpg.d/jon-hedgerows_ubuntu_get-iplayer.gpg
 			# remove the launchpad.net/~m-grant-prg PPA and key (if used only for get_iplayer)
-			sudo rm /etc/apt/sources.list.d/m-grant-prg-ubuntu-utils.list*
+			sudo rm /etc/apt/sources.list.d/m-grant-prg-ubuntu-utils*
 			sudo rm /etc/apt/trusted.gpg.d/m-grant-prg_ubuntu_utils.gpg
 			# update the packages list
 			sudo apt update
