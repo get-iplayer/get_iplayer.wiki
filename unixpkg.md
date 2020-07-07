@@ -10,6 +10,8 @@
 
 - **Debian** (from [software.opensuse.org](https://software.opensuse.org/download.html?project=home%3Am-grant-prg&package=get-iplayer))
 
+    -  Note that the package name is "get-iplayer" (with hyphen), but you can still run the application as "get_iplayer" (with underscore).
+
 - **Fedora** (from [RPMFusion](https://rpmfusion.org))
 
 - **FreeBSD** (from core repo)
