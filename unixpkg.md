@@ -16,6 +16,8 @@
 
 - **FreeBSD** (from core repo)
 
+- **Mageia** (from core repo)
+
 - **NetBSD** (from core repo)
 
 - **OpenBSD** (from -current snapshot repo)
@@ -129,3 +131,7 @@ Once get_iplayer is installed, [check out some tutorials](tutorials) to help you
 ### Upgrading
 
 The system package manager or snap system will handle upgrades to get_iplayer and its dependencies. If you have installed a separate version of ffmpeg or AtomicParsley on an old distro, you will need to update it manually if necessary.
+
+### Uninstalling
+
+Use the system package manager to uninstall a packaged version of get_iplayer. Your settings will remain intact in $HOME/.get_iplayer. Use the snap utility to uninstall the get_iplayer snap version (`sudo snap remove get-iplayer`). Your settings will remain intact in $HOME/snap/get-iplayer/common/.get_iplayer. If you have installed a separate version of ffmpeg or AtomicParsley on an old distro, and you no longer need it, you will need to remove it manually.
