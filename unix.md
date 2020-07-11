@@ -12,6 +12,7 @@
 - [Web PVR Manager (WPM)](#wpm)
 - [Tutorials](#tutorials)
 - [Upgrading](#upgrade)
+- [Uninstalling](#uninstall)
 
 <a name="perl"></a>
 
@@ -226,3 +227,7 @@ Updates can also be tracked with a feed from the GitHub repository:
 <https://github.com/get-iplayer/get_iplayer/releases.atom>
 
 There is no need to uninstall the previous version of get_iplayer before installing a new version. You can simply download and install get_iplayer over the previous version.  However, if you prefer to uninstall and re-install, that should work as well. The system package manager will handle upgrades to any packaged dependencies.
+
+### Uninstalling
+
+There is no recommended procedure for uninstalling a manual installation. Generally, you should simply reverse the procedure you employed for installation. If you installed any Perl modules using local::lib (as described above), they can be uninstalled with `cpanm -U Module::Name ...`.
