@@ -89,7 +89,7 @@ To install all get_iplayer dependencies in local library:
 
 If you are not logged in as root, you will need to preface your installation commands with `sudo`.
 
-Install missing core Perl modules along with cpanminus and local::lib:
+Install Perl along with cpanminus and local::lib:
 
     yum install perl-core perl-App-cpanminus perl-local-lib
 
@@ -124,7 +124,7 @@ Replace the command above with the appropriate package names and installation co
 
 A few distros may not have packaged versions of ffmpeg or AtomicParsley in their repositories.  You may be able to acquire external programs from unofficial repositories, or see the instructions below.  Check your distro's repositories before installing.
 
-**NOTE**: Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg3"), use the `--ffmpeg` option to  configure get_iplayer to use the correct program executable.
+**NOTE**: Some distros may offer multiple versions of ffmpeg. Install the most recent version available if possible. If the program executable is not named "ffmpeg" (e.g., "ffmpeg4"), use the `--ffmpeg` option to  configure get_iplayer to use the correct program executable.
 
 **NOTE**: Users of Ubuntu/Mint versions before 18.04/19 should **NOT** install ffmpeg or AtomicParsley from default repositories. Use the instructions below instead.
 
@@ -141,7 +141,7 @@ These instructions should work for any Linux distro that lacks ffmpeg 3.0+ or w
 
 #### AtomicParsley for old or obsolete Linux distros
 
-get_iplayer uses AtomicParsley to add metadata tags to downloaded media files, but some distros only provide an outdated version, or none at all. If your version of AtomicParsley is <0.9.4, it is recommended that you install a modern version if possible. Check the version with `AtomicParsley --version`, or check version with package manager. Use the commands below as a guide to install and configure a suitable version of AtomicParsley for get_iplayer. Change "x64" to "x86" for 32-bit systems.
+get_iplayer uses AtomicParsley to add metadata tags to downloaded media files, but some distros only provide an outdated version, or none at all. If your version of AtomicParsley is <0.9.4, it is recommended that you install a modern version if possible. Check the version with `AtomicParsley --version`, or check the version with your package manager. Use the commands below as a guide to install and configure a suitable version of AtomicParsley for get_iplayer. Change "x64" to "x86" for 32-bit systems.
 
     wget https://github.com/get-iplayer/atomicparsley/releases/download/0.9.7-get_iplayer.1/AtomicParsley-0.9.7-get_iplayer.1-linux-x64.zip
     unzip AtomicParsley-0.9.7-get_iplayer.1-linux-x64.zip AtomicParsley
