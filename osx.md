@@ -148,7 +148,7 @@ The "Quick URL Record" application supports episode URLs in these forms:
 
 ### Notes
 
-The bundled versions of AtomicParsley and ffmpeg are only available in $PATH while get_iplayer is running and can be referenced in `--command` strings as simply "AtomicParsley" or "ffmpeg". If you wish to use them outside of get_iplayer, you will find them in /usr/local/get_iplayer/bin.
+The bundled versions of AtomicParsley and ffmpeg are only available in $PATH while get_iplayer is running and can be referenced in `--command` strings as simply "AtomicParsley" or "ffmpeg". If you wish to use them outside of get_iplayer, you will find them in /usr/local/get_iplayer/utils/bin.
 
 <a name="upgrade"></a>
 
