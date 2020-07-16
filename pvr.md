@@ -4,6 +4,9 @@
 
 * [PVR basics](#basics)
 * [Scheduling the PVR](#schedule)
+    * [Unix/macOS](#unixmacos)
+    * [Windows](#windows)
+    * [All platforms](#all)
 
 <a name="basics"></a>
 
@@ -139,6 +142,8 @@ Run PVR searches in test mode (programmes not downloaded):
 
 ### Scheduling the PVR
 
+<a name="unixmacos"></a>
+
 #### Unix/macOS
 
 A tutorial is on how to set up and use the PVR with cron is **[here](pvrcron)**. Basic steps:
@@ -158,6 +163,8 @@ Optionally, to notify by email when programmes have been recorded, add this to t
 macOS users can also schedule PVR runs with `launchd`. See <http://launched.zerowidth.com> for help in generating a .plist file to define the schedule for get_iplayer PVR runs.
 
 **Do not run get_iplayer as root user via launchd**.
+
+<a name="windows"></a>
 
 #### Windows
 
@@ -179,6 +186,8 @@ You can also use the Task Scheduler GUI application to create and configure a sc
     Add arguments=--pvr --quiet 2>> "%USERPROFILE%\get_iplayer_pvr_task.txt"
 
 Search the internet for additional information about Task Scheduler and `schtasks`.    
+
+<a name="all"></a>
 
 #### All platforms
 
