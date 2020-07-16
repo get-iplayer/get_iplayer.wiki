@@ -10,6 +10,7 @@ Guide ©[Josh Archer](https://github.com/SquarePenguin101/www.squarepenguin.co.u
 1. [How do I run saved PVR searches in get_iplayer and automatically download programmes?](#how-do-i-run-saved-pvr-searches-in-get_iplayer-and-automatically-download-programmes)
 1. [How do I run a single saved PVR search in get_iplayer and automatically download programmes?](#how-do-i-run-a-single-saved-pvr-search-in-get_iplayer-and-automatically-download-programmes)
 1. [How do I edit PVR records that I have already created in get_iplayer?](#how-do-i-edit-pvr-records-that-i-have-already-created-in-get_iplayer)
+1. [How do I schedule the get_iplayer PVR function to run automatically?](#how-do-i-schedule-the-get_iplayer-pvr-function-to-run-automatically)
 
 ## How do I use the get_iplayer PVR function?
 
@@ -146,3 +147,7 @@ That's it, simple as that.
 If you make a mistake and corrupt the file, just delete it and recreate the record through the Command Line Interface with the updated info you needed.
 
 **NOTE** - You can use this method to delete, en masse, PVR records that you no longer require. Delete the records from this folder and the PVR searches will no longer run when you execute the "Run PVR" command.
+
+## How do I schedule the get_iplayer PVR function to run automatically?
+
+See: [PVR usage](pvr)
