@@ -41,18 +41,22 @@ If you want to list all the searches that you have saved just run:
 
     get_iplayer --pvrlist
 
-If you want to do some more advanced searches you might want to read [this guide](documentation) for examples.
+If you want to do some more advanced searches you might want to read [this page](search) for examples.
 
 ### Getting the PVR to run automatically
 
 There is one more thing you need to do to get the downloads to happen automatically. You only need to set this up once. You must ensure that this command runs on your PC on a regular basis:
 
-    /path/to/get_iplayer --pvr
+    /full/path/to/get_iplayer --pvr
+
+Find /full/path/to/get_iplayer with `which get_iplayer`.
 
 In Linux/BSD/macOS systems this can simply be achieved by adding the following lines to your crontab (run 'crontab -e'). Also, if you have local email delivery capability then you will also receive an email when new programmes are downloaded (set MAILTO below accordingly):
 
     MAILTO="myemail@mydomain.com"
-    0 * * * * /path/to/get_iplayer --pvr --quiet 2>> /tmp/get_iplayer.log
+    0 * * * * /full/path/to/get_iplayer --pvr --quiet 2>> /tmp/get_iplayer.log
+
+Find /full/path/to/get_iplayer with `which get_iplayer`.
 
 This will ensure that the PVR checks for new matching programmes every hour, on the hour.
 
@@ -66,7 +70,9 @@ You should also set preferences on your system so that you know where the downlo
 
 If you would prefer not to receive an email for new download, you can add an option to the cron command to keep track of new downloads in a log file.
 
-    0 * * * * /path/to/get_iplayer --pvr --quiet -c 'echo "$(date)    <name> <episode>" >> /home/jbloggs/log/iplayer' 2>> /tmp/get_iplayer.log
+    0 * * * * /full/path/to/get_iplayer --pvr --quiet -c 'echo "$(date)    <name> <episode>" >> /home/jbloggs/log/iplayer' 2>> /tmp/get_iplayer.log
+
+Find /full/path/to/get_iplayer with `which get_iplayer`.
 
 You can then check the most recent downloads with `tail ~/log/iplayer` (or add this command to .bash_profile if you want to receive this update on login).
 
