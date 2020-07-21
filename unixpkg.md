@@ -16,7 +16,7 @@
 
 - **FreeBSD** (from "latest" snapshot repo)
 
-- **Mageia** (from core repo)
+- **Mageia** (from main repo)
 
 - **NetBSD** (from "-current" snapshot repo)
 
@@ -24,7 +24,7 @@
 
 - **openSUSE** (from [software.opensuse.org](https://software.opensuse.org/package/get_iplayer))
 
-- **PCLinuxOS** (from core repo)
+- **PCLinuxOS** (from main repo)
 
 - **Raspbian/Raspberry Pi OS** (from [software.opensuse.org](https://software.opensuse.org/download.html?project=home%3Am-grant-prg&package=get-iplayer))
   
