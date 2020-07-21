@@ -14,13 +14,13 @@
 
 - **Fedora** (from [RPMFusion](https://rpmfusion.org))
 
-- **FreeBSD** (from core repo)
+- **FreeBSD** (from "latest" snapshot repo)
 
 - **Mageia** (from core repo)
 
-- **NetBSD** (from core repo)
+- **NetBSD** (from "-current" snapshot repo)
 
-- **OpenBSD** (from -current snapshot repo)
+- **OpenBSD** (from "-current" snapshot repo)
 
 - **openSUSE** (from [software.opensuse.org](https://software.opensuse.org/package/get_iplayer))
 
