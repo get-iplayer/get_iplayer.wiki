@@ -195,4 +195,4 @@ Run the PVR Scheduler from the command line. This will fire off the PVR every 12
 
     get_iplayer --pvrscheduler 43200
 
-If no interval is specified, 4 hours (14400 secs) is used as the default.
+If no interval is specified, 4 hours (14400 secs) is used as the default. 1800 secs (30 mins) is the minimum value allowed.
