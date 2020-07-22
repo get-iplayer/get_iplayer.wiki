@@ -14,13 +14,13 @@
 
 - **Fedora** (from [RPMFusion](https://rpmfusion.org), check Rawhide repo if out of date)
 
-- **FreeBSD** (from main repo, "latest" snapshot repo if out of date)
+- **FreeBSD** (from main repo, check "latest" snapshot repo if out of date)
 
 - **Mageia** (from main repo)
 
-- **NetBSD** (from main repo, "-current" snapshot repo if out of date)
+- **NetBSD** (from main repo, check "-current" snapshot repo if out of date)
 
-- **OpenBSD** (from man repo, "-current" snapshot repo if out of date)
+- **OpenBSD** (from main repo, check "-current" snapshot repo if out of date)
 
 - **openSUSE** (from [software.opensuse.org](https://software.opensuse.org/package/get_iplayer))
 
