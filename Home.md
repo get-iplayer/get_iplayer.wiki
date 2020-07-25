@@ -11,3 +11,5 @@
 [Tutorials](tutorials)
 
 [Contribute](contribute)
+
+[Mailing List](https://lists.infradead.org/mailman/listinfo/get_iplayer)
