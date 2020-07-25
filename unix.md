@@ -7,7 +7,7 @@
 - [Perl](#perl)
 	- [Required packages](#perl-packaged)
 	- [local::lib and missing/obsolete Perl modules](#perl-locallib)
-- [External programs](#external-programs)
+- [External programs (ffmpeg and AtomicParsley)](#external-programs)
 	- [ffmpeg for old or obsolete Linux distros](#ffmpeg-old)
 	- [AtomicParsley for old or obsolete Linux distros](#atomicparsley-old)
 - [Command-line interface (CLI)](#cli)
