@@ -94,7 +94,7 @@ There are several different action buttons along the top and bottom of the searc
 
 - **Play** - Select the recorded programmes you wish to play and click the **Play** button to send a M3U playlist to your browser that can be opened by an appropriate media player (e.g., VLC). The playlist contains links to stream the selected programmes. Streaming parameters can be selected in the **Streaming** options tab before generating the playlist. Default is to stream programmes in FLV format.
 
-- **Play Files** - Select the recorded programmes you wish to play and click the **Play Files** button to send a M3U playlist to your browser that can be opened by an appropriate media player (e.g., VLC). The playlist contains links to play the the selected programmes direct from the local disk, so it will not work with remote clients.
+- **Play Files** - Select the recorded programmes you wish to play and click the **Play Files** button to send a M3U playlist to your browser that can be opened by an appropriate media player (e.g., VLC). The playlist contains links to play the the selected programmes direct from the local disk, so it will not work with remote clients. **Prefer this method for playback on the same machine where programmes are recorded.** It will avoid unnecessary transcoding and streaming with **Play**.
 
 ### Action Links
 
@@ -102,7 +102,7 @@ Each item in your download history has several action links:
 
 - **Play** - Sends a M3U playlist to your browser that can be opened by an appropriate media player (e.g., VLC). The playlist contains a link to stream the selected programme. Streaming parameters can be selected in the **Streaming** options tab before generating the playlist. Default is to stream programme in FLV format.
 
-- **Play File** - Sends a M3U playlist to your browser that can be opened by an appropriate media player (e.g., VLC). The playlist contains a link to play the file directly from the local disk, so it will not work for remote clients.
+- **Play File** - Sends a M3U playlist to your browser that can be opened by an appropriate media player (e.g., VLC). The playlist contains a link to play the file directly from the local disk, so it will not work for remote clients. **Prefer this method for playback on the same machine where programmes are recorded.** It will avoid unnecessary transcoding and streaming with **Play** and unnecessary duplication of media files in your browser cache with **Play Direct**.
 
 - **Play Direct** - Streams recorded programme directly to your browser. Streaming parameters can be selected in the **Streaming** options tab before playback. Will not work for all streaming formats or all browsers.
 
