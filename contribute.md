@@ -29,12 +29,6 @@ If you would like to contribute documentation, you can edit the project wiki (Gi
 
 <https://github.com/get-iplayer/get_iplayer/wiki>
 
-### Mailing List
-
-There is a mailing list for get_iplayer:
-
-<https://lists.infradead.org/mailman/listinfo/get_iplayer>
-
 ### Money
 
 The developers do not accept financial contributions of any kind. Give generously to your favourite charity or another open source project.
