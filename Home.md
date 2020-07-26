@@ -12,4 +12,4 @@
 
 [Contribute](contribute)
 
-[Mailing list](https://lists.infradead.org/mailman/listinfo/get_iplayer) ([alternative archive](https://www.mail-archive.com/get_iplayer@lists.infradead.org/maillist.html))
+[Mailing list](https://lists.infradead.org/mailman/listinfo/get_iplayer) ([archive](https://www.mail-archive.com/get_iplayer@lists.infradead.org/maillist.html))
