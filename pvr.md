@@ -3,6 +3,12 @@
 **[Click here for all PVR options](manpage#pvr-options)** ([Return to ToC](documentation))
 
 * [PVR basics](#basics)
+    * [Adding searches](#adding)
+    * [Queuing one-off recordings](#queuing)
+    * [Adding searches to record entire series](#series)
+    * [List/remove/disable/enable PVR searches](#lrde)
+    * [Execute PVR searches](#exec)
+    * [Limitations](#limitations)
 * [Scheduling the PVR](#schedule)
     * [Unix/macOS](#unixmacos)
     * [Windows](#windows)
@@ -13,6 +19,8 @@
 ### PVR Basics
 
 The PVR functionality allows you to automatically record iPlayer/Sounds programmes using saved combinations of search terms and options that you would normally run on the command line. This feature allows you to run multiple batch recordings from a scheduler such as Unix cron or Windows Task Scheduler. The PVR searches are saved in `$HOME/.get_iplayer/pvr/` or `%USERPROFILE%\.get_iplayer\pvr\` in Windows. See [options file format](prefs#format) for the format of PVR search files.
+
+<a name="adding"></a>
 
 #### Adding searches
 
@@ -28,6 +36,8 @@ Add a new PVR search for a specific radio programme with lower recording quality
 
     get_iplayer --pvr-add=Doctor_Who_Radio "Doctor Who" --type=radio --radiomode=good
 
+<a name="queuing"></a>
+
 #### Queuing one-off recordings
 
 Add a new one-off recording PVR search. This will queue the programmes for recording and delete the PVR search after completion:
@@ -41,6 +51,8 @@ Queue a new one-off recording for a specific PID:
 Queue a new one-off recording for multiple PIDs:
 
     get_iplayer --pvr-queue --pid=b01a2b3c,b0bxbj27
+
+<a name="series"></a>
 
 #### Adding searches to record entire series
 
@@ -102,6 +114,8 @@ That will match TV programme cache entries with the programme brand name ("Docto
 
 Take care not to make auch search strings overly broad. For example, "^Today" would match more than just the "Today" programme - it would match any programme whose name begins with "Today".
 
+<a name="lrde"></a>
+
 #### List/remove/disable/enable PVR searches
 
 List the PVR searches already added:
@@ -120,6 +134,8 @@ Re-enable a PVR search:
 
     get_iplayer --pvr-enable=Top_Gear
 
+<a name="exec"></a>
+
 #### Execute PVR searches
 
 Run all PVR searches (this really should be added to a scheduler such as cron):
@@ -137,6 +153,12 @@ Run a single PVR search:
 Run PVR searches in test mode (programmes not downloaded):
 
     get_iplayer --pvr --test
+
+<a name="limitations"></a>
+
+#### Limitations
+
+The PVR functionality is for downloading programme media files. Downloading only [programme information](proginfo) or only [subtitles](subtitles) or only [metadata tags](tagging) is not supported. The `--metadata-only`, `--subtitles-only`, `--thumbnail-only`, `--cuesheet-only`, `--tracklist-only`, --credits-only, and `--tag-only` are not saved in PVR searches. You can still download those items along with programme media files.
 
 <a name="schedule"></a>
 
