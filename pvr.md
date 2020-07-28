@@ -158,7 +158,7 @@ Run PVR searches in test mode (programmes not downloaded):
 
 #### Limitations
 
-The PVR functionality is for downloading programme media files. Downloading only [programme information](proginfo) or only [subtitles](subtitles) or only [metadata tags](tagging) is not supported. The `--metadata-only`, `--subtitles-only`, `--thumbnail-only`, `--cuesheet-only`, `--tracklist-only`, --credits-only, and `--tag-only` are not saved in PVR searches. You can still download those items along with programme media files.
+The PVR functionality is for downloading programme media files. Downloading only [programme information](proginfo) or only [subtitles](subtitles) or only [metadata tags](tagging) is not supported. The `--metadata-only`, `--subtitles-only`, `--thumbnail-only`, `--cuesheet-only`, `--tracklist-only`, --credits-only, and `--tag-only` are not saved in PVR searches. You can still download those items along with programme media files in PVR searcjes, or use the `*-only` options separately on the command line.
 
 <a name="schedule"></a>
 
