@@ -190,7 +190,7 @@ macOS users can also schedule PVR runs with `launchd`. See <http://launched.zero
 
 #### Windows
 
-There is an entry in the Start menu labelled 'Run PVR Scheduler Now'. This will start a command window which will fire off the PVR every 4 hours. Or, run the PVR Scheduler from the command line as shown above for Unix/macOS.
+There is an entry in the Start menu labelled 'Run PVR Scheduler Now'. This will start a command window which will fire off the PVR every 4 hours. Or, run the PVR Scheduler from the command line as described below.
 
 You may also use the PVR with Windows Task Scheduler. Below is a basic incantation for the `schtasks` utility to create a scheduled task to run all PVR searches every four hours (even if you are logged off), with output appended to a log file in your home directory.
 
