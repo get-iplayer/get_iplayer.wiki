@@ -112,9 +112,9 @@
       
             sudo rm -fr /etc/get_iplayer
 
-    - get_iplayer will not be able to create files on removable media under /media unless the snap's "removable-media" interface is  connected:
+    - get_iplayer will not be able to create files under /media, /run/media or /mnt unless the snap's "removable-media" interface is connected:
     
-            sudo snap connect get-iplayer:removable-media :removable-media
+            sudo snap connect get-iplayer:removable-media
     
         You can also select "Read/write files on removable storage devices" in the permissions for get-iplayer in the Ubuntu Software/Snap Store desktop application (if available) after installation.
   
