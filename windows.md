@@ -100,13 +100,12 @@ The scheduler is installed along with the CLI.
 
 ### Notes
 
+- **Do not launch get_iplayer or the Web PVR Manager with 'Run as administrator'**. It will open the get_iplayer console window in `C:\WINDOWS\system32`, which is a system directory where you should not be working. It should not be necessary to run the CLI or WPM as an administrator.
 - The installer will append the installation directory to the value of your system PATH environment variable. You can thus invoke the CLI from any command prompt (e.g., one launched from the taskbar) with any working directory by entering your get_iplayer command at the prompt and hitting `Return`. The Start Menu shortcut described above is installed for convenience.
-
 - If you do not wish to have get_iplayer automatically update its programme index cache on launch, do not use the Start Menu shortcut. Run get_iplayer from a normal command prompt instead.
 - The path for the embedded Perl (`perl\bin` subdirectory in installation directory) and the path to the included AtomicParsley and ffmpeg utilities (`utils\bin` subdirectory in installation directory) are not permanently added to `%PATH%`. They are temporarily prepended to `%PATH%` only when get_iplayer batch scripts are running. The bundled utilities can be referenced in `--command` strings as simply "AtomicParsley" or "ffmpeg".
 - If `%PATH%` is already quite large (>=2048 chars), e.g., because of other software packages that did not properly update `%PATH%` on install or uninstall, you may experience problems launching get_iplayer, perl or external programs. You may encounter error messages similar to "get_iplayer.cmd is not recognized as an internal or external command" or "Files was unexpected at this time". You may also encounter similar problems if your PATH environment variables contain invalid or corrupted file paths or mismatched quotes. First, try rebooting your machine. If that does not help, you will need to clean obsolete and invalid entries from your PATH environment variable settings. Run `echo %PATH%` from a command prompt to check the value. This should affect few users.
 - When you launch get_iplayer and the Web PVR Manager, you are actually invoking batch scripts (`.cmd` files) that wraps the Perl scripts that comprise the applications. The batch scripts are required to set up the runtime environment for the associated Perl scripts. **Any other method of launching get_iplayer or the Web PVR Manager is NOT SUPPORTED**.
-- **Do not launch get_iplayer or the Web PVR Manager with 'Run as administrator'**. It will open the get_iplayer console window in `C:\WINDOWS\system32`, which is a system directory where you should not be working. It should not be necessary to run the CLI or WPM as an administrator.
 
 <a name="upgrade"></a>
 
