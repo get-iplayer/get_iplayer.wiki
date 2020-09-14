@@ -188,6 +188,10 @@ get_iplayer supports downloading whole episodes of TV and radio programmes broad
     
 - Are you outside the UK? Only lower-quality radio programmes are available to international users. Even if you have a VPS, VPN, HTTP proxy or DNS proxy, you may still be blocked by the BBC.
 
+#### How do I record an entire series?
+
+If the series is still ongoing and episodes are available in get_iplayer search results, then catch up by downloading episodes normally. You can also use the PVR functionality to record an ongoing series. You can download episodes individually via PID or URL if they do not appear in search results. If the series is still available on iPlayer but the episodes have expired from the get_iplayer index cache, see [Recursive (series/brand) recording](record#recursive) for information on using `--pid-recursive` to download all episodes in a series. Recursive recording can be used for iPlayer box sets, stacked series, or BBC Three programmes that are made available all at once.
+
 #### Does get_iplayer support recording UHD 4K programmes?
 
 No.
@@ -326,10 +330,6 @@ From v3.00, programme indexing relies on BBC schedule pages, and get_iplayer emp
 
 See [user command examples](usercmd) in documentation.
     
-#### How do I record an entire series?
-
-If the series is still ongoing and episodes are available in get_iplayer search results, then catch up by downloading episodes normally. You can also use the PVR functionality to record an ongoing series. You can download episodes individually via PID or URL if they do not appear in search results. If the series is still available on iPlayer but the episodes have expired from the get_iplayer index cache, see [Recursive (series/brand) recording](record#recursive) for information on using `--pid-recursive` to download all episodes in a series. Recursive recording can be used for iPlayer box sets, stacked series, or BBC Three programmes that are made available all at once.
-
 #### Where are preferences stored?
 
 Preferences are stored in a file named `options` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows.
