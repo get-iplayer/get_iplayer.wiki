@@ -77,9 +77,17 @@ The TV* and hdvideo tags are written to video files only. The iTunes podcast-rel
 
 ### Re-tagging files
 
-Metadata tags can be added (or re-added) to existing files with the `--tag-only` option. Use `--pid` to identify the programme whose metadata is to be used and `--tag-only-filename` to identify the file to modify.
+Metadata tags can be added (or re-added) to existing files with the `--tag-only` option. Use `--pid` to identify the programme whose metadata is to be used and `--tag-only-filename` to identify the file to modify:
 
     get_iplayer --pid=b08h31x5 --tag-only --tag-only-filename="Weather_for_the_Week_Ahead_-_2017-03-13_b08h31x5_original.mp4"
+
+One or more files can be re-tagged if they are in the same locations recorded in your download history. For example, to re-tag all episodes of EastEnders in your download history:
+
+    get_iplayer --history "EastEnders" --skipdeleted --tag-only
+
+ You can use a regular expression to pick out specific PIDs from your download history for re-tagging:
+
+    get_iplayer --history --fields=pid "m000q6ch|m000q70d|m000qd6m" --skipdeleted --tag-only
 
 <a name="notes"></a>
 
