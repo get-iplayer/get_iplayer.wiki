@@ -31,7 +31,7 @@ Programme metadata includes the available [recording modes](modes) for a program
 
 ### Metadata files
 
-The programme metadata can be downloaded using the `--metadata` option..
+The programme metadata can be downloaded using the `--metadata` option. Use of `--metadata` alone is equivalent to `--metadata=generic`
 
 Save the metadata after a successful download into an XML file in the output directory:
 
@@ -124,19 +124,19 @@ Credits are available for many TV programmes, and a few radio programmes. The cr
 
 ### Update multiple files
 
-As long as your programmes remain in the directory they were originally recorded into you can retrospectively download the thumbnail, metadata or subtitles of the shows in your recordings history, provided that the resources are still available from the iPlayer site.
+As long as your programmes remain in the directory they were originally recorded, you can retrospectively download the thumbnail, metadata or subtitles of the shows using your recordings history, provided that the resources are still available from the iPlayer/Sounds site.
 
 Get all thumbnails for files that still exist on your system (in this case for programmes matching 'Doctor Who'):
 
     get_iplayer --thumbnail-only --history --skipdeleted "Doctor Who"
 
-Get all the metadata for files that still exist on your system:
+Get all the metadata (in 'generic' format) for "Doctor Who" files that still exist on your system:
 
-    get_iplayer --metadata-only --metadata --history --skipdeleted ".*"
+    get_iplayer --metadata-only --metadata=generic --history --skipdeleted  "Doctor Who"
 
-Get all subtitles for files that still exist on your system (note that you can only get subs if the programme is still available on iPlayer/Sounds):
+Get all subtitles for "Doctor Who" files that still exist on your system:
 
-    get_iplayer --subtitles-only --history --skipdeleted ".*"
+    get_iplayer --subtitles-only --history --skipdeleted "Doctor Who"
 
 <a name="stream"></a>
 
