@@ -1,5 +1,7 @@
 # get_iplayer 3.20 - 3.29 Release Notes
 
+[get_iplayer 3.27](#release327) - 2021-02-15
+
 [get_iplayer 3.26](#release326) - 2020-06-28
 
 [get_iplayer 3.25](#release325) - 2020-02-01
@@ -13,6 +15,34 @@
 [get_iplayer 3.21](#release321) - 2019-07-14
 
 [get_iplayer 3.20](#release320) - 2019-02-25
+
+<a name="release327"/>
+
+# get_iplayer 3.27 Release Notes
+
+## Changes in 3.27
+
+- Removed deprecated --tag-utf8 option
+- For a programme downloaded multiple times, history search now returns the most recent entry with an extant media file instead of the oldest entry.
+- Web PVR 
+	- Programme info pages and help page now open in new window/tab
+	- Play* links now open in new window/tab
+	- Play* links are no longer displayed for deleted files
+	- Play Direct links should now work in Firefox, Chrome, Edge (but not Safari) With Remote Streaming type = Auto
+	- Play Direct links are now only displayed where MP4/M4A files (or MP3 files from obsolete versions of get_iplayer) are available
+	- Removed Quicktime, AVI streaming formats
+	- Added MPEG-TS, Matroska, AAC, Vorbis streaming formats
+- Windows: Fixed incorrect documentation link in installer finish screen
+- macOS: get_iplayer should work on Apple Silicon systems via Rosetta 2, but this has not been verified. The developers do not have access to an Apple Silicon system.
+- get_iplayer 3.27 or higher is required with Mojolicious 9.0+. Earlier releases of Mojolicious will continue to work with get_iplayer 3.27 or higher.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release326"/>
 

@@ -104,7 +104,7 @@ Each item in your download history has several action links:
 
 - **Play File** - Sends a M3U playlist to your browser that can be opened by an appropriate media player (e.g., VLC). The playlist contains a link to play the file directly from the local disk, so it will not work for remote clients. **Prefer this method for playback on the same machine where programmes are recorded.** It will avoid unnecessary transcoding and streaming with **Play** and unnecessary duplication of media files in your browser cache with **Play Direct**.
 
-- **Play Direct** - Streams recorded programme directly to your browser. Streaming parameters can be selected in the **Streaming** options tab before playback. Will not work for all streaming formats or all browsers.
+- **Play Direct** - Streams recorded programme directly to your browser. Only available for programmes saved in MP4/M4A format (the default), or in MP3 format by obsolete versions of get_iplayer. Use Remote Streaming type = Auto in the **Streaming** options tab. Will not work in all browsers.
 
 ## Settings
 

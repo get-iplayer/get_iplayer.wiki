@@ -39,6 +39,7 @@ Perl modules (with dependencies) required for get_iplayer:
 * LWP - HTTP access to BBC servers
 * LWP::Protocol::https - HTTPS support for LWP
 * Mojolicious - Web toolkit
+	* get_iplayer 3.27 or higher is required with Mojolicious 9.0+.
 * XML::LibXML - Subtitles formatting and HTML parsing for page scraping
 * CGI - Web PVR Manager (included with Perl 5.20 and earlier)
 
