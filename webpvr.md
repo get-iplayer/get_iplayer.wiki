@@ -156,13 +156,13 @@ Examples:
 
 Web PVR Manager allows you to stream recorded audio and video to media player software such as VLC, mplayer and ffplay
 
-The [WPM Server README](https://github.com/get-iplayer/get_iplayer/wiki/webpvrsrv#direct) gives examples.
+The [WPM Server README](webpvrsrv#direct) gives examples.
 
 ### Streaming Playlist URLs
 
 Web PVR Manager allows you to create M3U playlists on-the-fly from searches to enable you to stream recorded audio and video to media player software such as VLC, mplayer and ffplay.
 
-The [WPM Server README](https://github.com/get-iplayer/get_iplayer/wiki/webpvrsrv#playlist) gives examples.
+The [WPM Server README](webpvrsrv#playlist) gives examples.
 
 ## CGI Deployment
 
