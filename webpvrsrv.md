@@ -41,6 +41,8 @@ Options:
  --help,-h          This help text
 ```
 
+<a name="cgi"/>
+
 ### Installation as Apache CGI script
 
 **NOTE: CGI installation is unsupported. This is an example for information purposes only.**
