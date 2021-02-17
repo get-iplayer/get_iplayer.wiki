@@ -112,13 +112,13 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 * You can open most of these URLs with `vlc <URL>` or `mplayer -cache=<kb> <URL>`
 * Note: Ensure you open the playlist window in VLC
 
+<a name="direct"/>
+
 ### Direct Streaming of Recorded Content
 
 * Stream pre-recorded `<TYPE>` programme with `<PID>` and `<MODE>` (and optional `OUTTYPE` format)
 
         http://localhost/webpvr?ACTION=direct&PROGTYPES=<TYPE>&PID=<PID>&MODES=<MODE>[&OUTTYPE=<OUTTYPE>]
-
-
 
     OUTTYPE can be one of: none, flv, mpegts, matroska, asf, mp3, adts (= AAC), oga (= Vorbis), wav, flac 
 
@@ -147,6 +147,8 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
         http://localhost/webpvr?ACTION=direct&PROGTYPES=radio&PID=b00cb5k4&MODES=dashhigh1&OUTTYPE=mp3
 
+
+<a name="playlist"/>
 
 ### Playlists of Recorded Content
 
