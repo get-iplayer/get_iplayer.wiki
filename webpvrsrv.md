@@ -118,9 +118,22 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
         http://localhost/webpvr?ACTION=direct&PROGTYPES=<TYPE>&PID=<PID>&MODES=<MODE>[&OUTTYPE=<OUTTYPE>]
 
-    OUTTYPE can be one of: aac, asf, avi, flac, flv, m4a, mov, mp3, mp4, rm, wav, none
 
-    OUTTYPE=none means use native format for streaming (no transcoding). Default OUTTYPE=flv.
+
+    OUTTYPE can be one of: none, flv, mpegts, matroska, asf, mp3, adts (= AAC), oga (= Vorbis), wav, flac 
+
+        none     = Disable Transcoding
+        flv      = Flash Video (H.264/MP3)
+        mpegts   = MPEG Transport Stream (H.264/MP2)
+        matroska = Matroska (H.264/Vorbis)
+        asf      = Advanced Systems Format (H.264/WMA)
+        mp3      = MP3 (Audio Only)
+        adts     = AAC (Audio Only)
+        oga      = Vorbis (Audio Only) 
+        wav      = WAV (Audio Only) 
+        flac     = FLAC (Audio Only)
+
+    OUTTYPE=none means use native format (i.e., mp4 or m4a) for streaming (no transcoding). Default OUTTYPE=flv.
 
 * Example: TV programme with PID=b08c3kjz and MODE=hlshd1 (default OUTTYPE=flv)
 
