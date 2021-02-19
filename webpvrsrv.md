@@ -122,7 +122,7 @@ Example uses Ubuntu 16.04. Adjust to suit your system.
 
         http://localhost/webpvr?ACTION=direct&PROGTYPES=<TYPE>&PID=<PID>&MODES=<MODE>[&OUTTYPE=<OUTTYPE>]
 
-    OUTTYPE can be one of: none, flv, mpegts, matroska, asf, mp3, adts (= AAC), oga (= Vorbis), wav, flac 
+    OUTTYPE can be one of:
 
         none     = Disable Transcoding
         flv      = Flash Video (H.264/MP3)
