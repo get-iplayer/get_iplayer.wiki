@@ -43,11 +43,6 @@ Perl modules (with dependencies) required for get_iplayer:
 * XML::LibXML - Subtitles formatting and HTML parsing for page scraping
 * CGI - Web PVR Manager (included with Perl 5.20 and earlier)
 
-Fedora:
-```
-dnf install perl-Env perl-open perl-Unicode-Normalize perl-version perl-json perl-JSON perl-JSON-PP perl-XML-LibXML perl-Time-Piece
-```
-
 <a name="external-programs"></a>
 
 #### External programs
