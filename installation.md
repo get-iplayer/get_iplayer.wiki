@@ -20,7 +20,7 @@
 
 The source code for the latest get_iplayer release can be downloaded as a tarball or zip archive from:
 
-<https://github.com/get-iplayer/get_iplayer/releases/latest>
+[<https://github.com/get-iplayer/get_iplayer/releases/latest>](https://linkify.me/qlRnm0X)
 
 <a name="requirements"></a>
 
