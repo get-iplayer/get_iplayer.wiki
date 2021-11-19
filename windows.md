@@ -25,7 +25,7 @@
 
 Windows users should install get_iplayer with the provided installers. The installers are for Intel/AMD systems only. Download the latest versions from:
 
-[https://github.com/get-iplayer/get_iplayer_win32/releases/latest](https://linkify.me/5ia02Td)
+<https://github.com/get-iplayer/get_iplayer_win32/releases/latest>
 
 The installers are the files under "Assets" whose names end in "setup.exe". The "windows-x64" installer is for 64-bit Windows only. The "windows-x86" installer can be used on 32-bit and 64-bit Windows.  The files with names ending in ".sha256" contain checksums that can be used to validate the downloaded installers. 
 
