@@ -1,5 +1,7 @@
 # get_iplayer 3.20 - 3.29 Release Notes
 
+[get_iplayer 3.28](#release328) - 2021-12-08
+
 [get_iplayer 3.27](#release327) - 2021-02-15
 
 [get_iplayer 3.26](#release326) - 2020-06-28
@@ -15,6 +17,26 @@
 [get_iplayer 3.21](#release321) - 2019-07-14
 
 [get_iplayer 3.20](#release320) - 2019-02-25
+
+<a name="release328"/>
+
+# get_iplayer 3.28 Release Notes
+
+## Changes in 3.28
+
+- Web PVR: Fixed wrapping of long lines in programme info page
+- Fixed bug that caused some episodes to be skipped when using `--pid-recursive` with certain CBeebies/CBBC programmes
+- Added support for "cloudfront" CDN. You can now use `--exclude-supplier="cloudfront"` if necessary.
+- The `modes` and `modesizes` programme info fields are now shown in an abbreviated form. Individual streams are no longer listed, only available quality levels.
+- The "vbidi" CDN is now excluded by default. It is inaccessible to get_iplayer and generates useless warnings derived from 403 responses to requests for HLS master playlists.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release327"/>
 

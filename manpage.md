@@ -238,7 +238,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Exit immediately if stream for any recording mode fails to download. Use to avoid repeated failed download attempts if connection is dropped or access is blocked.
 
 **--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
-: Comma-separated list of media stream suppliers (CDNs) to skip. Possible values: akamai,limelight,bidi. Synonym: --exclude-cdn.
+: Comma-separated list of media stream suppliers (CDNs) to skip. Possible values: akamai,limelight,bidi,cloudfront. Synonym: --exclude-cdn.
 
 **--force**
 : Ignore programme history (unsets --hide option also).
@@ -253,7 +253,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Show recording progress as hashes
 
 **--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
-: Comma-separated list of media stream suppliers (CDNs) to use if not included by default or if previously excluded by --exclude-supplier. Possible values: akamai,limelight,bidi. Synonym: --include-cdn.
+: Comma-separated list of media stream suppliers (CDNs) to use if not included by default or if previously excluded by --exclude-supplier. Possible values: akamai,limelight,bidi,cloudfront. Synonym: --include-cdn.
 
 **--log-progress**
 : Force HLS/DASH download progress display to be captured when screen output is redirected to file.  Progress display is normally omitted unless writing to terminal.
@@ -683,7 +683,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.27, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.28, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.
