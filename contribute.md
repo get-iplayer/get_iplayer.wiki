@@ -25,7 +25,9 @@ Follow a few basic guidelines for pull requests:
 
 ### Documentation
 
-If you would like to contribute documentation changes, submit a bug report with your suggested changes and provide the full URL for the wiki page you wish to change. Direct editing of the wiki has been restricted to project developers due to attempted link hijacking by spambots.
+If you would like to contribute documentation, you can edit the project wiki (GitHub account required):
+
+<https://github.com/get-iplayer/get_iplayer/wiki>
 
 ### Money
 
