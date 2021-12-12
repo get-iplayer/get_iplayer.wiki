@@ -43,6 +43,11 @@ Perl modules (with dependencies) required for get_iplayer:
 * XML::LibXML - Subtitles formatting and HTML parsing for page scraping
 * CGI - Web PVR Manager (included with Perl 5.20 and earlier)
 
+Perl modules used on Windows only:
+
+* Win32 - desktop access
+* Win32::Unicode - Unicode text in tags
+
 <a name="external-programs"></a>
 
 #### External programs
