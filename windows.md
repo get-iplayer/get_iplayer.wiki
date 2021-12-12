@@ -18,6 +18,7 @@
 
 - Windows 10 is the minimum version supported by the get_iplayer developers, though get_iplayer should run on Windows XP and later.
 - Windows 7 is the minimum version required by the bundled versions of ffmpeg and AtomicParsley. ffmpeg is required to convert downloaded files to MP4 and AtomicParsley is required to add metadata tags. In order to use get_iplayer on Windows XP/Vista, you must install compatible versions of ffmpeg and AtomicParsley in `C:\Program Files\get_iplayer\utils\bin` or `C:\Program Files (x86)\get_iplayer\utils\bin`.
+- get_iplayer should run on Windows 11, but it is untested. The developers do not have access to Windows 11.
 
 <a name="installer"></a>
 
