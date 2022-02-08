@@ -40,6 +40,10 @@
 
     -  See: [additional information](unixpkg2#snap)
 
+### Tutorials
+
+Once get_iplayer is installed, [check out some tutorials](tutorials) to help you get started.
+
 ### Upgrading
 
 The system package manager or snap utility will handle upgrades to get_iplayer and its dependencies.
@@ -47,7 +51,3 @@ The system package manager or snap utility will handle upgrades to get_iplayer a
 ### Uninstalling
 
 Use the system package manager or snap utility to uninstall a packaged version of get_iplayer. Your preferences, presets, PVR searches and download history will remain intact.
-
-### Tutorials
-
-Once get_iplayer is installed, [check out some tutorials](tutorials) to help you get started.
