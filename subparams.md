@@ -40,10 +40,12 @@ A limited subset of substitution parameters (corresponding to fields in programm
     <index>(*)         = index number (changes with every cache refresh)
     <longname>         = programme long name
     <mode>             = mode used to record programme
+    <modeshort>        = mode used to record programme with stream number stripped
     <name>(*)          = programme name
     <nameshort>        = programme name with series number stripped
     <pid>(*)           = programme ID
     <player>           = episode player URL
+    <quality>          = quality setting used to record programme
     <rawaudio>         = audio file produced with --raw from DASH TV streams
     <rawvideo>         = video file produced with --raw from DASH TV streams
     <runtime>          = programme runtime in minutes
@@ -65,8 +67,7 @@ A limited subset of substitution parameters (corresponding to fields in programm
     <title>            = programme full title
     <tracklist>        = full path of downloaded track list file (if requested)
     <type>(*)          = programme type: tv, radio
-    <verpids>          = PIDs of available versions
+    <verpid>           = PID of recorded version
     <version>          = selected version, e.g, 'signed'
-    <versions>         = comma separated list of available versions
     <web>(*)           = episode info URL
 

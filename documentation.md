@@ -21,6 +21,5 @@
 * Reference information
     * [Substitution parameters](subparams)
     * [Channel groups](channels)
-    * [Recording modes](modesref)
     * [Unix man page](manpage)
     * [Options list](options)

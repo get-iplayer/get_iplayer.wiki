@@ -107,7 +107,7 @@ Access to 50fps TV streams is now configured with a new `--fps50` option. If you
 
 ### 3. TV recording modes reorganised (a bit)
 
-get_iplayer now uses a stream hierarchy organised by video size rather than bit rate. See [Recording Quality](modes) and [Recording Modes Reference](modesref). Some recording modes have been renamed to accomodate the new hierarchy. If you are using individual modes (not recommended), you can still use the old names, but they will automatically be remapped to the new values and a warning will be printed.
+get_iplayer now uses a stream hierarchy organised by video size rather than bit rate. See [Recording Quality](modes). Some recording modes have been renamed to accomodate the new hierarchy. If you are using individual modes (not recommended), you can still use the old names, but they will automatically be remapped to the new values and a warning will be printed.
 
 TV modes remapped:
 

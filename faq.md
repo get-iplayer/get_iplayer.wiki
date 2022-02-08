@@ -150,7 +150,7 @@ Create a verbose log as shown below. The syntax is the same on all platforms.
     
 - Are you searching for programmes by category? That search functionality is no longer available in get_iplayer, though category information is still included in the metadata added to programmes after download.
 
-- Was the programme actually scheduled and broadcast on a BBC linear service? Box sets, iPlayer exclusives, archive programmes, red button programmes, special collections, BBC Three programmes and BBC podcasts are not indexed by get_iplayer and thus cannot be searched.
+- Was the programme actually scheduled and broadcast on a BBC linear service? Box sets, iPlayer exclusives, archive programmes, red button programmes, special collections, and BBC podcasts are not indexed by get_iplayer and thus cannot be searched.
     
 - Was the programme broadcast within the past 30 days? get_iplayer only caches programme index entries for a maximum of 30 days.
     
@@ -174,7 +174,7 @@ Create a verbose log as shown below. The syntax is the same on all platforms.
 
 #### What content can be recorded by get_iplayer?
 
-get_iplayer supports downloading whole episodes of TV and radio programmes broadcast on BBC linear services within the previous 30 days and made available on the iPlayer site, plus episodes of BBC Three programmes posted within the same period. get_iplayer does not support downloading news/sport videos, other embedded media, archive sites, special collections, educational material, programme clips or any other such content. It may be possible to download other content such as iPlayer box sets directly via PID or URL, but such use is not supported.
+get_iplayer supports downloading whole episodes of TV and radio programmes broadcast on BBC linear services within the previous 30 days and made available on the iPlayer site. get_iplayer does not support downloading news/sport videos, other embedded media, archive sites, special collections, educational material, programme clips or any other such content. It may be possible to download other content such as iPlayer box sets directly via PID or URL, but such use is not supported.
 
 #### I can't record a programme with get_iplayer. What am I doing wrong?
 
@@ -190,7 +190,7 @@ get_iplayer supports downloading whole episodes of TV and radio programmes broad
 
 #### How do I record an entire series?
 
-If the series is still ongoing and episodes are available in get_iplayer search results, then catch up by downloading episodes normally. You can also use the PVR functionality to record an ongoing series. You can download episodes individually via PID or URL if they do not appear in search results. If the series is still available on iPlayer but the episodes have expired from the get_iplayer index cache, see [Recursive (series/brand) recording](record#recursive) for information on using `--pid-recursive` to download all episodes in a series. Recursive recording can be used for iPlayer box sets, stacked series, or BBC Three programmes that are made available all at once.
+If the series is still ongoing and episodes are available in get_iplayer search results, then catch up by downloading episodes normally. You can also use the PVR functionality to record an ongoing series. You can download episodes individually via PID or URL if they do not appear in search results. If the series is still available on iPlayer but the episodes have expired from the get_iplayer index cache, see [Recursive (series/brand) recording](record#recursive) for information on using `--pid-recursive` to download all episodes in a series. Recursive recording can be used for iPlayer box sets or stacked series.
 
 #### Does get_iplayer support recording UHD 4K programmes?
 
@@ -206,11 +206,11 @@ get_iplayer records HD video by default if it is available for a TV programme. S
     
 #### I have a poor internet connection and I can't record HD video. How can I record lower-quality video?
 
-Specify lower-quality recording mode(s). See [Recording quality](modes) for examples and more information on recording quality settings. For example, to limit TV programmes to the best available non-HD quality, use `--tvmode=better`.
+Specify lower-quality recording. See [Recording quality](modes) for examples and more information on recording quality settings. For example, to limit TV programmes to the best available non-HD quality, use `--tv-quality=sd,web,mobile`.
 
 #### I only listen to speech radio programmes and I don't like 320kbps audio. How can I record lower-quality audio?
 
-Specify lower-quality recording mode(s). See [Recording quality](modes) for examples and more information on recording quality settings. For example, to limit radio programmes to no more than 128kbps, use `--radiomode=better`.
+Specify lower-quality recording. See [Recording quality](modes) for examples and more information on recording quality settings. For example, to limit radio programmes to no more than 128kbps, use `--radio-quality=std,med,low`.
 
 #### What does it mean when I see the message "WARNING: No media streams found for requested programme versions and recording modes."?
 
@@ -232,7 +232,7 @@ The file sizes and bit rates provided in media stream metadata may not match the
 
 #### What does it mean when I see a message similar to "WARNING: File segment not available from server (99) https://..."?
 
-This means that the server was unable to locate a segment of the requested programme - it is not a get_iplayer problem. It does not mean get_iplayer failed to download that segment - it is a server error. Segments are typically missing from only one particular stream, so downloading with different recording modes may provide a workaround. You can also wait a few days to see if the missing segments are restored.
+This means that the server was unable to locate a segment of the requested programme - it is not a get_iplayer problem. It does not mean get_iplayer failed to download that segment - it is a server error. Segments are typically missing from only one particular stream, so downloading with different recording quality may provide a workaround. You can also wait a few days to see if the missing segments are restored.
 
 #### What does it mean when I see a message similar to "ERROR: Failed to download file segment (99) https://..."?
 

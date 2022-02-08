@@ -12,9 +12,9 @@
 	- [AtomicParsley for old or obsolete Linux distros](#atomicparsley-old)
 - [Command-line interface (CLI)](#cli)
 - [Web PVR Manager (WPM)](#wpm)
-- [Tutorials](#tutorials)
 - [Upgrading](#upgrade)
 - [Uninstalling](#uninstall)
+- [Tutorials](#tutorials)
 
 <a name="perl"></a>
 
@@ -204,12 +204,6 @@ NOTE: Does not work on WSL 1 (Windows Subsystem for Linux v1), but does work on 
 
 7. Stop the WPM by typing Ctrl-C.
 
-<a name="tutorials"></a>
-
-### Tutorials
-
-Once get_iplayer is installed, [check out some tutorials](tutorials) to help you get started.
-
 <a name="upgrade"></a>
 
 ### Upgrading
@@ -239,3 +233,10 @@ There is no need to uninstall the previous version of get_iplayer before install
 ### Uninstalling
 
 There is no recommended procedure for uninstalling a manual installation. Generally, you should simply reverse the procedure you employed for installation. If you installed any Perl modules using local::lib (as described above), they can be uninstalled with `cpanm -U Module::Name ...`.
+
+<a name="tutorials"></a>
+
+### Tutorials
+
+Once get_iplayer is installed, [check out some tutorials](tutorials) to help you get started.
+

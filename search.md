@@ -15,7 +15,7 @@
 
 ### Basics
 
-**get_iplayer can only search for programmes that were scheduled for broadcast on BBC linear services within the previous 30 days, even if some are available for more than 30 days on the iPlayer/Sounds site. BBC Three programmes, red button programmes, iPlayer box sets, iPlayer exclusives, and BBC podcasts are not searchable. Old programmes that are still available after 30 days must be located on the iPlayer/Sounds site and downloaded directly via PID or URL (see below).**
+**get_iplayer can only search for programmes that were scheduled for broadcast on BBC linear services within the previous 30 days, even if some are available for more than 30 days on the iPlayer/Sounds site. Red button programmes, iPlayer box sets, iPlayer exclusives, and BBC podcasts are not searchable. Old programmes that are still available after 30 days must be located on the iPlayer/Sounds site and downloaded directly via PID or URL (see below).**
  
 get_iplayer performs searches against a local cache of the programme index it creates with data retrieved from BBC sites. (see [Indexing and caching](cache)). The cache will automatically be updated with programmes from the past 30 days. 
 
@@ -25,7 +25,7 @@ BBC schedule pages are used for indexing programmes, which means:
 
 - You cannot search for programmes by category
 - You cannot search for audio described or signed programmes
-- You cannot search for web-only (e.g., BBC Three) and red button programmes
+- You cannot search for web-only (e.g., red button programmes)
 - You cannot search for iPlayer box sets
 - You cannot search for podcasts
 

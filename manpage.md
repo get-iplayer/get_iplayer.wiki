@@ -232,10 +232,13 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  Many modes have two or more streams available.
 
 **--audio-only**
-: Only download audio stream for TV programme. &#39;hls&#39; recording modes are not supported and ignored. Produces .m4a file. Implies --force.
+: Only download audio stream for TV programme. Produces .m4a file. Implies --force.
 
-**--download-abortonfail**
-: Exit immediately if stream for any recording mode fails to download. Use to avoid repeated failed download attempts if connection is dropped or access is blocked.
+**--download-abort-onfail**
+: Exit immediately if any stream to download. Use to avoid repeated failed download attempts if connection is dropped or access is blocked.
+
+**--exclude-format &lt;format&gt;,&lt;format&gt;,...**
+: Comma-separated list of media stream formats to ignore when recording. Valid values: hls,dash.
 
 **--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
 : Comma-separated list of media stream suppliers (CDNs) to skip. Possible values: akamai,limelight,bidi,cloudfront. Synonym: --exclude-cdn.
@@ -243,14 +246,14 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--force**
 : Ignore programme history (unsets --hide option also).
 
-**--fps25**
-: Use only 25fps streams for TV programmes (HD video not available).
-
 **--get, -g**
 : Start recording matching programmes. Search terms required.
 
 **--hash**
 : Show recording progress as hashes
+
+**--include-format &lt;format&gt;,&lt;format&gt;,...**
+: Comma-separated list of media stream to use when recording. Overrides --exclude-format. Valid values: hls,dash
 
 **--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
 : Comma-separated list of media stream suppliers (CDNs) to use if not included by default or if previously excluded by --exclude-supplier. Possible values: akamai,limelight,bidi,cloudfront. Synonym: --include-cdn.
@@ -260,9 +263,6 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 
 **--mark-downloaded**
 : Mark programmes in search results or specified with --pid/--url as downloaded by inserting records in download history.
-
-**--modes &lt;mode&gt;,&lt;mode&gt;,...**
-: Recording modes.  See --tvmode and --radiomode (with --long-help) for available modes and defaults.  Shortcuts: tvbest,tvbetter,tvgood,tvworst,radiobest,radiobetter,radiogood,radioworst (default=default for programme type).
 
 **--no-merge-versions**
 : Do not merge programme versions with same name and duration.
@@ -300,8 +300,11 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--proxy, -p &lt;url&gt;**
 : Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 
-**--radiomode &lt;mode&gt;,&lt;mode&gt;,...**
-: Radio recording modes (overrides --modes): dafhigh,dafstd,dafmed,daflow,hafhigh,hafstd,hafmed,haflow,hlahigh,hlastd,hlsmed,hlalow. Shortcuts: best,better,good,worst,haf,hla,daf,hls,dash,high,std,med,low (default=hafhigh,hlahigh,dafhigh,hafstd,hlastd,dafstd,hafmed,hlamed,dafmed,haflow,hlalow,daflow).
+**--quality &lt;quality&gt;,&lt;quality&gt;,...**
+: TV and radio recording quality preference.  See --tv-quality and --radio-quality for available values and defaults. Default: default for programme type.
+
+**--radio-quality &lt;quality&gt;,&lt;quality&gt;,...**
+: Radio recording quality preference (overrides --quality): high,std,med,low,default (Aliases: 320k,128k,96k,48k). Comma-delimited list in descending order of preference. Default: high,std,med,low.
 
 **--start &lt;secs|hh:mm:ss&gt;**
 : Recording/streaming start offset (actual start may be several seconds earlier for HLS and DASH streams)
@@ -315,8 +318,11 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--test, -t**
 : Test only - no recording (only shows search results with --pvr and --pid-recursive)
 
-**--tvmode &lt;mode&gt;,&lt;mode&gt;,...**
-: TV recording modes (overrides --modes): dvfhd,dvfsd,dvfxsd,dvfhigh,dvfxhigh,dvflow,hvfhd,hvfsd,hvfxsd,hvfhigh,hvfxhigh,hvflow. Shortcuts: best,better,good,worst,dvf,hvf,dash,hls,hd,sd,high,low. 50fps streams (if available) preferred unless --fps25 specified (default=hvfhd,dvfhd,hvfsd,dvfsd,hvfxsd,dvfxsd,hvfhigh,dvfhigh,hvfxhigh,dvfxhigh,hvflow,dvflow).
+**--tv-lower-bitrate**
+: Prefer 25fps (or lower-bitrate 50fps) streams for TV programmes if available.
+
+**--tv-quality &lt;quality&gt;,&lt;quality&gt;,...**
+: TV recording quality preference (overrides --quality): fhd,hd,sd,web,mobile,default (Aliases: 1080p,720p,540p,396p,288p). Comma-delimited list in descending order of preference. Default: hd,sd,web,mobile
 
 **--url &lt;url&gt;,&lt;url&gt;,...**
 : Record the PIDs contained in the specified iPlayer episode URLs. Alias for --pid.
@@ -498,9 +504,6 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--limit-matches &lt;number&gt;**
 : Limits the number of matching results for any search (and for every PVR search)
 
-**--nopurge**
-: Don&#39;t show warning about programmes recorded over 30 days ago
-
 **--prefs-add**
 : Add/Change specified saved user or preset options
 
@@ -651,17 +654,11 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--index-maxconn &lt;number&gt;**
 : Maximum number of connections to use for concurrent programme indexing.  Default: 5 Min: 1 Max: 10
 
-**--purge-files**
-: Delete downloaded programmes more than 30 days old
-
 **--release-check**
 : Forces check for new release if used on command line. Checks for new release weekly if saved in preferences.
 
 **--throttle &lt;Mb/s&gt;**
 : Bandwidth limit (in Mb/s) for media file download. Default: unlimited. Synonym: --bw
-
-**--trim-history &lt;# days to retain&gt;**
-: Remove download history entries older than number of days specified in option value.  Cannot specify 0 - use &#39;all&#39; to completely delete download history
 
 <a id="deprecated-options"></a>
 
@@ -683,7 +680,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.28, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.29, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

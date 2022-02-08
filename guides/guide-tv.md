@@ -173,24 +173,22 @@ For a full explanation of get_iplayer recording quality, check out the [Recordin
 
 As a default, get_iplayer will download the highest quality version of each TV programme, so you DO NOT need to change anything or use any of the commands below if you are happy with having the highest quality version. By "highest quality" I mean the version with the largest video size.
 
-If you want to make get_iplayer download a lower quality you should use the "--tvmode" command. The code is written like this
+If you want to make get_iplayer download a lower quality you should use the "--tv-quality" option. The code is written like this
 
 ```bash
---tvmode=
+--tv-quality=
 ```
 
-...followed by the desired quality level. The list of available settings to add to the above command is below:
+...followed by the desired quality level. The list of available settings to add to the above optioh is below:
 
 ```bash
-best
-better
-good
-worst
+hd
+sd
+web
+mobile
 ```
 
-The default is `--tvmode=best`, so you do not need to specify it. However, for the purposes of this guide I will include it in the example commands. 
-
-Quality levels are treated as **maximum** values. If only lower quality versions are available, get_iplayer will download the best available from those versions.
+The default is `--tv-quality=hd,sd,web,mobile`, so you do not need to specify it. However, for the purposes of this guide I will include it in the example commands. get_iplayer will download the first available, processiong the list from left to right.
 
 **NOTE** - Regardless of recording quality, when you download a file it is automatically converted to MP4 format and so is compatible with an entire galaxy of devices, video players and media systems.
 
@@ -200,7 +198,7 @@ get_iplayer will attempt to download the best available quality by default. If a
 
 ### On a restricted bandwidth connection?
 
-If you are on a restricted bandwidth internet connection with usage limits, use a lower quality level. Try `--tvmode=good` to start. This should help keep your downloads small but still of reasonable quality and help stop you going over your bandwidth allowance.
+If you are on a restricted bandwidth internet connection with usage limits, use a lower quality level. Try `--tv-quality=web,mobile` to start. This should help keep your downloads small but still of reasonable quality and help stop you going over your bandwidth allowance.
 
 ## How do I make sure get_iplayer downloads a TV show and not a Radio programme?
 
@@ -219,7 +217,7 @@ This tells get_iplayer to download the TV show matching the search string. You c
 To add this code to the previous examples as we build towards our final example code, it would look like this:
 
 ```bash
-get_iplayer --get "Top Gear" --tvmode=best --type=tv
+get_iplayer --get "Top Gear" --tv-quality=hd,sd,web,mobile --type=tv
 ```
 
 ## How do I make sure get_iplayer downloads from the correct channel?
@@ -243,7 +241,7 @@ An example of the command in use would be:
 **DON'T FORGET THE QUOTATION MARKS!** If we add this to our code so far, we get:
 
 ```bash
-get_iplayer --get "Top Gear" --tvmode=best --type=tv --channel="BBC Two"
+get_iplayer --get "Top Gear" --tv-quality=hd,sd,web,mobile --type=tv --channel="BBC Two"
 ```
 
 ## How do I make get_iplayer automatically rename downloaded programmes?
@@ -289,7 +287,7 @@ Jonathan_Creek-s01e01-The_Clue_of_the_Savants_Thumb
 ...which is just how XBMC and Plex require you to name your files. Adding the command to our earlier examples gives us:
 
 ```bash
-get_iplayer --get "Top Gear" --tvmode=best --type=tv --channel="BBC Two" --file-prefix="<nameshort><-senum><-episodeshort>"
+get_iplayer --get "Top Gear" --tv-quality=hd,sd,web,mobile --type=tv --channel="BBC Two" --file-prefix="<nameshort><-senum><-episodeshort>"
 ```
 
 ## How do I change or specify where get_iplayer saves downloaded programmes?

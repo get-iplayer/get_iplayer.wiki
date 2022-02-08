@@ -156,26 +156,26 @@ For a full explanation of get_iplayer recording quality, check out the [Recordin
 
 As a default, get_iplayer will download the highest quality version of each radio programme, so you DO NOT need to change anything or use any of the commands below if you are happy with having the highest quality version. By "highest quality" I mean the version with the highest audio bit rate.
 
-If you want to make get_iplayer download a lower quality you should use the "--radiomode" command. The code is written like this
+If you want to make get_iplayer download a lower quality you should use the "--radio-quality" option. The code is written like this
 
 ```bash
---radiomode=
+--radio-quality=
 ```
 
 ...followed by the desired quality level. The full list of available settings to add to the above command is below:
 
 ```bash
-best
-better
-good
-worst
+high
+std
+med
+low
 ```
 
-For example, you may wish to use `--radiomode=good` for speech programmes and reserve the default (`--radiomode=best`) for music programmes.
+The default is `--tv-quality=hd,sd,web,mobile`, so you do not need to specify it. However, for the purposes of this guide I will include it in the example commands. get_iplayer will download the first available, processiong the list from left to right.
 
-Quality levels are treated as **maximum** values. If only lower quality versions are available, get_iplayer will download the best available from those versions.
+For example, you may wish to use `--radio-quality=med,low` for speech programmes and reserve the default (`--radio-quality=high,std,med,low`) for music programmes.
 
-**NOTE** - Regardless of quality level, when you download an file, it is automatically converted to M4A (MP4 file containing AAC audio).
+**NOTE** - Regardless of quality level, when you download a file, it is automatically converted to M4A (MP4 file containing AAC audio).
 
 ## How do I change or specify where get_iplayer saves downloaded radio programmes?
 

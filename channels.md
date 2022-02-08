@@ -21,6 +21,7 @@ tv
 		BBC News
 		BBC One
 		BBC Parliament
+		BBC Three
 		BBC Two
 		CBBC
 		CBeebies

@@ -30,11 +30,11 @@ Add a new PVR search for a specific programme (i.e. set up a 'series link'):
 
 Add a new PVR search for a specific programme with lower recording quality:
 
-    get_iplayer --pvr-add=Top_Gear "Top Gear" --tvmode=good
+    get_iplayer --pvr-add=Top_Gear "Top Gear" --tv-quality=web,mobile
 
 Add a new PVR search for a specific radio programme with lower recording quality:
 
-    get_iplayer --pvr-add=Doctor_Who_Radio "Doctor Who" --type=radio --radiomode=good
+    get_iplayer --pvr-add=Doctor_Who_Radio "Doctor Who" --type=radio --radio-quality=med,low
 
 <a name="queuing"></a>
 
@@ -60,7 +60,7 @@ You can use recursive series/brand recording with the PVR:
 
     get_iplayer --pvr-add=Being_Human --pid=b00hqlc4 --pid-recursive
 
-The above command form can also be used for iPlayer box sets, stacked series, BBC Three programmes, or certain radio programmes with whole series made available in advance. However, there is no need to use the PVR functionality for those programmes since they would be one-time downloads.
+The above command form can also be used for iPlayer box sets, stacked series, or certain radio programmes with whole series made available in advance. However, there is no need to use the PVR functionality for those programmes since they would be one-time downloads.
 
 You can also use the `--pvr-series` option as a shortcut to create simple PVR searches to record specific series. This is analogous to an "Add Series" link in the Web PVR. Examples:
 
