@@ -52,7 +52,7 @@
 		|--radio-mode|--radio-quality|radiomode
 		|--fps25|--tv-lower-bitrate|fps25
 
-		The old command-line option names are scheduled for removal in the next release. The option keys (used in preferences, presets, ahd PVR searches) remain the same, so recording quality settings in existing preferences, presets, an PVR searches will continue to work.
+		The old command-line option names are scheduled for removal in the next release. The option keys (used in preferences, presets, and PVR searches) remain the same, so recording quality settings in existing preferences, presets, and PVR searches will continue to work.
 	- The possible recording quality settings have been reduced to:
 
 		|Type|Quality Settings|Aliases|Default
@@ -60,8 +60,8 @@
 		|TV|fhd,hd,sd,web,mobile|1080p,720p,540p,396p,288p|hd,sd,web,mobile
 		|Radio|high,std,med,low|320k,128k,96k,48k|high,std,med,low
 
-		In the next release, it will be a fatal error to enter an invalid quality setting on the command line. Aliases can be used interchangeably with their corresponding alphabetic codes. The two substantive changes are the TV "high" quality is now "web", and TV "low" quality is now "mobile". This makes TV and radio quality settings distinct sets that can be mixed unambiguously for `--quality` and the Web PVR Manager. All recording quality settings that cannot be translated into values from the lists above are discarded. See [Recording Quality](modes) for further information. See below for more information about the "fhd" quality setting.
-	- **BREAKING CHANGE**: Existing quality settings (or recording modes) saved in preferences, presets, and PVR searches will be translated into new quality settings in a backwards-compatible manner, with one exception. If your saved values have prefixes denoting stream format (hls,hvf.haf,dash,dvf,daf), or numeric suffixes for specific streams, those prefixes and suffixes are now stripped and ignored. You should never use numeric suffixes since they are non-deterministic. In the unlikely event you need to restrict the stream formats to record, use the new `--exclude-format` option. `--exclude-format=dash` will exclude MPEG-DASH streams, and `--exclude-format=hls` will exclude HLS streams.
+		In the next release, it will be a fatal error to enter an invalid quality setting on the command line. Aliases can be used interchangeably with their corresponding alphabetic codes. The two substantive changes are that TV "high" quality is now "web", and TV "low" quality is now "mobile". This makes TV and radio quality settings distinct sets that can be mixed unambiguously for `--quality` and the Web PVR Manager. All recording quality settings that cannot be translated into values from the lists above are discarded. See [Recording Quality](modes) for further information. See below for more information about the "fhd" quality setting.
+	- **BREAKING CHANGE**: Existing quality settings (or recording modes) saved in preferences, presets, and PVR searches will be translated into new quality settings in a backwards-compatible manner, with one exception. If your saved values have prefixes denoting stream format (hls,hvf,had,dash,dvf,daf), or numeric suffixes for specific streams, those prefixes and suffixes are now stripped and ignored. You should never use numeric suffixes since they are non-deterministic. In the unlikely event you need to restrict the stream formats to record, use the new `--exclude-format` option. `--exclude-format=dash` will exclude MPEG-DASH streams, and `--exclude-format=hls` will exclude HLS streams.
 	- If you have not specifed at least one of `sd,web,high` with `--tv-quality` when downloading an audiodescribed programme, get_iplayer will now insert those quality settings to ensure a stream is available. HD is not available for audiodescribed programmes.
 - Changes to programme metadata fields
 	- No longer included in XML/JSON metadata files: durations, geoblocked, modes, modesizes, unavailable, verpids, versions. Use `--info` to see available version-dependent metadata values.
@@ -84,7 +84,7 @@
 			get_iplayer --prefs-add --tv-quality=fhd,hd,sd,web,mobile
 
 	- The bit rates for the "fhd" streams can vary quite a bit between programmes. The maximum appears to be around 10 Mb/s (though most are far lower), so output files could be ~60% larger than their "hd" equivalents, in the region of 3.8 GB/hr for video.
-	- Because of the method used to access the "fhd" streams, get_iplayer can't guess their actual bit rates, so it assumes 8 Mb/s, the value advertised in iPlayer metadata. Consequently, file size estimates and download progress reports may be quite far off.
+	- Because of the method used to access the "fhd" streams, get_iplayer can't estimate their actual bit rates, so it assumes 8 Mb/s, the value advertised in iPlayer metadata. Consequently, file size estimates and download progress reports may be quite far off.
 	- It has been observed in initial testing that MPEG-DASH "fhd" downloads are much faster than HLS equivalents, so MPEG-DASH streams are tried first, while the opposite is true for non-"fhd" streams. This makes no difference to the output. The extra post-processing time required for MPEG-DASH is more than offset by the faster download. You can test the difference with `--tv-quality=fhd --exclude-format=hls` and `--tv-quality=fhd --exclude-format=dash`.
 
 ## Installation
