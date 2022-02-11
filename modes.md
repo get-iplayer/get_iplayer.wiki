@@ -221,7 +221,7 @@ Some examples of recording quality settings are shown below. Note that any recor
 
 #### TV
 
-Record 720p TV programme without fallback to lower-quality streams (audiodescribed programes will be unavailable):
+Record 720p TV programme without fallback to lower-quality streams:
 
     get_iplayer --tv-quality=hd [...]
 
