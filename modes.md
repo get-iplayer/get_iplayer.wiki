@@ -277,7 +277,7 @@ Record radio programme with best available quality (**default setting**):
     
 #### Combined/Web PVR Manager
 
-For the Web PVR Manager, insert only the value of `--quality` in the **Recording Quality** field in the `Recording` tab. As an example, for `--quality=hd,sd`, insert `hd,sd`.
+For the Web PVR Manager, insert only the value of `--quality` in the **Recording Quality** field in the `Recording` tab. As an example, instead of `--quality=hd,sd`, insert `hd,sd`.
 
 Combined settings to record TV programme at 720p with fallback only to 540p, or radio progrmmme at 320k with fallback only to 128k:
 
