@@ -77,7 +77,7 @@ or a preset:
 
     get_iplayer --prefs-add --preset=test --tv-quality=web,mobile [...]
 
-If you have saved a non-default value for `--tv-quality`. you can temporarily override it and reset to the default settihg by using the special value 'default':
+If you have saved a non-default value for `--tv-quality`, you can temporarily override it and reset to the default settihg by using the special value 'default':
 
     get_iplayer --tv-quality=default [...]
 
@@ -111,7 +111,7 @@ Select the desired quality of TV programmes with `--radio-quality`. The availabl
 |**low**|**48k**|48|
 |**default**|**-**|-|high,std,med,low
 
-**NOTE**: 96k is nominally the highest bit rate available to international users.
+**NOTE**: 96k is nominally the highest bit rate available to non-UK users.
 
 **NOTE**: 96k and 48k streams generally contain HE-AAC audio.
 
@@ -135,7 +135,7 @@ or a preset:
 
     get_iplayer --prefs-add --preset=test --radio-quality=med,low [...]
 
-If you have saved a non-default value for `--radio-quality`. you can temporarily override it and reset to the default settihg by using the special value 'default':
+If you have saved a non-default value for `--radio-quality`, you can temporarily override it and reset to the default settihg by using the special value 'default':
 
     get_iplayer --radio-quality=default [...]
 
@@ -175,7 +175,7 @@ If you have saved a non-default value for `--quality`. you can temporarily overr
 
 #### Web PVR Manager
 
-The **Recording Quality** field in the `Recording` tab is the equivalent of `--quality`, as described above. Enter combined TV and radio quality settings in the form of a comma-delimited list. List processing stops upon a successful recording. **Do not put spaces between list items.** Referring to the instructions above, insert only the value of `--quality` in the **Recording Quality** field in the `Recording` tab. As an example, for `--quality=hd,sd`, insert `hd,sd`.
+The **Recording Quality** field in the `Recording` tab is the equivalent of `--quality`, as described above. Enter combined TV and radio quality settings in the form of a comma-delimited list. List processing stops upon a successful recording. **Do not put spaces between list items.** Referring to the instructions above, insert only the value of `--quality` in the **Recording Quality** field in the `Recording` tab. As an example, instead of `--quality=hd,sd`, insert `hd,sd`.
 
 The **Prefer lower-bitrate TV streams** option in the `Recording` tab, if set to **On**, is the equivalent of `--tv-lower-bitrate`, as described above.
 
@@ -201,11 +201,11 @@ Exclude all MPEG-DASH streams:
 
     get_iplayer --exclude-format=dash [...]
 
-This option can be added to your preferences
+This option can be added to your preferences:
 
     get_iplayer --prefs-add --exclude-format=dash [...]
 
-or saved in a PVR serach:
+or saved in a PVR search:
     
     get_iplayer --pvr-add=test --exclude-format=dash [...]
 
