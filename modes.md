@@ -7,8 +7,9 @@
 	* [Radio](#radio) 	
 	* [Combined TV and Radio](#combined)	
 	* [Web PVR Manager](#webpvr) 	
+	* [Examples](#examples)
+* [Stream formats](#formats)
 * [Audiodescribed programmes](#audiodescribed)
-* [Examples](#examples)
 * [Recording "modes"](#modes)
 
 <a name="config"></a>
@@ -181,38 +182,6 @@ The **Prefer lower-bitrate TV streams** option in the `Recording` tab, if set to
 
 After entering the desired values in the `Recording` tab, click **Save As Default** if you wish to apply the new settings to all recordings.
 
-<a name="audiodescribed"></a>
-
-### Audiodescribed programmes
-
-For an audiodescribed version of a TV programme (selected with `--versions=audiodescribed`), if none of `sd,web,mobile` is included in your recording quality settings, they will be added to ensure that the programme is recorded. HD quality is not available for audiodescribed programmes.
-
-<a name="formats"></a>
-
-### Stream formats
-
-You should never need to select the stream format get_iplayer uses for recording. If for some reason the need arises, you can exclude formats using `--exclude-format`. The value of this option can be a comma-delimited list of formats to exclude, but that is not useful currently since there are only two available stream formats (HLS and MPEG-DASH). Exclude only one at a time.
-
-Exclude all HLS streams:
-
-    get_iplayer --exclude-format=hls [...]
-
-Exclude all MPEG-DASH streams:
-
-    get_iplayer --exclude-format=dash [...]
-
-This option can be added to your preferences:
-
-    get_iplayer --prefs-add --exclude-format=dash [...]
-
-or saved in a PVR search:
-    
-    get_iplayer --pvr-add=test --exclude-format=dash [...]
-
-or a preset:
-
-    get_iplayer --prefs-add --preset=test --exclude-format=dash [...]
-
 <a name="examples"></a>
 
 ### Examples
@@ -295,7 +264,39 @@ Record TV or radio programme with best available quality (**default setting**):
 
     get_iplayer --quality=hd,sd,web,mobile,high,std,med,low [...]
 
+<a name="formats"></a>
+
+### Stream formats
+
+You should never need to select the stream format get_iplayer uses for recording. If for some reason the need arises, you can exclude formats using `--exclude-format`. The value of this option can be a comma-delimited list of formats to exclude, but that is not useful currently since there are only two available stream formats (HLS and MPEG-DASH). Exclude only one at a time.
+
+Exclude all HLS streams:
+
+    get_iplayer --exclude-format=hls [...]
+
+Exclude all MPEG-DASH streams:
+
+    get_iplayer --exclude-format=dash [...]
+
+This option can be added to your preferences:
+
+    get_iplayer --prefs-add --exclude-format=dash [...]
+
+or saved in a PVR search:
+    
+    get_iplayer --pvr-add=test --exclude-format=dash [...]
+
+or a preset:
+
+    get_iplayer --prefs-add --preset=test --exclude-format=dash [...]
+
 <a name="modes"></a>
+
+<a name="audiodescribed"></a>
+
+### Audiodescribed programmes
+
+For an audiodescribed version of a TV programme (selected with `--versions=audiodescribed`), if none of `sd,web,mobile` is included in your recording quality settings, they will be added to ensure that the programme is recorded. HD quality is not available for audiodescribed programmes.
 
 ### Recording "modes"
  
