@@ -20,7 +20,7 @@ It is recommended that you use default settings unless you want to restrict reco
 - HD TV requires 2GB+ storage per hour of video, which may be too much for your needs 
 - You may feel that 320kbps is unnecessary if you only record speech radio programmes
 
-Use the inhformation below as a guide to configure get_iplayer recording quality.
+Use the information below as a guide to configure get_iplayer recording quality.
 
 <a name="storage"></a>
 
