@@ -56,31 +56,31 @@ Select the desired quality of TV programmes with `--tv-quality`. The available s
 
 **NOTE**: 25fps and lower-bitrate 50fps streams generally come with 96k HE-AAC audio.
 
-**NOTE**: You must request 1080p quality directly with `--tv-quality=fhd` or `--tv-quality=1080p`. It is not included by default.
+**NOTE**: You must request 1080p quality directly with `--tv-quality="fhd`" or `--tv-quality="1080p"`. It is not included by default.
 
 You can configure multiple quality settings in the form of a comma-delimited list, which is processed from left to right. List processing stops upon a successful recording. **Do not put spaces between list items.**
 
-    get_iplayer --tv-quality=web,mobile [...]
+    get_iplayer --tv-quality="web,mobile" [...]
 
 Aliases can used interchangeably:
 
-    get_iplayer --tv-quality=396p,288p [...]
+    get_iplayer --tv-quality="396p,288p" [...]
 
 TV recording quality settings can be saved in your preferences:
 
-    get_iplayer --prefs-add --tv-quality=web,mobile
+    get_iplayer --prefs-add --tv-quality="web,mobile"
 
 or saved in a PVR search:
 
-    get_iplayer --pvr-add test --tv-quality=web,mobile [...]
+    get_iplayer --pvr-add test --tv-quality="web,mobile" [...]
 
 or a preset:
 
-    get_iplayer --prefs-add --preset=test --tv-quality=web,mobile [...]
+    get_iplayer --prefs-add --preset=test --tv-quality="web,mobile" [...]
 
 If you have saved a non-default value for `--tv-quality`, you can temporarily override it and reset to the default settihg by using the special value 'default':
 
-    get_iplayer --tv-quality=default [...]
+    get_iplayer --tv-quality="default" [...]
 
 If you wish to record lower-bitrate streams (for 'sd' and 'web' quality only), use `--tv-lower-bitrate`:
 
@@ -118,7 +118,7 @@ Select the desired quality of TV programmes with `--radio-quality`. The availabl
 
 You can configure multiple quality settings in the form of a comma-delimited list, which is processed from left to right. List processing stops upon a successful recording. **Do not put spaces between list items.**
 
-    get_iplayer --radio-quality=med,low [...]
+    get_iplayer --radio-quality="med,low" [...]
 
 Aliases can used interchangeably:
 
@@ -126,19 +126,19 @@ Aliases can used interchangeably:
 
 Radio recording quality settings can be saved in your preferences:
 
-    get_iplayer --prefs-add --radio-quality=med,low
+    get_iplayer --prefs-add --radio-quality="med,low"
 
 or saved in a PVR search:
 
-    get_iplayer --pvr-add=test --radio-quality=med,low [...]
+    get_iplayer --pvr-add=test --radio-quality="med,low" [...]
 
 or a preset:
 
-    get_iplayer --prefs-add --preset=test --radio-quality=med,low [...]
+    get_iplayer --prefs-add --preset=test --radio-quality="med,low" [...]
 
 If you have saved a non-default value for `--radio-quality`, you can temporarily override it and reset to the default settihg by using the special value 'default':
 
-    get_iplayer --radio-quality=default [...]
+    get_iplayer --radio-quality="default" [...]
 
 <a name="combined"></a>
 
@@ -146,27 +146,27 @@ If you have saved a non-default value for `--radio-quality`, you can temporarily
 
 Use `--quality` to configure a combination of TV and radio quality settings. You can configure multiple quality settings in the form of a comma-delimited list, which is processed from left to right. List processing stops upon a successful recording. **Do not put spaces between list items.** 
 
-    get_iplayer --quality=web,mobile,med,low [...]
+    get_iplayer --quality="web,mobile,med,low" [...]
 
 Aliases can used interchangeably:
 
-    get_iplayer --quality=396p,288p,96k,48k [...]
+    get_iplayer --quality="396p,288p,96k,48k" [...]
 
 Combined recording quality settings can be saved in your preferences:
 
-    get_iplayer --prefs-add --quality=web,mobile,med,low
+    get_iplayer --prefs-add --quality="web,mobile,med,low"
 
 or saved in a PVR search:
 
-    get_iplayer --pvr-add test --quality=web,mobile,med,low [...]
+    get_iplayer --pvr-add=test --quality="web,mobile,med,low" [...]
 
 or a preset:
 
-    get_iplayer --prefs-add --preset=test --quality=web,mobile,med,low [...]
+    get_iplayer --prefs-add --preset=test --quality="web,mobile,med,low" [...]
 
 If you have saved a non-default value for `--quality`. you can temporarily override it and reset to the default settihg by using the special value 'default':
 
-    get_iplayer --quality=default [...]
+    get_iplayer --quality="default" [...]
 
 **NOTE:** The default value for `--quality` is a combination of the default values for `--tv-quality` and `--radio-quality` (see above).
 
@@ -176,7 +176,7 @@ If you have saved a non-default value for `--quality`. you can temporarily overr
 
 #### Web PVR Manager
 
-The **Recording Quality** field in the `Recording` tab is the equivalent of `--quality`, as described above. Enter combined TV and radio quality settings in the form of a comma-delimited list. List processing stops upon a successful recording. **Do not put spaces between list items.** Referring to the instructions above, insert only the value of `--quality` in the **Recording Quality** field in the `Recording` tab. As an example, instead of `--quality=hd,sd`, insert `hd,sd`.
+The **Recording Quality** field in the `Recording` tab is the equivalent of `--quality`, as described above. Enter combined TV and radio quality settings in the form of a comma-delimited list. List processing stops upon a successful recording. **Do not put spaces between list items.** Referring to the instructions above, insert only the value of `--quality` in the **Recording Quality** field in the `Recording` tab. As an example, instead of `--quality="hd,sd"`, insert `hd,sd`.
 
 The **Prefer lower-bitrate TV streams** option in the `Recording` tab, if set to **On**, is the equivalent of `--tv-lower-bitrate`, as described above.
 
@@ -192,41 +192,41 @@ Some examples of recording quality settings are shown below. Note that any recor
 
 Record 720p TV programme without fallback to lower-quality streams:
 
-    get_iplayer --tv-quality=hd [...]
+    get_iplayer --tv-quality="hd" [...]
 
 Record 720p TV programme with fallback only to 540p if 720p unavailable:
 
-    get_iplayer --tv-quality=hd,sd [...]
+    get_iplayer --tv-quality="hd,sd" [...]
 
 Previous example using aliases:
 
-    get_iplayer --tv-quality=720p,540p [...]
+    get_iplayer --tv-quality="720p,540p" [...]
 
 Record 540p TV programme with preference for lower-bitrate stream (if available):
 
-    get_iplayer --tv-quality=sd --tv-lower-bitrate [...]
+    get_iplayer --tv-quality="sd" --tv-lower-bitrate [...]
 
 Record TV programme with best available quality <720p:
 
-    get_iplayer --tv-quality=sd,web,mobile [...]
+    get_iplayer --tv-quality="sd,web,mobile" [...]
 
 Record TV programme with lowest available quality <1080p:
 
-    get_iplayer --tv-quality=mobile,web,sd,hd [...]
+    get_iplayer --tv-quality="mobile,web,sd,hd" [...]
 
 Record 1080p TV programme, with fallback to 720p
 
-    get_iplayer --tv-quality=fhd,hd [...]
+    get_iplayer --tv-quality="fhd,hd" [...]
 
 #### Radio
 
 Record a 128k audio stream for a radio programme without fallback to lower-quality streams (may not be available to international users):
 
-    get_iplayer --radio-quality=std [...]
+    get_iplayer --radio-quality="std" [...]
 
 Record a 128k radio programme with fallback only to 48k:
 
-    get_iplayer --radio-quality=std,low [...]
+    get_iplayer --radio-quality="std,low" [...]
 
 Previous example using aliases:
 
@@ -234,35 +234,35 @@ Previous example using aliases:
 
 Record a 320k radio programme, podcast version only, without fallback to lower-quality streams (may not be available to international users):
 
-    get_iplayer --radio-quality=high --versions=podcast [...]
+    get_iplayer --versions=podcast --radio-quality="high" [...]
 
 Record radio programme with lowest available quality:
 
-    get_iplayer --tv-quality=low,med,std,high [...]
+    get_iplayer --tv-quality="low,med,std,high" [...]
 
 Record radio programme with best available quality (**default setting**):
 
-    get_iplayer --tv-quality=high,std,med,low [...]
+    get_iplayer --tv-quality="high,std,med,low" [...]
     
 #### Combined/Web PVR Manager
 
-For the Web PVR Manager, insert only the value of `--quality` in the **Recording Quality** field in the `Recording` tab. As an example, instead of `--quality=hd,sd`, insert `hd,sd`.
+For the Web PVR Manager, insert only the value of `--quality` in the **Recording Quality** field in the `Recording` tab. As an example, instead of `--quality="hd,sd"`, insert `hd,sd`.
 
 Combined settings to record TV programme at 720p with fallback only to 540p, or radio progrmmme at 320k with fallback only to 128k:
 
-    get_iplayer --quality=hd,sd,high,std [...]
+    get_iplayer --quality="hd,sd,high,std" [...]
 
 Record TV or radio programme with lowest available quality:
 
-    get_iplayer --quality=mobile,web,sd,hd,low,med,std,high [...]
+    get_iplayer --quality="mobile,web,sd,hd,fhd,low,med,std,high" [...]
 
 Previous example using aliases:
 
-    get_iplayer --quality=288p,396p,540p,720p,48k,96k,128k,320k [...]
+    get_iplayer --quality="288p,396p,540p,720p,1080p,48k,96k,128k,320k" [...]
 
 Record TV or radio programme with best available quality (**default setting**):
 
-    get_iplayer --quality=hd,sd,web,mobile,high,std,med,low [...]
+    get_iplayer --quality="fhd,hd,sd,web,mobile,high,std,med,low" [...]
 
 <a name="formats"></a>
 
