@@ -122,7 +122,7 @@ You can configure multiple quality settings in the form of a comma-delimited lis
 
 Aliases can used interchangeably:
 
-    get_iplayer --radio-quality=96k,48k [...]
+    get_iplayer --radio-quality="96k,48k" [...]
 
 Radio recording quality settings can be saved in your preferences:
 
