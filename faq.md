@@ -349,7 +349,3 @@ The pvr searches are stored in a subdirectory named `pvr` in your profile direct
 #### Can I run multiple instances of get_iplayer?
 
 Yes. You can open multiple command prompts and run get_iplayer in each one. This may make better use of your available bandwidth. But - this does **NOT** work with pvr functionality. Only one instance of `get_iplayer --pvr` (or the Web PVR Manager) can be run.
-
-#### How do I suppress the warning about downloaded files more than 30 days old?
-
-Use `--nopurge`. Use `get_iplayer --prefs-add --nopurge` to add it permanently in your settings. You cannot change this setting in the Web PVR - it must set from the command line.
