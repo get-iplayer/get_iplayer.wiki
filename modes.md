@@ -58,6 +58,8 @@ Select the desired quality of TV programmes with `--tv-quality`. The available s
 
 **NOTE**: You must request 1080p quality directly with `--tv-quality="fhd`" or `--tv-quality="1080p"`. It is not included by default.
 
+**NOTE**: UHD/4k streams are not available to get_iplayer.
+
 You can configure multiple quality settings in the form of a comma-delimited list, which is processed from left to right. List processing stops upon a successful recording. **Do not put spaces between list items.**
 
     get_iplayer --tv-quality="web,mobile" [...]
