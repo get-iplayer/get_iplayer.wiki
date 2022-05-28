@@ -93,7 +93,7 @@
 |------------|------------|-----------|
 |--attempts &lt;number&gt;|attempts &lt;number&gt;|Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  Many modes have two or more streams available.
 |--audio-only|audioonly 1|Only download audio stream for TV programme. Produces .m4a file. Implies --force.
-|--download-abort-onfail|downloadabortonfail 1|Exit immediately if any stream to download. Use to avoid repeated failed download attempts if connection is dropped or access is blocked.
+|--download-abort-onfail|downloadabortonfail 1|Exit immediately if any stream fails to download. Use to avoid repeated failed download attempts if connection is dropped or access is blocked.
 |--exclude-format &lt;format&gt;,&lt;format&gt;,...|excludeformat &lt;format&gt;,&lt;format&gt;,...|Comma-separated list of media stream formats to ignore when recording. Valid values: hls,dash.
 |--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...|excludesupplier &lt;supplier&gt;,&lt;supplier&gt;,...|Comma-separated list of media stream suppliers (CDNs) to skip. Possible values: akamai,limelight,bidi,cloudfront. Synonym: --exclude-cdn.
 |--force|force 1|Ignore programme history (unsets --hide option also).
@@ -121,7 +121,7 @@
 |--stop &lt;secs&#124;hh:mm:ss&gt;|stop &lt;secs&#124;hh:mm:ss&gt;|Recording/streaming stop offset (actual stop may be several seconds later for HLS and DASH streams)
 |--subtitles-required|subsrequired 1|Do not download TV programme if subtitles are not available.
 |--test, -t|test 1|Test only - no recording (only shows search results with --pvr and --pid-recursive)
-|--tv-lower-bitrate|fps25 1|Prefer 25fps (or lower-bitrate 50fps) streams for TV programmes if available.
+|--tv-lower-bitrate, --tvlbr|fps25 1|Prefer 25fps (or lower-bitrate 50fps) streams for TV programmes if available.
 |--tv-quality &lt;quality&gt;,&lt;quality&gt;,...|tvmode &lt;quality&gt;,&lt;quality&gt;,...|TV recording quality preference (overrides --quality): fhd,hd,sd,web,mobile,default (Aliases: 1080p,720p,540p,396p,288p). Comma-delimited list in descending order of preference. Default: hd,sd,web,mobile
 |--url &lt;url&gt;,&lt;url&gt;,...|url &lt;url&gt;,&lt;url&gt;,...|Record the PIDs contained in the specified iPlayer episode URLs. Alias for --pid.
 |--versions &lt;versions&gt;|versionlist &lt;versions&gt;|Version of programme to record. List is processed from left to right and first version found is downloaded.  Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
@@ -206,8 +206,8 @@
 |--preset, -z &lt;name&gt;||Use specified user options preset
 |--preset-list||Show all valid presets
 |--profile-dir &lt;dir&gt;||Override the user profile directory
-|--refresh, --flush, -f|refresh 1|Refresh cache
-|--refresh-abortonerror|refreshabortonerror 1|Abort cache refresh for programme type if data for any channel fails to download.  Use --refresh-exclude to temporarily skip failing channels.
+|--refresh|refresh 1|Refresh cache
+|--refresh-abort-onerror|refreshabortonerror 1|Abort cache refresh for programme type if data for any channel fails to download.  Use --refresh-exclude to temporarily skip failing channels.
 |--refresh-exclude &lt;channel&gt;,&lt;channel&gt;,...|refreshexclude &lt;channel&gt;,&lt;channel&gt;,...|Exclude matched channel(s) when refreshing cache (comma-separated regex list).  Defaults to substring match.  Overrides --refresh-include-groups[-{tv,radio}] status for specified channel(s)
 |--refresh-exclude-groups &lt;group&gt;,&lt;group&gt;,...|refreshexcludegroups &lt;group&gt;,&lt;group&gt;,...|Exclude channel groups when refreshing radio or TV cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 |--refresh-exclude-groups-radio &lt;group&gt;,&lt;group&gt;,...|refreshexcludegroupsradio &lt;group&gt;,&lt;group&gt;,...|Exclude channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;

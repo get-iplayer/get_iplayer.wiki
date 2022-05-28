@@ -235,7 +235,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Only download audio stream for TV programme. Produces .m4a file. Implies --force.
 
 **--download-abort-onfail**
-: Exit immediately if any stream to download. Use to avoid repeated failed download attempts if connection is dropped or access is blocked.
+: Exit immediately if any stream fails to download. Use to avoid repeated failed download attempts if connection is dropped or access is blocked.
 
 **--exclude-format &lt;format&gt;,&lt;format&gt;,...**
 : Comma-separated list of media stream formats to ignore when recording. Valid values: hls,dash.
@@ -318,7 +318,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--test, -t**
 : Test only - no recording (only shows search results with --pvr and --pid-recursive)
 
-**--tv-lower-bitrate**
+**--tv-lower-bitrate, --tvlbr**
 : Prefer 25fps (or lower-bitrate 50fps) streams for TV programmes if available.
 
 **--tv-quality &lt;quality&gt;,&lt;quality&gt;,...**
@@ -525,10 +525,10 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--profile-dir &lt;dir&gt;**
 : Override the user profile directory
 
-**--refresh, --flush, -f**
+**--refresh**
 : Refresh cache
 
-**--refresh-abortonerror**
+**--refresh-abort-onerror**
 : Abort cache refresh for programme type if data for any channel fails to download.  Use --refresh-exclude to temporarily skip failing channels.
 
 **--refresh-exclude &lt;channel&gt;,&lt;channel&gt;,...**
@@ -680,7 +680,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.29, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.30, Copyright (C) 2008-2010 Phil Lewis
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.
