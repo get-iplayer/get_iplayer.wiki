@@ -38,7 +38,7 @@ Require that subtitles are available in order to download a programme:
 
 If multiple programme versions are available, those without subtitles will be skipped.
 
-If you always to download subtitles when available, add the option to your preferences:
+If you always want to download subtitles when available, add the option to your preferences:
 
     get_iplayer --prefs-add --subtitles
 
