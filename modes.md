@@ -56,7 +56,7 @@ Select the desired quality of TV programmes with `--tv-quality`. The available s
 
 **NOTE**: 25fps and lower-bitrate 50fps streams generally come with 96k HE-AAC audio.
 
-**NOTE**: You must request 1080p quality directly with `--tv-quality="fhd`" or `--tv-quality="1080p"`. It is not included by default.
+**NOTE**: By default, get_iplayer downloads the highest video resolution available, up to 720p. You must request 1080p quality directly with `--tv-quality="fhd`" or `--tv-quality="1080p"`. It is not included by default.
 
 **NOTE**: UHD/4k streams are not available to get_iplayer.
 
@@ -114,7 +114,7 @@ Select the desired quality of TV programmes with `--radio-quality`. The availabl
 |**low**|**48k**|48|
 |**default**|**-**|-|high,std,med,low
 
-**NOTE**: 96k is nominally the highest bit rate available to non-UK users.
+**NOTE**: By default, get_iplayer downloads the highest audio bit rate available for radio programmes. 96k is nominally the highest bit rate available to non-UK users.
 
 **NOTE**: 96k and 48k streams generally contain HE-AAC audio.
 
