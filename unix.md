@@ -147,10 +147,10 @@ By installing a separate static build of ffmpeg, you can support get_iplayer wit
 
 #### AtomicParsley for old or obsolete Linux distros
 
-get_iplayer uses AtomicParsley to add metadata tags to downloaded media files, but some distros only provide an outdated version, or none at all. If your version of AtomicParsley is <0.9.4, it is recommended that you install a modern version if possible. Check the version with `AtomicParsley --version`, or check the version with your package manager. Use the commands below as a guide to install and configure a suitable version of AtomicParsley for get_iplayer. Builds are for Intel/AMD only. Change "x86_64" to "i686" for 32-bit systems. No Raspberry Pi or other ARM version is available. Requires kernel version 3.2.0 or above.
+get_iplayer uses AtomicParsley to add metadata tags to downloaded media files, but some distros only provide an outdated version, or none at all. If your version of AtomicParsley is <0.9.4, it is recommended that you install a modern version if possible. Check the version with `AtomicParsley --version`, or check the version with your package manager. Use the commands below as a guide to install and configure a suitable version of AtomicParsley for get_iplayer. Builds are for Intel/AMD only. Change "x86_64" to "i386" for 32-bit systems. No Raspberry Pi or other ARM version is available. Requires kernel version 3.2.0 or above.
 
-    wget https://github.com/get-iplayer/atomicparsley/releases/download/0.9.7-get_iplayer.2/AtomicParsley-0.9.7-get_iplayer.2-linux-x86_64.zip
-    unzip AtomicParsley-0.9.7-get_iplayer.2-linux-x86_64.zip AtomicParsley
+    wget https://github.com/get-iplayer/atomicparsley/releases/download/0.9.7-get_iplayer.3/AtomicParsley-0.9.7-get_iplayer.3-linux-x86_64-static.zip
+    unzip AtomicParsley-0.9.7-get_iplayer.3-linux-x86_64-static.zip AtomicParsley
     sudo install -m 755 AtomicParsley /usr/local/bin
     get_iplayer --prefs-add --atomicparsley=/usr/local/bin/AtomicParsley
 
