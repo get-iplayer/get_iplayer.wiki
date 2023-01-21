@@ -56,7 +56,7 @@ There are several different action buttons along the top and bottom of the searc
 
     **NOTE:** It may take a while to reload page when refreshing caches.
 
-- **Quick URL** - To record a BBC iPlayer programme, paste the programme episode page URL into the *Quick URL* box and click **Record**. The correct programme type (BBC TV or BBC Radio) must also be selected.
+- **Quick URL** - To record a BBC iPlayer programme, paste the programme episode page URL into the *Quick URL* box and click **Record**.
 
 ### Action Links
 
