@@ -38,6 +38,12 @@
 
         3. Perform a [manual installation](unix), which is well-supported by Debian and derivative distros.
 
+<a name="slackware"></a>
+
+- **Slackware** (from [Slackbuilds](http://slackbuilds.org/result/?search=get_iplayer))
+
+    - In Slackware 14.1 or later, ensure that the `linuxdoc-tools` package (in the AP set) is installed in addition to any other dependencies noted in SlackBuild files. It is an unrecorded requirement for the `perl-xml-libxml` package. It will be present in a full Slackware installation, but it may not be installed by default in other variants or derived distros (e.g., Salix).
+
 <a name="ubuntu"></a>
 
 - **Ubuntu/Mint (and other Ubuntu-based distros)** (from [Launchpad PPA](https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils))
