@@ -36,7 +36,7 @@ The TV* and hdvideo tags are written to video files only. The iTunes podcast-rel
 |hdvideo<sup>11</sup>|`<mode>`|`--hdvideo`<sup>10</sup>|hdvd|(Browser):HD&#160;Icon
 |TVShowName|`<name>`|`--TVShowName`|tvsh|Video:Show
 |TVEpisode|`<senum>`<sup>12</sup>|`--TVEpisode`|tven|Video:Episode&#160;ID
-|TVSeasonNum|`<seriesnum>`|`--TVSeasonNum`|tvsh|Video:Season&#160;Number
+|TVSeasonNum|`<seriesnum>`|`--TVSeasonNum`|tvsn|Video:Season&#160;Number
 |TVEpisodeNum|`<episodenum>`|`--TVEpisodeNum`|tves|Video:Episode&#160;Number
 |TVNetwork|`<channel>`|`--TVNetwork`|tvnn|(Hidden):TV&#160;Network
 |artwork|`<thumbfile>`|`--artwork`|covr|Artwork
