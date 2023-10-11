@@ -248,23 +248,83 @@ You can discover what versions of a programme are available by using the `--info
 
 ### Recursive (full series/brand) recording
 
-PIDs can also reference brands or series as well as individual programme episodes. You can find the relevant PID in the brand/series home page URL. For example, the brand home page for Casualty is:
+get_iplayer can download all episodes for a programme brand or for a sihngle series within a brand. This is "recursive" recording.
+    
+    get_iplayer --pid=b006m8wd --pid-recursive [...]
 
-<https://www.bbc.co.uk/programmes/b006m8wd>
+The value for `--pid` is the brand/series PID and `--pid-recursive` instructs get_iplayer to examine the brand/series metadata to pick out the associated episode PIDs and download them. To find the PID you need to download a brand or series, first locate an iPlayer/Sounds page where you can play any episode of that brand or series and follow the examples below. 
 
-so the brand PID is 'b006m8wd'. The brand home page can usually be accessed via the "Programme website" link on iPlayer/Sounds episode player pages. The series home page for Casualty Series 32 is:
+With recursive recording, be aware that programme clips will not be downloaded. Recursive recording can be used for iPlayer box sets, stacked series, or certain podcasts that are made available all at once. It can also be used for brands/series released normally over a period of time.
 
-<https://www.bbc.co.uk/programmes/b092jkyg>
+#### TV Example: Doctor Who 
 
-so the series PID is 'b092jkyg'. The series home page can usually be accessed via the linked series name on an episode information page for both TV and radio programmes, e.g., "Series 32" on this page:
+Navigate to the iPlayer page for Doctor Who Series 1 Episode 1;
 
-<https://www.bbc.co.uk/programmes/b0b5ydb8>
+<https://www.bbc.co.uk/iplayer/episode/b0074dlv/doctor-who-series-1-1-rose>
 
-get_iplayer can use brand/series PIDs to recursively download all episodes in the brand or series: 
+Click the "Programme website" link near the bottom of the page, which will take you to the programmne information page for Doctor Who:
 
-    get_iplayer --pid=b006m8wd --pid-recursive
+<https://www.bbc.co.uk/programmes/b006q2x0>
 
-The value for `--pid` is the brand/series PID and `--pid-recursive` instructs get_iplayer to examine the brand/series metadata to pick out the associated episode PIDs and download them. If you are using a brand/series PID, be aware that programme clips will not be downloaded. Recursive recording can be used for iPlayer box sets, stacked series, or certain podcasts that are made available all at once. It can also be used for brands/series released over a period of time.
+Click the "All Available Episodes" link in the "On iPlayer" section of the programme information page, which will take you to an episode list for all series of Doctor Who:
+
+<https://www.bbc.co.uk/iplayer/episodes/b006q2x0/doctor-who>
+
+Note the presence of "episodes" - plural - in the URL. This URL contains the PID you need for recursive recording of all episodes in all series of Doctor Who:
+
+    get_iplayer --pid b006q2x0 --pid-recursive [...]
+
+**CBBC/CBeebies**: For CBBC/CBeebies programmes, the programme information page URL may look different. e.g., <https://www.bbc.co.uk/cbeebies/shows/hey-duggee>. Click "Choose an Episode" under "On iPlayer" to naviage to the full episode list.
+
+In order to find the PID for a single series, e.g., Doctor Who Series 13, click the "Series 13" link on that page, which will take you to the episode list for Series 13:
+
+<https://www.bbc.co.uk/iplayer/episodes/b006q2x0/doctor-who?seriesId=m00116r6>
+
+Note the addition of a "seriesId" parameter to the URL. Use that parameter value as the PID for recording of all episodes in series 13:
+
+    get_iplayer --pid m00116r6 --pid-recursive [...]
+
+ - NOTE: In oreder to get the seriesID parameter for Series 1, first click "Series 2", then click "Series 1" to add it to the URL.
+
+#### Radio Example: Sherlock Holmes
+
+Navigate to the Sounds page for The Further Adventures of Sherlock Holmes Series 2 Episode 1:
+
+<https://www.bbc.co.uk/sounds/play/b007k4dc>
+
+Click the "Programme Website" link near the bottom of the page, which will take you to the programme information page for the episode:
+
+<https://www.bbc.co.uk/programmes/b007k4dc>
+
+Click "See all episodes from Sherlock Holmes" under "More Episodes" (alternative: click "Episodes" on the navigation bar), which will take you to an episode list for all series of Sherlock Holmes:
+
+<https://www.bbc.co.uk/programmes/b01j9gzs/episodes/player>
+
+Again, note the presence of "episodes" - plural - in the URL. This URL contains the PID you need for recursive recording of all episodes in all series of Sherlock Holmes:
+
+    get_iplayer --pid b01j9gzs --pid-recursive [...]
+
+Alternative: Click "More Episodes" on the initial Sounds player page to navigate to an alternate episode list:
+
+<https://www.bbc.co.uk/sounds/brand/b01j9gzs>
+
+In order to find the PID for a single series, e.g., The Further Adventures of Sherlock Holmes Series 2, return to the programme information page:
+
+<https://www.bbc.co.uk/programmes/b007k4dc>
+
+Click the "The Further Adventures of Sherlock Holmes - Series 2" link under the episode title ("The Abergavenny Murder"), which will take you to the information page for Series 2:
+
+<https://www.bbc.co.uk/programmes/b007gfc2>
+
+Click "All Available Episodes" under "Available Now", which will take you to the episode list for Series 2:
+
+<https://www.bbc.co.uk/programmes/b007gfc2/episodes/player>
+
+This URL contains the PID you need for recursive recording of all episodes in Series 2:
+
+    get_iplayer --pid b007gfc2 --pid-recursive [...]
+
+#### Notes on recursive recording
 
 Recursive recording of a brand/series will first print a list of the enclosed episodes. If you want to record specific episodes and not the entire brand/series, use `--pid-recursive-list` to print the list of available episodes without attempting download:
 
@@ -280,7 +340,7 @@ If a series contains a mix of TV and radio programmes, you can limit your downlo
 
     get_iplayer --pid b007r6vx --pid-recursive --pid-recursive-type=tv
 
-Option value is not reflected in listings from `--pid-recursive-list`, nor is it applied when only downloading auxiliary resources (e.g., `--metadata-only`).
+The `-pid-recursive-type` option is not applied to listings from `--pid-recursive-list`, nor is it applied when only downloading auxiliary resources (e.g., `--metadata-only`).
 
 <a name="startstop"></a>
 
@@ -297,6 +357,6 @@ You can use `--start` without `--stop`, and vice versa.
 
 ### Configuring recording quality
 
-iPlayer programmes are streamed in several formats and quality levels.  However, you can also pick specific media streams or maximum quality levels for recording. See [Recording quality](modes) for details.
+iPlayer programmes are streamed in several formats and quality levels.  However, you can also pick specific media streams or maximum quality levels for recording. See [Recording quality](quality) for details.
 
-With default settings, get_iplayer will download the best quality stream for your programme. "Best" means "highest video resolution” for TV programmes and "highest audio bit rate" for radio programmes. However, you may prefer to use lower quality streams to save bandwidth and disk space. For example, HD TV downloaded with default settings requires 2GB+ per hour of video, so if that is too much for your needs you may wish to configure get_iplayer to restrict the maximum quality of downloads. See [Configuring recording quality](modes#config) for information. 
+With default settings, get_iplayer will download the best quality stream for your programme. "Best" means "highest video resolution” for TV programmes and "highest audio bit rate" for radio programmes. However, you may prefer to use lower quality streams to save bandwidth and disk space. For example, HD TV downloaded with default settings requires 2GB+ per hour of video, so if that is too much for your needs you may wish to configure get_iplayer to restrict the maximum quality of downloads. See [Configuring recording quality](quality#config) for information. 

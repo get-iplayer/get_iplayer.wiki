@@ -33,17 +33,17 @@ The TV* and hdvideo tags are written to video files only. The iTunes podcast-rel
 |lyrics|`<desc>`<sup>9</sup>|`--lyrics`&#160;*OR*<br/>`--lyricsFile`<sup>10</sup>|©lyr|Lyrics
 |description|`<descshort>`|`--description`|desc|Video:Description
 |longDescription|`<desc>`|`--longDescription`<sup>10</sup>&#160;*OR*<br/>`--longdesc`<sup>10</sup>&#160;*OR*<br/>`--longdescFile`<sup>10</sup>|ldes|(Hidden):Long&#160;Description
-|hdvideo<sup>11</sup>|`<mode>`|`--hdvideo`<sup>10</sup>|hdvd|(Browser):HD&#160;Icon
+|hdvideo<sup>11</sup>|`<quality>`|`--hdvideo`<sup>10</sup>|hdvd|(Browser):HD&#160;Icon
 |TVShowName|`<name>`|`--TVShowName`|tvsh|Video:Show
-|TVEpisode|`<senum>`<sup>12</sup>|`--TVEpisode`|tven|Video:Episode&#160;ID
+|TVEpisode|`<pid>`|`--TVEpisode`|tven|Video:Episode&#160;ID
 |TVSeasonNum|`<seriesnum>`|`--TVSeasonNum`|tvsn|Video:Season&#160;Number
 |TVEpisodeNum|`<episodenum>`|`--TVEpisodeNum`|tves|Video:Episode&#160;Number
 |TVNetwork|`<channel>`|`--TVNetwork`|tvnn|(Hidden):TV&#160;Network
 |artwork|`<thumbfile>`|`--artwork`|covr|Artwork
-|podcastFlag<sup>13</sup>|true|`--podcastFlag`|pcst|Options:Media&#160;Kind
-|category<sup>13</sup>|`<categories>`<sup>14</sup>|`--category`|catg|(Hidden):Podcast&#160;Category
-|keyword<sup>13</sup>|`<categories>`|`--keyword`|keyw|(Hidden):Podcast&#160;Keywords
-|podcastGUID<sup>13</sup>|`<player>`|`--podcastGUID`|egid|(Hidden):Podcast&#160;GUID
+|podcastFlag<sup>12</sup>|true|`--podcastFlag`|pcst|Options:Media&#160;Kind
+|category<sup>12</sup>|`<categories>`<sup>13</sup>|`--category`|catg|(Hidden):Podcast&#160;Category
+|keyword<sup>12</sup>|`<categories>`|`--keyword`|keyw|(Hidden):Podcast&#160;Keywords
+|podcastGUID<sup>12</sup>|`<player>`|`--podcastGUID`|egid|(Hidden):Podcast&#160;GUID
 
 1. Full list of substitution parameters may be found [here](subparams).
 
@@ -51,7 +51,7 @@ The TV* and hdvideo tags are written to video files only. The iTunes podcast-rel
 
 3. *explicit* if `<guidance>` non-empty, *remove* otherwise
 
-4. Year taken from `<dldate>`, e.g.: (C) 2011 British Broadcasting Corporation, all rights reserved
+4. Year taken from `<dldate>`, e.g.: (C) 2023 BBC (programme data only)
 
 5. Use `--tag-format-title="<title>"` for full title
 
@@ -65,13 +65,11 @@ The TV* and hdvideo tags are written to video files only. The iTunes podcast-rel
 
 10. Not available with all AtomicParsley versions
 
-11. *true* if `<mode>` contains "hd", *false* otherwise
+11. *2* if `<quality>` is fhd/1080p, *1* if `<quality>` is hd/720p, *0* otherwise
 
-12. If `<senum>` empty, `<pid>` is used
+12. `--tag-podcast[-{tv,radio}]` required (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
 
-13. `--tag-podcast[-{tv,radio}]` required (incompatible with Music/Podcasts/TV apps on macOS 10.15 and higher)
-
-14. Uses same rules as genre [7]
+13. Uses same rules as genre<sup>7</sup>
 
 <a name="retag"></a>
 
@@ -99,5 +97,4 @@ Some Linux/BSD distros ship obsolete versions of AtomicParsley. Tagging will lik
 
 #### Character Encoding
 
-The get_iplayer metadata is assumed to be encoded as UTF-8, but conversion to a single-byte character encoding can be forced with `--tag-no-unicode` (**Windows only**). Characters that cannot be converted will be replaced by XML character references, e.g., &quot;знали&quot; becomes `&#x437;&#x43d;&#x430;&#x43b;&#x438;`.
-
+**Windows only**: The get_iplayer metadata is assumed to be encoded as UTF-8, but conversion to a single-byte character encoding can be forced with `--tag-no-unicode`. The default encoding for the system locale will be used, but it can be overridden with `--tag-encoding`. Characters that cannot be converted will be replaced by XML character references, e.g., &quot;знали&quot; becomes `&#x437;&#x43d;&#x430;&#x43b;&#x438;`.

@@ -152,7 +152,7 @@ Click the link to jump there now if you need to, or if this is your first time u
 
 ## How do I specify or change the quality level of radio programmes downloaded in get_iplayer?
 
-For a full explanation of get_iplayer recording quality, check out the [Recording Quality](modes) wiki entry.
+For a full explanation of get_iplayer recording quality, check out the [Recording Quality](quality) wiki entry.
 
 As a default, get_iplayer will download the highest quality version of each radio programme, so you DO NOT need to change anything or use any of the commands below if you are happy with having the highest quality version. By "highest quality" I mean the version with the highest audio bit rate.
 

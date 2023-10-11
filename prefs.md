@@ -46,7 +46,7 @@ In options files, lines with a leading hash character (**#**) are ignored.
 
 Default user preferences can be added, removed or changed as shown in the following examples. **Note that preferences will be applied when running get_iplayer from the command line AND when running it from the Web PVR Manager, unless overridden at run time.**
 
-Save or update proxy settings and verbose mode as user defaults in get_iplayer profile directory :
+Save or update proxy settings and verbose output as user defaults in get_iplayer profile directory :
 
     get_iplayer --prefs-add --verbose --proxy=http://proxy.domain.com:3128
 
@@ -68,19 +68,19 @@ Always create subdirectories in output directory and retain whitespace in file n
 
 Set default recording qualities:
 
-    get_iplayer --prefs-add --tvmode=best --radiomode=better
+    get_iplayer --prefs-add --tv-quality=fhd,hd --radio-quality=high,std
 
 Remove a boolean option from those saved (e.g. --subdir):
 
     get_iplayer --prefs-del --subdir
 
-Remove a string-valued option from those saved (e.g. --tvmode):
+Remove a string-valued option from those saved (e.g. --tv-quality):
 
-    get_iplayer --prefs-del --tvmode=best
+    get_iplayer --prefs-del --tv-quality=fhd,hd
 
 You don't necessarily need to know the existing string value. A placeholder string will do:
 
-    get_iplayer --prefs-del --tvmode=X
+    get_iplayer --prefs-del --tv-quality=X
 
 Show all saved default options:
 

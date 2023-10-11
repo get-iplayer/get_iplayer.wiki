@@ -7,7 +7,7 @@
 * [Usage and getting help](usage)
 * [Searching for programmes](search)
 * [Recording programmes](record)
-* [Recording quality](modes)
+* [Recording quality](quality)
 * [Indexing and caching](cache)
 * [Setting preferences](prefs)
 * [Using a web proxy](proxy)

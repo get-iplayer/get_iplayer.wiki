@@ -161,7 +161,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Hide previously recorded programmes
 
 **--info, -i**
-: Show full programme metadata and availability of modes and subtitles (max 40 matches)
+: Show full programme metadata and availability of streams and subtitles (max 40 matches)
 
 **--list &lt;element&gt;**
 : Show a list of distinct element values (with counts) for the selected programme type(s) and exit.  Valid elements are: &#39;channel&#39;
@@ -229,7 +229,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 
 
 **--attempts &lt;number&gt;**
-: Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  Many modes have two or more streams available.
+: Number of attempts to make or resume a failed connection.  --attempts is applied per-stream. Programmes have multiple streams available for each recording quality.
 
 **--audio-only**
 : Only download audio stream for TV programme. Produces .m4a file. Implies --force.
@@ -328,7 +328,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Record the PIDs contained in the specified iPlayer episode URLs. Alias for --pid.
 
 **--versions &lt;versions&gt;**
-: Version of programme to record. List is processed from left to right and first version found is downloaded.  Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
+: Version of programme to record. List is processed from left to right and first version found is downloaded. Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available. Versions: &#39;default,audiodescribed,signed,combined&#39;. Default: &#39;default&#39;.
 
 <a id="output-options"></a>
 
@@ -457,8 +457,8 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--comment &lt;string&gt;**
 : Adds a comment to a PVR search
 
-**--pvr [pvr search name]**
-: Runs the PVR using all saved PVR searches (intended to be run every hour from cron etc). The list can be limited by adding a regex to the command. Synonyms: --pvrrun, --pvr-run
+**--pvr &lt;search name&gt;**
+: Runs the PVR using all saved PVR searches (intended to be run periodically, e.g., from cron or Task Manager). The list can be limited by adding a regex to the command. Synonyms: --pvrrun, --pvr-run
 
 **--pvr-add &lt;search name&gt;**
 : Save the named PVR search with the specified search terms. Search terms required unless --pid specified. Synonyms: --pvradd
@@ -559,13 +559,13 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Include channel groups when refreshing TV cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 
 **--refresh-limit &lt;days&gt;**
-: Minimum number of days of programmes to cache.  Makes cache updates slow.  Default: 7 Min: 1 Max: 30
+: Minimum number of days of programmes to cache. Default: 7 Min: 1 Max: 30
 
 **--refresh-limit-radio &lt;days&gt;**
-: Number of days of radio programmes to cache.  Makes cache updates slow.  Default: 7 Min: 1 Max: 30
+: Number of days of radio programmes to cache. Default: 7 Min: 1 Max: 30
 
 **--refresh-limit-tv &lt;days&gt;**
-: Number of days of TV programmes to cache.  Makes cache updates slow.  Default: 7 Min: 1 Max: 30
+: Number of days of TV programmes to cache. Default: 7 Min: 1 Max: 30
 
 **--skipdeleted**
 : Skip the download of metadata/thumbs/subs if the media file no longer exists.  Use with --history &amp; --metadataonly/subsonly/thumbonly.
@@ -605,10 +605,10 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Do not tag downloaded programmes.
 
 **--tag-credits**
-: Add programme credits (if available) to lyrics field.
+: Add programme credits (if available) to long description field.
 
 **--tag-encoding &lt;name&gt;**
-: (Windows only) Single-byte character encoding for non-ASCII characters in metadata tags. Encoding name must be known to Perl Encode module. Unicode (UTF* or UCS*) character encodings are not supported. Default: cp1252 (Windows code page 1252)
+: (Windows only) Single-byte character encoding for non-ASCII characters in metadata tags. Encoding name must be known to Perl Encode module. Unicode (UTF* or UCS*) character encodings are not supported. Default: active code page or cp1252 (Windows code page 1252)
 
 **--tag-format-show**
 : Format template for programme name in tag metadata. Use substitution parameters in template (see docs for list). Default: &lt;name&gt;
@@ -640,16 +640,19 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 
 
 **--encoding-console-in &lt;name&gt;**
-: Character encoding for standard input (currently unused).  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp850
+: Character encoding for standard input (currently unused).  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/macOS = UTF-8, Windows = cp850
 
 **--encoding-console-out &lt;name&gt;**
-: Character encoding used to encode search results and other output.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp850
+: Character encoding used to encode search results and other output.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/macOS = UTF-8, Windows = cp850
 
 **--encoding-locale &lt;name&gt;**
 : Character encoding used to decode command-line arguments.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
 
 **--encoding-locale-fs &lt;name&gt;**
-: Character encoding used to encode file and directory names.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
+: Character encoding used to encode file and directory names.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/macOS = UTF-8, Windows = cp1252
+
+**--encoding-webrequest &lt;name&gt;**
+: Character encoding used to encode commands sent from Web PVR.  Encoding name must be known to Perl Encode module.  Default = UTF-8
 
 **--index-maxconn &lt;number&gt;**
 : Maximum number of connections to use for concurrent programme indexing.  Default: 5 Min: 1 Max: 10
@@ -680,7 +683,8 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.31, Copyright (C) 2008-2010 Phil Lewis
+get_iplayer v3.32
+  Copyright (C) 2008-2010 Phil Lewis, 2010- get_iplayer contributors
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
   conditions; use --conditions for details.

@@ -200,19 +200,23 @@ No.
 
 No.
     
-#### How do I record HD video for TV programmes?
+#### How do I record FHD/1080p video for TV programmes?
 
-get_iplayer records HD video by default if it is available for a TV programme. See [Recording quality](modes) for examples and more information on recording quality settings.
+get_iplayer does not record FHD/1080p video by default even if it is available for a TV programme. The resulting media files may be very large and the video quality may not be better than HD/720p. Use `--tv-quality=fhd,hd,sd,web,mobile` to prefer FHD video if available. See [Recording quality](quality) for examples and more information on recording quality settings.
+
+#### How do I record HD/720p video for TV programmes?
+
+get_iplayer records HD/720p video by default if it is available for a TV programme. See [Recording quality](quality) for examples and more information on recording quality settings.
     
 #### I have a poor internet connection and I can't record HD video. How can I record lower-quality video?
 
-Specify lower-quality recording. See [Recording quality](modes) for examples and more information on recording quality settings. For example, to limit TV programmes to the best available non-HD quality, use `--tv-quality=sd,web,mobile`.
+Specify lower-quality recording. See [Recording quality](quality) for examples and more information on recording quality settings. For example, to limit TV programmes to the best available non-HD quality, use `--tv-quality=sd,web,mobile`.
 
 #### I only listen to speech radio programmes and I don't like 320kbps audio. How can I record lower-quality audio?
 
-Specify lower-quality recording. See [Recording quality](modes) for examples and more information on recording quality settings. For example, to limit radio programmes to no more than 128kbps, use `--radio-quality=std,med,low`.
+Specify lower-quality recording. See [Recording quality](quality) for examples and more information on recording quality settings. For example, to limit radio programmes to no more than 128kbps, use `--radio-quality=std,med,low`.
 
-#### What does it mean when I see the message "WARNING: No media streams found for requested programme versions and recording modes."?
+#### What does it mean when I see the message "WARNING: No media streams found for requested programme versions and recording quality."?
 
 - Are you outside the UK? get_iplayer attempts to detect when the BBC is blocking you, but it doesn't always work. If not, get_iplayer will see that no streams are available, but it cannot know the reason, so only the above message will be displayed.
 

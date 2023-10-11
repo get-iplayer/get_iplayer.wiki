@@ -63,7 +63,7 @@
 |--helpbasic, --usage||Basic help text
 |--helplong||Advanced help text
 |--hide|hide 1|Hide previously recorded programmes
-|--info, -i|info 1|Show full programme metadata and availability of modes and subtitles (max 40 matches)
+|--info, -i|info 1|Show full programme metadata and availability of streams and subtitles (max 40 matches)
 |--list &lt;element&gt;|list &lt;element&gt;|Show a list of distinct element values (with counts) for the selected programme type(s) and exit.  Valid elements are: &#39;channel&#39;
 |--listformat &lt;format&gt;|listformat &lt;format&gt;|Display search results with a custom format. Use substitution parameters in format string (see docs for list).
 |--long, -l|long|Show extended programme info
@@ -91,7 +91,7 @@
 
 |Command line|Options file|Description|
 |------------|------------|-----------|
-|--attempts &lt;number&gt;|attempts &lt;number&gt;|Number of attempts to make or resume a failed connection.  --attempts is applied per-stream, per-mode.  Many modes have two or more streams available.
+|--attempts &lt;number&gt;|attempts &lt;number&gt;|Number of attempts to make or resume a failed connection.  --attempts is applied per-stream. Programmes have multiple streams available for each recording quality.
 |--audio-only|audioonly 1|Only download audio stream for TV programme. Produces .m4a file. Implies --force.
 |--download-abort-onfail|downloadabortonfail 1|Exit immediately if any stream fails to download. Use to avoid repeated failed download attempts if connection is dropped or access is blocked.
 |--exclude-format &lt;format&gt;,&lt;format&gt;,...|excludeformat &lt;format&gt;,&lt;format&gt;,...|Comma-separated list of media stream formats to ignore when recording. Valid values: hls,dash.
@@ -124,7 +124,7 @@
 |--tv-lower-bitrate, --tvlbr|fps25 1|Prefer 25fps (or lower-bitrate 50fps) streams for TV programmes if available.
 |--tv-quality &lt;quality&gt;,&lt;quality&gt;,...|tvmode &lt;quality&gt;,&lt;quality&gt;,...|TV recording quality preference (overrides --quality): fhd,hd,sd,web,mobile,default (Aliases: 1080p,720p,540p,396p,288p). Comma-delimited list in descending order of preference. Default: hd,sd,web,mobile
 |--url &lt;url&gt;,&lt;url&gt;,...|url &lt;url&gt;,&lt;url&gt;,...|Record the PIDs contained in the specified iPlayer episode URLs. Alias for --pid.
-|--versions &lt;versions&gt;|versionlist &lt;versions&gt;|Version of programme to record. List is processed from left to right and first version found is downloaded.  Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available.
+|--versions &lt;versions&gt;|versionlist &lt;versions&gt;|Version of programme to record. List is processed from left to right and first version found is downloaded. Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available. Versions: &#39;default,audiodescribed,signed,combined&#39;. Default: &#39;default&#39;.
 
 <a id="output-options"></a>
 
@@ -178,7 +178,7 @@
 |Command line|Options file|Description|
 |------------|------------|-----------|
 |--comment &lt;string&gt;||Adds a comment to a PVR search
-|--pvr [pvr search name]||Runs the PVR using all saved PVR searches (intended to be run every hour from cron etc). The list can be limited by adding a regex to the command. Synonyms: --pvrrun, --pvr-run
+|--pvr &lt;search name&gt;||Runs the PVR using all saved PVR searches (intended to be run periodically, e.g., from cron or Task Manager). The list can be limited by adding a regex to the command. Synonyms: --pvrrun, --pvr-run
 |--pvr-add &lt;search name&gt;||Save the named PVR search with the specified search terms. Search terms required unless --pid specified. Synonyms: --pvradd
 |--pvr-del &lt;search name&gt;||Remove the named search from the PVR searches. Synonyms: --pvrdel
 |--pvr-disable &lt;search name&gt;||Disable (not delete) a named PVR search. Synonyms: --pvrdisable
@@ -217,9 +217,9 @@
 |--refresh-include-groups &lt;group&gt;,&lt;group&gt;,...|refreshincludegroups &lt;group&gt;,&lt;group&gt;,...|Include channel groups when refreshing radio or TV cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 |--refresh-include-groups-radio &lt;group&gt;,&lt;group&gt;,...|refreshincludegroupsradio &lt;group&gt;,&lt;group&gt;,...|Include channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 |--refresh-include-groups-tv &lt;group&gt;,&lt;group&gt;,...|refreshincludegroupstv &lt;group&gt;,&lt;group&gt;,...|Include channel groups when refreshing TV cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
-|--refresh-limit &lt;days&gt;|refreshlimit &lt;days&gt;|Minimum number of days of programmes to cache.  Makes cache updates slow.  Default: 7 Min: 1 Max: 30
-|--refresh-limit-radio &lt;days&gt;|refreshlimitradio &lt;days&gt;|Number of days of radio programmes to cache.  Makes cache updates slow.  Default: 7 Min: 1 Max: 30
-|--refresh-limit-tv &lt;days&gt;|refreshlimittv &lt;days&gt;|Number of days of TV programmes to cache.  Makes cache updates slow.  Default: 7 Min: 1 Max: 30
+|--refresh-limit &lt;days&gt;|refreshlimit &lt;days&gt;|Minimum number of days of programmes to cache. Default: 7 Min: 1 Max: 30
+|--refresh-limit-radio &lt;days&gt;|refreshlimitradio &lt;days&gt;|Number of days of radio programmes to cache. Default: 7 Min: 1 Max: 30
+|--refresh-limit-tv &lt;days&gt;|refreshlimittv &lt;days&gt;|Number of days of TV programmes to cache. Default: 7 Min: 1 Max: 30
 |--skipdeleted|skipdeleted 1|Skip the download of metadata/thumbs/subs if the media file no longer exists.  Use with --history &amp; --metadataonly/subsonly/thumbonly.
 |--webrequest &lt;urlencoded string&gt;|webrequest &lt;urlencoded string&gt;|Specify all options as a urlencoded string of &quot;name=val&amp;name=val&amp;...&quot;
 
@@ -243,8 +243,8 @@
 |------------|------------|-----------|
 |--no-artwork|noartwork 1|Do not embed thumbnail image in output file. Also removes existing artwork. All other metadata values will be written.
 |--no-tag|notag 1|Do not tag downloaded programmes.
-|--tag-credits|tag_credits 1|Add programme credits (if available) to lyrics field.
-|--tag-encoding &lt;name&gt;|tag_encoding &lt;name&gt;|(Windows only) Single-byte character encoding for non-ASCII characters in metadata tags. Encoding name must be known to Perl Encode module. Unicode (UTF* or UCS*) character encodings are not supported. Default: cp1252 (Windows code page 1252)
+|--tag-credits|tag_credits 1|Add programme credits (if available) to long description field.
+|--tag-encoding &lt;name&gt;|tag_encoding &lt;name&gt;|(Windows only) Single-byte character encoding for non-ASCII characters in metadata tags. Encoding name must be known to Perl Encode module. Unicode (UTF* or UCS*) character encodings are not supported. Default: active code page or cp1252 (Windows code page 1252)
 |--tag-format-show|tag_formatshow|Format template for programme name in tag metadata. Use substitution parameters in template (see docs for list). Default: &lt;name&gt;
 |--tag-format-title|tag_formattitle|Format template for episode title in tag metadata. Use substitution parameters in template (see docs for list). Default: &lt;episodeshort&gt;
 |--tag-isodate|tag_isodate 1|Use ISO8601 dates (YYYY-MM-DD) in album/show names and track titles
@@ -260,10 +260,11 @@
 
 |Command line|Options file|Description|
 |------------|------------|-----------|
-|--encoding-console-in &lt;name&gt;||Character encoding for standard input (currently unused).  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp850
-|--encoding-console-out &lt;name&gt;||Character encoding used to encode search results and other output.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp850
+|--encoding-console-in &lt;name&gt;||Character encoding for standard input (currently unused).  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/macOS = UTF-8, Windows = cp850
+|--encoding-console-out &lt;name&gt;||Character encoding used to encode search results and other output.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/macOS = UTF-8, Windows = cp850
 |--encoding-locale &lt;name&gt;||Character encoding used to decode command-line arguments.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
-|--encoding-locale-fs &lt;name&gt;||Character encoding used to encode file and directory names.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/OSX = UTF-8, Windows = cp1252
+|--encoding-locale-fs &lt;name&gt;||Character encoding used to encode file and directory names.  Encoding name must be known to Perl Encode module.  Default (only if auto-detect fails): Linux/Unix/macOS = UTF-8, Windows = cp1252
+|--encoding-webrequest &lt;name&gt;||Character encoding used to encode commands sent from Web PVR.  Encoding name must be known to Perl Encode module.  Default = UTF-8
 |--index-maxconn &lt;number&gt;|indexmaxconn &lt;number&gt;|Maximum number of connections to use for concurrent programme indexing.  Default: 5 Min: 1 Max: 10
 |--release-check|releasecheck 1|Forces check for new release if used on command line. Checks for new release weekly if saved in preferences.
 |--throttle &lt;Mb/s&gt;|throttle &lt;Mb/s&gt;|Bandwidth limit (in Mb/s) for media file download. Default: unlimited. Synonym: --bw

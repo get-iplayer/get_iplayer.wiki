@@ -39,15 +39,16 @@ A limited subset of substitution parameters (corresponding to fields in programm
     <firstbcastyear>   = year portion of <firstbcastdate>
     <index>(*)         = index number (changes with every cache refresh)
     <longname>         = programme long name
-    <mode>             = mode used to record programme
-    <modeshort>        = mode used to record programme with stream number stripped
+    <mode>             = stream used to record programme
+    <modeshort>        = stream used to record programme with stream number stripped
     <name>(*)          = programme name
     <nameshort>        = programme name with series number stripped
     <pid>(*)           = programme ID
     <player>           = episode player URL
-    <quality>          = quality setting used to record programme
+    <quality>          = recording quality of programme
     <rawaudio>         = audio file produced with --raw from DASH TV streams
     <rawvideo>         = video file produced with --raw from DASH TV streams
+    <releaseyear>      = year programme originally released if available, else <firstbcastyear>
     <runtime>          = programme runtime in minutes
     <sebcast>          = <firstbcast> in YYYYMMDDhhmm format
     <sebcastdate>      = date portion of <sebcast> in YYYYMMDD format
@@ -58,6 +59,7 @@ A limited subset of substitution parameters (corresponding to fields in programm
     <sesortx>          = <senumx> if present, else <sebcast>
     <series>           = series title (may be absent)
     <seriesnum>(*)     = series number
+    <seriessort>       = <series> if present, else <firstbcastyear>
     <subsfile>         = full path of downloaded subtitles file [SRT] (if requested)
     <subspart>         = full path of partially downloaded raw subtitles file (TTML) (if requested)
     <subsraw>          = full path of downloaded raw subtitles file [TTML] (if requested)
