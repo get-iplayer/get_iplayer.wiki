@@ -16,8 +16,8 @@
 
 ## Changes in 3.33
 
-- Web PVR: Fixed a bug introduced in v3.32 that broke display  formatting of the PVR list.
-- macOS: fixed a bug in installer that could prevent Web PVR from launching.
+- Web PVR: Fixed a bug introduced in v3.32 that broke display formatting of the PVR list.
+- macOS: Fixed a bug in the installer that could prevent Web PVR from launching.
 
 ## Installation
 
@@ -33,17 +33,17 @@ See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 ## Changes in 3.32
 
-- Windows: Fixed a download failure when the `--output` option  value on the command line contained typographer's quotes (curly quotes, "smart" quotes). Windows users are advised to avoid specifying typographer's quotes (or any non-ASCII characters) on the comand line with `--output{-tv,-radio}`, `--file-prefix`, and `--subdir-format`. Use substitution parameters and let get_iplayer handle encoding/decoding. Be especially careful when copying text from BBC web sites.
+- Windows: Fixed a download failure when the `--output` option value on the command line contained typographer's quotes (curly quotes, "smart" quotes). Windows users are advised to avoid specifying typographer's quotes (or any non-ASCII characters) on the command line with `--output{-tv,-radio}`, `--file-prefix`, and `--subdir-format`. Use substitution parameters and let get_iplayer handle encoding/decoding. Be especially careful when copying text from BBC web sites.
 - Fixed a download failure due to a regular expression parse error when the programme episode title contained an invalid metacharacter sequence (e.g., "**") and `--no-sanitise` was specified.
 - Fixed a bug that caused signed versions of certain programmes to be downloaded even though default versions were available.
-- Fixed a bug that caused a failure to download a thumbnail image for a small nunmber of programmes that only have images available in PNG format.
+- Fixed a bug that caused a failure to download a thumbnail image for a small number of programmes that only have images available in PNG format.
 - Repaired series/brand downloading with `--pid-recursive` for CBeebies and CBBC programmes. It was broken by changes to the iPlayer web site.
-- Some programmes now have a separate "combined" version avaiable that contains both audio description and signing. For example, you can use `--versions=combined,audiodescribed` to prefer the "combined" version (if available) over the version that contains only audio description. User `--info` to check available versions for a programme.
-- The `--no-purge` and `--trim-history` options may no longer be entered on the command line. Any associated entries remaing in settings, presets, or PVR searches are already ignored and will now generae a non-fatal warning in verbose mode.
+- Some programmes now have a separate "combined" version available that contains both audio description and signing. For example, you can use `--versions=combined,audiodescribed` to prefer the "combined" version (if available) over the version that contains only audio description. Use `--info` to check available versions for a programme.
+- The `--no-purge` and `--trim-history` options may no longer be entered on the command line. Any associated entries remaining in settings, presets, or PVR searches are already ignored and will now generate a non-fatal warning in verbose mode.
 - The `--modes`, `--tv-mode`, `--radio-mode`, and `--fps25` options may no longer be used on the command line. Use `--quality`, `--tv-quality`, `--radio-quality`, or `--tv-lower-bitrate` instead. Attempting to use the old options will result in a fatal warning. Associated entries already in settings, presets, or PVR searches are not affected, and the settings keys remain the same (`modes`, `tvmode`, `radiomode`, `fps25`). Note that the column headers in the PVR List page of the Web PVR Manager show the settings keys and thus reflect the old option names.
-- You can non longer enter old, invalid values ("hvfhd", "dvfhigh", "hafstd", "dashlow", etc.) for  `--quality`, `--tv-quality`, or `--radio-quality`. Attempting to use the old values will generate a fatal warning that also displays the list of valid values. Associaetd entries already in settings, presets, or PVR searches do not need to be updated. They will be converted at run time.
+- You can no longer enter old, invalid values ("hvfhd", "dvfhigh", "hafstd", "dashlow", etc.) for `--quality`, `--tv-quality`, or `--radio-quality`. Attempting to use the old values will generate a fatal warning that also displays the list of valid values. Associated entries already in settings, presets, or PVR searches do not need to be updated. They will be converted at run time.
 - Added a `<seriessort>` substitution parameter, which is set to `<series>` if present, otherwise to `<firstbcastyear>`. It is intended for use with `--subdir-format` to ensure that a series-level directory can be created when a multi-level hierarchy is specified.
-- Added a `<releasyear>` substitution parameter, which is the year programme was originally released, if available - otherwise set to `<firstbcastyear>`. The two items are often the same for TV and radio episodes, but may be different for films and archive programmes, e.g., Radio 4 Extra shows.
+- Added a `<releaseyear>` substitution parameter, which is the year a programme was originally released, if available - otherwise set to `<firstbcastyear>`. The two items are often the same for TV and radio episodes, but may be different for films and archive programmes, e.g., Radio 4 Extra shows.
 - The episode ID tag (tven atom) is now always set to the programme PID. PID was formerly the backup value.
 - Web PVR: Added a 1920x1080 option for streaming downloaded programmes.
 
