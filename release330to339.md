@@ -1,14 +1,35 @@
 # get_iplayer 3.30 - 3.39 Release Notes
 
+[get_iplayer 3.33](#release333) - 2023-10-12
+
 [get_iplayer 3.32](#release332) - 2023-10-11
 
 [get_iplayer 3.31](#release331) - 2023-01-21
 
 [get_iplayer 3.30](#release330) - 2022-05-28
 
-<a name="release332"/>
+<a name="release333"/>
+
+# get_iplayer 3.33 Release Notes
+
+### get_iplayer 3.32 was withdrawn shortly after release. See its release notes below for details of other recent changes.
+
+## Changes in 3.33
+
+- Web PVR: Fixed a bug introduced in v3.32 that broke display  formatting of the PVR list.
+- macOS: fixed a bug in installer that could prevent Web PVR from launching.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 # get_iplayer 3.32 Release Notes
+
+<a name="release332"/>
 
 ## Changes in 3.32
 

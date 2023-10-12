@@ -683,7 +683,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.32
+get_iplayer v3.33
   Copyright (C) 2008-2010 Phil Lewis, 2010- get_iplayer contributors
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
