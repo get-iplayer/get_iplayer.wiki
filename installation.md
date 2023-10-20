@@ -54,7 +54,7 @@ Perl modules used on Windows only:
 
 get_iplayer employs external programs to convert and tag media files:
 
-- [AtomicParsley](http://atomicparsley.sourceforge.net) - Metadata tagging for MP4 and M4A files.
+- [AtomicParsley](https://github.com/wez/atomicparsley) - Metadata tagging for MP4 and M4A files.
 - [ffmpeg](https://ffmpeg.org) - Converts MPEG-DASH and MPEG-TS streams to MP4 and M4A.
 
 get_iplayer will run without these external programs, but downloaded files will be left in their raw streaming formats and metadata tags will not be created.
