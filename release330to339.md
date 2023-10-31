@@ -1,5 +1,7 @@
 # get_iplayer 3.30 - 3.39 Release Notes
 
+[get_iplayer 3.34](#release334) - 2023-10-31
+
 [get_iplayer 3.33](#release333) - 2023-10-12
 
 [get_iplayer 3.32](#release332) - 2023-10-11
@@ -7,6 +9,22 @@
 [get_iplayer 3.31](#release331) - 2023-01-21
 
 [get_iplayer 3.30](#release330) - 2022-05-28
+
+<a name="release334"/>
+
+# get_iplayer 3.34 Release Notes
+
+## Changes in 3.34
+
+- Fixed a bug introduced in v3.32 that caused download failures with `--versions=default`.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release333"/>
 
