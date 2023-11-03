@@ -179,7 +179,7 @@ If you want to make get_iplayer download a lower quality you should use the "--t
 --tv-quality=
 ```
 
-...followed by the desired quality level. The list of available settings to add to the above optioh is below:
+...followed by the desired quality level. The list of available settings to add to the above option is below:
 
 ```bash
 hd
