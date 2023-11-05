@@ -248,7 +248,7 @@ You can discover what versions of a programme are available by using the `--info
 
 ### Recursive (full series/brand) recording
 
-get_iplayer can download all episodes for a programme brand or for a sihngle series within a brand. This is "recursive" recording.
+get_iplayer can download all episodes for a programme brand or for a single series within a brand. This is "recursive" recording.
     
     get_iplayer --pid=b006m8wd --pid-recursive [...]
 
@@ -340,7 +340,7 @@ If a series contains a mix of TV and radio programmes, you can limit your downlo
 
     get_iplayer --pid b007r6vx --pid-recursive --pid-recursive-type=tv
 
-The `-pid-recursive-type` option is not applied to listings from `--pid-recursive-list`, nor is it applied when only downloading auxiliary resources (e.g., `--metadata-only`).
+The `--pid-recursive-type` option is not applied to listings from `--pid-recursive-list`, nor is it applied when only downloading auxiliary resources (e.g., `--metadata-only`).
 
 <a name="startstop"></a>
 
