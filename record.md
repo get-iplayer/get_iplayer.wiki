@@ -288,7 +288,7 @@ Note the addition of a "seriesId" parameter to the URL. Use that parameter value
 
   - NOTE: This method may not work for CBBC/CBeebies programmes.
 
-  - NOTE: If a series link URL does not contain a seriesID parameter, click on a different series link, then click back to the original series link to add seriesID to the URL. If there is only one series available, the seriesId parameter values is not needed.
+  - NOTE: If a series link URL does not contain a seriesId parameter, click on a different series link, then click back to the original series link to add seriesId to the URL. If there is only one series available, a seriesId parameter value is not needed.
 
 #### Radio Example: Sherlock Holmes
 
