@@ -11,7 +11,7 @@
 
 ### Default output directories
 
-`iPlayer Recordings` on your desktop (Windows/mac OS) or current working directory (Linux/BSD)
+`iPlayer Recordings` on your desktop (Windows/macOS) or current working directory (Linux/BSD)
 
 <a name="output"></a>
 
