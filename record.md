@@ -2,6 +2,8 @@
 
 **[Click here for all recording options](options#recording-options)** ([Return to ToC](documentation))
 
+**NOTE: For information on how to configure file names and output directories for recorded programmes, see [Filenames and Directories](filenames)**.
+
 * [Recording basics](#basics)
 * [Recording with episode URL](#url)
 * [Recording with episode PID](#pid)
@@ -284,7 +286,9 @@ Note the addition of a "seriesId" parameter to the URL. Use that parameter value
 
     get_iplayer --pid m00116r6 --pid-recursive [...]
 
- - NOTE: In oreder to get the seriesID parameter for Series 1, first click "Series 2", then click "Series 1" to add it to the URL.
+  - NOTE: This method may not work for CBBC/CBeebies programmes.
+
+  - NOTE: If a series link URL does not contain a seriesID parameter, click on a different series link, then click back to the original series link to add seriesID to the URL. If there is only one series available, the seriesId parameter values is not needed.
 
 #### Radio Example: Sherlock Holmes
 
