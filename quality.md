@@ -64,7 +64,7 @@ You can configure multiple quality settings in the form of a comma-delimited lis
 
     get_iplayer --tv-quality="fhd,hd" [...]
 
-Aliases can used interchangeably:
+Aliases can be used interchangeably:
 
     get_iplayer --tv-quality="1080p,720p" [...]
 
@@ -122,7 +122,7 @@ You can configure multiple quality settings in the form of a comma-delimited lis
 
     get_iplayer --radio-quality="med,low" [...]
 
-Aliases can used interchangeably:
+Aliases can be used interchangeably:
 
     get_iplayer --radio-quality="96k,48k" [...]
 
@@ -150,7 +150,7 @@ Use `--quality` to configure a combination of TV and radio quality settings. You
 
     get_iplayer --quality="web,mobile,med,low" [...]
 
-Aliases can used interchangeably:
+Aliases can be used interchangeably:
 
     get_iplayer --quality="396p,288p,96k,48k" [...]
 
