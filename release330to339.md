@@ -1,5 +1,7 @@
 # get_iplayer 3.30 - 3.39 Release Notes
 
+[get_iplayer 3.35](#release335) - 2023-01-14
+
 [get_iplayer 3.34](#release334) - 2023-10-31
 
 [get_iplayer 3.33](#release333) - 2023-10-12
@@ -10,7 +12,23 @@
 
 [get_iplayer 3.30](#release330) - 2022-05-28
 
-<a name="release334"/>
+<a name="release335"/>
+
+# get_iplayer 3.35 Release Notes
+
+## Changes in 3.35
+
+- Fixed a bug introduced in v3.32 that caused tagging failures with a "Wide character" error when `--tag-only-filename` contained non-ASCII characters.
+- Adapted for changes to iPlayer site that caused unwanted items to be downloaded with `--pid-recursive` when a programme's "More like this" listing contained links to individual episodes rather than to series.
+- Corrected a typo in option specs that caused a "duplicate specification" warning when Getopt::Long Perl module >= 2.55.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 # get_iplayer 3.34 Release Notes
 
