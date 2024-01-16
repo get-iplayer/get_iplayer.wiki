@@ -1,6 +1,6 @@
 # get_iplayer 3.30 - 3.39 Release Notes
 
-[get_iplayer 3.35](#release335) - 2023-01-14
+[get_iplayer 3.35](#release335) - 2024-01-14
 
 [get_iplayer 3.34](#release334) - 2023-10-31
 
