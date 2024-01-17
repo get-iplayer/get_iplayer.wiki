@@ -22,7 +22,7 @@ A limited subset of substitution parameters (corresponding to fields in programm
     <dltime>           = time when the file was obtained in hh:mm:ss format
     <duration>(*)      = programme duration in seconds
     <episode>(*)       = episode title incl. episode number if available (not films)
-    <episodenum>(*)    = episode number
+    <episodenum>(*)    = episode number (may be absent)
     <episodepart>      = letter denoting part of multi-part episode
     <episodeshort>     = episode title with episode number stripped (not films)
     <expires>(*)       = time when programme will expire (epoch format)
@@ -58,7 +58,7 @@ A limited subset of substitution parameters (corresponding to fields in programm
     <sesort>           = <senum> if present, else <sebcast>
     <sesortx>          = <senumx> if present, else <sebcast>
     <series>           = series title (may be absent)
-    <seriesnum>(*)     = series number
+    <seriesnum>(*)     = series number (may be absent)
     <seriessort>       = <series> if present, else <firstbcastyear>
     <subsfile>         = full path of downloaded subtitles file [SRT] (if requested)
     <subspart>         = full path of partially downloaded raw subtitles file (TTML) (if requested)
