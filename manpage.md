@@ -18,6 +18,8 @@
 
     * [Recording Options](#recording-options)
 
+    * [Recursive Recording Options](#recursive-recording-options)
+
     * [Output Options](#output-options)
 
     * [PVR Options](#pvr-options)
@@ -288,15 +290,6 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--pid-index**
 : Update (if necessary) and use programme index cache with --pid. Cache is not searched for programme by default with --pid. Synonym: --pid-refresh.
 
-**--pid-recursive**
-: Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
-
-**--pid-recursive-list**
-: If value of --pid is a series or brand PID, list available episodes but do not download. Implies --pid-recursive. Requires --pid.
-
-**--pid-recursive-type &lt;type&gt;**
-: Download only programmes of &lt;type&gt; (radio or tv) with --pid-recursive. Requires --pid-recursive.
-
 **--proxy, -p &lt;url&gt;**
 : Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 
@@ -329,6 +322,32 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 
 **--versions &lt;versions&gt;**
 : Version of programme to record. List is processed from left to right and first version found is downloaded. Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available. Versions: &#39;default,audiodescribed,signed,combined&#39;. Default: &#39;default&#39;.
+
+<a id="recursive-recording-options"></a>
+
+#### Recursive Recording Options
+
+
+**--pid-recursive**
+: Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
+
+**--pid-recursive-channel &lt;channel&gt;[,&lt;channel&gt;,...]**
+: Filter episode list to include only programmes where &lt;channel&gt; (regex or comma-separated list of substrings) appears in channel name. Requires --pid-recursive.
+
+**--pid-recursive-exclude &lt;exclude&gt;[,&lt;exclude&gt;,...]**
+: Filter episode list to exclude all programmes where &lt;exclude&gt; (regex or comma-separated list of substrings) appears in series name or episode title. Requires --pid-recursive.
+
+**--pid-recursive-exclude-channel &lt;channel&gt;[,&lt;channel&gt;,...]**
+: Filter episode list to exclude all programmes where &lt;channel&gt; (regex or comma-separated list of substrings) appears in channel name. Requires --pid-recursive.
+
+**--pid-recursive-list**
+: If value of --pid is a series or brand PID, list available episodes but do not download. Implies --pid-recursive. Requires --pid.
+
+**--pid-recursive-search &lt;search&gt;[,&lt;searchl&gt;,...]**
+: Filter episode list to include only programmes where &lt;search&gt; (regex or comma-separated list of substrings) appears in series name or episode title. Requires --pid-recursive.
+
+**--pid-recursive-type &lt;type&gt;**
+:  Filter episode list to include only programmes of type &lt;type&gt; (radio or tv). Requires --pid-recursive.
 
 <a id="output-options"></a>
 
@@ -683,7 +702,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.35
+get_iplayer v3.36
   Copyright (C) 2008-2010 Phil Lewis, 2010- get_iplayer contributors
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain

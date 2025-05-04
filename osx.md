@@ -21,7 +21,7 @@
 - macOS 10.10 (Yosemite) or higher is required.
 - Only the bundled version of Perl is supported. The macOS system Perl is ignored. If you use perlbrew, plenv, ActivePerl, MacPorts Perl, Homebrew Perl, etc., you are responsible for ensuring they do not interfere with get_iplayer.
 - The macOS get_iplayer package installs scripts in /usr/local/bin. These will overwrite any identically-named scripts installed manually or from any other source. **You are strongly advised to remove any previous installations of get_iplayer not provided by the get_iplayer installer package** before installing.
-- get_iplayer should work on Apple Silicon systems via Rosetta 2, but this has not been verified. The developers do not have access to an Apple Silicon system.
+- get_iplayer should work on Apple Silicon systems via Rosetta 2, but this has not been verified. The developers do not have access to an Apple Silicon system for development or testing.
 
 
 <a name="installer"></a>
@@ -145,6 +145,7 @@ The "Quick URL Record" application supports episode URLs in these forms:
     https://www.bbc.co.uk/iplayer/cbeebies/episode/<pid>/...
     https://www.bbc.co.uk/radio/play/<pid>
     https://www.bbc.co.uk/sounds/play/<pid>
+    https://www.bbc.com/audio/play/<pid>
     
 <a name="notes"></a>
 

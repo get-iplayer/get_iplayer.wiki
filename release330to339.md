@@ -1,5 +1,7 @@
 # get_iplayer 3.30 - 3.39 Release Notes
 
+[get_iplayer 3.36](#release336) - 2025-05-03
+
 [get_iplayer 3.35](#release335) - 2024-01-14
 
 [get_iplayer 3.34](#release334) - 2023-10-31
@@ -11,6 +13,36 @@
 [get_iplayer 3.31](#release331) - 2023-01-21
 
 [get_iplayer 3.30](#release330) - 2022-05-28
+
+<a name="release336"/>
+
+# get_iplayer 3.36 Release Notes
+
+## Changes in 3.36
+
+- Fix: #471 (thanks @JohnVeness)
+- Fix: #473
+- Fix: #476
+- Fix: #481 (thanks @nowster)
+- Enh: Added `--pid-recursive-channel`, `--pid-recursive-exclude-channel`, `--pid-recursive-exclude`, `--pid-recursive-search` options for additional filtering of `--pid-recursive` episode lists. This may prove useful in winnowing episode lists for anthology serioes. Check filtering before download with `--pid-recursive-list`.  
+
+## Notes
+
+The BBC announced that from Spring 2025, non-UK listenters will no longer be able to access BBC Sounds:
+ 
+https://www.bbc.co.uk/sounds/help/questions/listening-outside-the-uk/outside-uk-changes
+
+They will instead be directed to a new site (https://www.bbc.com/audio) that will only provide audio-on-demand streams for BBC podcasts, rather than the (nearly) full complement of AOD BBC radio programmes currently available as 96k and 48k streams from outside the UK.
+
+It is not yet known if get_iplayer will be able to access the podcast streams on the new site once the switchover is complete. It is also not yet known if get_iplayer will be able to index or access radio programmes not packaged as podcasts from outside the UK after the switchover.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release335"/>
 

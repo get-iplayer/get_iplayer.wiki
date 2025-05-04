@@ -10,6 +10,8 @@
 
 * [Recording Options](#recording-options)
 
+* [Recursive Recording Options](#recursive-recording-options)
+
 * [Output Options](#output-options)
 
 * [PVR Options](#pvr-options)
@@ -111,9 +113,6 @@
 |--partial-proxy|partialproxy 1|Only uses web proxy where absolutely required (try this extra option if your proxy fails).
 |--pid &lt;pid&gt;,&lt;pid&gt;,...|pid &lt;pid&gt;,&lt;pid&gt;,...|Record arbitrary PIDs that do not necessarily appear in the index.
 |--pid-index|pidindex 1|Update (if necessary) and use programme index cache with --pid. Cache is not searched for programme by default with --pid. Synonym: --pid-refresh.
-|--pid-recursive|pidrecursive 1|Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
-|--pid-recursive-list|pidrecursivelist 1|If value of --pid is a series or brand PID, list available episodes but do not download. Implies --pid-recursive. Requires --pid.
-|--pid-recursive-type &lt;type&gt;|pidrecursivetype &lt;type&gt;|Download only programmes of &lt;type&gt; (radio or tv) with --pid-recursive. Requires --pid-recursive.
 |--proxy, -p &lt;url&gt;|proxy &lt;url&gt;|Web proxy URL, e.g., http://username:password@server:port or http://server:port.  Value of http_proxy environment variable (if present) will be used unless --proxy is specified. Used for both HTTP and HTTPS. Overridden by --no-proxy.
 |--quality &lt;quality&gt;,&lt;quality&gt;,...|modes &lt;quality&gt;,&lt;quality&gt;,...|TV and radio recording quality preference.  See --tv-quality and --radio-quality for available values and defaults. Default: default for programme type.
 |--radio-quality &lt;quality&gt;,&lt;quality&gt;,...|radiomode &lt;quality&gt;,&lt;quality&gt;,...|Radio recording quality preference (overrides --quality): high,std,med,low,default (Aliases: 320k,128k,96k,48k). Comma-delimited list in descending order of preference. Default: high,std,med,low.
@@ -125,6 +124,20 @@
 |--tv-quality &lt;quality&gt;,&lt;quality&gt;,...|tvmode &lt;quality&gt;,&lt;quality&gt;,...|TV recording quality preference (overrides --quality): fhd,hd,sd,web,mobile,default (Aliases: 1080p,720p,540p,396p,288p). Comma-delimited list in descending order of preference. Default: hd,sd,web,mobile
 |--url &lt;url&gt;,&lt;url&gt;,...|url &lt;url&gt;,&lt;url&gt;,...|Record the PIDs contained in the specified iPlayer episode URLs. Alias for --pid.
 |--versions &lt;versions&gt;|versionlist &lt;versions&gt;|Version of programme to record. List is processed from left to right and first version found is downloaded. Example: &#39;--versions=audiodescribed,default&#39; will prefer audiodescribed programmes if available. Versions: &#39;default,audiodescribed,signed,combined&#39;. Default: &#39;default&#39;.
+
+<a id="recursive-recording-options"></a>
+
+### Recursive Recording Options
+
+|Command line|Options file|Description|
+|------------|------------|-----------|
+|--pid-recursive|pidrecursive 1|Record all related episodes if value of --pid is a series or brand PID.  Requires --pid.
+|--pid-recursive-channel &lt;channel&gt;[,&lt;channel&gt;,...]|pidrecursivechannel &lt;channel&gt;[,&lt;channel&gt;,...]|Filter episode list to include only programmes where &lt;channel&gt; (regex or comma-separated list of substrings) appears in channel name. Requires --pid-recursive.
+|--pid-recursive-exclude &lt;exclude&gt;[,&lt;exclude&gt;,...]|pidrecursiveexclude &lt;exclude&gt;[,&lt;exclude&gt;,...]|Filter episode list to exclude all programmes where &lt;exclude&gt; (regex or comma-separated list of substrings) appears in series name or episode title. Requires --pid-recursive.
+|--pid-recursive-exclude-channel &lt;channel&gt;[,&lt;channel|,...] pidrecursiveexcludechannel &lt;channel&gt;[,&lt;c|annel&gt;,...] Filter episode list to exclude all programmes where &lt;channel&gt; (regex or comma-separated list of substrings) appears in channel name. Requires --pid-recursive.
+|--pid-recursive-list|pidrecursivelist 1|If value of --pid is a series or brand PID, list available episodes but do not download. Implies --pid-recursive. Requires --pid.
+|--pid-recursive-search &lt;search&gt;[,&lt;searchl&gt;,...]|pidrecursivesearch &lt;search&gt;[,&lt;searchl&gt;,...]|Filter episode list to include only programmes where &lt;search&gt; (regex or comma-separated list of substrings) appears in series name or episode title. Requires --pid-recursive.
+|--pid-recursive-type &lt;type&gt;|pidrecursivetype &lt;type&gt;| Filter episode list to include only programmes of type &lt;type&gt; (radio or tv). Requires --pid-recursive.
 
 <a id="output-options"></a>
 

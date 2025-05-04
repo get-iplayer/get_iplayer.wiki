@@ -105,7 +105,7 @@ http://www.bbc.co.uk/iplayer/episode/b04n9p9c/the-missing-episode-1
 
 The PID in the example above is the seemingly random string of characters`b04n9p9c`.
 
-Many PIDs start with b0, so you can usually identify the PID pretty easily. To download the programme using the PID we use the `--pid` command.
+Many PIDs start with b0, p0, or m0, so you can usually identify the PID pretty easily. To download the programme using the PID we use the `--pid` command.
 
 An example of the above episode being downloaded in this fashion would be:
 
