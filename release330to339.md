@@ -24,7 +24,7 @@
 - Fix: [Using 'episode' as part of --fields omits Doctor Who episode "Rogue" from search results](https://github.com/get-iplayer/get_iplayer/issues/473)
 - Fix: [Thumbnails are 192x108 if download via search term, 1920x1080 if download via pid](https://github.com/get-iplayer/get_iplayer/issues/476)
 - Fix: [Get_iplayer Throws Minor Error Due to BBC Discontinuing Radio 4 LW Schedules](https://github.com/get-iplayer/get_iplayer/issues/481) (thanks @nowster)
-- Enh: Added `--pid-recursive-channel`, `--pid-recursive-exclude-channel`, `--pid-recursive-exclude`, `--pid-recursive-search` options for additional filtering of `--pid-recursive` episode lists. This may prove useful in winnowing episode lists for anthology serioes. Check filtering before download with `--pid-recursive-list`.  
+- Enh: Added `--pid-recursive-channel`, `--pid-recursive-exclude-channel`, `--pid-recursive-exclude`, `--pid-recursive-search` options for additional filtering of `--pid-recursive` episode lists. These may prove useful in winnowing episode lists for anthology series. Check filtering before download with `--pid-recursive-list`.  
 
 ## Notes
 
