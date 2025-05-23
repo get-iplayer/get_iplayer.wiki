@@ -12,7 +12,7 @@
 
     -  See: [additional information](unixpkg2#debian)
 
-- **Fedora** (from [RPMFusion](https://rpmfusion.org), check Rawhide repo if out of date)
+- **Fedora** (from default repo)
 
 - **FreeBSD** (from default repo, check "latest" snapshot repo if out of date)
 
