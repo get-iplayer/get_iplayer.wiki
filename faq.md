@@ -292,11 +292,11 @@ The Recordings tab contains your download history. When you select entries in th
 
 <a name="nonuk"/>
 
-### Using outside UK or with VPN/proxy
+### Using outside UK or with VPN/VPS/proxy
 
 #### I am outside the UK and I can't record a programme. What can I do?
 
-Use of get_iplayer outside the UK is not supported, with the exception of downloading lower-quality (96k and 48k) radio programmes that are available to international users. Do not ask for help downloading TV programmes or higher-quality (320k and 128k) radio programmes from outside the UK. Do not discuss methods to circumvent BBC geoblocking in get_iplayer forums. It doesn't matter what VPN/VPS/proxy you use - you may find yourself blocked by the BBC, and get_iplayer can do nothing about it.
+Use of get_iplayer outside the UK is not supported, with the exception of downloading lower-quality (96k and 48k) podcast episodes that are available to international users from https://www.bbc.com/audio. Do not ask for help downloading TV programmes or higher-quality (320k and 128k) podcast episodes from outside the UK. BBC Sounds is not availble to international users. Do not discuss methods to circumvent BBC geoblocking in get_iplayer forums. It doesn't matter what VPN/VPS/proxy you use - you may find yourself blocked by the BBC, and get_iplayer can do nothing about it.
 
 #### I am in the UK, but I am using a VPN, VPS, HTTP proxy or DNS proxy and I can't record a programme. What can I do?
 

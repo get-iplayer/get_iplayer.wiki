@@ -31,7 +31,7 @@ Rough estimates of the storage requirements for HLS TV recordings at each video 
 
 |Resolution|FPS|Storage (MB/hr)|Notes
 |---|---|----|----
-|1920x1080|50|3600|varies widely
+|1920x1080|50|3600|varies greatly
 |1280x720|50|2200|
 |960x540|50|1200|
 |960x540|50|800|lower-bitrate 50fps
@@ -108,15 +108,17 @@ Select the desired quality of TV programmes with `--radio-quality`. The availabl
 
 |--radio-quality|Alias|kb/s|Notes
 |---|---|---|---
-|**high**|**320k**|320|may not be available to non-UK users
-|**std**|**128k**|128|may not be available to non-UK users
+|**high**|**320k**|320|
+|**std**|**128k**|128|
 |**med**|**96k**|96|
 |**low**|**48k**|48|
 |**default**|**-**|-|high,std,med,low
 
-**NOTE**: By default, get_iplayer downloads the highest audio bit rate available for radio programmes. 96k is nominally the highest bit rate available to non-UK users.
+**NOTE**: By default, get_iplayer downloads the highest audio bit rate available for radio programmes.
 
 **NOTE**: 96k and 48k streams generally contain HE-AAC audio.
+
+**NOTE**: The only radio programmes available to non-UK users are those provided as lower-quality (96k and 48k) podcast episodes from https://www.bbc.com/audio. BBC Sounds is not availble to international users.
 
 You can configure multiple quality settings in the form of a comma-delimited list, which is processed from left to right. List processing stops upon a successful recording. **Do not put spaces between list items.**
 
