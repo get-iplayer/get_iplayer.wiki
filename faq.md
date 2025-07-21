@@ -150,7 +150,7 @@ Create a verbose log as shown below. The syntax is the same on all platforms.
     
 - Are you searching for programmes by category? That search functionality is no longer available in get_iplayer, though category information is still included in the metadata added to programmes after download.
 
-- Was the programme actually scheduled and broadcast on a BBC linear service? Box sets, iPlayer exclusives, archive programmes, red button programmes, special collections, and BBC podcasts are not indexed by get_iplayer and thus cannot be searched.
+- Was the programme actually scheduled and broadcast on a BBC linear service? get_iplayer uses BBC schedule pages as the source for its programme index. Box sets, iPlayer exclusives, archive programmes, red button programmes, special collections, and BBC podcasts are not indexed by get_iplayer and thus cannot be searched.
     
 - Was the programme broadcast within the past 30 days? get_iplayer only caches programme index entries for a maximum of 30 days.
     
