@@ -2,7 +2,7 @@
 
 ([Return to Installation ToC](installation))
 
-**Linux/BSD installation of get_iplayer is NOT supported by the developers.** The instructions below are only a general guide to installing get_iplayer. Adjust as needed to suit your Linux/BSD system.
+**Installation of get_iplayer for any particular Linux/BSD distribution is NOT supported by the developers.** The instructions below are a general guide that covers most aspects of installing get_iplayer. Adjust as needed to suit your Linux/BSD system.
 
 - [Perl](#perl)
 	- [Required packages](#perl-packaged)
