@@ -58,7 +58,7 @@ Select the desired quality of TV programmes with `--tv-quality`. The available s
 
 **NOTE**: UHD/4k streams are not available to get_iplayer.
 
-**NOTE**: **FHD/1080p video is not downloaded by default**. By default, get_iplayer downloads the highest video resolution available, up to 720p. You must request 1080p quality specifically with `--tv-quality="fhd`" or `--tv-quality="1080p"`.
+**NOTE**: **FHD/1080p video is not downloaded by default**. By default, get_iplayer downloads the highest video resolution available, up to 720p. You must request 1080p quality specifically with `--tv-quality="fhd"` or `--tv-quality="1080p"`.
 
 You can configure multiple quality settings in the form of a comma-delimited list, which is processed from left to right. List processing stops upon a successful recording. **Do not put spaces between list items.**
 
