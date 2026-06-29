@@ -93,15 +93,15 @@ If you are not logged in as root, you will need to preface your installation com
 
 Install Perl along with cpanminus and local::lib:
 
-    dnf install perl-core perl-App-cpanminus perl-local-lib
+    yum install perl-core perl-App-cpanminus perl-local-lib
 
 Install developer tools (for building Perl Modules in your local library):
 
-    dnf group install development-tools
+    yum groupinstall 'Development Tools'
 
 Install available Perl modules with package manager as described above:
 
-    dnf install perl-libwww-perl perl-LWP-Protocol-https perl-XML-LibXML perl-CGI
+    yum install perl-libwww-perl perl-LWP-Protocol-https perl-XML-LibXML perl-CGI
 
 Configure local module library inside your home directory as described above:
 
