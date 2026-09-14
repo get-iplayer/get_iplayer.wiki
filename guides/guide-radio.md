@@ -171,7 +171,7 @@ med
 low
 ```
 
-The default is `--tv-quality=hd,sd,web,mobile`, so you do not need to specify it. However, for the purposes of this guide I will include it in the example commands. get_iplayer will download the first available, processiong the list from left to right.
+The default is `--radio-quality=high,std,med,low`, so you do not need to specify it. However, for the purposes of this guide I will include it in the example commands. get_iplayer will download the first available, processiong the list from left to right.
 
 For example, you may wish to use `--radio-quality=med,low` for speech programmes and reserve the default (`--radio-quality=high,std,med,low`) for music programmes.
 
