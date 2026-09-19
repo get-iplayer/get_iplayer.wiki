@@ -262,6 +262,10 @@ The get-iplayer packages in old Ubuntu/Mint repositories usually include obsolet
 
 Your get_iplayer is years out of date. Upgrade to the latest release.
 
+#### Why doesn't get_iplayer run in macOS on Apple Silicon machines?
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/osx#before>
+
 <a name="wpm"/>
 
 ### Troubleshooting - Web PVR Manager
