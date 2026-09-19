@@ -21,7 +21,9 @@
 - macOS 10.10 (Yosemite) or higher is required.
 - Only the bundled version of Perl is supported. The macOS system Perl is ignored. If you use perlbrew, plenv, ActivePerl, MacPorts Perl, Homebrew Perl, etc., you are responsible for ensuring they do not interfere with get_iplayer.
 - The macOS get_iplayer package installs scripts in /usr/local/bin. These will overwrite any identically-named scripts installed manually or from any other source. **You are strongly advised to remove any previous installations of get_iplayer not provided by the get_iplayer installer package** before installing.
-- get_iplayer should work on Apple Silicon systems via Rosetta 2, but this has not been verified. The developers do not have access to an Apple Silicon system for development or testing.
+- get_iplayer is an Intel-based application and will only work on Apple Silicon (ARM) systems with Rosetta 2 installed. However, the developers do not have access to an Apple Silicon system for development or testing. Users with Apple Silicon systems should see:
+
+    <https://support.apple.com/en-gb/102527>
 
 
 <a name="installer"></a>
