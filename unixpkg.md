@@ -24,15 +24,9 @@
 
 - **openSUSE** (from [software.opensuse.org](https://software.opensuse.org/package/get_iplayer))
 
-- **PCLinuxOS** (from default repo)
-
 - **Raspbian/Raspberry Pi OS** (from [software.opensuse.org](https://software.opensuse.org/download.html?project=home%3Am-grant-prg&package=get-iplayer))
   
     -  See: [additional information](unixpkg2#raspbian)
-
-- **Slackware** (from [Slackbuilds](http://slackbuilds.org/result/?search=get_iplayer))
-    
-    -  See: [additional information](unixpkg2#slackware)
 
 - **Ubuntu/Mint (and other Ubuntu-based distros)** (from [Launchpad PPA](https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils))
     
