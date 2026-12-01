@@ -26,7 +26,7 @@
 
 	get_iplayer --prefs-add --exclude-format=dash
 
-it cab be removed after instsalling get_iplayer 3.37 with:
+it can be removed after instsalling get_iplayer 3.37 with:
 
 	get_iplayer --prefs-del --exclude-format=dash
 
