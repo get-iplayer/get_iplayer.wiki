@@ -22,7 +22,7 @@
 
 ## Changes in 3.37
 
-**Fix**: Fixed the "Illegal divide by zero" error (#524) caused by changes in the DASH stream manifests being provided by the BBC (thanks @stevelittlefish + Claude Code and @cooperised). If you used the workaround given in https://github.com/get-iplayer/get_iplayer/issues/524#issuecomment-6798973037:
+**Fix**: Fixed the [Illegal divide by zero](https://github.com/get-iplayer/get_iplayer/issues/524) error caused by changes in the DASH stream manifests being provided by the BBC (thanks @stevelittlefish + Claude Code and @cooperised). If you used the [workaround](https://github.com/get-iplayer/get_iplayer/issues/524#issuecomment-6798973037):
 
 	get_iplayer --prefs-add --exclude-format=dash
 
