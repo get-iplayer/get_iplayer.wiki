@@ -26,7 +26,7 @@
 
 	get_iplayer --prefs-add --exclude-format=dash
 
-it can be removed after instsalling get_iplayer 3.37 with:
+it can be removed after installing get_iplayer 3.37 with:
 
 	get_iplayer --prefs-del --exclude-format=dash
 
@@ -34,7 +34,7 @@ In concert with this fix, get_iplayer has reverted to HLS as the default stream 
 
 **Enh**: Added the `--subs-embed-remove-srt` option. Use this option instead of `--subs-embed` with `--subtitles` if you wish to automatically remove the SRT subtitles file after it has been embedded in an output MP4 file.
 
-**Enh**: Added an "international" channel group for TV and radio programme indexing. This group adda additional BBC News and World Service programmes primarily targeed at international audiences. See [Channel groups](channels) for reference. For backwards compatibility, this group is excluded by default. If you wish to index this channel group in your programme cache by default, add it to `--refresh-incclude-groups{-tv,-radio}=international` options in your preferences. For example, to index additional World Service programmes:
+**Enh**: Added an "international" channel group for TV and radio programme indexing. This group adds additional BBC News and World Service programmes primarily targeted at international audiences. See [Channel groups](channels) for reference. For backwards compatibility, this group is excluded by default. If you wish to index this channel group in your programme cache by default, add it to `--refresh-include-groups{-tv,-radio}=international` options in your preferences. For example, to index additional World Service programmes:
 
 	get_iplayer --prefs-add --refresh-include-groups-radio=international
 
@@ -61,7 +61,7 @@ These added channels are NOT indexed with the same names as their base channels,
 |BBC Wiltshire|BBC Radio Wiltshire|
 |BBC WM 95.6|BBC Radio WM|
 
-get_iplayer now indexes using the new names, but it also attempts to remain backwards-compatible with the old names that may be saved with `--channel`, `--exclude-channel`, `--refresh-exclude`, or `--refresh-include` in existing PVR searches. Please check any of your PVR searches that use the above channel names to ensure they still function correctly. If you wish to update channel names in your PVR searches, you can edit the saved searches directly (see [PVR usage](pvr#basics) for location), or you can re-add them with only the channel name changed: For example, if you originally created a PVR search with:
+get_iplayer now indexes using the new names, but it also attempts to remain backwards-compatible with the old names that may be saved with `--channel`, `--exclude-channel`, `--refresh-exclude`, or `--refresh-include` in existing PVR searches. Please check any of your PVR searches that use the above channel names to ensure they still function correctly. If you wish to update channel names in your PVR searches, you can edit the saved searches directly (see [PVR usage](pvr#basics) for location), or you can re-add them with only the channel name changed. For example, if you originally created a PVR search with:
 
 	get_iplayer --pvr-add total_sport --channel "BBC Newcastle" "Total Sport" 
 
@@ -93,7 +93,7 @@ See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 ## Notes
 
-The BBC announced that from Spring 2025, non-UK listenters will no longer be able to access BBC Sounds:
+The BBC announced that from Spring 2025, non-UK listeners will no longer be able to access BBC Sounds:
  
 https://www.bbc.co.uk/sounds/help/questions/listening-outside-the-uk/outside-uk-changes
 
