@@ -119,7 +119,7 @@ Windows: <https://github.com/get-iplayer/get_iplayer_win32/releases>
 
 Other: <https://github.com/get-iplayer/get_iplayer/releases>
 
-You can subscribe to the lists of releases with a feed reader by appending `.atom` to the URLs above. 
+You can subscribe to the lists of releases with a feed reader by appending `.atom` to the URLs above.
 
 If you use a version of get_iplayer packaged for your system, use your package management tools to check for updates.
 
@@ -128,7 +128,7 @@ If you use a version of get_iplayer packaged for your system, use your package m
 Create a verbose log as shown below. The syntax is the same on all platforms.
 
     get_iplayer [...options...] --verbose > log.txt 2>&1
-  
+
 
 <a name="searching"/>
 
@@ -143,21 +143,21 @@ Create a verbose log as shown below. The syntax is the same on all platforms.
 - Are you searching for a string in the episode title? By default, get_iplayer only searches the programme (series) name. To search both, use `--fields=name,episode`.
 
 - Is the complete programme name a number (e.g., "2525")? You must use a regular expression for your search string. See: [Programmes whose name is a number](search#number)
-    
+
 - Are you searching for a radio programme? If so, did you use `--type=radio` in your get_iplayer command? It is required for searching radio programmes.
-    
+
 - Are you searching for a TV programme with audio description or signing? That search functionality is no longer available in get_iplayer, though you can still use `--versions=audiodescribed` or `--versions=signed` when downloading to select the desired version (if available).
-    
+
 - Are you searching for programmes by category? That search functionality is no longer available in get_iplayer, though category information is still included in the metadata added to programmes after download.
 
 - Was the programme actually scheduled and broadcast on a BBC linear service? get_iplayer uses BBC schedule pages as the source for its programme index. Box sets, iPlayer exclusives, archive programmes, red button programmes, special collections, and BBC podcasts are not indexed by get_iplayer and thus cannot be searched.
-    
+
 - Was the programme broadcast within the past 30 days? get_iplayer only caches programme index entries for a maximum of 30 days.
-    
+
 - Have you just installed get_iplayer for the first time? After your first installation of get_iplayer, you much refresh the programme index cache before searching. This should happen automatically, but you can force a refresh. See [Indexing and caching](cache).
-    
+
 - Is the programme a film, newscast or weather forecast? Such programmes, among others, expire in less than 30 days. Films may expire after 1 week and newscasts may expire after 1 day. From v3.00, get_iplayer can no longer track expiry dates for programmes, so unavailable programmes will appear in search results.
-    
+
 - Is the programme actually available on the iPlayer site? Not every programme will be available, or there may be a delay of up to several days before a programme is made available.
 
 - Some programmes lack the metadata get_iplayer needs for indexing. These programmes cannot be searched.
@@ -165,7 +165,7 @@ Create a verbose log as shown below. The syntax is the same on all platforms.
 - Is your programme index cache up-to-date? By default, search results won't include programmes that have become available since your last cache refresh.
 
 - If there was a problem with get_iplayer or with the BBC web site, there may be a gap in the programmes indexed in your cache and thus you may need to rebuild it. See: [Rebuilding the cache](cache#rebuild).
-    
+
 - When in doubt, use the programme episode PID or URL to download a programme directly (see above).  All available programmes can be downloaded via PID or URL regardless of whether or not they are in the get_iplayer cache. In the Web PVR, paste the URL in the Quick URL box and click "Record".
 
 <a name="recording"/>
@@ -178,14 +178,14 @@ get_iplayer supports downloading whole episodes of TV and radio programmes broad
 
 #### I can't record a programme with get_iplayer. What am I doing wrong?
 
-- If you are recording programmes individually, did you enter the correct episode URL or episode PID? 
+- If you are recording programmes individually, did you enter the correct episode URL or episode PID?
 
 - Is the programme actually available on the iPlayer site? Not every programme will be available, or there may be a delay of several days before a programme is made available.
-    
+
 - Can you actually play the programme on the iPlayer site? Sometimes a programme may be listed on the iPlayer site but cannot be played. If a programme is not playable on the iPlayer site, it is probably also not available to get_iplayer.
 
 - In some cases, attempting to download a programme using its name or PID displayed in search results may generate a "No media streams found" warning because the corresponding programme was posted to the iPlayer site using a different PID than the one listed in the channel schedules (the source for the programme index cache). Find the correct episode URL or episode PID on the iPlayer site and use that instead.
-    
+
 - Are you outside the UK? Only lower-quality radio programmes are available to international users. Even if you have a VPS, VPN, HTTP proxy or DNS proxy, you may still be blocked by the BBC.
 
 #### How do I record an entire series?
@@ -199,7 +199,7 @@ No.
 #### Does get_iplayer support live recording?
 
 No.
-    
+
 #### How do I record FHD/1080p video for TV programmes?
 
 get_iplayer does not record FHD/1080p video by default even if it is available for a TV programme. The resulting media files may be very large and the video quality may not be better than HD/720p. Use `--tv-quality=fhd,hd,sd,web,mobile` to prefer FHD video if available. See [Recording quality](quality) for examples and more information on recording quality settings.
@@ -207,7 +207,7 @@ get_iplayer does not record FHD/1080p video by default even if it is available f
 #### How do I record HD/720p video for TV programmes?
 
 get_iplayer records HD/720p video by default if it is available for a TV programme. See [Recording quality](quality) for examples and more information on recording quality settings.
-    
+
 #### I have a poor internet connection and I can't record HD video. How can I record lower-quality video?
 
 Specify lower-quality recording. See [Recording quality](quality) for examples and more information on recording quality settings. For example, to limit TV programmes to the best available non-HD quality, use `--tv-quality=sd,web,mobile`.
@@ -223,7 +223,7 @@ Specify lower-quality recording. See [Recording quality](quality) for examples a
 - This message may appear if the requested programme was not made available via iPlayer for contractual or copyright reasons, as is the case for some films.
 
 - This message may appear if the requested programme has expired on the iPlayer site and thus is no longer available to get_iplayer.
-    
+
 - In rare cases, this message may mean that the requested programme is listed on the iPlayer site, but the media streams used by get_iplayer are temporarily unavailable or have not been configured on the partner CDN sites.
 
 #### Should I be concerned when I see a message similar to "non-existing SPS 0 referenced in buffering period" or "SPS unavailable in decode_picture_timing" in get_iplayer output?
@@ -246,10 +246,14 @@ This means that get_iplayer, after several retries, was unable to download a seg
 
 This means a segment of the requested programme was incomplete. get_iplayer will make several attempts to re-download the segment. This may be due to server problems or upstream connectivity problems - it is not a get_iplayer problem. These problems are usually transient, so delete any partial download and retry your download at a later time.
 
+#### What does it mean if I see a message similar to "ERROR: Quitting - invalid PVR lockfile..." or "ERROR: Quitting - PVR is already running..." when running `get_iplayer --pvr` or `get_iplayer --pvr-scheduler`?
+
+See: [PVR lock file](pvr#lockfile)
+
 <a name="installation"/>
 
 ### Troubleshooting - Installation
-    
+
 #### What do I do if my anti-virus software identifies the get_iplayer Windows installer, or one of its components, as being infected?
 
 Some anti-virus software may flag the installer itself, the generated uninstaller (`uninstall.exe`) or other components as infected, and thus may quarantine or auto-delete those files. Historically, these have always been false positives, but you must check with your anti-virus vendor to be certain. **Do not install get_iplayer if you are at all unsure about the contents of its Windows installer**.
@@ -292,7 +296,11 @@ Upgrade to get_iplayer 2.96 or higher.
 
 #### How do I delete entries from the Recordings tab?
 
-The Recordings tab contains your download history. When you select entries in the Recordings tab and click "Delete", the associated media files are deleted from disk and the entries are greyed out. However, the entries are not removed from your download history. This prevents you from re-downloading a programme you already downloaded. There is generally no need to remove entries from your download history. If you wish to force a deleted programme to be re-downloaded, use the "Force Recording" option. If you really can't abide the presence of old entries in the Recordings tab, you must edit the download history file directly to remove them. The file is typically located at `$HOME/.get_iplayer/download_history` (Unix/macOS) or `C:\Users\%USERNAME%\.get_iplayer\download_history` (Windows).
+The Recordings tab contains your download history. When you select entries in the Recordings tab and click "Delete", the associated media files are deleted from disk and the entries are greyed out. However, the entries are not removed from your download history. This prevents you from re-downloading a programme you already downloaded. There is generally no need to remove entries from your download history. If you wish to force a deleted programme to be re-downloaded, use the "Force Recording" option. If you really can't abide the presence of old entries in the Recordings tab, you must edit the download history file directly to remove them. The file is typically located at `$HOME/.get_iplayer/download_history` (Linux/Unix/macOS) or `C:\Users\%USERNAME%\.get_iplayer\download_history` (Windows).
+
+#### What does it mean if I see a message similar to "ERROR: Quitting - invalid PVR lockfile..." or "ERROR: Quitting - PVR is already running..." when launching the Web PVR Manager?
+
+See: [PVR lock file](pvr#lockfile)
 
 <a name="nonuk"/>
 
@@ -305,7 +313,7 @@ Use of get_iplayer outside the UK is not supported, with the exception of downlo
 #### I am in the UK, but I am using a VPN, VPS, HTTP proxy or DNS proxy and I can't record a programme. What can I do?
 
 Use of get_iplayer with any VPN/VPS/proxy - even if you are in the UK - is not supported. If the BBC has blocked your VPN/VPS/proxy even though you are in the UK, there is nothing get_iplayer can do about it. If your VPN/VPS/proxy is causing download problems, there is nothing get_iplayer can do to work around them.
- 
+
 <a name="convert"/>
 
 ### Converting files
@@ -337,22 +345,22 @@ From v3.00, programme indexing relies on BBC schedule pages, and get_iplayer emp
 #### How do I create .nfo files for Kodi?
 
 See [user command examples](usercmd) in documentation.
-    
+
 #### Where are preferences stored?
 
-Preferences are stored in a file named `options` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows.
+Preferences are stored in a file named `options` in your profile directory, which is typically `$HOME/.get_iplayer` for Linux/Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows.
 
 #### Where is the download history stored?
 
-The download history is stored in a file named `download_history` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows.
+The download history is stored in a file named `download_history` in your profile directory, which is typically `$HOME/.get_iplayer` for Linux/Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows.
 
 #### Where are the programme index cache files stored?
 
-Cache files  are stored in in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows. The files are named `tv.cache` and `radio.cache`. The previous versions of those files from before the most recent refresh are found in `tv.cache.old` and `radio.cache.old`.
+Cache files  are stored in in your profile directory, which is typically `$HOME/.get_iplayer` for Linux/Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows. The files are named `tv.cache` and `radio.cache`. The previous versions of those files from before the most recent refresh are found in `tv.cache.old` and `radio.cache.old`.
 
 #### Where are the pvr searches stored?
 
-The pvr searches are stored in a subdirectory named `pvr` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows. Each file in that `pvr` subdirectory contains a single pvr search. If you create pvr searches with the CLI, the files have the names you specified for `--pvr-add`. Filenames beginning with "ONCE" are for one-off downloads created with `--pvr-queue` in the CLI or "Queue" links in the Web PVR . Filenames for searches created from the Web PVR are auto-generated from search criteria and have names like `_eastenders_name_tv` or `musical_talent_desc_radio`. Filenames can be changed in the Web PVR by editing the value of the `pvrsearch` field.
+The pvr searches are stored in a subdirectory named `pvr` in your profile directory, which is typically `$HOME/.get_iplayer` for Linux/Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows. Each file in that `pvr` subdirectory contains a single pvr search. If you create pvr searches with the CLI, the files have the names you specified for `--pvr-add`. Filenames beginning with "ONCE" are for one-off downloads created with `--pvr-queue` in the CLI or "Queue" links in the Web PVR . Filenames for searches created from the Web PVR are auto-generated from search criteria and have names like `_eastenders_name_tv` or `musical_talent_desc_radio`. Filenames can be changed in the Web PVR by editing the value of the `pvrsearch` field.
 
 #### Can I run multiple instances of get_iplayer?
 

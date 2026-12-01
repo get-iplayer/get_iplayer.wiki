@@ -8,9 +8,10 @@
     * [Adding searches to record entire series](#series)
     * [List/remove/disable/enable PVR searches](#lrde)
     * [Execute PVR searches](#exec)
+    * [PVR lock file](#lockfile)
     * [Limitations](#limitations)
 * [Scheduling the PVR](#schedule)
-    * [Unix/macOS](#unixmacos)
+    * [Linux/Unix/macOS](#unixmacos)
     * [Windows](#windows)
     * [All platforms](#all)
 
@@ -18,7 +19,7 @@
 
 ### PVR Basics
 
-The PVR functionality allows you to automatically record iPlayer/Sounds programmes using saved combinations of search terms and options that you would normally run on the command line. This feature allows you to run multiple batch recordings from a scheduler such as Unix cron or Windows Task Scheduler. The PVR searches are saved in `$HOME/.get_iplayer/pvr/` or `%USERPROFILE%\.get_iplayer\pvr\` in Windows. See [options file format](prefs#format) for the format of PVR search files.
+The PVR functionality allows you to automatically record iPlayer/Sounds programmes using saved combinations of search terms and options that you would normally run on the command line. This feature allows you to run multiple batch recordings from a scheduler such as `cron` (Linux/Unix) or `Task Scheduler` (Windows). The PVR searches are saved in `$HOME/.get_iplayer/pvr/` or `%USERPROFILE%\.get_iplayer\pvr\` in Windows. See [options file format](prefs#format) for the format of PVR search files.
 
 <a name="adding"></a>
 
@@ -65,25 +66,25 @@ The above command form can also be used for iPlayer box sets, stacked series, or
 You can also use the `--pvr-series` option as a shortcut to create simple PVR searches to record specific series. This is analogous to an "Add Series" link in the Web PVR. Examples:
 
 	$ get_iplayer troy
-	
+
 	Matches:
 	7575:	Troy: Fall of a City: Series 1 - Conditions, BBC One, b09tm9kv
 	7576:	Troy: Fall of a City: Series 1 - Siege, BBC One, b09vf7c0
 	7577:	Troy: Fall of a City: Series 1 - Spoils of War, BBC One, b09w375q
 	7578:	Troy: Fall of a City: Series 1 - Hunted, BBC One, b09wzybb
 	INFO: 4 matching programmes
-	
+
 	# use cache index for any episode in series
 	# cannot use --pid or --url
 	$ get_iplayer --pvr-series 7575
-	
+
 	Matches:
 	7575:	Troy: Fall of a City: Series 1 - Conditions, BBC One, b09tm9kv
 	INFO: 1 matching programmes
 	INFO: Saving PVR search '_Troy_Fall_of_a_City_Series_1_name_tv':
 		type tv
 		search0 ^Troy: Fall of a City: Series 1$
-	
+
 	# add pvr search for all unique series in search results
 	$ get_iplayer --pvr-series "Arthur: Series 1(8|9)"
 
@@ -154,6 +155,12 @@ Run PVR searches in test mode (programmes not downloaded):
 
     get_iplayer --pvr --test
 
+<a name="lockfile"></a>
+
+#### PVR lock file
+
+When the PVR is running (from command line or Web PVR Manager), it creates a lock file named "pvr_lock" in your profile directory.  The file is typically located at `$HOME/.get_iplayer/pvr_lock` (Linux/Unix/macOS) or `C:\Users\%USERNAME%\.get_iplayer\pvr_lock` (Windows). See: [Preferences](prefs#user). This file prevents mutiple instances of get_iplayer from interfering with each other when running the PVR. If get_iplayer crashes while running PVR searches, this file may be left behind. get_iplayer will attempt to recover on subsequent PVR runs, but it may exit with an error. The error may show the file location, or it may show the ID of the process that opened the file. You can delete the file manually, but check carefully (e.g., with `Task Manager` on Windows or `ps` on Linux/Unix/macOS) that perl is not still running the get_iplayer script before doing so (check the process ID, if any, shown in the error message). If it is, verify that the process is actually hung (e.g., no longer downloading and appending to output files) before attempting to kill it.
+
 <a name="limitations"></a>
 
 #### Limitations
@@ -166,7 +173,7 @@ The PVR functionality is for downloading programme media files. Downloading only
 
 <a name="unixmacos"></a>
 
-#### Unix/macOS
+#### Linux/Unix/macOS
 
 A tutorial is on how to set up and use the PVR with cron is **[here](pvrcron)**. Basic steps:
 
@@ -197,17 +204,17 @@ You may also use the PVR with Windows Task Scheduler. Below is a basic incantati
     schtasks /create /ru <username> /rp <password> /sc hourly /mo 4 /tn get_iplayer_pvr_task /tr "get_iplayer --pvr --quiet 2>> \"%^USERPROFILE%\get_iplayer_pvr_task.txt\""
 
 You can disable/enable/delete the scheduled task using `schtasks`:
-    
+
     schtasks /change /disable /tn get_iplayer_pvr_task
     schtasks /change /enable /tn get_iplayer_pvr_task
     schtasks /delete /tn get_iplayer_pvr_task
 
 You can also use the Task Scheduler GUI application to create and configure a scheduled task. If so, the quoting and escaping in your task's "Start a program" action settings is slightly different to the form used above for `schtasks`:
-    
+
     Program/script=get_iplayer
     Add arguments=--pvr --quiet 2>> "%USERPROFILE%\get_iplayer_pvr_task.txt"
 
-Search the internet for additional information about Task Scheduler and `schtasks`.    
+Search the internet for additional information about Task Scheduler and `schtasks`.
 
 <a name="all"></a>
 

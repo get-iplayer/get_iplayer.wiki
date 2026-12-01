@@ -40,9 +40,9 @@ get_iplayer 2.88 - withdrawn - 2014-11-02
 
 ## Fixed
 
-- Implemented a fix for a BBC change in DASH stream manifests. That change broke downloading of all DASH streams (**dvf** and **daf** recording modes) for programmes broadcast on or after 8 Feb. The problem manifested as an initial warning: 
+- Implemented a fix for a BBC change in DASH stream manifests. That change broke downloading of all DASH streams (**dvf** and **daf** recording modes) for programmes broadcast on or after 8 Feb. The problem manifested as an initial warning:
 
-		WARNING: Failed to download segment [0]) 
+		WARNING: Failed to download segment [0])
 
    followed by a different warning on subsequent retries similar to:
 
@@ -80,7 +80,7 @@ See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
 		- Net::SMTP::TLS::ButMaintained
 
 	If your package includes any of these as dependencies, you can remove them.
-	
+
 	Remaining dependencies are:
 
 	- External programs:
@@ -133,9 +133,9 @@ With the addition of DASH TV support, DASH radio streams are now designated with
 
 ### 6. HLS/DASH downloads resumable across sessions
 
-The HLS/DASH downloader can now resume downloads interrupted by dropped connections or other problems. You only need to re-run the exact same get_iplayer command and it will attempt to pick up where the previous download left off. This is accomplished through the use of a temporary file that stores download parameters and a log of already-downloaded segments. 
+The HLS/DASH downloader can now resume downloads interrupted by dropped connections or other problems. You only need to re-run the exact same get_iplayer command and it will attempt to pick up where the previous download left off. This is accomplished through the use of a temporary file that stores download parameters and a log of already-downloaded segments.
 
-- The temporary file is created in the programme's output directory and has the same file prefix with a .txt extension. 
+- The temporary file is created in the programme's output directory and has the same file prefix with a .txt extension.
 - The temporary .txt file is retained in the event of a complete download failure, but it can safely be deleted. The download will restart from the beginning in that case.
 - The requested PID, version, mode and start/stop times must be the same for a partial download to be resumed
 - If any problems are encountered in attempting to resume a download, get_iplayer will automatically restart the download from the beginning.
@@ -145,8 +145,8 @@ The HLS/DASH downloader can now resume downloads interrupted by dropped connecti
 
 - get_iplayer now verifies that the size of each downloaded HLS/DASH stream segment matches the size reported by the CDN web server. If they don't match, an "Unexpected size for segment" message is displayed and the download is retried. This verification can be suppressed with the `--no-verify` option, but you may find the resulting file has gaps or corrupted segments.
 - You can now configure separate user commands for post-processing TV and radio programmes. Use the new `--command-tv` and `--command-radio` options. They will override `--command` if specified.
-- get_iplayer now attempts to check your ffmpeg version and enables the `--raw` option if it is not suitable for converting the downloaded file to MP4. 
-	- If the version cannot be determined (e.g., from a snapshot build), a warning is issued but MP4 conversion is still attempted. 
+- get_iplayer now attempts to check your ffmpeg version and enables the `--raw` option if it is not suitable for converting the downloaded file to MP4.
+	- If the version cannot be determined (e.g., from a snapshot build), a warning is issued but MP4 conversion is still attempted.
 	- You can override the ffmpeg checks with the `--ffmpeg-force` option, which forces get_iplayer to attempt MP4 conversion for any downloaded file with whatever version of ffmpeg you are using.
 	- This will only be a potential issue for users of some older Linux distros, who will be required to install a third-party build of ffmpeg. Windows and macOS users are already supplied with ffmpeg 3.0, and most recent Linux and BSD releases also provide ffmpeg 3.0 or higher.
 - The various download progress displays are now suppressed in the Web PVR Manager and when capturing get_iplayer output to a file. The progress displays can be forced into a file with the new `--log-progress` option.
@@ -171,7 +171,7 @@ The features below were deprecated in get_iplayer 2.95 and have now been removed
 	- If you prefer the podcast edit of a radio programme, use `--version=podcast` with get_iplayer
 - The `localfiles` programme type
 - Streaming and recording of live programmes
-	- If you don't like the BBC/Radioplayer streaming service, live radio stream links can be found at: <http://www.radiofeeds.co.uk/query.asp?feedme=BBC> 
+	- If you don't like the BBC/Radioplayer streaming service, live radio stream links can be found at: <http://www.radiofeeds.co.uk/query.asp?feedme=BBC>
 	- If you know of a similar resource for live TV stream links (FilmOn doesn't count), post it in the [support forums](https://squarepenguin.co.uk/forums).
 	- If you have a DIY bent and you speak Perl, the test harness for HLS streams in [this gist](https://gist.github.com/dinkypumpkin/7dd022d20838dd4a840b32dd919ead9c) will show you how to retrieve and/or construct live stream links.
 - Streaming of on-demand programmes
@@ -279,9 +279,9 @@ With the removal of deprecated features, the following options have been removed
 
 The BBC is on a drive to use HTTPS for all services. Programme data now includes HTTPS URLs for subtitles and DASH media sources. That means you will see twice the number of available streams for those resources in programme information listings, though the HTTPS URLs refer to duplicates of the HTTP streams.
 
-- The HTTPS URLs have a higher priority in metadata than HTTP URLs, so they will be tried first for each recording mode. 
+- The HTTPS URLs have a higher priority in metadata than HTTP URLs, so they will be tried first for each recording mode.
 - Typically, only the HTTPS subtitles URL for a programme will be used.
-- macOS and Windows users will have HTTPS support already installed. 
+- macOS and Windows users will have HTTPS support already installed.
 - Linux/BSD users and those with a DIY Perl installation (e.g. Perlbrew) should ensure that the `LWP::Protocol::https` Perl module (or equivalent software package) is installed.
 
 ### Rescinded deprecations
@@ -347,7 +347,7 @@ See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
 
 In recent weeks many media streams corresponding to **hls** modes for on-demand TV programmes have become corrupted, with many of them missing multiple segments. This was an extremely rare occurrence when 2.95 was released. While some programmes have been repaired, many have not. It would seem the production pipeline for those streams has been neglected and left to rot. If it happened once it can happen again, so at the very least those streams can no longer be relied upon by get_iplayer even if they are restored to health. Consequently, get_iplayer must be stricter when stream segments are found to be missing.
 
-From 2.96, if a DASH or HLS stream segment is reported as "not found" by a media server, an error is generated by get_iplayer instead of a warning, and get_iplayer will immediately abort the download and move on to the next recording mode in the list. There is one exception: If only the last segment of a radio programme is not available, a warning will be printed, but the download will be considered successful. There have been cases of DASH stream manifests containing a single non-existent segment at the end. 
+From 2.96, if a DASH or HLS stream segment is reported as "not found" by a media server, an error is generated by get_iplayer instead of a warning, and get_iplayer will immediately abort the download and move on to the next recording mode in the list. There is one exception: If only the last segment of a radio programme is not available, a warning will be printed, but the download will be considered successful. There have been cases of DASH stream manifests containing a single non-existent segment at the end.
 
 The related error message has been changed from "Segment not found" to "Segment not available from server" in order to make clear that the segment is not available for retrieval from the server, as opposed to being not found because of some fault with get_iplayer. Some users reporting problems with HLS streams failed to distinguish between "Segment not found" errors (problems with the BBC or its CDNs) and unrelated "Failed to download segment" errors (problems with the BBC or its CDNs, upstream connectivity, your machine or all three). The change in wording is a likely futile attempt to avoid that mistake in the future.
 
@@ -355,7 +355,7 @@ The related error message has been changed from "Segment not found" to "Segment 
 
 get_iplayer now uses a combination of **hvf** and **hls** modes by default for TV programmes. At each quality level, the corresponding **hvf** modes are tried first, with fallback to **hls** modes if necessary. With default settings in force, this means that the vast majority of normal TV downloads will use **hvf** modes. If get_iplayer is forced to fall back to **hls** modes, the video resolution and bit rate of output files will be slightly different from their **hvf** counterparts. Roll with it.
 
-The **hls** modes, although currently broken for many TV programmes, have been retained in the default mode settings because they are required for video clips from BBC programmes, which often are not available with **hvf** modes. It is less of a potential support headache to maintain some means for users to access video clips with default settings. 
+The **hls** modes, although currently broken for many TV programmes, have been retained in the default mode settings because they are required for video clips from BBC programmes, which often are not available with **hvf** modes. It is less of a potential support headache to maintain some means for users to access video clips with default settings.
 
 When downloading normal TV programmes, get_iplayer will rarely hit the **hls** modes. If it does, any problems with missing segments will be subject to the change in error handling described above, so you should no longer be at risk of downloading files that have been corrupted at source. And who knows - the **hls** mode streams may be fixed one day. If that happens, you can use `--tvmode=hls` and pretend it was all just a bad dream.
 
@@ -386,7 +386,7 @@ See [Configuring maximum recording quality](modes#config-quality) in [Recording 
 
 ### 6. avconv and ffmpeg <2.5 not compatible with hvf modes
 
-Downloads from **hvf** modes cannot reliably be converted to MP4 by avconv or ffmpeg <2.5. Remuxing errors, unplayable video, and missing audio are some of the symptoms. Only ffmpeg 2.5+ appears to work consistently, with 3.0+ recommended. Before 2.96, get_iplayer would prefer avconv if it was detected on a user's system in order to accommodate Linux distros that did not provide ffmpeg. That preference has been removed and get_iplayer 2.96+ will only look for ffmpeg. In addition, avconv is now explicitly blocked from converting MPEG-TS (.ts) files to MP4 for downloads with **hvf** modes, with a warning emitted. 
+Downloads from **hvf** modes cannot reliably be converted to MP4 by avconv or ffmpeg <2.5. Remuxing errors, unplayable video, and missing audio are some of the symptoms. Only ffmpeg 2.5+ appears to work consistently, with 3.0+ recommended. Before 2.96, get_iplayer would prefer avconv if it was detected on a user's system in order to accommodate Linux distros that did not provide ffmpeg. That preference has been removed and get_iplayer 2.96+ will only look for ffmpeg. In addition, avconv is now explicitly blocked from converting MPEG-TS (.ts) files to MP4 for downloads with **hvf** modes, with a warning emitted.
 
 Users of OS X, Windows, BSD variants, and most Linux distros do not need to be concerned about this since your systems have recent versions of ffmpeg available. This issue is mainly of concern to users of Debian and derivatives such as Ubuntu, who had libav (including avconv) inflicted upon them for a few years. In particular, users of Ubuntu 14.04/12.04 and Mint 17/13 will need to install a suitable version of ffmpeg to create MP4 files for TV programmes. **NOTE**: This does not apply to Ubuntu 16.04 or Mint 18. Those releases have reverted to using ffmpeg.
 
@@ -459,7 +459,7 @@ See: [get_iplayer wiki](https://github.com/get-iplayer/get_iplayer/wiki)
 
 ## Read First
 
-### Unix packagers
+### Linux/Unix packagers
 
 - If you don't already do so, use the get_iplayer source tarball from the GitHub repo. See <https://github.com/get-iplayer/get_iplayer/releases/latest> for the link. If you pull from Git, use the [GitHub repo](https://github.com/get-iplayer/get_iplayer) `master` branch. The infradead.org locations are no longer being used.
 - get_iplayer no longer references LAME, MPlayer and VLC. You may remove those applications from your package dependencies, if applicable.
@@ -547,7 +547,7 @@ There is one very important limitation: Downloads from Video Factory streams can
 
 The get_iplayer Windows installer has been rewritten and simplified:
 
-- The installer is now self-contained. It does not download additional components, nor does it access the network while running. This should hopefully avoid some problems with anti-virus and anti-spyware packages. 
+- The installer is now self-contained. It does not download additional components, nor does it access the network while running. This should hopefully avoid some problems with anti-virus and anti-spyware packages.
 - Some anti-virus software may still flag the installer itself, the generated uninstaller (`uninstall.exe`) or other components as infected, and thus may quarantine or auto-delete those files. Historically, these have always been false positives, but you must check with your anti-virus vendor to be certain. **Do not install get_iplayer if you are at all unsure about the contents of its Windows installer**.
 - Checksums are now provided along with the installer so that you can verify the download.
 - There are no user-selectable options for installation. The installer performs an "All Users" installation to `C:\Program Files\get_iplayer` [32-bit systems] or `C:\Program Files\get_iplayer (x86)` [64-bit systems]. This should hopefully help to avoid users creating permissions problems when installing under a different user account.
@@ -589,14 +589,14 @@ The `--ybbcy` option triggers a fallback mode for indexing programme data and po
 
 **NOTE: Fallback indexing is NOT SUPPORTED unless and until the BBC permanently removes the data sources used by get_iplayer, and there is no guarantee it will still work when the time comes.**
 
-Experimental: If you use Unix/OS X, you can speed up the fallback TV indexing a bit by installing the `Parallel::ForkManager` Perl module and using the `--index-concurrent` option in conjunction with `--ybbcy`. This implements a crude fork()-based method of indexing multiple channels at one time. Since the necessary Perl module is unlikely to be packaged for your system, concurrent indexing is only suitable for users who manage their own Perl installation and libraries. Even for those users, it is of dubious worth since it will only save you a few minutes once a week. This feature was implemented purely as an experiment and will be removed in a future release. To reiterate: **this is not supported on Windows**.
+Experimental: If you use Linux/Unix/OSX, you can speed up the fallback TV indexing a bit by installing the `Parallel::ForkManager` Perl module and using the `--index-concurrent` option in conjunction with `--ybbcy`. This implements a crude fork()-based method of indexing multiple channels at one time. Since the necessary Perl module is unlikely to be packaged for your system, concurrent indexing is only suitable for users who manage their own Perl installation and libraries. Even for those users, it is of dubious worth since it will only save you a few minutes once a week. This feature was implemented purely as an experiment and will be removed in a future release. To reiterate: **this is not supported on Windows**.
 
 ### 8. Other changes
 
 - HLS and DASH on-demand programmes are now recorded with a built-in downloader rather than ffmpeg. If you encounter a problem with the built-in downloader with HLS streams, you can temporarily revert to using ffmpeg by employing the `--hls-ffmpeg` option (does not apply to DASH).
 - BBC Three programmes are now online-only and thus are not indexed by get_iplayer. You can still download BBC Three programmes with `--pid` or Quick URL in the web pvr manager.
 - The web pvr manager has had a minor visual makeover (thanks to James Ross for CSS improvements)
-- In most cases, it is no longer necessary to use `--type=radio` when downloading on-demand radio programmes with `--pid`. However, an unnecessary search of the TV cache is still performed. If you have any problems, revert to using `--type=radio`. 
+- In most cases, it is no longer necessary to use `--type=radio` when downloading on-demand radio programmes with `--pid`. However, an unnecessary search of the TV cache is still performed. If you have any problems, revert to using `--type=radio`.
 - Metadata tags are no longer added to podcasts. The BBC already tags them.
 - Where available, brand images (series images as fallback) are used for thumbnails rather than the frame grabs or other images previously used.
 - The `<version>` substitution parameter (used in default file prefix) now always includes the actual programme version downloaded, rather than sometimes using "default" as a catch-all value. This will make it easier to determine if you have downloaded an edited version of a programme.
@@ -668,13 +668,13 @@ As far as is known, get_iplayer, its dependencies and the Windows installer stil
 
 ### Installation documentation reduced
 
-The wiki pages describing package installation for Unix distros have been removed. That documentation can no longer be supported by the maintainer. Similar pages for MacPorts and Cygwin have also been removed. get_iplayer was never packaged for those platforms.
+The wiki pages describing package installation for Linux/Unix distros have been removed. That documentation can no longer be supported by the maintainer. Similar pages for MacPorts and Cygwin have also been removed. get_iplayer was never packaged for those platforms.
 
-There is now a summary page listing the available Unix packages, with links to package and repo sites. If you wish to maintain installation documentation on your own site for a Unix distro feel free to insert a link to it at an appropriate place in:
+There is now a summary page listing the available Linux/Unix packages, with links to package and repo sites. If you wish to maintain installation documentation on your own site for a Linux/Unix distro feel free to insert a link to it at an appropriate place in:
 
 <https://github.com/get-iplayer/get_iplayer/wiki/unixpkg>
 
-SquarePenguin has kindly resurrected the Unix distro pages removed from the GitHub wiki at:
+SquarePenguin has kindly resurrected the Linux/Unix distro pages removed from the GitHub wiki at:
 
 <https://squarepenguin.co.uk/downloads/>
 

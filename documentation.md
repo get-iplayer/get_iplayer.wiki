@@ -21,5 +21,5 @@
 * Reference information
     * [Substitution parameters](subparams)
     * [Channel groups](channels)
-    * [Unix man page](manpage)
+    * [Linux/Unix man page](manpage)
     * [Options list](options)

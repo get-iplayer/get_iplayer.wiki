@@ -69,5 +69,9 @@ Use the `--subs-embed` option to embed soft subtitles in the MP4 output file. Em
     get_iplayer --prefs-add --subtitles --subs-embed
 
 - `--subs-embed` implies `--subs-mono`, so the external `.srt` files are formatted the same as the embedded subtitles. If you you add `--subs-embed` to your preferences as shown above, you do not need to add `--subs-mono` as well.
+- Use ``--subs-embed-remove-srt` instead of `--subs-embed` if you wish to automatically remove the SRT file after subtitles have been embedded in the output file. To configure get_iplayer:
+
+		get_iplayer --prefs-add --subtitles --subs-embed-remove-srt
+
 - If you normally use `--subs-embed` but wish to create external `.srt` files with colour subtitles, use `--subtitles-only --no-subs-embed --no-subs-mono --overwrite` to re-download subtitles and replace the `.srt` files with the default colour subtitles.
 - Embedding is done by ffmpeg when converting the raw download to MP4, so there is a possibility that problems with the subtitles may prevent the MP4 conversion from completing. 

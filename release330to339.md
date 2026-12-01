@@ -1,5 +1,7 @@
 # get_iplayer 3.30 - 3.39 Release Notes
 
+[get_iplayer 3.37](#release337) - 2026-12-01
+
 [get_iplayer 3.36](#release336) - 2025-05-04
 
 [get_iplayer 3.35](#release335) - 2024-01-14
@@ -13,6 +15,69 @@
 [get_iplayer 3.31](#release331) - 2023-01-21
 
 [get_iplayer 3.30](#release330) - 2022-05-28
+
+<a name="release337"/>
+
+# get_iplayer 3.37 Release Notes
+
+## Changes in 3.37
+
+**Fix**: Fixed the "Illegal divide by zero" error (#524) caused by changes in the DASH stream manifests being provided by the BBC (thanks @cooperised). If you used the workaround given in https://github.com/get-iplayer/get_iplayer/issues/524#issuecomment-6798973037:
+
+	get_iplayer --prefs-add --exclude-format=dash
+
+it cab be removed after instsalling get_iplayer 3.37 with:
+
+	get_iplayer --prefs-del --exclude-format=dash
+
+In concert with this fix, get_iplayer has reverted to HLS as the default stream format for FHD streams. The output file format remains the same.
+
+**Enh**: Added the `--subs-embed-remove-srt` option. Use this option instead of `--subs-embed` with `--subtitles` if you wish to automatically remove the SRT subtitles file after it has been embedded in an output MP4 file.
+
+**Enh**: Added an "international" channel group for TV and radio programme indexing. This group adda additional BBC News and World Service programmes primarily targeed at international audiences. See [Channel groups](channels) for reference. For backwards compatibility, this group is excluded by default. If you wish to index this channel group in your programme cache by default, add it to `--refresh-incclude-groups{-tv,-radio}=international` options in your preferences. For example, to index additional World Service programmes:
+
+	get_iplayer --prefs-add --refresh-include-groups-radio=international
+
+**Enh**: Added the following extension channels for radio programme indexing:
+
+	Radio 1 Anthems
+	Radio 1 Dance
+	Radio 3 Unwind
+	Radio 6 Indie Forever
+
+These added channels are NOT indexed with the same names as their base channels, so they can be used separately with `--channel`, `--exclude-channel`, `--refresh-exclude`, and `--refresh-include`.
+
+**Upd**: Some radio channel names have changed slightly in BBC branding:
+
+|Old|New|
+|---|---|
+|BBC Radio 5 Live Sports Extra|BBC Radio 5 Sports Extra|
+|BBC Coventry & Warwickshire|BBC CWR|
+|BBC Newcastle|BBC Radio Newcastle|
+|BBC Somerset|BBC Radio Somerset|
+|BBC Surrey|BBC Radio Surrey|
+|BBC Sussex|BBC Radio Sussex|
+|BBC Tees|BBC Radio Tees|
+|BBC Wiltshire|BBC Radio Wiltshire|
+|BBC WM 95.6|BBC Radio WM|
+
+get_iplayer now indexes using the new names, but it also attempts to remain backwards-compatible with the old names that may be saved with `--channel`, `--exclude-channel`, `--refresh-exclude`, or `--refresh-include` in existing PVR searches. Please check any of your PVR searches that use the above channel names to ensure they still function correctly. If you wish to update channel names in your PVR searches, you can edit the saved searches directly (see [PVR usage](pvr#basics) for location), or you can re-add them with only the channel name changed: For example, if you originally created a PVR search with:
+
+	get_iplayer --pvr-add total_sport --channel "BBC Newcastle" "Total Sport" 
+
+you can update the channel name with:
+
+	get_iplayer --pvr-add total_sport --channel "BBC Radio Newcastle" "Total Sport" 
+
+**Upd**: The HD versions of TV channel schedules are no longer indexed by default since they do not contain distinct programming. However, for completeness you can use the new `--refresh-include-hd` option to index those HD schedules as well. They will be indexed with the corresponding main channel name, with no "HD" suffix.
+
+## Installation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki/installation>
+
+## Documentation
+
+See: <https://github.com/get-iplayer/get_iplayer/wiki>
 
 <a name="release336"/>
 

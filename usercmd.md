@@ -44,7 +44,7 @@ Ignore `--get 123` in the following examples. It is merely a placeholder for wha
 
 #### Remux TV programme into an MKV file:
 
-Unix/macOS:
+Liinux/Unix/macOS:
 
 	get_iplayer --get 123 --command-tv='ffmpeg -i "<filename>" -c:v copy -c:a copy  -y "<dir>/<fileprefix>.mkv"'
 
@@ -56,7 +56,7 @@ You can remux to an AVI file by changing `.mkv` to `.avi` in the commands above.
 
 #### Create a preset named `mp4tomkv` that can be used to remux TV programmes into MKV files by setting `--command-tv` in preset:
 
-Unix/macOS:
+Liinux/Unix/macOS:
 
 	get_iplayer --prefs-add --preset=mp4tomkv --command-tv='ffmpeg -i "<filename>" -c:v copy -c:a copy -y "<dir>/<fileprefix>.mkv"'
 
@@ -71,7 +71,7 @@ Use the preset with recording commands. Examples:
 
 #### Always remux every TV programme into an MKV file by setting `--command-tv` in preferences:
 
-Unix/macOS:
+Liinux/Unix/macOS:
 
 	get_iplayer --prefs-add --command-tv='ffmpeg -i "<filename>" -c:v copy -c:a copy -y "<dir>/<fileprefix>.mkv"'
 
@@ -91,7 +91,7 @@ Use the instructions above for MKV and change `mkv` to `avi`.
 
 Raw MPEG-DASH TV downloads consist of two files (one for audio, one for video), so a slightly different ffmpeg command is required to combine the two files during remuxing.
 
-Unix/macOS:
+Liinux/Unix/macOS:
 
 	get_iplayer --get 123 --exclude-format=hls --raw --command-tv='ffmpeg -i "<rawvideo>" -i "<rawaudio>" -c:v copy -c:a copy -y "<dir>/<fileprefix>.mkv"'
 
@@ -103,7 +103,7 @@ Windows:
 
 The "h264_mp4toannexb" video filter must be used when remuxing a raw MPEG-DASH TV download to an AVI file.
 
-Unix/macOS:
+Liinux/Unix/macOS:
 
 	get_iplayer --get 123 --exclude-format=hls --raw --command-tv='ffmpeg -i "<rawvideo>" -i "<rawaudio>" -c:v copy -c:a copy -bsf:v h264_mp4toannexb -y "<dir>/<fileprefix>.avi"'
 
@@ -119,7 +119,7 @@ Windows:
 
 You can use [XSLT](https://en.wikipedia.org/wiki/XSLT) to transform the XML metadata file for a programme into a `.nfo` file.
 
-Unix/macOS (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
+Liinux/Unix/macOS (with [xsltproc](http://xmlsoft.org/XSLT/xsltproc2.html)):
 
     get_iplayer --get 123 --metadata --command='xsltproc --output "<dir>/<fileprefix>.nfo" "/path/to/nfo.xsl" "<dir>/<fileprefix>.xml"'
 
@@ -159,7 +159,7 @@ where `nfo.xsl` contains:
 
 You can use [jq](https://stedolan.github.io/jq/) to transform the JSON metadata file for a programme into a `.nfo` file.
 
-Unix/macOS:
+Liinux/Unix/macOS:
 
     get_iplayer --get 123 --metadata=json --command='jq -f "/path/to/nfo.jq" -n -r -S --slurpfile meta "<dir>/<fileprefix>.json" > "<dir>/<fileprefix>.nfo"'
 

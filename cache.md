@@ -20,7 +20,7 @@ get_iplayer maintains a local cache of programme data indexed from channel sched
 - Once the cache has been updated in the current week, the previous week(s) are no longer indexed. If you should need to re-index programmes from previous weeks, see [Rebuilding the cache](#rebuild).
 - All programmes will be retained in the cache for 30 days even if they should expire sooner (availability information is not available from channel schedule pages). This means that unavailable programmes will appear in search results. Many of these are ephemeral programmes such as newscasts and weather forecasts, but some unavailable entertainment programmes and films will also be returned in search results. Always check the iPlayer/Sounds site for availability.
 - No programme is retained in the cache for longer than 30 days, regardless of how long it is available from the iPlayer/Sounds site.
-- Cache files are stored in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows. The files are named `tv.cache` and `radio.cache`.
+- Cache files are stored in your profile directory, which is typically `$HOME/.get_iplayer` for Linux/Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows. The files are named `tv.cache` and `radio.cache`.
 - Whenever a cache file is updated, the previous version is now saved in your profile directory with `.old` appended to the file name. If you encounter any problems, you can restore the previous cache file by copying the `.old` backup over the current version.
 
 <a name="progtype"></a>
@@ -39,7 +39,7 @@ Or just radio programmes:
 
 ### Refreshing the cache
 
-The programme index cache is automatically updated whenever its files haven't been updated for the period of time defined by `--expiry` (default 4 hours). 
+The programme index cache is automatically updated whenever its files haven't been updated for the period of time defined by `--expiry` (default 4 hours).
 
 Refresh the TV programme cache (or whatever you have defined for `--type` in preferences:
 
@@ -83,13 +83,13 @@ Index only Radio 4 and Radio 4 Extra (assumes `--type` in preferences includes "
 
     get_iplayer --prefs-add --refresh-include="Radio 4"
 
-Index only Radio 4 (assumes `--type` in preferences includes "radio"). The regular expression "Radio 4$" will match only Radio 4:
+Index only Radio 4 (assumes `--type=radio` or `--type=all`). The regular expression "Radio 4$" will select only Radio 4 by matching at the end of the channel name:
 
     get_iplayer --prefs-add --refresh-include="Radio 4$"
 
-You can also exclude/include channels by group. There are three groups for both TV and radio: "national", "regional" and "local". The contents of the groups can be found **[here](channels)**. Examples:
+You can also exclude/include channels by group. The groups for both TV and radio: "international", "national", "regional" and "local". The contents of the groups can be found **[here](channels)**. Examples:
 
-Except for short-lived local news bulletins, there are very few unique programmes on local BBC One variants. They can be ignored with:
+Except for short-lived local news bulletins, there are very few unique programmes on local BBC One variation. They can be ignored with:
 
     get_iplayer --prefs-add --refresh-exclude-groups-tv="local"
 
@@ -103,17 +103,17 @@ There is also a combined syntax to exclude the same group(s) for both TV and rad
 
 Exclusion/inclusion of individual channels can layered onto group exclusions/inclusions. Examples:
 
-To exclude all regional and local TV channels as well kiddie channels:
+To exclude all regional and local TV channels as well as kiddie channels:
 
     get_iplayer --prefs-add --refresh-exclude-groups-tv="regional,local" --refresh-exclude="CBBC,CBeebies"
 
 To exclude all regional and local radio stations as well as news/talk radio:
 
-    get_iplayer --prefs-add --refresh-exclude-groups-radio="regional,local" --refresh-exclude="Radio 5 live,World Service"
+    get_iplayer --prefs-add --refresh-exclude-groups-radio="regional,local" --refresh-exclude="Radio 5 Live,World Service"
 
-To exclude all regional and local TV channels except BBC Two England and BBC One London:
+To exclude all national, regional and local TV channels except BBC Two England and BBC One London:
 
-    get_iplayer --prefs-add --refresh-exclude-groups-tv="regional,local" --refresh-include="BBC Two England,BBC One London"
+    get_iplayer --prefs-add --refresh-exclude-groups-tv="national,regional,local" --refresh-include="BBC Two England,BBC One London"
 
 To exclude all regional and local radio stations except Radio Scotland and Radio Kent:
 

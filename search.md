@@ -6,6 +6,7 @@
 * [Search examples](#examples) 
     * [Searching alternate fields](#fields)
     * [Filtering search results](#filter)
+    	* [Extension channels and variations](#extension)
 * [Search strings as regular expressions](#regex)
     * [Programmes whose name is a number](#number)
 * [Searching the Future Programme Schedule](#future)
@@ -121,7 +122,7 @@ To search for a particular episode PID using alternative search term format:
 
 ### Filtering search results
 
-Search results can be filtered by channel/station. To list all TV programmes from channel 'BBC One':
+Search results can be filtered by channel/station. To list all TV programmes from all variants of channel 'BBC One':
 
     get_iplayer --channel="BBC One" ".*"
 
@@ -131,7 +132,7 @@ To exclude all TV programmes from CBBC and CBeebies:
 
 Channel filters also employ substring matching by default. For example:
 
-    get_iplayer --type=radio --channel="6 Music" ".*"
+    get_iplayer --type=radio --channel="Radio 6" ".*"
 
 can be used in lieu of:
 
@@ -181,6 +182,30 @@ List all BBC Four programmes that have become available in the past week (168 ho
 List all radio channels with programmes available (incl. counts):
 
     get_iplayer --list=channel --type=radio ".*"
+
+<a name="extension"></a>
+
+#### Extension channels and variations
+
+Several channels are considered to be extensions of separate base channels. Extension channels share programming with their base channels while also providing their own unique programming. An example would be Radio 1 Anthems, which shares programming with Radio 1. Extesion channels are indexed separately from their base channels, and they can be included or excluded from searches individually. For example:
+
+To list programmes from all channels related to Radio 1:
+
+    get_iplayer --type=radio --channel="Radio 1" ".*"
+
+To list programmes from all channels related to Radio 1 except Radio 1 Anthems:
+
+    get_iplayer --type=radio --channel="Radio 1" --exclude-channel="Radio 1 Anthems" ".*"
+
+To list only programmes from Radio 1 Anthems: 
+
+    get_iplayer --type=radio --channel="Radio 1 Anthems" ".*"
+
+To list programmes from only the Radio 1 base channel, use a regular expression (see below) to match against the end of the channel name:
+
+    get_iplayer --type=radio --channel="Radio 1$" ".*"
+
+Extension channels that provide few unique programms are referred to as "variations" and indexed under their base channels. For example, all national, regional, and local variations of BBC One are indexed under "BBC One". See [Channels](channels)) for details of which channels are indexed together as variations.
 
 <a name="regex"></a>
 
@@ -246,7 +271,7 @@ You cannot record a programme in the future but you can queue it in the PVR for 
 
 ### Searching the recording history
 
-The recording history is a text database of the programmes you have recorded since you started using get_iplayer. Its primary purpose is to prevent get_iplayer from downloading the same programme more than once. You can search the recordings history much like the normal programme types. The history is stored in a file named `download_history` in your profile directory, which is typically `$HOME/.get_iplayer` for Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows.
+The recording history is a text database of the programmes you have recorded since you started using get_iplayer. Its primary purpose is to prevent get_iplayer from downloading the same programme more than once. You can search the recordings history much like the normal programme types. The history is stored in a file named `download_history` in your profile directory, which is typically `$HOME/.get_iplayer` for Linux/Unix/macOS and `C:\Users\%USERNAME%\.get_iplayer` for Windows.
 
 Search for "Doctor Who" in the history
 

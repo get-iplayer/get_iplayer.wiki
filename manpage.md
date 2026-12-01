@@ -243,7 +243,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Comma-separated list of media stream formats to ignore when recording. Valid values: hls,dash.
 
 **--exclude-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
-: Comma-separated list of media stream suppliers (CDNs) to skip. Possible values: akamai,limelight,bidi,cloudfront. Synonym: --exclude-cdn.
+: Comma-separated list of media stream suppliers (CDNs) to skip. Valid values: akamai,bidi,cloudfront. Synonym: --exclude-cdn.
 
 **--force**
 : Ignore programme history (unsets --hide option also).
@@ -258,7 +258,7 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Comma-separated list of media stream to use when recording. Overrides --exclude-format. Valid values: hls,dash
 
 **--include-supplier &lt;supplier&gt;,&lt;supplier&gt;,...**
-: Comma-separated list of media stream suppliers (CDNs) to use if not included by default or if previously excluded by --exclude-supplier. Possible values: akamai,limelight,bidi,cloudfront. Synonym: --include-cdn.
+: Comma-separated list of media stream suppliers (CDNs) to use if not included by default or if previously excluded by --exclude-supplier. Valid values: akamai,bidi,cloudfront. Synonym: --include-cdn.
 
 **--log-progress**
 : Force HLS/DASH download progress display to be captured when screen output is redirected to file.  Progress display is normally omitted unless writing to terminal.
@@ -423,14 +423,17 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 **--subs-embed**
 : Embed soft subtitles in MP4 output file. Ignored with --audio-only and --ffmpeg-obsolete. Requires --subtitles. Implies --subs-mono.
 
+**--subs-embed-remove-srt**
+: Remove SRT subttles file after embedding in output file. Implies --subs-embed. Default: false.
+
 **--subs-mono**
 : Create monochrome titles, with leading hyphen used to denote change of speaker. Requires --subtitles. Not required with --subs-embed.
 
 **--subs-raw**
-: Additionally save the raw subtitles file.  Requires --subtitles.
+: Additionally save the raw TTML subtitles file.  Requires --subtitles.
 
 **--subtitles**
-: Download subtitles into srt/SubRip format if available and supported
+: Download subtitles in TTML format if available and convert into SRT/SubRip format
 
 **--subtitles-only**
 : Only download the subtitles, not the programme
@@ -548,34 +551,37 @@ This applies even if the base option name already begins with &quot;no-&quot;, e
 : Refresh cache
 
 **--refresh-abort-onerror**
-: Abort cache refresh for programme type if data for any channel fails to download.  Use --refresh-exclude to temporarily skip failing channels.
+: Abort cache refresh for programme type if data for any channel fails to download.  Use --refresh-exclude{-tv,-radio} to temporarily skip failing channels.
 
 **--refresh-exclude &lt;channel&gt;,&lt;channel&gt;,...**
-: Exclude matched channel(s) when refreshing cache (comma-separated regex list).  Defaults to substring match.  Overrides --refresh-include-groups[-{tv,radio}] status for specified channel(s)
+: Exclude matched channel(s) when refreshing cache (comma-separated regex list).  Defaults to substring match.
 
 **--refresh-exclude-groups &lt;group&gt;,&lt;group&gt;,...**
-: Exclude channel groups when refreshing radio or TV cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
+: Exclude channel groups when refreshing radio or TV cache (comma-separated values).  Valid values: &#39;international&#39;, &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;. Default: &#39;international&#39;
 
 **--refresh-exclude-groups-radio &lt;group&gt;,&lt;group&gt;,...**
-: Exclude channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
+: Exclude channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;international&#39;, &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;. Default: &#39;international&#39;
 
 **--refresh-exclude-groups-tv &lt;group&gt;,&lt;group&gt;,...**
-: Exclude channel groups when refreshing TV cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
+: Exclude channel groups when refreshing TV cache (comma-separated values).  Valid values: &#39;international&#39;, &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;. Default: &#39;international&#39;
 
 **--refresh-future**
 : Obtain future programme schedule when refreshing cache
 
 **--refresh-include &lt;channel&gt;,&lt;channel&gt;,...**
-: Include matched channel(s) when refreshing cache (comma-separated regex list).  Defaults to substring match.  Overrides --refresh-exclude-groups[-{tv,radio}] status for specified channel(s)
+: Include matched channel(s) when refreshing cache (comma-separated regex list).  Defaults to substring match.  Overrides --refresh-exclude-groups{-tv,-radio}] status for specified channel(s)
 
 **--refresh-include-groups &lt;group&gt;,&lt;group&gt;,...**
-: Include channel groups when refreshing radio or TV cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
+: Include channel groups when refreshing radio or TV cache (comma-separated values).  Valid values: &#39;international&#39;, &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 
 **--refresh-include-groups-radio &lt;group&gt;,&lt;group&gt;,...**
-: Include channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
+: Include channel groups when refreshing radio cache (comma-separated values).  Valid values: &#39;international&#39;, &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
 
 **--refresh-include-groups-tv &lt;group&gt;,&lt;group&gt;,...**
-: Include channel groups when refreshing TV cache (comma-separated values).  Valid values: &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
+: Include channel groups when refreshing TV cache (comma-separated values).  Valid values: &#39;international&#39;, &#39;national&#39;, &#39;regional&#39;, &#39;local&#39;
+
+**--refresh-include-hd**
+: Include HD versions of channel schedules when refreshing TV programme cache. Default: false
 
 **--refresh-limit &lt;days&gt;**
 : Minimum number of days of programmes to cache. Default: 7 Min: 1 Max: 30
@@ -702,7 +708,7 @@ This manual page was originally written by Jonathan Wiltshire &lt;jmw@debian.org
 
 ### COPYRIGHT NOTICE
 
-get_iplayer v3.36
+get_iplayer v3.37
   Copyright (C) 2008-2010 Phil Lewis, 2010- get_iplayer contributors
   This program comes with ABSOLUTELY NO WARRANTY; for details use --warranty.
   This is free software, and you are welcome to redistribute it under certain
